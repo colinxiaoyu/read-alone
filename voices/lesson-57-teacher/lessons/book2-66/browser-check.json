@@ -1,0 +1,325 @@
+{
+  "lesson": 66,
+  "browser_version": "158.0.8127.88",
+  "decoded_files": 61,
+  "decoded": [
+    {
+      "file": "audio/book2/lesson-66/01-lancaster-teacher-slow.wav",
+      "duration": 2.0151666666666666,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/01-lancaster-teacher-normal.wav",
+      "duration": 1.689625,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/01-lancaster-teacher-meaning.wav",
+      "duration": 2.2986666666666666,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/02-bomber-teacher-slow.wav",
+      "duration": 1.1822083333333333,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/02-bomber-teacher-normal.wav",
+      "duration": 0.9910416666666667,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/02-bomber-teacher-meaning.wav",
+      "duration": 2.1586666666666665,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/03-remote-teacher-slow.wav",
+      "duration": 1.448875,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/03-remote-teacher-normal.wav",
+      "duration": 1.2159166666666668,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/03-remote-teacher-meaning.wav",
+      "duration": 2.0886666666666667,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/04-pacific-teacher-slow.wav",
+      "duration": 1.459875,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/04-pacific-teacher-normal.wav",
+      "duration": 1.2239166666666668,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/04-pacific-teacher-meaning.wav",
+      "duration": 1.9286666666666668,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/05-damage-teacher-slow.wav",
+      "duration": 1.334,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/05-damage-teacher-normal.wav",
+      "duration": 1.1189583333333333,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/05-damage-teacher-meaning.wav",
+      "duration": 1.5286666666666666,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/06-wreck-teacher-slow.wav",
+      "duration": 1.1872083333333334,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/06-wreck-teacher-normal.wav",
+      "duration": 0.9960416666666667,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/06-wreck-teacher-meaning.wav",
+      "duration": 2.3386666666666667,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/07-rediscover-teacher-slow.wav",
+      "duration": 1.54875,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/07-rediscover-teacher-normal.wav",
+      "duration": 1.297875,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/07-rediscover-teacher-meaning.wav",
+      "duration": 2.0986666666666665,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/08-aerial-teacher-slow.wav",
+      "duration": 1.16625,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/08-aerial-teacher-normal.wav",
+      "duration": 0.9780416666666667,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/08-aerial-teacher-meaning.wav",
+      "duration": 2.3886666666666665,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/09-survey-teacher-slow.wav",
+      "duration": 1.250125,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/09-survey-teacher-normal.wav",
+      "duration": 1.05,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/09-survey-teacher-meaning.wav",
+      "duration": 1.9986666666666666,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/10-rescue-teacher-slow.wav",
+      "duration": 1.5067916666666668,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/10-rescue-teacher-normal.wav",
+      "duration": 1.264875,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/10-rescue-teacher-meaning.wav",
+      "duration": 1.8486666666666667,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/11-package-teacher-slow.wav",
+      "duration": 1.339,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/11-package-teacher-normal.wav",
+      "duration": 1.1239583333333334,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/11-package-teacher-meaning.wav",
+      "duration": 2.1786666666666665,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/12-enthusiast-teacher-slow.wav",
+      "duration": 1.663625,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/12-enthusiast-teacher-normal.wav",
+      "duration": 1.3977916666666668,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/12-enthusiast-teacher-meaning.wav",
+      "duration": 2.0886666666666667,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/13-restore-teacher-slow.wav",
+      "duration": 1.3809583333333333,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/13-restore-teacher-normal.wav",
+      "duration": 1.1599583333333334,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/13-restore-teacher-meaning.wav",
+      "duration": 1.8586666666666667,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/14-imagine-teacher-slow.wav",
+      "duration": 1.2241666666666666,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/14-imagine-teacher-normal.wav",
+      "duration": 1.027,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/14-imagine-teacher-meaning.wav",
+      "duration": 1.6486666666666667,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/15-packing-teacher-slow.wav",
+      "duration": 1.1922083333333333,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/15-packing-teacher-normal.wav",
+      "duration": 1.0010416666666666,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/15-packing-teacher-meaning.wav",
+      "duration": 1.9086666666666667,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/16-colony-teacher-slow.wav",
+      "duration": 1.2970833333333334,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/16-colony-teacher-normal.wav",
+      "duration": 1.091,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/16-colony-teacher-meaning.wav",
+      "duration": 1.8586666666666667,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/17-bee-teacher-slow.wav",
+      "duration": 0.8885833333333333,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/17-bee-teacher-normal.wav",
+      "duration": 0.7452083333333334,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/17-bee-teacher-meaning.wav",
+      "duration": 1.8386666666666667,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/18-hive-teacher-slow.wav",
+      "duration": 1.2920833333333333,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/18-hive-teacher-normal.wav",
+      "duration": 1.083,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/18-hive-teacher-meaning.wav",
+      "duration": 1.7586666666666666,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/19-preserve-teacher-slow.wav",
+      "duration": 1.2660833333333332,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/19-preserve-teacher-normal.wav",
+      "duration": 1.06,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/19-preserve-teacher-meaning.wav",
+      "duration": 1.7286666666666666,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/20-beeswax-teacher-slow.wav",
+      "duration": 1.7685,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/20-beeswax-teacher-normal.wav",
+      "duration": 1.48475,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/20-beeswax-teacher-meaning.wav",
+      "duration": 1.9386666666666668,
+      "sample_rate": 24000
+    },
+    {
+      "file": "audio/book2/lesson-66/lesson-66-full.wav",
+      "duration": 177.894875,
+      "sample_rate": 24000
+    }
+  ],
+  "first_word_sequence": [
+    "01-lancaster-teacher-slow.wav",
+    "01-lancaster-teacher-meaning.wav",
+    "01-lancaster-teacher-normal.wav"
+  ],
+  "follow_along_gap_seconds": 2.2082999999523163,
+  "new_browser_default": 66,
+  "stored_65_preserved": true,
+  "stored_66_preserved": true,
+  "lesson_switch_stops_old_audio": true,
+  "lesson_switch_resets_to_first_word": true,
+  "browser_errors": [],
+  "environment": "macOS Chrome"
+}

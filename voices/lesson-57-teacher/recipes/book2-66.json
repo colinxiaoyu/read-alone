@@ -1,0 +1,18 @@
+{
+  "book": 2,
+  "lesson": 66,
+  "title": "Sweet as honey!",
+  "voice_profile": "voices/lesson-57-teacher/profile.json",
+  "seed_base": 6600,
+  "english_text": {
+    "survey": "The noun: survey."
+  },
+  "chinese_seeds": {
+    "Pacific": 1066
+  },
+  "trim_file": "scripts/lesson-66-trims.json",
+  "raw_archive": "voices/lesson-57-teacher/lessons/book2-66/raw",
+  "approved_manifest": "public/audio/book2/lesson-66/generation.json",
+  "review_report": "voices/lesson-57-teacher/lessons/book2-66/raw/review-final.json",
+  "pronunciation_review": "voices/lesson-57-teacher/lessons/book2-66/pronunciation-review/summary.json"
+}

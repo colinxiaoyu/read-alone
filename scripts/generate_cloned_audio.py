@@ -70,6 +70,9 @@ def main():
     english_seeds = recipe.get('english_seeds', {})
     if set(english_seeds) - {w['word'] for w in entries} or any(type(s) is not int or s < 0 for s in english_seeds.values()):
         raise SystemExit('english_seeds must map lesson words to nonnegative integers')
+    chinese_seeds = recipe.get('chinese_seeds', {})
+    if set(chinese_seeds) - {w['word'] for w in entries} or any(type(s) is not int or s < 0 for s in chinese_seeds.values()):
+        raise SystemExit('chinese_seeds must map lesson words to nonnegative integers')
     references = {lang: {k: ref[k] for k in ['file', 'text']} for lang, ref in profile['references'].items()}
     for lang, ref in references.items():
         ref['sha256'] = sha(PUBLIC / ref['file'])
@@ -86,8 +89,9 @@ def main():
         english = recipe.get('english_text', {}).get(word['word'], f"The {part}: {word['word']}.")
         for lang, text in [('en', english), ('zh', f"{PARTS.get(word['pos'], word['pos'])}，{word['meaning']}。")]:
             request = {'file': f'{prefix}-{lang}-raw.wav', 'word': word['word'], 'language': lang, 'text': text}
-            if lang == 'en' and word['word'] in english_seeds:
-                request['seed'] = english_seeds[word['word']]
+            seeds = english_seeds if lang == 'en' else chinese_seeds
+            if word['word'] in seeds:
+                request['seed'] = seeds[word['word']]
             requests.append(request)
     synthesis_requests = [(i, r) for i, r in enumerate(requests)
                           if (not args.only or r['word'] in args.only)

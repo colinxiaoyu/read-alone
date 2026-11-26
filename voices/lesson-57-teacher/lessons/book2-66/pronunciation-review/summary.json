@@ -1,0 +1,381 @@
+{
+  "lesson": 66,
+  "title": "Sweet as honey!",
+  "review_method": "faster-whisper-small with RMS, frequency-energy and waveform boundary checks",
+  "english": {
+    "slow_exact_matches": 19,
+    "normal_exact_matches": 18,
+    "target_words": 20,
+    "question_mark_transcriptions": 0,
+    "accepted_transcription_variants": {
+      "bee": {
+        "slow": "B.",
+        "normal": "B",
+        "reason": "Same pronunciation /biː/."
+      },
+      "beeswax": {
+        "normal": "Bees Wax.",
+        "reason": "ASR split the compound into two tokens."
+      }
+    }
+  },
+  "chinese": {
+    "entries_checked": 20,
+    "Pacific": {
+      "seed": 1066,
+      "raw_recognized": "名詞太平洋",
+      "final_recognized": "名詞太平洋"
+    },
+    "accepted_homophone_transcriptions": {
+      "bee": "名詞封",
+      "hive": "名詞封房",
+      "beeswax": "名詞 瘋辣"
+    }
+  },
+  "word_boundaries": {
+    "trim_file": "scripts/lesson-66-trims.json",
+    "raw_waveforms": "wave-boundaries.json",
+    "close_boundaries": "signal-details.json",
+    "survey": {
+      "part_of_speech": "noun",
+      "onset_seconds": 0.715,
+      "first_vowel_peak_rms": 0.0434,
+      "second_vowel_peak_rms": 0.0282
+    }
+  },
+  "format": "24 kHz mono PCM16",
+  "no_clipping": true,
+  "automatic_review_complete": true,
+  "human_listening_signoff_recorded": false,
+  "selected_raw": [
+    {
+      "file": "01-lancaster-en-raw.wav",
+      "word": "Lancaster",
+      "language": "en",
+      "text": "The noun: Lancaster.",
+      "seed": 6600,
+      "sha256": "798820a51b9524890d725e0b7d157d4af13db10b30e4c68e7cca78f98165d249"
+    },
+    {
+      "file": "01-lancaster-zh-raw.wav",
+      "word": "Lancaster",
+      "language": "zh",
+      "text": "名词，兰开斯特。",
+      "seed": 6601,
+      "sha256": "ba40f2612ec4d785d64fb070860cc453ff4c7be41a19bb4d9647f4533de3f8ba"
+    },
+    {
+      "file": "02-bomber-en-raw.wav",
+      "word": "bomber",
+      "language": "en",
+      "text": "The noun: bomber.",
+      "seed": 6602,
+      "sha256": "a198c485db4f7e7f715be0309779c232b40fbc1d48c0b81db598f7382ea60576"
+    },
+    {
+      "file": "02-bomber-zh-raw.wav",
+      "word": "bomber",
+      "language": "zh",
+      "text": "名词，轰炸机。",
+      "seed": 6603,
+      "sha256": "2057648719aa5701198371d97801fa5e4b2f8aff603f14254f6eb652ca4b879d"
+    },
+    {
+      "file": "03-remote-en-raw.wav",
+      "word": "remote",
+      "language": "en",
+      "text": "The adjective: remote.",
+      "seed": 6604,
+      "sha256": "8702979696684983ca94e7b1cf3da18e3535471612ee606999530445252b5581"
+    },
+    {
+      "file": "03-remote-zh-raw.wav",
+      "word": "remote",
+      "language": "zh",
+      "text": "形容词，偏僻的。",
+      "seed": 6605,
+      "sha256": "57b019de62dd33b4b061404e69a7a3a8bd62a0d1ab0155a5bb86130caa7970c0"
+    },
+    {
+      "file": "04-pacific-en-raw.wav",
+      "word": "Pacific",
+      "language": "en",
+      "text": "The noun: Pacific.",
+      "seed": 6606,
+      "sha256": "ab55057554a30442df2256ec08a391a6b295ed4f9bcfd8d4a783df133211c670"
+    },
+    {
+      "file": "04-pacific-zh-raw.wav",
+      "word": "Pacific",
+      "language": "zh",
+      "text": "名词，太平洋。",
+      "seed": 1066,
+      "sha256": "2a18c85f6183b6dc10e8733fbea6b38940ad9dafabf43cf633cb5c1b72c2537e"
+    },
+    {
+      "file": "05-damage-en-raw.wav",
+      "word": "damage",
+      "language": "en",
+      "text": "The verb: damage.",
+      "seed": 6608,
+      "sha256": "43e2e3e60774603b7e521c0d6b34224c42af5f3274f9e349a3ff39c6b6a57c9a"
+    },
+    {
+      "file": "05-damage-zh-raw.wav",
+      "word": "damage",
+      "language": "zh",
+      "text": "动词，毁坏。",
+      "seed": 6609,
+      "sha256": "a1f144ae03a65e1cd775d249af9f24631ff165c1af13ea4e7e57cb602b60f396"
+    },
+    {
+      "file": "06-wreck-en-raw.wav",
+      "word": "wreck",
+      "language": "en",
+      "text": "The noun: wreck.",
+      "seed": 6610,
+      "sha256": "f7e9dde9fda22f6deb4c0a79e61b676def3397fce72baebab1c40ff2e250c603"
+    },
+    {
+      "file": "06-wreck-zh-raw.wav",
+      "word": "wreck",
+      "language": "zh",
+      "text": "名词，残骸。",
+      "seed": 6611,
+      "sha256": "458d04695d04a550c8f3251a322fcd638cec7818cf2a1934e446f9c0ba649711"
+    },
+    {
+      "file": "07-rediscover-en-raw.wav",
+      "word": "rediscover",
+      "language": "en",
+      "text": "The verb: rediscover.",
+      "seed": 6612,
+      "sha256": "09258b1229844d336a17e6e127dec037bf1f8ff0f132e3a65212719909780f6f"
+    },
+    {
+      "file": "07-rediscover-zh-raw.wav",
+      "word": "rediscover",
+      "language": "zh",
+      "text": "动词，重新发现。",
+      "seed": 6613,
+      "sha256": "782d5537a2f17d64968afe4471dcf7013a37445e0394fdb79b844a336ab13cff"
+    },
+    {
+      "file": "08-aerial-en-raw.wav",
+      "word": "aerial",
+      "language": "en",
+      "text": "The adjective: aerial.",
+      "seed": 6614,
+      "sha256": "f70db5d0ddbbedd92a33746f16d828f3504fb65ef6e45275566bb5ae0d3ec811"
+    },
+    {
+      "file": "08-aerial-zh-raw.wav",
+      "word": "aerial",
+      "language": "zh",
+      "text": "形容词，航空的。",
+      "seed": 6615,
+      "sha256": "1c229ba5a0cb693926ca4b9579a21377dae780e578c72479a8d1613301cdaecb"
+    },
+    {
+      "file": "09-survey-en-raw.wav",
+      "word": "survey",
+      "language": "en",
+      "text": "The noun: survey.",
+      "seed": 6616,
+      "sha256": "a650c224cd4cd526f79a9aac9263ae98545ca548910c62f4844de22c0c4336d8"
+    },
+    {
+      "file": "09-survey-zh-raw.wav",
+      "word": "survey",
+      "language": "zh",
+      "text": "名词，调查。",
+      "seed": 6617,
+      "sha256": "4fd84f96e78a943c2e10db288d8c05e8ada57baee87be286a3a8167f80f63b89"
+    },
+    {
+      "file": "10-rescue-en-raw.wav",
+      "word": "rescue",
+      "language": "en",
+      "text": "The verb: rescue.",
+      "seed": 6618,
+      "sha256": "22f645e3de3cb3018f0f19b08bb55c195051400fecd05c76103f23026fe2f93b"
+    },
+    {
+      "file": "10-rescue-zh-raw.wav",
+      "word": "rescue",
+      "language": "zh",
+      "text": "动词，营救。",
+      "seed": 6619,
+      "sha256": "87cada7b57b6cba46c90b5599f97b577d4192f23268103080e03fc7cba6ca77d"
+    },
+    {
+      "file": "11-package-en-raw.wav",
+      "word": "package",
+      "language": "en",
+      "text": "The verb: package.",
+      "seed": 6620,
+      "sha256": "acf2cb63c195b225ed40d4fbcebe04503945d1a9905a7c41b525dfcf94e71f8f"
+    },
+    {
+      "file": "11-package-zh-raw.wav",
+      "word": "package",
+      "language": "zh",
+      "text": "动词，把…打包。",
+      "seed": 6621,
+      "sha256": "dfcec2d0928ef177ae16adefb0f6cc5daa48d4efac862845a1959d6391b669fa"
+    },
+    {
+      "file": "12-enthusiast-en-raw.wav",
+      "word": "enthusiast",
+      "language": "en",
+      "text": "The noun: enthusiast.",
+      "seed": 6622,
+      "sha256": "044e08ed785c1437a59b4bc9fedb180777d7bec5766c6950d3e99915145dfd60"
+    },
+    {
+      "file": "12-enthusiast-zh-raw.wav",
+      "word": "enthusiast",
+      "language": "zh",
+      "text": "名词，热心人。",
+      "seed": 6623,
+      "sha256": "dbb4d70787dd1064397fe26e2a697f7896bc78635703d2bcc14e93d70a659c6a"
+    },
+    {
+      "file": "13-restore-en-raw.wav",
+      "word": "restore",
+      "language": "en",
+      "text": "The verb: restore.",
+      "seed": 6624,
+      "sha256": "a9d507e909925f78c03b2eeaac8888359d6558b73c23339ff89391da9959347c"
+    },
+    {
+      "file": "13-restore-zh-raw.wav",
+      "word": "restore",
+      "language": "zh",
+      "text": "动词，修复。",
+      "seed": 6625,
+      "sha256": "b64290e65c1227f02280150009057c902355e011cb7f59662a17cfef313c9ec3"
+    },
+    {
+      "file": "14-imagine-en-raw.wav",
+      "word": "imagine",
+      "language": "en",
+      "text": "The verb: imagine.",
+      "seed": 6626,
+      "sha256": "d9949b00f508a7aa2274dd797f6ad87986a0f41bc87430ac24c508688194d8c4"
+    },
+    {
+      "file": "14-imagine-zh-raw.wav",
+      "word": "imagine",
+      "language": "zh",
+      "text": "动词，想像。",
+      "seed": 6627,
+      "sha256": "c02c4907fd72e773bd819480669d1cdc91fc22bd647b9af627d62a49778980f7"
+    },
+    {
+      "file": "15-packing-en-raw.wav",
+      "word": "packing",
+      "language": "en",
+      "text": "The noun: packing.",
+      "seed": 6628,
+      "sha256": "03131712a91e0dba07a3cf6a606b9b2b20d0a0e7a4de9b6510d529af0616c338"
+    },
+    {
+      "file": "15-packing-zh-raw.wav",
+      "word": "packing",
+      "language": "zh",
+      "text": "名词，包装箱。",
+      "seed": 6629,
+      "sha256": "f60200d6b522a93d578311fb1715348f970aa406a7598729aa5bac689dc45a30"
+    },
+    {
+      "file": "16-colony-en-raw.wav",
+      "word": "colony",
+      "language": "en",
+      "text": "The noun: colony.",
+      "seed": 6630,
+      "sha256": "21a588c5cf4e4f48f8e0058ec706004fb10d98594b71fdad9116802c8172de3c"
+    },
+    {
+      "file": "16-colony-zh-raw.wav",
+      "word": "colony",
+      "language": "zh",
+      "text": "名词，群。",
+      "seed": 6631,
+      "sha256": "30382957e53246a9d472e7dff3023464738d9af31aaa04a3ebd3b9064f3ff2fb"
+    },
+    {
+      "file": "17-bee-en-raw.wav",
+      "word": "bee",
+      "language": "en",
+      "text": "The noun: bee.",
+      "seed": 6632,
+      "sha256": "e94fe4e7f2faca5294ab14f8696bffa7e8af154516ddc68766ad23cc49926545"
+    },
+    {
+      "file": "17-bee-zh-raw.wav",
+      "word": "bee",
+      "language": "zh",
+      "text": "名词，蜂。",
+      "seed": 6633,
+      "sha256": "50495e5cb156eede285a31042f07f17f34675dc7bb772cdc2de0a1b71e916fc2"
+    },
+    {
+      "file": "18-hive-en-raw.wav",
+      "word": "hive",
+      "language": "en",
+      "text": "The noun: hive.",
+      "seed": 6634,
+      "sha256": "ea1c29e9342a8ff4991c519e0395a67e1f71f899ef01c676e43fb173c3441960"
+    },
+    {
+      "file": "18-hive-zh-raw.wav",
+      "word": "hive",
+      "language": "zh",
+      "text": "名词，蜂房。",
+      "seed": 6635,
+      "sha256": "afeaaf38b0a5e4588856db36041c2beef91fe42a56720dac385282ee2e18c176"
+    },
+    {
+      "file": "19-preserve-en-raw.wav",
+      "word": "preserve",
+      "language": "en",
+      "text": "The verb: preserve.",
+      "seed": 6636,
+      "sha256": "30ac71c98db7086b9561b5de3b2461fd7ee520a13994cf6485e176e4e36378de"
+    },
+    {
+      "file": "19-preserve-zh-raw.wav",
+      "word": "preserve",
+      "language": "zh",
+      "text": "动词，保护。",
+      "seed": 6637,
+      "sha256": "bb44d65b52f4684c97e07f003dca4d717a5e8a0a060942e21209ff28fcd6956d"
+    },
+    {
+      "file": "20-beeswax-en-raw.wav",
+      "word": "beeswax",
+      "language": "en",
+      "text": "The noun: beeswax.",
+      "seed": 6638,
+      "sha256": "8c82da62acf97f994bd9307c4c0016876312186031e673c809f0f4beaf8b6c12"
+    },
+    {
+      "file": "20-beeswax-zh-raw.wav",
+      "word": "beeswax",
+      "language": "zh",
+      "text": "名词，蜂蜡。",
+      "seed": 6639,
+      "sha256": "2d8cb46a69424d53d6aff2286697117d9d6c8e24924a234198fb030e9a2b1c97"
+    }
+  ],
+  "compatibility_check": {
+    "lesson": 65,
+    "words": 9,
+    "clips": 27,
+    "duration_seconds": 77.84454166666667,
+    "format": "24 kHz mono PCM16",
+    "hashes_and_playback_sequence": "verified",
+    "approved_audio_identical": true
+  }
+}

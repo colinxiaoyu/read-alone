@@ -1,0 +1,258 @@
+{
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "references": {
+    "en": {
+      "file": "audio/reference/lesson-57/15-english-full-sentence.wav",
+      "text": "The assistant who served her did not like the way she was dressed.",
+      "sha256": "d316439ab8b5a02f47c12eef19feb15b66a03cb5b1a14dcac24438670f630a0e"
+    },
+    "zh": {
+      "file": "audio/reference/lesson-57/01-chinese-reference.wav",
+      "text": "就是服务行业里的服务员啊，或者说店员啊，他们会说的一句话。我能帮你吗？你要买什么呢？我给你看，我帮你去推荐。",
+      "sha256": "4bd816626296946a2550527b5531d5e92882270c34c0f021ee704e33436cd5a5"
+    }
+  },
+  "requests": [
+    {
+      "file": "01-lancaster-en-raw.wav",
+      "word": "Lancaster",
+      "language": "en",
+      "text": "The noun: Lancaster."
+    },
+    {
+      "file": "01-lancaster-zh-raw.wav",
+      "word": "Lancaster",
+      "language": "zh",
+      "text": "名词，兰开斯特。"
+    },
+    {
+      "file": "02-bomber-en-raw.wav",
+      "word": "bomber",
+      "language": "en",
+      "text": "The noun: bomber."
+    },
+    {
+      "file": "02-bomber-zh-raw.wav",
+      "word": "bomber",
+      "language": "zh",
+      "text": "名词，轰炸机。"
+    },
+    {
+      "file": "03-remote-en-raw.wav",
+      "word": "remote",
+      "language": "en",
+      "text": "The adjective: remote."
+    },
+    {
+      "file": "03-remote-zh-raw.wav",
+      "word": "remote",
+      "language": "zh",
+      "text": "形容词，偏僻的。"
+    },
+    {
+      "file": "04-pacific-en-raw.wav",
+      "word": "Pacific",
+      "language": "en",
+      "text": "The noun: Pacific."
+    },
+    {
+      "file": "04-pacific-zh-raw.wav",
+      "word": "Pacific",
+      "language": "zh",
+      "text": "名词，太平洋。",
+      "seed": 1066
+    },
+    {
+      "file": "05-damage-en-raw.wav",
+      "word": "damage",
+      "language": "en",
+      "text": "The verb: damage."
+    },
+    {
+      "file": "05-damage-zh-raw.wav",
+      "word": "damage",
+      "language": "zh",
+      "text": "动词，毁坏。"
+    },
+    {
+      "file": "06-wreck-en-raw.wav",
+      "word": "wreck",
+      "language": "en",
+      "text": "The noun: wreck."
+    },
+    {
+      "file": "06-wreck-zh-raw.wav",
+      "word": "wreck",
+      "language": "zh",
+      "text": "名词，残骸。"
+    },
+    {
+      "file": "07-rediscover-en-raw.wav",
+      "word": "rediscover",
+      "language": "en",
+      "text": "The verb: rediscover."
+    },
+    {
+      "file": "07-rediscover-zh-raw.wav",
+      "word": "rediscover",
+      "language": "zh",
+      "text": "动词，重新发现。"
+    },
+    {
+      "file": "08-aerial-en-raw.wav",
+      "word": "aerial",
+      "language": "en",
+      "text": "The adjective: aerial."
+    },
+    {
+      "file": "08-aerial-zh-raw.wav",
+      "word": "aerial",
+      "language": "zh",
+      "text": "形容词，航空的。"
+    },
+    {
+      "file": "09-survey-en-raw.wav",
+      "word": "survey",
+      "language": "en",
+      "text": "The noun: survey."
+    },
+    {
+      "file": "09-survey-zh-raw.wav",
+      "word": "survey",
+      "language": "zh",
+      "text": "名词，调查。"
+    },
+    {
+      "file": "10-rescue-en-raw.wav",
+      "word": "rescue",
+      "language": "en",
+      "text": "The verb: rescue."
+    },
+    {
+      "file": "10-rescue-zh-raw.wav",
+      "word": "rescue",
+      "language": "zh",
+      "text": "动词，营救。"
+    },
+    {
+      "file": "11-package-en-raw.wav",
+      "word": "package",
+      "language": "en",
+      "text": "The verb: package."
+    },
+    {
+      "file": "11-package-zh-raw.wav",
+      "word": "package",
+      "language": "zh",
+      "text": "动词，把…打包。"
+    },
+    {
+      "file": "12-enthusiast-en-raw.wav",
+      "word": "enthusiast",
+      "language": "en",
+      "text": "The noun: enthusiast."
+    },
+    {
+      "file": "12-enthusiast-zh-raw.wav",
+      "word": "enthusiast",
+      "language": "zh",
+      "text": "名词，热心人。"
+    },
+    {
+      "file": "13-restore-en-raw.wav",
+      "word": "restore",
+      "language": "en",
+      "text": "The verb: restore."
+    },
+    {
+      "file": "13-restore-zh-raw.wav",
+      "word": "restore",
+      "language": "zh",
+      "text": "动词，修复。"
+    },
+    {
+      "file": "14-imagine-en-raw.wav",
+      "word": "imagine",
+      "language": "en",
+      "text": "The verb: imagine."
+    },
+    {
+      "file": "14-imagine-zh-raw.wav",
+      "word": "imagine",
+      "language": "zh",
+      "text": "动词，想像。"
+    },
+    {
+      "file": "15-packing-en-raw.wav",
+      "word": "packing",
+      "language": "en",
+      "text": "The noun: packing."
+    },
+    {
+      "file": "15-packing-zh-raw.wav",
+      "word": "packing",
+      "language": "zh",
+      "text": "名词，包装箱。"
+    },
+    {
+      "file": "16-colony-en-raw.wav",
+      "word": "colony",
+      "language": "en",
+      "text": "The noun: colony."
+    },
+    {
+      "file": "16-colony-zh-raw.wav",
+      "word": "colony",
+      "language": "zh",
+      "text": "名词，群。"
+    },
+    {
+      "file": "17-bee-en-raw.wav",
+      "word": "bee",
+      "language": "en",
+      "text": "The noun: bee."
+    },
+    {
+      "file": "17-bee-zh-raw.wav",
+      "word": "bee",
+      "language": "zh",
+      "text": "名词，蜂。"
+    },
+    {
+      "file": "18-hive-en-raw.wav",
+      "word": "hive",
+      "language": "en",
+      "text": "The noun: hive."
+    },
+    {
+      "file": "18-hive-zh-raw.wav",
+      "word": "hive",
+      "language": "zh",
+      "text": "名词，蜂房。"
+    },
+    {
+      "file": "19-preserve-en-raw.wav",
+      "word": "preserve",
+      "language": "en",
+      "text": "The verb: preserve."
+    },
+    {
+      "file": "19-preserve-zh-raw.wav",
+      "word": "preserve",
+      "language": "zh",
+      "text": "动词，保护。"
+    },
+    {
+      "file": "20-beeswax-en-raw.wav",
+      "word": "beeswax",
+      "language": "en",
+      "text": "The noun: beeswax."
+    },
+    {
+      "file": "20-beeswax-zh-raw.wav",
+      "word": "beeswax",
+      "language": "zh",
+      "text": "名词，蜂蜡。"
+    }
+  ]
+}

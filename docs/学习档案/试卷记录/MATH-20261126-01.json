@@ -1,0 +1,336 @@
+{
+  "schemaVersion": 1,
+  "id": "MATH-20261126-01",
+  "version": 1,
+  "learnerId": "child-001",
+  "issuedOn": "2026-11-26",
+  "status": "awaiting-feedback",
+  "title": "数学针对性检查 · 第 1 次",
+  "studentPages": 2,
+  "scoringPolicy": "按子任务记录首次答案、过程、提示与帮助；不使用总分推断整体能力。同日原题或变式答对只记本次表现，不能直接升级为稳定掌握。",
+  "questions": [
+    {
+      "id": "Q1",
+      "page": 1,
+      "sourceIds": [
+        "M026",
+        "C018",
+        "C014"
+      ],
+      "skill": "math-product-invariant",
+      "form": "原题核心关系复测",
+      "prompt": "把 1.8 × 0.03 中的 0.03 改成 3，要使积不变，另一个乘数应改成多少？请写出理由。",
+      "answer": "0.018",
+      "working": "0.03×100=3，所以另一个乘数 1.8÷100=0.018；两式的积均为 0.054。",
+      "diagnosis": "若仍写 180，检查是否把两个因数同向放大；若答对但不能解释，不排除记住订正。",
+      "minutes": 2,
+      "space": 30
+    },
+    {
+      "id": "Q2",
+      "page": 1,
+      "sourceIds": [
+        "M021",
+        "M015"
+      ],
+      "skill": "math-decimal-scale",
+      "form": "原题核心关系复测",
+      "prompt": "一个数的小数点向左移动一位，得到的数比原数小 3.15。原数是多少？请保留列式或想法。",
+      "answer": "3.5",
+      "working": "设原数 x，x−x÷10=3.15，故 x=3.5；也可先求新数 3.15÷9=0.35，再乘 10。",
+      "diagnosis": "若写 0.35，核查把一份当成原数还是漏做最后一步；必须看过程后归因。与原题相同或高度接近，答对可能来自记住订正，只记本次表现，不据此降低优先级。",
+      "minutes": 2,
+      "space": 40
+    },
+    {
+      "id": "Q3",
+      "page": 1,
+      "sourceIds": [
+        "M021",
+        "M015"
+      ],
+      "skill": "math-decimal-scale",
+      "form": "最小变式：改变移动方向与差值",
+      "prompt": "一个数的小数点向右移动一位，得到的新数比原数大 7.2。原数是多少？请保留列式或想法。",
+      "answer": "0.8",
+      "working": "新数为原数的 10 倍，相差原数的 9 倍；7.2÷9=0.8。",
+      "diagnosis": "与 Q2 对照，检查原数、新数和差的关系能否随方向改变。一次同日变式成功还不等于延迟保持。",
+      "minutes": 2,
+      "space": 36,
+      "nextAction": "Q2错、Q3对：先核对Q2求到的是一份还是十份；两题都错：用同一条线段分成10份，说明原数、新数及差，再做一题验证。"
+    },
+    {
+      "id": "Q4",
+      "page": 1,
+      "sourceIds": [
+        "M028"
+      ],
+      "skill": "math-division-unit",
+      "form": "保留原数据，换成金额余量表述",
+      "prompt": "有 63.18 元买粽子，单价是 15.6 元/千克。买 4 千克后还剩多少元？余下的钱还能买多少千克？请列式并写单位。",
+      "answer": "剩 0.78 元；还能买 0.05 千克",
+      "working": "63.18−15.6×4=0.78（元）；0.78÷15.6=0.05（千克）。",
+      "diagnosis": "分别看金额与重量单位。该表述明确分成两步；即使正确，也只能说明这两个步骤会做，竖式“780”的数位含义仍待后续无拆分检查。",
+      "minutes": 3,
+      "space": 50
+    },
+    {
+      "id": "Q5",
+      "page": 2,
+      "sourceIds": [
+        "M022",
+        "C009",
+        "C008"
+      ],
+      "skill": "math-rounding",
+      "form": "原题核心要求复测",
+      "prompt": "计算 7.9 ÷ 0.14，商保留一位小数。请写出计算过程。",
+      "answer": "56.4",
+      "working": "7.9÷0.14=790÷14=56.428571…；保留一位小数，看百分位 2，得到 56.4。",
+      "diagnosis": "若再次写 56.43，先区分未读清要求与不理解保留位数；不能单凭最终答案确定原因。计算正确、取位错误要分别记录。与原题相同或高度接近，答对可能来自记住订正，只记本次表现，不据此降低优先级。",
+      "minutes": 3,
+      "space": 40,
+      "nextAction": "商的数值已算对但取位错：标出要保留的数位；若商先算错：先处理小数除法定位。两种错误分别记录。"
+    },
+    {
+      "id": "Q6",
+      "page": 2,
+      "sourceIds": [
+        "M027"
+      ],
+      "skill": "math-quotient-estimation",
+      "form": "保留原算式，取消数轴选项",
+      "prompt": "不列竖式，判断 12 ÷ 3.15 的商在相邻的哪两个整数之间，更接近其中哪个整数？写出判断的理由。",
+      "answer": "在 3 和 4 之间，更接近 4",
+      "working": "3.15×3=9.45，3.15×4=12.6，所以商在 3 与 4 之间。12 离 12.6 比离 9.45 更近，因此商更接近 4。",
+      "diagnosis": "原图选 a 可能涉及读数轴或商的量级；本题不含数轴，答对只能支持量级判断，不能证明读图问题已解决。",
+      "minutes": 2,
+      "space": 28
+    },
+    {
+      "id": "Q7",
+      "page": 2,
+      "sourceIds": [
+        "M007"
+      ],
+      "skill": "math-bridge",
+      "form": "保留原长度与速度，明确恒速模型",
+      "prompt": "一列火车长 24 米，桥长 592 米，火车以 1100 米/分的速度匀速行驶。从车头进桥到车尾离桥，需要多少分钟？可画图或列式说明。",
+      "answer": "0.56 分钟",
+      "working": "车头共走 592+24=616（米）；616÷1100=0.56（分钟）。",
+      "diagnosis": "把路程与除法计算分别记录。若仍出现 592+24×2 一类多加车长的列式，核查是否把不同参照点的两端位置相加。与原题相同或高度接近，答对可能来自记住订正，只记本次表现，不据此降低优先级。",
+      "minutes": 3,
+      "space": 39
+    },
+    {
+      "id": "Q8",
+      "page": 2,
+      "sourceIds": [
+        "M016",
+        "C007",
+        "C013"
+      ],
+      "skill": "math-ribbon",
+      "form": "原题与只改变拼接条件的对照",
+      "prompt": "两卷彩带，每卷长 28.5 米，每个蝴蝶结需要 1.8 米彩带。\n① 彩带不可拼接，最多做多少个？\n② 如果余料允许拼接，且接头不损耗长度，最多又能做多少个？请分别列式。",
+      "answer": "① 30 个；② 31 个",
+      "working": "① 每卷 28.5÷1.8=15 余 1.5（米），共 15×2=30 个。② 总长 57 米，57÷1.8=31 余 1.2（米），共 31 个。",
+      "diagnosis": "两问是同一题组，会相互提示，分别保留首次答案；答对后仍需之后独立检查“不可拼接”。不要求说出取整术语。",
+      "minutes": 3,
+      "space": 40,
+      "nextAction": "两问都答31：让孩子分别画出每卷剩余长度；两问都答30：检查允许无损拼接时余料能否再做一件。已经独立区分两问则结束本轮练习，安排延迟复测。"
+    }
+  ],
+  "feedback": {
+    "receivedOn": null,
+    "attemptedOn": null,
+    "durationMinutes": null,
+    "assistance": "unknown",
+    "responses": []
+  },
+  "timeGuidance": "约20～25分钟，不限时；记录实际用时，超时不作能力判断。",
+  "feedbackTemplate": {
+    "templateOnly": true,
+    "attemptedOn": null,
+    "startedAt": null,
+    "endedAt": null,
+    "durationMinutes": null,
+    "responses": [
+      {
+        "id": "Q1",
+        "firstAnswer": null,
+        "corrections": [],
+        "workText": null,
+        "workVisible": null,
+        "assistanceType": "unknown",
+        "assistanceDetail": null,
+        "feedbackSourceId": null,
+        "correct": null,
+        "independent": null,
+        "responseStatus": "unrecorded"
+      },
+      {
+        "id": "Q2",
+        "firstAnswer": null,
+        "corrections": [],
+        "workText": null,
+        "workVisible": null,
+        "assistanceType": "unknown",
+        "assistanceDetail": null,
+        "feedbackSourceId": null,
+        "correct": null,
+        "independent": null,
+        "responseStatus": "unrecorded"
+      },
+      {
+        "id": "Q3",
+        "firstAnswer": null,
+        "corrections": [],
+        "workText": null,
+        "workVisible": null,
+        "assistanceType": "unknown",
+        "assistanceDetail": null,
+        "feedbackSourceId": null,
+        "correct": null,
+        "independent": null,
+        "responseStatus": "unrecorded"
+      },
+      {
+        "id": "Q4a",
+        "firstAnswer": null,
+        "corrections": [],
+        "workText": null,
+        "workVisible": null,
+        "assistanceType": "unknown",
+        "assistanceDetail": null,
+        "feedbackSourceId": null,
+        "correct": null,
+        "independent": null,
+        "responseStatus": "unrecorded"
+      },
+      {
+        "id": "Q4b",
+        "firstAnswer": null,
+        "corrections": [],
+        "workText": null,
+        "workVisible": null,
+        "assistanceType": "unknown",
+        "assistanceDetail": null,
+        "feedbackSourceId": null,
+        "correct": null,
+        "independent": null,
+        "responseStatus": "unrecorded"
+      },
+      {
+        "id": "Q5",
+        "firstAnswer": null,
+        "corrections": [],
+        "workText": null,
+        "workVisible": null,
+        "assistanceType": "unknown",
+        "assistanceDetail": null,
+        "feedbackSourceId": null,
+        "correct": null,
+        "independent": null,
+        "responseStatus": "unrecorded"
+      },
+      {
+        "id": "Q6a",
+        "firstAnswer": null,
+        "corrections": [],
+        "workText": null,
+        "workVisible": null,
+        "assistanceType": "unknown",
+        "assistanceDetail": null,
+        "feedbackSourceId": null,
+        "correct": null,
+        "independent": null,
+        "responseStatus": "unrecorded"
+      },
+      {
+        "id": "Q6b",
+        "firstAnswer": null,
+        "corrections": [],
+        "workText": null,
+        "workVisible": null,
+        "assistanceType": "unknown",
+        "assistanceDetail": null,
+        "feedbackSourceId": null,
+        "correct": null,
+        "independent": null,
+        "responseStatus": "unrecorded"
+      },
+      {
+        "id": "Q7",
+        "firstAnswer": null,
+        "corrections": [],
+        "workText": null,
+        "workVisible": null,
+        "assistanceType": "unknown",
+        "assistanceDetail": null,
+        "feedbackSourceId": null,
+        "correct": null,
+        "independent": null,
+        "responseStatus": "unrecorded"
+      },
+      {
+        "id": "Q8a",
+        "firstAnswer": null,
+        "corrections": [],
+        "workText": null,
+        "workVisible": null,
+        "assistanceType": "unknown",
+        "assistanceDetail": null,
+        "feedbackSourceId": null,
+        "correct": null,
+        "independent": null,
+        "responseStatus": "unrecorded"
+      },
+      {
+        "id": "Q8b",
+        "firstAnswer": null,
+        "corrections": [],
+        "workText": null,
+        "workVisible": null,
+        "assistanceType": "unknown",
+        "assistanceDetail": null,
+        "feedbackSourceId": null,
+        "correct": null,
+        "independent": null,
+        "responseStatus": "unrecorded"
+      }
+    ]
+  },
+  "feedbackRules": {
+    "assistanceTypes": [
+      "unknown",
+      "none",
+      "read-prompt",
+      "hint",
+      "explanation",
+      "answer-shown"
+    ],
+    "subquestions": {
+      "Q4a": "余款金额",
+      "Q4b": "还能购买的重量",
+      "Q6a": "相邻整数范围",
+      "Q6b": "更接近的整数与理由",
+      "Q8a": "不可拼接",
+      "Q8b": "允许无损拼接"
+    },
+    "corrections": "每次修改分别保存answer、发生阶段、相关帮助；不覆盖firstAnswer。",
+    "collection": "家长提供照片即可，助手负责结构化；缺失信息保留未知。",
+    "responseStatuses": {
+      "unrecorded": "尚未录入，不能当作孩子空题",
+      "answered": "孩子已作答",
+      "blank": "孩子做到此题但留空",
+      "not-reached": "本次未做到此题，不算答错"
+    }
+  },
+  "baselineWorkMinutes": 20,
+  "suggestedMinutesMin": 20,
+  "suggestedMinutesMax": 25,
+  "issuedToParentOn": "2026-11-26",
+  "delivery": "PDF随本次对话交付给家长；孩子实际作答日期及纸张打印日期未知。",
+  "reviewRecord": "审核记录/2026-11-26-Claude.json"
+}

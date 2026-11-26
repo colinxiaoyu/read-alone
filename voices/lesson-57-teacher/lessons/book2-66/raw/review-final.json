@@ -1,0 +1,1061 @@
+{
+  "lesson": 66,
+  "mode": "final",
+  "method": "faster-whisper-small",
+  "interval_status": "suggestions_require_boundary_review",
+  "clips": [
+    {
+      "file": "audio/book2/lesson-66/01-lancaster-teacher-slow.wav",
+      "word": "Lancaster",
+      "language": "en",
+      "expected": "Lancaster",
+      "recognized": "Lancaster",
+      "word_timestamps": [
+        {
+          "word": " Lancaster",
+          "start": 0.0,
+          "end": 1.54,
+          "probability": 0.6967888623476028
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-66/01-lancaster-teacher-meaning.wav",
+      "word": "Lancaster",
+      "language": "zh",
+      "expected": "名词，兰开斯特。",
+      "recognized": "名詞《蘭開斯特》",
+      "word_timestamps": [
+        {
+          "word": "名",
+          "start": 0.0,
+          "end": 0.32,
+          "probability": 0.969017505645752
+        },
+        {
+          "word": "詞",
+          "start": 0.32,
+          "end": 0.74,
+          "probability": 0.9776285290718079
+        },
+        {
+          "word": "《",
+          "start": 0.74,
+          "end": 0.9,
+          "probability": 0.09089695662260056
+        },
+        {
+          "word": "蘭",
+          "start": 0.9,
+          "end": 1.2,
+          "probability": 0.8575524389743805
+        },
+        {
+          "word": "開",
+          "start": 1.2,
+          "end": 1.48,
+          "probability": 0.8828772902488708
+        },
+        {
+          "word": "斯",
+          "start": 1.48,
+          "end": 1.76,
+          "probability": 0.9496893286705017
+        },
+        {
+          "word": "特",
+          "start": 1.76,
+          "end": 1.96,
+          "probability": 0.9997493624687195
+        },
+        {
+          "word": "》",
+          "start": 1.96,
+          "end": 2.16,
+          "probability": 0.9924167394638062
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-66/02-bomber-teacher-slow.wav",
+      "word": "bomber",
+      "language": "en",
+      "expected": "bomber",
+      "recognized": "Bomber",
+      "word_timestamps": [
+        {
+          "word": " Bomber",
+          "start": 0.0,
+          "end": 0.86,
+          "probability": 0.8206731975078583
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-66/02-bomber-teacher-meaning.wav",
+      "word": "bomber",
+      "language": "zh",
+      "expected": "名词，轰炸机。",
+      "recognized": "名詞 轟炸機",
+      "word_timestamps": [
+        {
+          "word": "名",
+          "start": 0.0,
+          "end": 0.34,
+          "probability": 0.9433020949363708
+        },
+        {
+          "word": "詞",
+          "start": 0.34,
+          "end": 0.86,
+          "probability": 0.9080146253108978
+        },
+        {
+          "word": " 轟",
+          "start": 1.04,
+          "end": 1.28,
+          "probability": 0.835734099149704
+        },
+        {
+          "word": "炸",
+          "start": 1.28,
+          "end": 1.58,
+          "probability": 0.9961423277854919
+        },
+        {
+          "word": "機",
+          "start": 1.58,
+          "end": 1.82,
+          "probability": 0.6773859858512878
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-66/03-remote-teacher-slow.wav",
+      "word": "remote",
+      "language": "en",
+      "expected": "remote",
+      "recognized": "Remote.",
+      "word_timestamps": [
+        {
+          "word": " Remote.",
+          "start": 0.0,
+          "end": 0.76,
+          "probability": 0.37320345640182495
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-66/03-remote-teacher-meaning.wav",
+      "word": "remote",
+      "language": "zh",
+      "expected": "形容词，偏僻的。",
+      "recognized": "形容詞偏僻的",
+      "word_timestamps": [
+        {
+          "word": "形",
+          "start": 0.0,
+          "end": 0.36,
+          "probability": 0.992923378944397
+        },
+        {
+          "word": "容",
+          "start": 0.36,
+          "end": 0.52,
+          "probability": 0.9987913966178894
+        },
+        {
+          "word": "詞",
+          "start": 0.52,
+          "end": 0.86,
+          "probability": 0.9712977111339569
+        },
+        {
+          "word": "偏",
+          "start": 0.86,
+          "end": 1.38,
+          "probability": 0.7360303401947021
+        },
+        {
+          "word": "僻",
+          "start": 1.38,
+          "end": 1.68,
+          "probability": 0.6549565345048904
+        },
+        {
+          "word": "的",
+          "start": 1.68,
+          "end": 1.82,
+          "probability": 0.8601710200309753
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-66/04-pacific-teacher-slow.wav",
+      "word": "Pacific",
+      "language": "en",
+      "expected": "Pacific",
+      "recognized": "Pacific",
+      "word_timestamps": [
+        {
+          "word": " Pacific",
+          "start": 0.0,
+          "end": 0.58,
+          "probability": 0.8986741900444031
+        }
+      ],
+      "matches": true
+    },
+    {
+      "word": "Pacific",
+      "file": "audio/book2/lesson-66/04-pacific-teacher-meaning.wav",
+      "language": "zh",
+      "expected": "名词，太平洋。",
+      "recognized": "名詞太平洋",
+      "word_timestamps": [
+        {
+          "word": "名",
+          "start": 0.0,
+          "end": 0.32,
+          "probability": 0.8633651733398438
+        },
+        {
+          "word": "詞",
+          "start": 0.32,
+          "end": 0.74,
+          "probability": 0.9690720438957214
+        },
+        {
+          "word": "太",
+          "start": 0.74,
+          "end": 1.24,
+          "probability": 0.4380219876766205
+        },
+        {
+          "word": "平",
+          "start": 1.24,
+          "end": 1.46,
+          "probability": 0.9974676370620728
+        },
+        {
+          "word": "洋",
+          "start": 1.46,
+          "end": 1.7,
+          "probability": 0.9949358999729156
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-66/05-damage-teacher-slow.wav",
+      "word": "damage",
+      "language": "en",
+      "expected": "damage",
+      "recognized": "Damage.",
+      "word_timestamps": [
+        {
+          "word": " Damage.",
+          "start": 0.0,
+          "end": 1.06,
+          "probability": 0.7541669309139252
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-66/05-damage-teacher-meaning.wav",
+      "word": "damage",
+      "language": "zh",
+      "expected": "动词，毁坏。",
+      "recognized": "動詞毀壞",
+      "word_timestamps": [
+        {
+          "word": "動",
+          "start": 0.0,
+          "end": 0.28,
+          "probability": 0.6322509050369263
+        },
+        {
+          "word": "詞",
+          "start": 0.28,
+          "end": 0.7,
+          "probability": 0.9974360764026642
+        },
+        {
+          "word": "毀",
+          "start": 0.7,
+          "end": 1.12,
+          "probability": 0.959152489900589
+        },
+        {
+          "word": "壞",
+          "start": 1.12,
+          "end": 1.32,
+          "probability": 0.9961079657077789
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-66/06-wreck-teacher-slow.wav",
+      "word": "wreck",
+      "language": "en",
+      "expected": "wreck",
+      "recognized": "Wreck",
+      "word_timestamps": [
+        {
+          "word": " Wreck",
+          "start": 0.0,
+          "end": 0.64,
+          "probability": 0.7587544023990631
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-66/06-wreck-teacher-meaning.wav",
+      "word": "wreck",
+      "language": "zh",
+      "expected": "名词，残骸。",
+      "recognized": "名詞殘骸",
+      "word_timestamps": [
+        {
+          "word": "名",
+          "start": 0.0,
+          "end": 0.38,
+          "probability": 0.9462429285049438
+        },
+        {
+          "word": "詞",
+          "start": 0.38,
+          "end": 0.88,
+          "probability": 0.9481562077999115
+        },
+        {
+          "word": "殘",
+          "start": 0.88,
+          "end": 1.72,
+          "probability": 0.5217828489840031
+        },
+        {
+          "word": "骸",
+          "start": 1.72,
+          "end": 2.02,
+          "probability": 0.8576723337173462
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-66/07-rediscover-teacher-slow.wav",
+      "word": "rediscover",
+      "language": "en",
+      "expected": "rediscover",
+      "recognized": "Rediscover.",
+      "word_timestamps": [
+        {
+          "word": " Rediscover.",
+          "start": 0.0,
+          "end": 1.1,
+          "probability": 0.829243004322052
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-66/07-rediscover-teacher-meaning.wav",
+      "word": "rediscover",
+      "language": "zh",
+      "expected": "动词，重新发现。",
+      "recognized": "動詞重新發現",
+      "word_timestamps": [
+        {
+          "word": "動",
+          "start": 0.0,
+          "end": 0.2,
+          "probability": 0.6144402027130127
+        },
+        {
+          "word": "詞",
+          "start": 0.2,
+          "end": 0.62,
+          "probability": 0.9898244440555573
+        },
+        {
+          "word": "重",
+          "start": 0.62,
+          "end": 1.08,
+          "probability": 0.9638064503669739
+        },
+        {
+          "word": "新",
+          "start": 1.08,
+          "end": 1.4,
+          "probability": 0.9987902045249939
+        },
+        {
+          "word": "發現",
+          "start": 1.4,
+          "end": 1.72,
+          "probability": 0.9791065454483032
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-66/08-aerial-teacher-slow.wav",
+      "word": "aerial",
+      "language": "en",
+      "expected": "aerial",
+      "recognized": "Aerial",
+      "word_timestamps": [
+        {
+          "word": " Aerial",
+          "start": 0.0,
+          "end": 0.84,
+          "probability": 0.7169968634843826
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-66/08-aerial-teacher-meaning.wav",
+      "word": "aerial",
+      "language": "zh",
+      "expected": "形容词，航空的。",
+      "recognized": "形容詞 航空的",
+      "word_timestamps": [
+        {
+          "word": "形",
+          "start": 0.0,
+          "end": 0.66,
+          "probability": 0.991689920425415
+        },
+        {
+          "word": "容",
+          "start": 0.66,
+          "end": 0.82,
+          "probability": 0.9991599321365356
+        },
+        {
+          "word": "詞",
+          "start": 0.82,
+          "end": 1.2,
+          "probability": 0.8113612532615662
+        },
+        {
+          "word": " 航",
+          "start": 1.42,
+          "end": 1.6,
+          "probability": 0.8883306980133057
+        },
+        {
+          "word": "空",
+          "start": 1.6,
+          "end": 1.94,
+          "probability": 0.9998220801353455
+        },
+        {
+          "word": "的",
+          "start": 1.94,
+          "end": 2.14,
+          "probability": 0.8362392783164978
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-66/09-survey-teacher-slow.wav",
+      "word": "survey",
+      "language": "en",
+      "expected": "survey",
+      "recognized": "Survey.",
+      "word_timestamps": [
+        {
+          "word": " Survey.",
+          "start": 0.0,
+          "end": 0.66,
+          "probability": 0.6588301062583923
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-66/09-survey-teacher-meaning.wav",
+      "word": "survey",
+      "language": "zh",
+      "expected": "名词，调查。",
+      "recognized": "名詞調查",
+      "word_timestamps": [
+        {
+          "word": "名",
+          "start": 0.0,
+          "end": 0.38,
+          "probability": 0.7425347566604614
+        },
+        {
+          "word": "詞",
+          "start": 0.38,
+          "end": 0.9,
+          "probability": 0.8148771226406097
+        },
+        {
+          "word": "調",
+          "start": 0.9,
+          "end": 1.32,
+          "probability": 0.7908974289894104
+        },
+        {
+          "word": "查",
+          "start": 1.32,
+          "end": 1.68,
+          "probability": 0.9999686479568481
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-66/10-rescue-teacher-slow.wav",
+      "word": "rescue",
+      "language": "en",
+      "expected": "rescue",
+      "recognized": "Rescue",
+      "word_timestamps": [
+        {
+          "word": " Rescue",
+          "start": 0.0,
+          "end": 0.86,
+          "probability": 0.6605993509292603
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-66/10-rescue-teacher-meaning.wav",
+      "word": "rescue",
+      "language": "zh",
+      "expected": "动词，营救。",
+      "recognized": "動詞 營救",
+      "word_timestamps": [
+        {
+          "word": "動",
+          "start": 0.0,
+          "end": 0.32,
+          "probability": 0.3899807631969452
+        },
+        {
+          "word": "詞",
+          "start": 0.32,
+          "end": 0.8,
+          "probability": 0.9922945201396942
+        },
+        {
+          "word": " 營",
+          "start": 0.9,
+          "end": 1.32,
+          "probability": 0.888317734003067
+        },
+        {
+          "word": "救",
+          "start": 1.32,
+          "end": 1.58,
+          "probability": 0.8064017295837402
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-66/11-package-teacher-slow.wav",
+      "word": "package",
+      "language": "en",
+      "expected": "package",
+      "recognized": "Package",
+      "word_timestamps": [
+        {
+          "word": " Package",
+          "start": 0.0,
+          "end": 0.94,
+          "probability": 0.7169843912124634
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-66/11-package-teacher-meaning.wav",
+      "word": "package",
+      "language": "zh",
+      "expected": "动词，把…打包。",
+      "recognized": "動詞把打包",
+      "word_timestamps": [
+        {
+          "word": "動",
+          "start": 0.0,
+          "end": 0.22,
+          "probability": 0.5340889096260071
+        },
+        {
+          "word": "詞",
+          "start": 0.22,
+          "end": 0.78,
+          "probability": 0.9974323511123657
+        },
+        {
+          "word": "把",
+          "start": 0.78,
+          "end": 1.1,
+          "probability": 0.32333967089653015
+        },
+        {
+          "word": "打",
+          "start": 1.1,
+          "end": 1.56,
+          "probability": 0.5951743125915527
+        },
+        {
+          "word": "包",
+          "start": 1.56,
+          "end": 1.84,
+          "probability": 0.9958036541938782
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-66/12-enthusiast-teacher-slow.wav",
+      "word": "enthusiast",
+      "language": "en",
+      "expected": "enthusiast",
+      "recognized": "Enthusiast",
+      "word_timestamps": [
+        {
+          "word": " Enthusiast",
+          "start": 0.0,
+          "end": 1.32,
+          "probability": 0.7508523836731911
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-66/12-enthusiast-teacher-meaning.wav",
+      "word": "enthusiast",
+      "language": "zh",
+      "expected": "名词，热心人。",
+      "recognized": "名詞熱心人",
+      "word_timestamps": [
+        {
+          "word": "名",
+          "start": 0.0,
+          "end": 0.36,
+          "probability": 0.6097065806388855
+        },
+        {
+          "word": "詞",
+          "start": 0.36,
+          "end": 0.78,
+          "probability": 0.8525292575359344
+        },
+        {
+          "word": "熱",
+          "start": 0.78,
+          "end": 1.24,
+          "probability": 0.2446092814207077
+        },
+        {
+          "word": "心",
+          "start": 1.24,
+          "end": 1.56,
+          "probability": 0.9220777750015259
+        },
+        {
+          "word": "人",
+          "start": 1.56,
+          "end": 1.78,
+          "probability": 0.9739959239959717
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-66/13-restore-teacher-slow.wav",
+      "word": "restore",
+      "language": "en",
+      "expected": "restore",
+      "recognized": "Restore",
+      "word_timestamps": [
+        {
+          "word": " Restore",
+          "start": 0.0,
+          "end": 1.02,
+          "probability": 0.7980588376522064
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-66/13-restore-teacher-meaning.wav",
+      "word": "restore",
+      "language": "zh",
+      "expected": "动词，修复。",
+      "recognized": "動詞修復",
+      "word_timestamps": [
+        {
+          "word": "動",
+          "start": 0.0,
+          "end": 0.2,
+          "probability": 0.5168044567108154
+        },
+        {
+          "word": "詞",
+          "start": 0.2,
+          "end": 0.66,
+          "probability": 0.99604332447052
+        },
+        {
+          "word": "修",
+          "start": 0.66,
+          "end": 1.24,
+          "probability": 0.945586234331131
+        },
+        {
+          "word": "復",
+          "start": 1.24,
+          "end": 1.58,
+          "probability": 0.9826606512069702
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-66/14-imagine-teacher-slow.wav",
+      "word": "imagine",
+      "language": "en",
+      "expected": "imagine",
+      "recognized": "Imagine.",
+      "word_timestamps": [
+        {
+          "word": " Imagine.",
+          "start": 0.0,
+          "end": 0.78,
+          "probability": 0.9007782340049744
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-66/14-imagine-teacher-meaning.wav",
+      "word": "imagine",
+      "language": "zh",
+      "expected": "动词，想像。",
+      "recognized": "動詞想像",
+      "word_timestamps": [
+        {
+          "word": "動",
+          "start": 0.0,
+          "end": 0.3,
+          "probability": 0.4004511833190918
+        },
+        {
+          "word": "詞",
+          "start": 0.3,
+          "end": 0.7,
+          "probability": 0.9703113734722137
+        },
+        {
+          "word": "想",
+          "start": 0.7,
+          "end": 1.1,
+          "probability": 0.5303595066070557
+        },
+        {
+          "word": "像",
+          "start": 1.1,
+          "end": 1.34,
+          "probability": 0.798631489276886
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-66/15-packing-teacher-slow.wav",
+      "word": "packing",
+      "language": "en",
+      "expected": "packing",
+      "recognized": "Packing",
+      "word_timestamps": [
+        {
+          "word": " Packing",
+          "start": 0.0,
+          "end": 0.7,
+          "probability": 0.6918024867773056
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-66/15-packing-teacher-meaning.wav",
+      "word": "packing",
+      "language": "zh",
+      "expected": "名词，包装箱。",
+      "recognized": "名詞包裝箱",
+      "word_timestamps": [
+        {
+          "word": "名",
+          "start": 0.0,
+          "end": 0.32,
+          "probability": 0.9551312327384949
+        },
+        {
+          "word": "詞",
+          "start": 0.32,
+          "end": 0.72,
+          "probability": 0.9815680086612701
+        },
+        {
+          "word": "包",
+          "start": 0.72,
+          "end": 1.12,
+          "probability": 0.6130443215370178
+        },
+        {
+          "word": "裝",
+          "start": 1.12,
+          "end": 1.38,
+          "probability": 0.9957734942436218
+        },
+        {
+          "word": "箱",
+          "start": 1.38,
+          "end": 1.66,
+          "probability": 0.981902688741684
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-66/16-colony-teacher-slow.wav",
+      "word": "colony",
+      "language": "en",
+      "expected": "colony",
+      "recognized": "Colony.",
+      "word_timestamps": [
+        {
+          "word": " Colony.",
+          "start": 0.0,
+          "end": 0.92,
+          "probability": 0.717512920498848
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-66/16-colony-teacher-meaning.wav",
+      "word": "colony",
+      "language": "zh",
+      "expected": "名词，群。",
+      "recognized": "名詞群",
+      "word_timestamps": [
+        {
+          "word": "名",
+          "start": 0.0,
+          "end": 0.38,
+          "probability": 0.9077174067497253
+        },
+        {
+          "word": "詞",
+          "start": 0.38,
+          "end": 0.86,
+          "probability": 0.9586842656135559
+        },
+        {
+          "word": "群",
+          "start": 0.86,
+          "end": 1.5,
+          "probability": 0.610162764787674
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-66/17-bee-teacher-slow.wav",
+      "word": "bee",
+      "language": "en",
+      "expected": "bee",
+      "recognized": "B.",
+      "word_timestamps": [
+        {
+          "word": " B.",
+          "start": 0.0,
+          "end": 0.38,
+          "probability": 0.6064395904541016
+        }
+      ],
+      "matches": false
+    },
+    {
+      "file": "audio/book2/lesson-66/17-bee-teacher-meaning.wav",
+      "word": "bee",
+      "language": "zh",
+      "expected": "名词，蜂。",
+      "recognized": "名詞封",
+      "word_timestamps": [
+        {
+          "word": "名",
+          "start": 0.0,
+          "end": 0.32,
+          "probability": 0.9318587183952332
+        },
+        {
+          "word": "詞",
+          "start": 0.32,
+          "end": 0.82,
+          "probability": 0.9165531098842621
+        },
+        {
+          "word": "封",
+          "start": 0.82,
+          "end": 1.42,
+          "probability": 0.5202369913458824
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-66/18-hive-teacher-slow.wav",
+      "word": "hive",
+      "language": "en",
+      "expected": "hive",
+      "recognized": "Hive",
+      "word_timestamps": [
+        {
+          "word": " Hive",
+          "start": 0.0,
+          "end": 0.92,
+          "probability": 0.46027037501335144
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-66/18-hive-teacher-meaning.wav",
+      "word": "hive",
+      "language": "zh",
+      "expected": "名词，蜂房。",
+      "recognized": "名詞封房",
+      "word_timestamps": [
+        {
+          "word": "名",
+          "start": 0.0,
+          "end": 0.34,
+          "probability": 0.5280001163482666
+        },
+        {
+          "word": "詞",
+          "start": 0.34,
+          "end": 0.74,
+          "probability": 0.9640526473522186
+        },
+        {
+          "word": "封",
+          "start": 0.74,
+          "end": 1.24,
+          "probability": 0.5981850251555443
+        },
+        {
+          "word": "房",
+          "start": 1.24,
+          "end": 1.48,
+          "probability": 0.9037578701972961
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-66/19-preserve-teacher-slow.wav",
+      "word": "preserve",
+      "language": "en",
+      "expected": "preserve",
+      "recognized": "Preserve",
+      "word_timestamps": [
+        {
+          "word": " Preserve",
+          "start": 0.0,
+          "end": 0.9,
+          "probability": 0.7312582433223724
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-66/19-preserve-teacher-meaning.wav",
+      "word": "preserve",
+      "language": "zh",
+      "expected": "动词，保护。",
+      "recognized": "動詞保護",
+      "word_timestamps": [
+        {
+          "word": "動",
+          "start": 0.0,
+          "end": 0.3,
+          "probability": 0.4024234712123871
+        },
+        {
+          "word": "詞",
+          "start": 0.3,
+          "end": 0.78,
+          "probability": 0.9827856123447418
+        },
+        {
+          "word": "保",
+          "start": 0.78,
+          "end": 1.18,
+          "probability": 0.8896279335021973
+        },
+        {
+          "word": "護",
+          "start": 1.18,
+          "end": 1.5,
+          "probability": 0.9966572523117065
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-66/20-beeswax-teacher-slow.wav",
+      "word": "beeswax",
+      "language": "en",
+      "expected": "beeswax",
+      "recognized": "beeswax",
+      "word_timestamps": [
+        {
+          "word": " beeswax",
+          "start": 0.0,
+          "end": 1.32,
+          "probability": 0.6479172855615616
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-66/20-beeswax-teacher-meaning.wav",
+      "word": "beeswax",
+      "language": "zh",
+      "expected": "名词，蜂蜡。",
+      "recognized": "名詞 瘋辣",
+      "word_timestamps": [
+        {
+          "word": "名",
+          "start": 0.0,
+          "end": 0.3,
+          "probability": 0.9647365212440491
+        },
+        {
+          "word": "詞",
+          "start": 0.3,
+          "end": 0.78,
+          "probability": 0.8546217978000641
+        },
+        {
+          "word": " 瘋",
+          "start": 1.1,
+          "end": 1.34,
+          "probability": 0.8591200709342957
+        },
+        {
+          "word": "辣",
+          "start": 1.34,
+          "end": 1.68,
+          "probability": 0.8398855626583099
+        }
+      ]
+    }
+  ],
+  "suggested_trims": {}
+}

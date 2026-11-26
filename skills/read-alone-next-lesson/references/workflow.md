@@ -4,7 +4,7 @@
 
 从词表取本课完整词条并核对发音、词性和中文释义。标题使用本课标题。保存 `voices/lesson-57-teacher/recipes/book2-N.json`，包括 `book`、`lesson`、`title`、`seed_base`、`english_text`、`trim_file`、`raw_archive`；`seed_base` 默认课号乘 100。
 
-配方的 `english_seeds` 可按完整单词覆盖英文 seed，覆盖值写入原始合成清单。未覆盖的请求使用 `seed_base + request_index`，筛选词和语言不改变原始请求索引。仅重生成英文时使用 `--synthesize-only --only 单词 --language en`，输入变化仍使用新的 raw 目录。
+配方的 `english_seeds`、`chinese_seeds` 可按完整单词分别覆盖英文、中文 seed，覆盖值写入原始合成清单。未覆盖的请求使用 `seed_base + request_index`，筛选词和语言不改变原始请求索引。仅重生成某个词的一种语言时使用 `--synthesize-only --only 单词 --language en` 或 `--language zh`；更改文字或 seed 时使用新的 raw 目录。
 
 英文默认输入 `The <词性>: <单词>.`；本课需要的独立单词或其他明确语义上下文写入 `english_text`。上下文用于确定发音，最终只保留目标词。中文按词性加释义生成。参考第 63 课配方的 JSON 结构。
 

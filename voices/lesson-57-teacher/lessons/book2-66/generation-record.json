@@ -1,0 +1,42 @@
+{
+  "book": 2,
+  "lesson": 66,
+  "title": "Sweet as honey!",
+  "generated_at_utc": "2026-11-25T12:00:53.753303+00:00",
+  "voice_profile": "voices/lesson-57-teacher/profile.json",
+  "recipe": "voices/lesson-57-teacher/recipes/book2-66.json",
+  "trim_file": "scripts/lesson-66-trims.json",
+  "raw_archive": "voices/lesson-57-teacher/lessons/book2-66/raw",
+  "public_data": "public/data/book2/lesson-66.json",
+  "manifest": "public/audio/book2/lesson-66/generation.json",
+  "words": 20,
+  "word_clips": 60,
+  "raw_clips": 40,
+  "full_audio_duration_seconds": 177.894875,
+  "checks": {
+    "unit_tests": {
+      "command": "npm test",
+      "passed": 8,
+      "failed": 0
+    },
+    "builds": {
+      "linux": "npm run build passed",
+      "macOS": "npm run build passed"
+    },
+    "audio_format_hashes_and_sequence": "validation.json",
+    "dist_matches_public": "dist-validation.json",
+    "browser": "browser-check.json",
+    "pronunciation": "pronunciation-review/summary.json",
+    "raw_source_hashes_match_exported_clips": true,
+    "lesson_65_byte_identical_reproduction": true
+  },
+  "files": {
+    "public/data/book2/lesson-66.json": "07156049c08ccd70ff34d486cc265c6c7a02ba7c5862b6c21ff148e041271efe",
+    "public/audio/book2/lesson-66/generation.json": "501defc785f429e951f0fc7a5addb7b809d77c27313e47892b34d538c4d34fe1",
+    "public/audio/book2/lesson-66/lesson-66-full.wav": "1a82b20d7265fb1566db84aeb9ff4fd721b359dd25b1bc6b16665ff1ca728c09",
+    "voices/lesson-57-teacher/recipes/book2-66.json": "831ddeedeae29a3b9419a1cc84b548ccdaa1f895e1a39b28b5ef3e158098cd1d",
+    "scripts/lesson-66-trims.json": "912adf7ccef9a5cac8205ec486f4f1da4e33cd4e7bf7794b09f6921d282e9d49",
+    "scripts/generate_cloned_audio.py": "7ec3c1a9a0a2ef97dcc766f3724b26fc172c699ccb629c14db8454be7fb68615",
+    "src/lessons.js": "36c7c56ac64e1d2866983d00316efddba62daad2985d90f4c2e7bd7428b29105"
+  }
+}

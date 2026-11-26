@@ -9,7 +9,7 @@
     "dev": "vite --host 127.0.0.1 --port 8765",
     "build": "vite build",
     "preview": "vite preview --host 127.0.0.1 --port 8765",
-    "test": "node --test tests/player.test.js",
+    "test": "node --test tests/*.test.js",
     "start": "node scripts/start.mjs"
   },
   "dependencies": {
