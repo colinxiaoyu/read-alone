@@ -1,0 +1,206 @@
+{
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "references": {
+    "en": {
+      "file": "audio/reference/lesson-57/15-english-full-sentence.wav",
+      "text": "The assistant who served her did not like the way she was dressed.",
+      "sha256": "d316439ab8b5a02f47c12eef19feb15b66a03cb5b1a14dcac24438670f630a0e"
+    },
+    "zh": {
+      "file": "audio/reference/lesson-57/01-chinese-reference.wav",
+      "text": "就是服务行业里的服务员啊，或者说店员啊，他们会说的一句话。我能帮你吗？你要买什么呢？我给你看，我帮你去推荐。",
+      "sha256": "4bd816626296946a2550527b5531d5e92882270c34c0f021ee704e33436cd5a5"
+    }
+  },
+  "requests": [
+    {
+      "file": "01-persistent-en-raw.wav",
+      "word": "persistent",
+      "language": "en",
+      "text": "The adjective: persistent."
+    },
+    {
+      "file": "01-persistent-zh-raw.wav",
+      "word": "persistent",
+      "language": "zh",
+      "text": "形容词，坚持的，固执的。"
+    },
+    {
+      "file": "02-avoid-en-raw.wav",
+      "word": "avoid",
+      "language": "en",
+      "text": "avoid.",
+      "seed": 5068
+    },
+    {
+      "file": "02-avoid-zh-raw.wav",
+      "word": "avoid",
+      "language": "zh",
+      "text": "动词，避开。"
+    },
+    {
+      "file": "03-insist-en-raw.wav",
+      "word": "insist",
+      "language": "en",
+      "text": "insist.",
+      "seed": 5068
+    },
+    {
+      "file": "03-insist-zh-raw.wav",
+      "word": "insist",
+      "language": "zh",
+      "text": "动词，坚持做。"
+    }
+  ],
+  "license": "Apache-2.0 (model); MIT (MLX Audio)",
+  "runtime": "mlx-audio==0.6.3",
+  "voice_profile": "voices/lesson-57-teacher/profile.json",
+  "synthesis": {
+    "temperature": 0.65,
+    "top_p": 0.9,
+    "max_tokens": 192,
+    "seed_rule": "lesson_number * 100 + request_index; English then Chinese per word",
+    "seed_base": 6800
+  },
+  "processing": {
+    "english_speeds": [
+      0.72,
+      0.86
+    ],
+    "preserve_pitch": true,
+    "gap_seconds": 2.2,
+    "edge_fade_seconds": 0.004
+  },
+  "clips": [
+    {
+      "file": "audio/book2/lesson-68/01-persistent-teacher-slow.wav",
+      "text": "persistent",
+      "voice": "lesson-57-teacher",
+      "language": "en",
+      "speed": 0.72,
+      "duration": 1.847,
+      "sha256": "daec276b0d65ae849ec8b3d2d05e8ab9c1f877cb206e45bb107eca1cd60ac1ea",
+      "synthesis_text": "The adjective: persistent.",
+      "raw_sha256": "144566754307d20f5787b289369187ecf0f9ae4bd6fa03138e71b4a9258709b5",
+      "word_interval": [
+        1.635,
+        2.88
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-68/01-persistent-teacher-normal.wav",
+      "text": "persistent",
+      "voice": "lesson-57-teacher",
+      "language": "en",
+      "speed": 0.86,
+      "duration": 1.549,
+      "sha256": "65f84e7ca6c438f0023982e5bbe4d8fbb3a87270259ef494c9aa6f2af47d378a",
+      "synthesis_text": "The adjective: persistent.",
+      "raw_sha256": "144566754307d20f5787b289369187ecf0f9ae4bd6fa03138e71b4a9258709b5",
+      "word_interval": [
+        1.635,
+        2.88
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-68/01-persistent-teacher-meaning.wav",
+      "text": "形容词，坚持的，固执的。",
+      "voice": "lesson-57-teacher",
+      "language": "zh",
+      "speed": 1.0,
+      "duration": 2.699,
+      "sha256": "0f01c7d4b2deb072d0c953d8c82cd0b1c8212f9522c9f1988dd543f879e57086",
+      "synthesis_text": "形容词，坚持的，固执的。",
+      "raw_sha256": "ace6edaf506cfdfc46ba3bc8ee48eae82f61777c1ec61232547416d9d4b3eb7f",
+      "word_interval": null
+    },
+    {
+      "file": "audio/book2/lesson-68/02-avoid-teacher-slow.wav",
+      "text": "avoid",
+      "voice": "lesson-57-teacher",
+      "language": "en",
+      "speed": 0.72,
+      "duration": 1.213,
+      "sha256": "2f6c4b195fa187feb3bc012f2c359d313ff501445fb0327e77777f4875ab1392",
+      "synthesis_text": "avoid.",
+      "raw_sha256": "e5c6c5b4e362be005eeb9f3eb6c0d80ca2bcc4b9e00b84f62e1cfb9ea19a887e",
+      "word_interval": [
+        0,
+        0.88
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-68/02-avoid-teacher-normal.wav",
+      "text": "avoid",
+      "voice": "lesson-57-teacher",
+      "language": "en",
+      "speed": 0.86,
+      "duration": 1.019,
+      "sha256": "49d5faafed389df4780791be7557f54c2ceb7a8af9519439621d4ebee460e698",
+      "synthesis_text": "avoid.",
+      "raw_sha256": "e5c6c5b4e362be005eeb9f3eb6c0d80ca2bcc4b9e00b84f62e1cfb9ea19a887e",
+      "word_interval": [
+        0,
+        0.88
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-68/02-avoid-teacher-meaning.wav",
+      "text": "动词，避开。",
+      "voice": "lesson-57-teacher",
+      "language": "zh",
+      "speed": 1.0,
+      "duration": 1.459,
+      "sha256": "f8c71e4734b8f9f94ba64594e79dc91a756c7ad0f8a36887f84758fe0e69b704",
+      "synthesis_text": "动词，避开。",
+      "raw_sha256": "5c76dd0d329b9354a342ddb26c10b4f2f77b6c57efe3b378b28b8197f3905be4",
+      "word_interval": null
+    },
+    {
+      "file": "audio/book2/lesson-68/03-insist-teacher-slow.wav",
+      "text": "insist",
+      "voice": "lesson-57-teacher",
+      "language": "en",
+      "speed": 0.72,
+      "duration": 1.549,
+      "sha256": "814529571ad7be34580331c15dffcca6b16e833bd7dd57ae579501c754871465",
+      "synthesis_text": "insist.",
+      "raw_sha256": "ff2ee333ef257506a700c82e42e6650a168422502d59b7f2294d32f249cc4822",
+      "word_interval": [
+        0,
+        1.12
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-68/03-insist-teacher-normal.wav",
+      "text": "insist",
+      "voice": "lesson-57-teacher",
+      "language": "en",
+      "speed": 0.86,
+      "duration": 1.298,
+      "sha256": "8d076cab4d0b1d5cf2d35650542a3fd8ec154549872b19284cd967e1a255a0a5",
+      "synthesis_text": "insist.",
+      "raw_sha256": "ff2ee333ef257506a700c82e42e6650a168422502d59b7f2294d32f249cc4822",
+      "word_interval": [
+        0,
+        1.12
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-68/03-insist-teacher-meaning.wav",
+      "text": "动词，坚持做。",
+      "voice": "lesson-57-teacher",
+      "language": "zh",
+      "speed": 1.0,
+      "duration": 1.619,
+      "sha256": "920a547a6b4e8354e60a4915756758b9a8805a9cfc9294a87a17103d0e54153b",
+      "synthesis_text": "动词，坚持做。",
+      "raw_sha256": "182bbd79f00b1a5f9db86d7257d6c45ca4a96f44a48a5565af6020ff790e50b7",
+      "word_interval": null
+    }
+  ],
+  "full_audio": {
+    "file": "audio/book2/lesson-68/lesson-68-full.wav",
+    "sha256": "b4372385ce1a638dc23df0f3f1f857ef9adb875d72d44830abcde1a45faf5602"
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "book": 2,
+  "lesson": 70,
+  "title": "Red for danger",
+  "voices": {
+    "english": "lesson-57-teacher",
+    "chinese": "lesson-57-teacher"
+  },
+  "voice_labels": {
+    "english": "老师音色慢读",
+    "chinese": "老师音色普通话"
+  },
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "words": [
+    {
+      "id": "book2-70-01",
+      "word": "bullfight",
+      "phonetic": "[ 'bulfait ]",
+      "pos": "n.",
+      "meaning": "斗牛",
+      "audio": {
+        "slow": "audio/book2/lesson-70/01-bullfight-teacher-slow.wav",
+        "normal": "audio/book2/lesson-70/01-bullfight-teacher-normal.wav",
+        "meaning": "audio/book2/lesson-70/01-bullfight-teacher-meaning.wav"
+      }
+    },
+    {
+      "id": "book2-70-02",
+      "word": "drunk",
+      "phonetic": "[ drʌŋk ]",
+      "pos": "n.",
+      "meaning": "醉汉",
+      "audio": {
+        "slow": "audio/book2/lesson-70/02-drunk-teacher-slow.wav",
+        "normal": "audio/book2/lesson-70/02-drunk-teacher-normal.wav",
+        "meaning": "audio/book2/lesson-70/02-drunk-teacher-meaning.wav"
+      }
+    },
+    {
+      "id": "book2-70-03",
+      "word": "wander",
+      "phonetic": "[ 'wɔndə, 'wɑ:n:dər ]",
+      "pos": "v.",
+      "meaning": "溜达，乱走",
+      "audio": {
+        "slow": "audio/book2/lesson-70/03-wander-teacher-slow.wav",
+        "normal": "audio/book2/lesson-70/03-wander-teacher-normal.wav",
+        "meaning": "audio/book2/lesson-70/03-wander-teacher-meaning.wav"
+      }
+    },
+    {
+      "id": "book2-70-04",
+      "word": "ring",
+      "phonetic": "[ riŋ ]",
+      "pos": "n.",
+      "meaning": "圆形竞技场地",
+      "audio": {
+        "slow": "audio/book2/lesson-70/04-ring-teacher-slow.wav",
+        "normal": "audio/book2/lesson-70/04-ring-teacher-normal.wav",
+        "meaning": "audio/book2/lesson-70/04-ring-teacher-meaning.wav"
+      }
+    },
+    {
+      "id": "book2-70-05",
+      "word": "unaware",
+      "phonetic": "[ ˌʌnə'weə ]",
+      "pos": "adj.",
+      "meaning": "不知道的，未觉察的",
+      "audio": {
+        "slow": "audio/book2/lesson-70/05-unaware-teacher-slow.wav",
+        "normal": "audio/book2/lesson-70/05-unaware-teacher-normal.wav",
+        "meaning": "audio/book2/lesson-70/05-unaware-teacher-meaning.wav"
+      }
+    },
+    {
+      "id": "book2-70-06",
+      "word": "bull",
+      "phonetic": "[ bul ]",
+      "pos": "n.",
+      "meaning": "公牛",
+      "audio": {
+        "slow": "audio/book2/lesson-70/06-bull-teacher-slow.wav",
+        "normal": "audio/book2/lesson-70/06-bull-teacher-normal.wav",
+        "meaning": "audio/book2/lesson-70/06-bull-teacher-meaning.wav"
+      }
+    },
+    {
+      "id": "book2-70-07",
+      "word": "matador",
+      "phonetic": "[ 'mætədɔ: ]",
+      "pos": "n.",
+      "meaning": "斗牛士",
+      "audio": {
+        "slow": "audio/book2/lesson-70/07-matador-teacher-slow.wav",
+        "normal": "audio/book2/lesson-70/07-matador-teacher-normal.wav",
+        "meaning": "audio/book2/lesson-70/07-matador-teacher-meaning.wav"
+      }
+    },
+    {
+      "id": "book2-70-08",
+      "word": "remark",
+      "phonetic": "[ ri'mɑ:k ]",
+      "pos": "n.",
+      "meaning": "评论；言语",
+      "audio": {
+        "slow": "audio/book2/lesson-70/08-remark-teacher-slow.wav",
+        "normal": "audio/book2/lesson-70/08-remark-teacher-normal.wav",
+        "meaning": "audio/book2/lesson-70/08-remark-teacher-meaning.wav"
+      }
+    },
+    {
+      "id": "book2-70-09",
+      "word": "apparently",
+      "phonetic": "[ ə'pærəntli ]",
+      "pos": "adv.",
+      "meaning": "明显地",
+      "audio": {
+        "slow": "audio/book2/lesson-70/09-apparently-teacher-slow.wav",
+        "normal": "audio/book2/lesson-70/09-apparently-teacher-normal.wav",
+        "meaning": "audio/book2/lesson-70/09-apparently-teacher-meaning.wav"
+      }
+    },
+    {
+      "id": "book2-70-10",
+      "word": "sensitive",
+      "phonetic": "[ 'sensitiv ]",
+      "pos": "adj.",
+      "meaning": "敏感的",
+      "audio": {
+        "slow": "audio/book2/lesson-70/10-sensitive-teacher-slow.wav",
+        "normal": "audio/book2/lesson-70/10-sensitive-teacher-normal.wav",
+        "meaning": "audio/book2/lesson-70/10-sensitive-teacher-meaning.wav"
+      }
+    },
+    {
+      "id": "book2-70-11",
+      "word": "criticism",
+      "phonetic": "[ 'kritisizəm ]",
+      "pos": "n.",
+      "meaning": "批评",
+      "audio": {
+        "slow": "audio/book2/lesson-70/11-criticism-teacher-slow.wav",
+        "normal": "audio/book2/lesson-70/11-criticism-teacher-normal.wav",
+        "meaning": "audio/book2/lesson-70/11-criticism-teacher-meaning.wav"
+      }
+    },
+    {
+      "id": "book2-70-12",
+      "word": "charge",
+      "phonetic": "[ tʃɑ:dʒ ]",
+      "pos": "v.",
+      "meaning": "冲上去",
+      "audio": {
+        "slow": "audio/book2/lesson-70/12-charge-teacher-slow.wav",
+        "normal": "audio/book2/lesson-70/12-charge-teacher-normal.wav",
+        "meaning": "audio/book2/lesson-70/12-charge-teacher-meaning.wav"
+      }
+    },
+    {
+      "id": "book2-70-13",
+      "word": "clumsily",
+      "phonetic": "[ 'klʌmzili ]",
+      "pos": "adv.",
+      "meaning": "笨拙地",
+      "audio": {
+        "slow": "audio/book2/lesson-70/13-clumsily-teacher-slow.wav",
+        "normal": "audio/book2/lesson-70/13-clumsily-teacher-normal.wav",
+        "meaning": "audio/book2/lesson-70/13-clumsily-teacher-meaning.wav"
+      }
+    },
+    {
+      "id": "book2-70-14",
+      "word": "bow",
+      "phonetic": "[ bau ]",
+      "pos": "v.",
+      "meaning": "鞠躬",
+      "audio": {
+        "slow": "audio/book2/lesson-70/14-bow-teacher-slow.wav",
+        "normal": "audio/book2/lesson-70/14-bow-teacher-normal.wav",
+        "meaning": "audio/book2/lesson-70/14-bow-teacher-meaning.wav"
+      }
+    },
+    {
+      "id": "book2-70-15",
+      "word": "safety",
+      "phonetic": "[ 'seifti ]",
+      "pos": "n.",
+      "meaning": "安全地带",
+      "audio": {
+        "slow": "audio/book2/lesson-70/15-safety-teacher-slow.wav",
+        "normal": "audio/book2/lesson-70/15-safety-teacher-normal.wav",
+        "meaning": "audio/book2/lesson-70/15-safety-teacher-meaning.wav"
+      }
+    },
+    {
+      "id": "book2-70-16",
+      "word": "sympathetically",
+      "phonetic": "[ ˌsimpə'θetikəli ]",
+      "pos": "adv.",
+      "meaning": "同情地",
+      "audio": {
+        "slow": "audio/book2/lesson-70/16-sympathetically-teacher-slow.wav",
+        "normal": "audio/book2/lesson-70/16-sympathetically-teacher-normal.wav",
+        "meaning": "audio/book2/lesson-70/16-sympathetically-teacher-meaning.wav"
+      }
+    }
+  ]
+}

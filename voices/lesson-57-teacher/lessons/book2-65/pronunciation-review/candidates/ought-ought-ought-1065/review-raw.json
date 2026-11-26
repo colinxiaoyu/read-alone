@@ -1,0 +1,31 @@
+{
+  "lesson": 65,
+  "mode": "raw",
+  "method": "faster-whisper-small",
+  "interval_status": "suggestions_require_boundary_review",
+  "clips": [
+    {
+      "file": "07-ought-en-raw.wav",
+      "word": "ought",
+      "language": "en",
+      "expected": "ought, ought.",
+      "recognized": "art, art.",
+      "word_timestamps": [
+        {
+          "word": " art,",
+          "start": 0.0,
+          "end": 0.76,
+          "probability": 0.09192948788404465
+        },
+        {
+          "word": " art.",
+          "start": 1.16,
+          "end": 1.48,
+          "probability": 0.5649357438087463
+        }
+      ],
+      "target_found": false
+    }
+  ],
+  "suggested_trims": {}
+}

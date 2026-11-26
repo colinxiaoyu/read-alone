@@ -1,0 +1,590 @@
+{
+  "lesson": 69,
+  "mode": "final",
+  "method": "faster-whisper-small",
+  "interval_status": "suggestions_require_boundary_review",
+  "clips": [
+    {
+      "file": "audio/book2/lesson-69/01-murder-teacher-slow.wav",
+      "word": "murder",
+      "language": "en",
+      "expected": "murder",
+      "recognized": "Murder.",
+      "word_timestamps": [
+        {
+          "word": " Murder.",
+          "start": 0.0,
+          "end": 0.68,
+          "probability": 0.6009328961372375
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-69/01-murder-teacher-meaning.wav",
+      "word": "murder",
+      "language": "zh",
+      "expected": "名词，谋杀。",
+      "recognized": "名詞謀殺",
+      "word_timestamps": [
+        {
+          "word": "名",
+          "start": 0.0,
+          "end": 0.3,
+          "probability": 0.9708839058876038
+        },
+        {
+          "word": "詞",
+          "start": 0.3,
+          "end": 0.72,
+          "probability": 0.9843972623348236
+        },
+        {
+          "word": "謀",
+          "start": 0.72,
+          "end": 1.24,
+          "probability": 0.626242607831955
+        },
+        {
+          "word": "殺",
+          "start": 1.24,
+          "end": 1.52,
+          "probability": 0.9985587000846863
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-69/02-instruct-teacher-slow.wav",
+      "word": "instruct",
+      "language": "en",
+      "expected": "instruct",
+      "recognized": "Instruct.",
+      "word_timestamps": [
+        {
+          "word": " Instruct.",
+          "start": 0.0,
+          "end": 0.84,
+          "probability": 0.6889741122722626
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-69/02-instruct-teacher-meaning.wav",
+      "word": "instruct",
+      "language": "zh",
+      "expected": "动词，命令，指示。",
+      "recognized": "動詞命令指示",
+      "word_timestamps": [
+        {
+          "word": "動",
+          "start": 0.0,
+          "end": 0.22,
+          "probability": 0.21814043819904327
+        },
+        {
+          "word": "詞",
+          "start": 0.22,
+          "end": 0.78,
+          "probability": 0.9917609691619873
+        },
+        {
+          "word": "命",
+          "start": 0.78,
+          "end": 1.12,
+          "probability": 0.530784010887146
+        },
+        {
+          "word": "令",
+          "start": 1.12,
+          "end": 1.42,
+          "probability": 0.9994598031044006
+        },
+        {
+          "word": "指",
+          "start": 1.42,
+          "end": 1.88,
+          "probability": 0.8323798179626465
+        },
+        {
+          "word": "示",
+          "start": 1.88,
+          "end": 2.2,
+          "probability": 0.9944751858711243
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-69/03-acquire-teacher-slow.wav",
+      "word": "acquire",
+      "language": "en",
+      "expected": "acquire",
+      "recognized": "Acquire.",
+      "word_timestamps": [
+        {
+          "word": " Acquire.",
+          "start": 0.0,
+          "end": 1.0,
+          "probability": 0.7610343396663666
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-69/03-acquire-teacher-meaning.wav",
+      "word": "acquire",
+      "language": "zh",
+      "expected": "动词，取得，获得。",
+      "recognized": "動詞取得獲得",
+      "word_timestamps": [
+        {
+          "word": "動",
+          "start": 0.0,
+          "end": 0.28,
+          "probability": 0.2115267515182495
+        },
+        {
+          "word": "詞",
+          "start": 0.28,
+          "end": 0.8,
+          "probability": 0.9860570728778839
+        },
+        {
+          "word": "取",
+          "start": 0.8,
+          "end": 1.34,
+          "probability": 0.8531851768493652
+        },
+        {
+          "word": "得",
+          "start": 1.34,
+          "end": 1.64,
+          "probability": 0.9905297160148621
+        },
+        {
+          "word": "獲",
+          "start": 1.64,
+          "end": 2.2,
+          "probability": 0.9707277417182922
+        },
+        {
+          "word": "得",
+          "start": 2.2,
+          "end": 2.42,
+          "probability": 0.9995651841163635
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-69/04-confidence-teacher-slow.wav",
+      "word": "confidence",
+      "language": "en",
+      "expected": "confidence",
+      "recognized": "Confidence",
+      "word_timestamps": [
+        {
+          "word": " Confidence",
+          "start": 0.0,
+          "end": 1.14,
+          "probability": 0.7228052020072937
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-69/04-confidence-teacher-meaning.wav",
+      "word": "confidence",
+      "language": "zh",
+      "expected": "名词，信心。",
+      "recognized": "名詞信心",
+      "word_timestamps": [
+        {
+          "word": "名",
+          "start": 0.0,
+          "end": 0.3,
+          "probability": 0.7602614760398865
+        },
+        {
+          "word": "詞",
+          "start": 0.3,
+          "end": 0.74,
+          "probability": 0.816383570432663
+        },
+        {
+          "word": "信",
+          "start": 0.74,
+          "end": 1.24,
+          "probability": 0.6696593165397644
+        },
+        {
+          "word": "心",
+          "start": 1.24,
+          "end": 1.54,
+          "probability": 0.9935781955718994
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-69/05-examiner-teacher-slow.wav",
+      "word": "examiner",
+      "language": "en",
+      "expected": "examiner",
+      "recognized": "Examiner",
+      "word_timestamps": [
+        {
+          "word": " Examiner",
+          "start": 0.0,
+          "end": 1.16,
+          "probability": 0.7924228012561798
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-69/05-examiner-teacher-meaning.wav",
+      "word": "examiner",
+      "language": "zh",
+      "expected": "名词，主考人。",
+      "recognized": "名詞 主考人",
+      "word_timestamps": [
+        {
+          "word": "名",
+          "start": 0.0,
+          "end": 0.3,
+          "probability": 0.8527356386184692
+        },
+        {
+          "word": "詞",
+          "start": 0.3,
+          "end": 0.74,
+          "probability": 0.8704778254032135
+        },
+        {
+          "word": " 主",
+          "start": 1.0,
+          "end": 1.1,
+          "probability": 0.6726968288421631
+        },
+        {
+          "word": "考",
+          "start": 1.1,
+          "end": 1.38,
+          "probability": 0.996065080165863
+        },
+        {
+          "word": "人",
+          "start": 1.38,
+          "end": 1.58,
+          "probability": 0.9997051358222961
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-69/06-suppose-teacher-slow.wav",
+      "word": "suppose",
+      "language": "en",
+      "expected": "suppose",
+      "recognized": "Suppose.",
+      "word_timestamps": [
+        {
+          "word": " Suppose.",
+          "start": 0.0,
+          "end": 0.84,
+          "probability": 0.7132602334022522
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-69/06-suppose-teacher-meaning.wav",
+      "word": "suppose",
+      "language": "zh",
+      "expected": "动词，假设。",
+      "recognized": "洞瓷假設",
+      "word_timestamps": [
+        {
+          "word": "洞",
+          "start": 0.0,
+          "end": 0.34,
+          "probability": 0.5861106291413307
+        },
+        {
+          "word": "瓷",
+          "start": 0.34,
+          "end": 0.62,
+          "probability": 0.7109606166680654
+        },
+        {
+          "word": "假",
+          "start": 0.62,
+          "end": 0.94,
+          "probability": 0.9121175408363342
+        },
+        {
+          "word": "設",
+          "start": 0.94,
+          "end": 1.18,
+          "probability": 0.5677126049995422
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-69/07-tap-teacher-slow.wav",
+      "word": "tap",
+      "language": "en",
+      "expected": "tap",
+      "recognized": "Tap.",
+      "word_timestamps": [
+        {
+          "word": " Tap.",
+          "start": 0.0,
+          "end": 0.5,
+          "probability": 0.5194944739341736
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-69/07-tap-teacher-meaning.wav",
+      "word": "tap",
+      "language": "zh",
+      "expected": "动词，轻敲。",
+      "recognized": "動詞 輕敲",
+      "word_timestamps": [
+        {
+          "word": "動",
+          "start": 0.0,
+          "end": 0.2,
+          "probability": 0.38534650206565857
+        },
+        {
+          "word": "詞",
+          "start": 0.2,
+          "end": 0.6,
+          "probability": 0.9927142560482025
+        },
+        {
+          "word": " 輕",
+          "start": 0.8,
+          "end": 1.06,
+          "probability": 0.6169404983520508
+        },
+        {
+          "word": "敲",
+          "start": 1.06,
+          "end": 1.34,
+          "probability": 0.9396307468414307
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-69/08-react-teacher-slow.wav",
+      "word": "react",
+      "language": "en",
+      "expected": "react",
+      "recognized": "React!",
+      "word_timestamps": [
+        {
+          "word": " React!",
+          "start": 0.0,
+          "end": 0.62,
+          "probability": 0.8117374777793884
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-69/08-react-teacher-meaning.wav",
+      "word": "react",
+      "language": "zh",
+      "expected": "动词，反应。",
+      "recognized": "動詞反映",
+      "word_timestamps": [
+        {
+          "word": "動",
+          "start": 0.0,
+          "end": 0.18,
+          "probability": 0.7244886755943298
+        },
+        {
+          "word": "詞",
+          "start": 0.18,
+          "end": 0.6,
+          "probability": 0.997847706079483
+        },
+        {
+          "word": "反",
+          "start": 0.6,
+          "end": 0.98,
+          "probability": 0.8808568716049194
+        },
+        {
+          "word": "映",
+          "start": 0.98,
+          "end": 1.28,
+          "probability": 0.716643363237381
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-69/09-brake-teacher-slow.wav",
+      "word": "brake",
+      "language": "en",
+      "expected": "brake",
+      "recognized": "BREAK",
+      "word_timestamps": [
+        {
+          "word": " BREAK",
+          "start": 0.0,
+          "end": 0.74,
+          "probability": 0.6063804104924202
+        }
+      ],
+      "matches": false
+    },
+    {
+      "file": "audio/book2/lesson-69/09-brake-teacher-meaning.wav",
+      "word": "brake",
+      "language": "zh",
+      "expected": "名词，刹车。",
+      "recognized": "名詞殺車",
+      "word_timestamps": [
+        {
+          "word": "名",
+          "start": 0.0,
+          "end": 0.24,
+          "probability": 0.7549170851707458
+        },
+        {
+          "word": "詞",
+          "start": 0.24,
+          "end": 0.6,
+          "probability": 0.9404602348804474
+        },
+        {
+          "word": "殺",
+          "start": 0.6,
+          "end": 1.0,
+          "probability": 0.3114149570465088
+        },
+        {
+          "word": "車",
+          "start": 1.0,
+          "end": 1.3,
+          "probability": 0.9857097864151001
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-69/10-pedal-teacher-slow.wav",
+      "word": "pedal",
+      "language": "en",
+      "expected": "pedal",
+      "recognized": "Pedal",
+      "word_timestamps": [
+        {
+          "word": " Pedal",
+          "start": 0.0,
+          "end": 0.68,
+          "probability": 0.5114840976893902
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-69/10-pedal-teacher-meaning.wav",
+      "word": "pedal",
+      "language": "zh",
+      "expected": "名词，踏板。",
+      "recognized": "名詞踏板",
+      "word_timestamps": [
+        {
+          "word": "名",
+          "start": 0.0,
+          "end": 0.28,
+          "probability": 0.871573269367218
+        },
+        {
+          "word": "詞",
+          "start": 0.28,
+          "end": 0.68,
+          "probability": 0.9068745076656342
+        },
+        {
+          "word": "踏",
+          "start": 0.68,
+          "end": 1.14,
+          "probability": 0.6540995687246323
+        },
+        {
+          "word": "板",
+          "start": 1.14,
+          "end": 1.34,
+          "probability": 0.7361854910850525
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-69/11-mournful-teacher-slow.wav",
+      "word": "mournful",
+      "language": "en",
+      "expected": "mournful",
+      "recognized": "mournful",
+      "word_timestamps": [
+        {
+          "word": " mournful",
+          "start": 0.0,
+          "end": 1.1,
+          "probability": 0.9048201044400533
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-69/11-mournful-teacher-meaning.wav",
+      "word": "mournful",
+      "language": "zh",
+      "expected": "形容词，悲哀的。",
+      "recognized": "形容詞 悲哀的",
+      "word_timestamps": [
+        {
+          "word": "形",
+          "start": 0.0,
+          "end": 0.4,
+          "probability": 0.9589937329292297
+        },
+        {
+          "word": "容",
+          "start": 0.4,
+          "end": 0.62,
+          "probability": 0.9973811507225037
+        },
+        {
+          "word": "詞",
+          "start": 0.62,
+          "end": 1.04,
+          "probability": 0.9916918277740479
+        },
+        {
+          "word": " 悲",
+          "start": 1.4,
+          "end": 1.6,
+          "probability": 0.9533775448799133
+        },
+        {
+          "word": "哀",
+          "start": 1.6,
+          "end": 1.84,
+          "probability": 0.9980653524398804
+        },
+        {
+          "word": "的",
+          "start": 1.84,
+          "end": 1.98,
+          "probability": 0.9693319201469421
+        }
+      ]
+    }
+  ],
+  "suggested_trims": {}
+}

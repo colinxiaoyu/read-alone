@@ -19,6 +19,25 @@ def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def default_chinese_text(word):
+    return f"{PARTS.get(word['pos'], word['pos'])}，{word['meaning']}。"
+
+
+def default_english_text(word):
+    # Part-of-speech context disambiguates close; extract only the final word.
+    part = {'n.': 'noun', 'v.': 'verb', 'adj.': 'adjective', 'adv.': 'adverb',
+            'prep.': 'preposition', 'pron.': 'pronoun', 'conj.': 'conjunction',
+            'num.': 'numeral', 'modal v': 'modal verb'}.get(word['pos'], 'word')
+    return f"The {part}: {word['word']}."
+
+
+def request_texts(word, recipe):
+    chinese = {'text': recipe.get('chinese_text', {}).get(word['word'], default_chinese_text(word))}
+    if word['word'] in recipe.get('chinese_text', {}):
+        chinese.update(chinese_text_override=True, default_text=default_chinese_text(word))
+    return {'en': {'text': recipe.get('english_text', {}).get(word['word'], default_english_text(word))}, 'zh': chinese}
+
+
 def write_json(path, data):
     path.parent.mkdir(parents=True, exist_ok=True)
     temporary = path.with_suffix('.tmp')
@@ -47,8 +66,10 @@ def main():
     processing = profile['processing']
     synthesis = profile['synthesis']
     recipe_path = args.recipe or ROOT / f"voices/{profile['id']}/recipes/book2-{args.lesson}.json"
-    recipe = json.loads(recipe_path.read_text()) if recipe_path.exists() else {}
-    if recipe and (recipe['book'] != 2 or recipe['lesson'] != args.lesson):
+    if not recipe_path.exists():
+        raise SystemExit(f'Recipe not found: {recipe_path}')
+    recipe = json.loads(recipe_path.read_text())
+    if recipe['book'] != 2 or recipe['lesson'] != args.lesson:
         raise SystemExit('Recipe does not match the requested lesson')
     model_id = profile['model']['id']
     output_public = args.output_public.resolve()
@@ -73,6 +94,10 @@ def main():
     chinese_seeds = recipe.get('chinese_seeds', {})
     if set(chinese_seeds) - {w['word'] for w in entries} or any(type(s) is not int or s < 0 for s in chinese_seeds.values()):
         raise SystemExit('chinese_seeds must map lesson words to nonnegative integers')
+    for field in ['english_text', 'chinese_text']:
+        texts = recipe.get(field, {})
+        if set(texts) - {w['word'] for w in entries} or any(type(t) is not str or not t.strip() for t in texts.values()):
+            raise SystemExit(f'{field} must map lesson words to nonempty strings')
     references = {lang: {k: ref[k] for k in ['file', 'text']} for lang, ref in profile['references'].items()}
     for lang, ref in references.items():
         ref['sha256'] = sha(PUBLIC / ref['file'])
@@ -82,13 +107,9 @@ def main():
     for number, word in enumerate(entries, 1):
         slug = re.sub(r'[^a-z0-9]+', '-', word['word'].lower()).strip('-')
         prefix = f'{number:02d}-{slug}'
-        # Part-of-speech context disambiguates close; extract only the final word.
-        part = {'n.': 'noun', 'v.': 'verb', 'adj.': 'adjective', 'adv.': 'adverb',
-                'prep.': 'preposition', 'pron.': 'pronoun', 'conj.': 'conjunction',
-                'num.': 'numeral', 'modal v': 'modal verb'}.get(word['pos'], 'word')
-        english = recipe.get('english_text', {}).get(word['word'], f"The {part}: {word['word']}.")
-        for lang, text in [('en', english), ('zh', f"{PARTS.get(word['pos'], word['pos'])}，{word['meaning']}。")]:
-            request = {'file': f'{prefix}-{lang}-raw.wav', 'word': word['word'], 'language': lang, 'text': text}
+        texts = request_texts(word, recipe)
+        for lang in ['en', 'zh']:
+            request = {'file': f'{prefix}-{lang}-raw.wav', 'word': word['word'], 'language': lang, **texts[lang]}
             seeds = english_seeds if lang == 'en' else chinese_seeds
             if word['word'] in seeds:
                 request['seed'] = seeds[word['word']]
@@ -190,7 +211,9 @@ def main():
             clips.append({'file': relative, 'text': word['word'] if kind != 'meaning' else request['text'],
                           'voice': profile['id'], 'language': request['language'], 'speed': speed,
                           'duration': round(len(final) / sr, 3), 'sha256': sha(target),
-                          'synthesis_text': request['text'], 'raw_sha256': sha(raw_path), 'word_interval': interval})
+                          'synthesis_text': request['text'], 'raw_sha256': sha(raw_path), 'word_interval': interval,
+                          **({k: request[k] for k in ['chinese_text_override', 'default_text']}
+                             if kind == 'meaning' and request.get('chinese_text_override') else {})})
         words.append({'id': f'book2-{args.lesson}-{number + 1:02d}', **{k: word[k] for k in ['word', 'phonetic', 'pos', 'meaning']}, 'audio': audio})
     lesson = {'book': 2, 'lesson': args.lesson, 'title': args.title or recipe.get('title', '单词跟读'),
               'voices': {'english': profile['id'], 'chinese': profile['id']},

@@ -1,0 +1,35 @@
+{
+  "lesson": 65,
+  "mode": "raw",
+  "method": "faster-whisper-small",
+  "interval_status": "suggestions_require_boundary_review",
+  "clips": [
+    {
+      "file": "07-ought-en-raw.wav",
+      "word": "ought",
+      "language": "en",
+      "expected": "ought, ought.",
+      "recognized": "Aught, ought",
+      "word_timestamps": [
+        {
+          "word": " Aught,",
+          "start": 0.0,
+          "end": 0.92,
+          "probability": 0.34395275078713894
+        },
+        {
+          "word": " ought",
+          "start": 1.18,
+          "end": 1.54,
+          "probability": 0.6023658514022827
+        }
+      ]
+    }
+  ],
+  "suggested_trims": {
+    "ought": [
+      1.15,
+      1.68
+    ]
+  }
+}

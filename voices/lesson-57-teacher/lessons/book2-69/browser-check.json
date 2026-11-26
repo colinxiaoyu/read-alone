@@ -1,0 +1,230 @@
+{
+  "lesson": 69,
+  "browser_version": "153.0.8010.12",
+  "decoded_files": 34,
+  "decoded": [
+    {
+      "file": "audio/book2/lesson-69/01-murder-teacher-slow.wav",
+      "duration": 1.16625,
+      "sample_rate": 24000,
+      "channels": 1
+    },
+    {
+      "file": "audio/book2/lesson-69/01-murder-teacher-meaning.wav",
+      "duration": 1.8586666666666667,
+      "sample_rate": 24000,
+      "channels": 1
+    },
+    {
+      "file": "audio/book2/lesson-69/01-murder-teacher-normal.wav",
+      "duration": 0.9780416666666667,
+      "sample_rate": 24000,
+      "channels": 1
+    },
+    {
+      "file": "audio/book2/lesson-69/02-instruct-teacher-slow.wav",
+      "duration": 1.0983333333333334,
+      "sample_rate": 24000,
+      "channels": 1
+    },
+    {
+      "file": "audio/book2/lesson-69/02-instruct-teacher-meaning.wav",
+      "duration": 2.498666666666667,
+      "sample_rate": 24000,
+      "channels": 1
+    },
+    {
+      "file": "audio/book2/lesson-69/02-instruct-teacher-normal.wav",
+      "duration": 0.9220833333333334,
+      "sample_rate": 24000,
+      "channels": 1
+    },
+    {
+      "file": "audio/book2/lesson-69/03-acquire-teacher-slow.wav",
+      "duration": 1.3130416666666667,
+      "sample_rate": 24000,
+      "channels": 1
+    },
+    {
+      "file": "audio/book2/lesson-69/03-acquire-teacher-meaning.wav",
+      "duration": 2.6886666666666668,
+      "sample_rate": 24000,
+      "channels": 1
+    },
+    {
+      "file": "audio/book2/lesson-69/03-acquire-teacher-normal.wav",
+      "duration": 1.101,
+      "sample_rate": 24000,
+      "channels": 1
+    },
+    {
+      "file": "audio/book2/lesson-69/04-confidence-teacher-slow.wav",
+      "duration": 1.7475,
+      "sample_rate": 24000,
+      "channels": 1
+    },
+    {
+      "file": "audio/book2/lesson-69/04-confidence-teacher-meaning.wav",
+      "duration": 1.8586666666666667,
+      "sample_rate": 24000,
+      "channels": 1
+    },
+    {
+      "file": "audio/book2/lesson-69/04-confidence-teacher-normal.wav",
+      "duration": 1.46675,
+      "sample_rate": 24000,
+      "channels": 1
+    },
+    {
+      "file": "audio/book2/lesson-69/05-examiner-teacher-slow.wav",
+      "duration": 1.5117916666666666,
+      "sample_rate": 24000,
+      "channels": 1
+    },
+    {
+      "file": "audio/book2/lesson-69/05-examiner-teacher-meaning.wav",
+      "duration": 1.8586666666666667,
+      "sample_rate": 24000,
+      "channels": 1
+    },
+    {
+      "file": "audio/book2/lesson-69/05-examiner-teacher-normal.wav",
+      "duration": 1.269875,
+      "sample_rate": 24000,
+      "channels": 1
+    },
+    {
+      "file": "audio/book2/lesson-69/06-suppose-teacher-slow.wav",
+      "duration": 1.448875,
+      "sample_rate": 24000,
+      "channels": 1
+    },
+    {
+      "file": "audio/book2/lesson-69/06-suppose-teacher-meaning.wav",
+      "duration": 1.4686666666666666,
+      "sample_rate": 24000,
+      "channels": 1
+    },
+    {
+      "file": "audio/book2/lesson-69/06-suppose-teacher-normal.wav",
+      "duration": 1.2159166666666668,
+      "sample_rate": 24000,
+      "channels": 1
+    },
+    {
+      "file": "audio/book2/lesson-69/07-tap-teacher-slow.wav",
+      "duration": 0.8885833333333333,
+      "sample_rate": 24000,
+      "channels": 1
+    },
+    {
+      "file": "audio/book2/lesson-69/07-tap-teacher-meaning.wav",
+      "duration": 1.6186666666666667,
+      "sample_rate": 24000,
+      "channels": 1
+    },
+    {
+      "file": "audio/book2/lesson-69/07-tap-teacher-normal.wav",
+      "duration": 0.7452083333333334,
+      "sample_rate": 24000,
+      "channels": 1
+    },
+    {
+      "file": "audio/book2/lesson-69/08-react-teacher-slow.wav",
+      "duration": 1.16125,
+      "sample_rate": 24000,
+      "channels": 1
+    },
+    {
+      "file": "audio/book2/lesson-69/08-react-teacher-meaning.wav",
+      "duration": 1.5786666666666667,
+      "sample_rate": 24000,
+      "channels": 1
+    },
+    {
+      "file": "audio/book2/lesson-69/08-react-teacher-normal.wav",
+      "duration": 0.9730416666666667,
+      "sample_rate": 24000,
+      "channels": 1
+    },
+    {
+      "file": "audio/book2/lesson-69/09-brake-teacher-slow.wav",
+      "duration": 1.0823333333333334,
+      "sample_rate": 24000,
+      "channels": 1
+    },
+    {
+      "file": "audio/book2/lesson-69/09-brake-teacher-meaning.wav",
+      "duration": 1.6186666666666667,
+      "sample_rate": 24000,
+      "channels": 1
+    },
+    {
+      "file": "audio/book2/lesson-69/09-brake-teacher-normal.wav",
+      "duration": 0.9090833333333334,
+      "sample_rate": 24000,
+      "channels": 1
+    },
+    {
+      "file": "audio/book2/lesson-69/10-pedal-teacher-slow.wav",
+      "duration": 0.9674583333333333,
+      "sample_rate": 24000,
+      "channels": 1
+    },
+    {
+      "file": "audio/book2/lesson-69/10-pedal-teacher-meaning.wav",
+      "duration": 1.6686666666666667,
+      "sample_rate": 24000,
+      "channels": 1
+    },
+    {
+      "file": "audio/book2/lesson-69/10-pedal-teacher-normal.wav",
+      "duration": 0.8091666666666667,
+      "sample_rate": 24000,
+      "channels": 1
+    },
+    {
+      "file": "audio/book2/lesson-69/11-mournful-teacher-slow.wav",
+      "duration": 1.5067916666666668,
+      "sample_rate": 24000,
+      "channels": 1
+    },
+    {
+      "file": "audio/book2/lesson-69/11-mournful-teacher-meaning.wav",
+      "duration": 2.1986666666666665,
+      "sample_rate": 24000,
+      "channels": 1
+    },
+    {
+      "file": "audio/book2/lesson-69/11-mournful-teacher-normal.wav",
+      "duration": 1.264875,
+      "sample_rate": 24000,
+      "channels": 1
+    },
+    {
+      "file": "audio/book2/lesson-69/lesson-69-full.wav",
+      "duration": 94.86258333333333,
+      "sample_rate": 24000,
+      "channels": 1
+    }
+  ],
+  "first_word_sequence": [
+    "01-murder-teacher-slow.wav",
+    "01-murder-teacher-meaning.wav",
+    "01-murder-teacher-normal.wav"
+  ],
+  "follow_along_gap_seconds": 2.265333333333333,
+  "switched_to": 66,
+  "old_audio_paused": true,
+  "plays_after_switch": 0,
+  "switched_lesson_first_word_selected": true,
+  "control_label_after_switch": "▶开始跟读",
+  "new_browser_default": 69,
+  "reload_preserves": {
+    "stored": 67,
+    "shown": 67
+  },
+  "stored_66_preserved": true,
+  "browser_errors": [],
+  "environment": "macOS Playwright Chromium headless"
+}

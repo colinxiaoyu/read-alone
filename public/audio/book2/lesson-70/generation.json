@@ -1,0 +1,916 @@
+{
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "references": {
+    "en": {
+      "file": "audio/reference/lesson-57/15-english-full-sentence.wav",
+      "text": "The assistant who served her did not like the way she was dressed.",
+      "sha256": "d316439ab8b5a02f47c12eef19feb15b66a03cb5b1a14dcac24438670f630a0e"
+    },
+    "zh": {
+      "file": "audio/reference/lesson-57/01-chinese-reference.wav",
+      "text": "就是服务行业里的服务员啊，或者说店员啊，他们会说的一句话。我能帮你吗？你要买什么呢？我给你看，我帮你去推荐。",
+      "sha256": "4bd816626296946a2550527b5531d5e92882270c34c0f021ee704e33436cd5a5"
+    }
+  },
+  "requests": [
+    {
+      "file": "01-bullfight-en-raw.wav",
+      "word": "bullfight",
+      "language": "en",
+      "text": "bullfight.",
+      "seed": 5070
+    },
+    {
+      "file": "01-bullfight-zh-raw.wav",
+      "word": "bullfight",
+      "language": "zh",
+      "text": "名词，斗牛。"
+    },
+    {
+      "file": "02-drunk-en-raw.wav",
+      "word": "drunk",
+      "language": "en",
+      "text": "The noun: drunk.",
+      "seed": 3070
+    },
+    {
+      "file": "02-drunk-zh-raw.wav",
+      "word": "drunk",
+      "language": "zh",
+      "text": "名词，醉汉。"
+    },
+    {
+      "file": "03-wander-en-raw.wav",
+      "word": "wander",
+      "language": "en",
+      "text": "The verb: wander.",
+      "seed": 2070
+    },
+    {
+      "file": "03-wander-zh-raw.wav",
+      "word": "wander",
+      "language": "zh",
+      "text": "动词，溜达，乱走。"
+    },
+    {
+      "file": "04-ring-en-raw.wav",
+      "word": "ring",
+      "language": "en",
+      "text": "ring.",
+      "seed": 5070
+    },
+    {
+      "file": "04-ring-zh-raw.wav",
+      "word": "ring",
+      "language": "zh",
+      "text": "名词，圆形竞技场地。"
+    },
+    {
+      "file": "05-unaware-en-raw.wav",
+      "word": "unaware",
+      "language": "en",
+      "text": "The adjective: unaware.",
+      "seed": 3070
+    },
+    {
+      "file": "05-unaware-zh-raw.wav",
+      "word": "unaware",
+      "language": "zh",
+      "text": "形容词，不知道的，未觉察的。"
+    },
+    {
+      "file": "06-bull-en-raw.wav",
+      "word": "bull",
+      "language": "en",
+      "text": "The noun: bull.",
+      "seed": 3070
+    },
+    {
+      "file": "06-bull-zh-raw.wav",
+      "word": "bull",
+      "language": "zh",
+      "text": "名词，公牛。"
+    },
+    {
+      "file": "07-matador-en-raw.wav",
+      "word": "matador",
+      "language": "en",
+      "text": "The noun: matador."
+    },
+    {
+      "file": "07-matador-zh-raw.wav",
+      "word": "matador",
+      "language": "zh",
+      "text": "名词，斗牛士。"
+    },
+    {
+      "file": "08-remark-en-raw.wav",
+      "word": "remark",
+      "language": "en",
+      "text": "The noun: remark."
+    },
+    {
+      "file": "08-remark-zh-raw.wav",
+      "word": "remark",
+      "language": "zh",
+      "text": "名词，评论；言语。"
+    },
+    {
+      "file": "09-apparently-en-raw.wav",
+      "word": "apparently",
+      "language": "en",
+      "text": "The adverb: apparently.",
+      "seed": 3070
+    },
+    {
+      "file": "09-apparently-zh-raw.wav",
+      "word": "apparently",
+      "language": "zh",
+      "text": "副词，明显地。",
+      "seed": 1070
+    },
+    {
+      "file": "10-sensitive-en-raw.wav",
+      "word": "sensitive",
+      "language": "en",
+      "text": "The adjective: sensitive."
+    },
+    {
+      "file": "10-sensitive-zh-raw.wav",
+      "word": "sensitive",
+      "language": "zh",
+      "text": "形容词，敏感的。"
+    },
+    {
+      "file": "11-criticism-en-raw.wav",
+      "word": "criticism",
+      "language": "en",
+      "text": "The noun: criticism."
+    },
+    {
+      "file": "11-criticism-zh-raw.wav",
+      "word": "criticism",
+      "language": "zh",
+      "text": "名词，批评。"
+    },
+    {
+      "file": "12-charge-en-raw.wav",
+      "word": "charge",
+      "language": "en",
+      "text": "The verb: charge.",
+      "seed": 3070
+    },
+    {
+      "file": "12-charge-zh-raw.wav",
+      "word": "charge",
+      "language": "zh",
+      "text": "动词，冲上去。"
+    },
+    {
+      "file": "13-clumsily-en-raw.wav",
+      "word": "clumsily",
+      "language": "en",
+      "text": "The adverb: clumsily."
+    },
+    {
+      "file": "13-clumsily-zh-raw.wav",
+      "word": "clumsily",
+      "language": "zh",
+      "text": "副词，笨拙地。"
+    },
+    {
+      "file": "14-bow-en-raw.wav",
+      "word": "bow",
+      "language": "en",
+      "text": "Take a bow: bow."
+    },
+    {
+      "file": "14-bow-zh-raw.wav",
+      "word": "bow",
+      "language": "zh",
+      "text": "动词，鞠躬。"
+    },
+    {
+      "file": "15-safety-en-raw.wav",
+      "word": "safety",
+      "language": "en",
+      "text": "The noun: safety.",
+      "seed": 3070
+    },
+    {
+      "file": "15-safety-zh-raw.wav",
+      "word": "safety",
+      "language": "zh",
+      "text": "名词，安全地带。"
+    },
+    {
+      "file": "16-sympathetically-en-raw.wav",
+      "word": "sympathetically",
+      "language": "en",
+      "text": "The adverb: sympathetically."
+    },
+    {
+      "file": "16-sympathetically-zh-raw.wav",
+      "word": "sympathetically",
+      "language": "zh",
+      "text": "副词，同情地。"
+    }
+  ],
+  "license": "Apache-2.0 (model); MIT (MLX Audio)",
+  "runtime": "mlx-audio==0.6.3",
+  "voice_profile": "voices/lesson-57-teacher/profile.json",
+  "synthesis": {
+    "temperature": 0.65,
+    "top_p": 0.9,
+    "max_tokens": 192,
+    "seed_rule": "lesson_number * 100 + request_index; English then Chinese per word",
+    "seed_base": 7000
+  },
+  "processing": {
+    "english_speeds": [
+      0.72,
+      0.86
+    ],
+    "preserve_pitch": true,
+    "gap_seconds": 2.2,
+    "edge_fade_seconds": 0.004
+  },
+  "clips": [
+    {
+      "file": "audio/book2/lesson-70/01-bullfight-teacher-slow.wav",
+      "text": "bullfight",
+      "voice": "lesson-57-teacher",
+      "language": "en",
+      "speed": 0.72,
+      "duration": 1.423,
+      "sha256": "445a84ad034270c718be8d799d3ca6236786c912133357cf3917c8b818b81593",
+      "synthesis_text": "bullfight.",
+      "raw_sha256": "d26241c08cd1b5630991b41079cba9ed2db72ccac6a576fafb7a37a923790c71",
+      "word_interval": [
+        0,
+        1.04
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/01-bullfight-teacher-normal.wav",
+      "text": "bullfight",
+      "voice": "lesson-57-teacher",
+      "language": "en",
+      "speed": 0.86,
+      "duration": 1.193,
+      "sha256": "b6be7cb877e8f7fc1c1d170a277b532fccf73220a79b0fff895df0b37519141b",
+      "synthesis_text": "bullfight.",
+      "raw_sha256": "d26241c08cd1b5630991b41079cba9ed2db72ccac6a576fafb7a37a923790c71",
+      "word_interval": [
+        0,
+        1.04
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/01-bullfight-teacher-meaning.wav",
+      "text": "名词，斗牛。",
+      "voice": "lesson-57-teacher",
+      "language": "zh",
+      "speed": 1.0,
+      "duration": 1.819,
+      "sha256": "441500d68ed8c748942d5c13c68bf55aa1de7664d1fead203277a6e3ef7363b9",
+      "synthesis_text": "名词，斗牛。",
+      "raw_sha256": "0e90eafabbf3faab38df084c8d3b75ac94caa8b3909d1becb0c99a845cf0b891",
+      "word_interval": null
+    },
+    {
+      "file": "audio/book2/lesson-70/02-drunk-teacher-slow.wav",
+      "text": "drunk",
+      "voice": "lesson-57-teacher",
+      "language": "en",
+      "speed": 0.72,
+      "duration": 0.967,
+      "sha256": "45cb06b9a1e6dd11446eef3c10118532f9a5a5f69a10d112770f29315c6acaa8",
+      "synthesis_text": "The noun: drunk.",
+      "raw_sha256": "f9324ed807fd158603a35bef52315f2e19c20b0553874195108b9e8be26ddc61",
+      "word_interval": [
+        1.07,
+        1.6
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/02-drunk-teacher-normal.wav",
+      "text": "drunk",
+      "voice": "lesson-57-teacher",
+      "language": "en",
+      "speed": 0.86,
+      "duration": 0.809,
+      "sha256": "46b7bdef05d694553e66cd5c5640403b9004e3831d7735d64db86f44100aaac6",
+      "synthesis_text": "The noun: drunk.",
+      "raw_sha256": "f9324ed807fd158603a35bef52315f2e19c20b0553874195108b9e8be26ddc61",
+      "word_interval": [
+        1.07,
+        1.6
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/02-drunk-teacher-meaning.wav",
+      "text": "名词，醉汉。",
+      "voice": "lesson-57-teacher",
+      "language": "zh",
+      "speed": 1.0,
+      "duration": 1.599,
+      "sha256": "4a123a53f6433e8698e5073e4b84ba4962f78464bf4027082d28b40919c069c5",
+      "synthesis_text": "名词，醉汉。",
+      "raw_sha256": "256eb2e88a5d0a5945b3f8d5906becdf3d47d3aa61da82f38a3c7b424c241aad",
+      "word_interval": null
+    },
+    {
+      "file": "audio/book2/lesson-70/03-wander-teacher-slow.wav",
+      "text": "wander",
+      "voice": "lesson-57-teacher",
+      "language": "en",
+      "speed": 0.72,
+      "duration": 1.36,
+      "sha256": "9ca9125e1d6dc0b1621f240b6249805025a53e4d4b97f6ea3c02e3bb32c1cd17",
+      "synthesis_text": "The verb: wander.",
+      "raw_sha256": "e6deedb008686bd1cb3223af6e527dd14fe13afb5a70dcd9afc258b9b178c758",
+      "word_interval": [
+        1.075,
+        2.0
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/03-wander-teacher-normal.wav",
+      "text": "wander",
+      "voice": "lesson-57-teacher",
+      "language": "en",
+      "speed": 0.86,
+      "duration": 1.142,
+      "sha256": "47f94b43650f9023f29d52cecfcee6604950b2d0aa81ada2654b41e0b18991c9",
+      "synthesis_text": "The verb: wander.",
+      "raw_sha256": "e6deedb008686bd1cb3223af6e527dd14fe13afb5a70dcd9afc258b9b178c758",
+      "word_interval": [
+        1.075,
+        2.0
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/03-wander-teacher-meaning.wav",
+      "text": "动词，溜达，乱走。",
+      "voice": "lesson-57-teacher",
+      "language": "zh",
+      "speed": 1.0,
+      "duration": 2.399,
+      "sha256": "78341bcb10b3e6d088f17d175cf1c6663f05b730000b39cd30d1514fb025dfd4",
+      "synthesis_text": "动词，溜达，乱走。",
+      "raw_sha256": "502818cd29de70443c9494ae8ae39cd2e72a376e993336fed8f9ce809375050a",
+      "word_interval": null
+    },
+    {
+      "file": "audio/book2/lesson-70/04-ring-teacher-slow.wav",
+      "text": "ring",
+      "voice": "lesson-57-teacher",
+      "language": "en",
+      "speed": 0.72,
+      "duration": 1.119,
+      "sha256": "6440ce6b50d76870d5c78550929801c33f359d131c8c0be7549bee7a9a19a606",
+      "synthesis_text": "ring.",
+      "raw_sha256": "53b01be42ed57b3a090b2f69f00650b76f67edaa880485d3458d1e10e6081550",
+      "word_interval": [
+        0.15,
+        0.88
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/04-ring-teacher-normal.wav",
+      "text": "ring",
+      "voice": "lesson-57-teacher",
+      "language": "en",
+      "speed": 0.86,
+      "duration": 0.937,
+      "sha256": "721925c025ea978faedc1dba2ee3015025da6a7877ebb0ac179ff9ee99d24eeb",
+      "synthesis_text": "ring.",
+      "raw_sha256": "53b01be42ed57b3a090b2f69f00650b76f67edaa880485d3458d1e10e6081550",
+      "word_interval": [
+        0.15,
+        0.88
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/04-ring-teacher-meaning.wav",
+      "text": "名词，圆形竞技场地。",
+      "voice": "lesson-57-teacher",
+      "language": "zh",
+      "speed": 1.0,
+      "duration": 2.684,
+      "sha256": "607694154fc6fe1b910db93bd699f2e1bd144d6db41e9eaa53e4dd5c78a008a8",
+      "synthesis_text": "名词，圆形竞技场地。",
+      "raw_sha256": "2a5c45de4963a2b9089a0f7b8a7d75b99805309eda4bd805e5d0d9d1316dc94a",
+      "word_interval": null
+    },
+    {
+      "file": "audio/book2/lesson-70/05-unaware-teacher-slow.wav",
+      "text": "unaware",
+      "voice": "lesson-57-teacher",
+      "language": "en",
+      "speed": 0.72,
+      "duration": 1.428,
+      "sha256": "886603bc2c8c6194ae509a1f63a89563994b4fce27c18b5efa92c31fd4cf2ce2",
+      "synthesis_text": "The adjective: unaware.",
+      "raw_sha256": "cb926b70e2a738d17114966050015512b3cb9996843c94b3c7edd243d64a5b8f",
+      "word_interval": [
+        1.605,
+        2.48
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/05-unaware-teacher-normal.wav",
+      "text": "unaware",
+      "voice": "lesson-57-teacher",
+      "language": "en",
+      "speed": 0.86,
+      "duration": 1.201,
+      "sha256": "021f220ffdfbd389ed501639dd8658aa031ea3138ca8011bb40ec81bd1294411",
+      "synthesis_text": "The adjective: unaware.",
+      "raw_sha256": "cb926b70e2a738d17114966050015512b3cb9996843c94b3c7edd243d64a5b8f",
+      "word_interval": [
+        1.605,
+        2.48
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/05-unaware-teacher-meaning.wav",
+      "text": "形容词，不知道的，未觉察的。",
+      "voice": "lesson-57-teacher",
+      "language": "zh",
+      "speed": 1.0,
+      "duration": 3.209,
+      "sha256": "c26881576a2579b2196e5b38e30f26ddfc21a84271ecfced0637e3aef31895ed",
+      "synthesis_text": "形容词，不知道的，未觉察的。",
+      "raw_sha256": "4f1a2d90c8b6fb07f69f9b96f3f9f625fada30dd8e1a9ade1556edfe725f8417",
+      "word_interval": null
+    },
+    {
+      "file": "audio/book2/lesson-70/06-bull-teacher-slow.wav",
+      "text": "bull",
+      "voice": "lesson-57-teacher",
+      "language": "en",
+      "speed": 0.72,
+      "duration": 0.977,
+      "sha256": "fa414e4974e1a4c5af75e5858fdc90b786c11ff3e0c39e1f338c617b31bf13b0",
+      "synthesis_text": "The noun: bull.",
+      "raw_sha256": "213f66f16d9c08ab2030243502160ad764e526d216776606dc1d255702c6b86b",
+      "word_interval": [
+        1.09,
+        1.76
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/06-bull-teacher-normal.wav",
+      "text": "bull",
+      "voice": "lesson-57-teacher",
+      "language": "en",
+      "speed": 0.86,
+      "duration": 0.822,
+      "sha256": "5e7254fc31cc78e65a3f177ca1f9f51cfd16708a7526a86b6db1afaea5b26232",
+      "synthesis_text": "The noun: bull.",
+      "raw_sha256": "213f66f16d9c08ab2030243502160ad764e526d216776606dc1d255702c6b86b",
+      "word_interval": [
+        1.09,
+        1.76
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/06-bull-teacher-meaning.wav",
+      "text": "名词，公牛。",
+      "voice": "lesson-57-teacher",
+      "language": "zh",
+      "speed": 1.0,
+      "duration": 1.939,
+      "sha256": "396ed15099663131ad120c34729d0d4816f9bea33f41e710b158a0cc5f141e72",
+      "synthesis_text": "名词，公牛。",
+      "raw_sha256": "19003bbdffa44ae624ded348133b9974be4ed11179d37d06ced0441ae3b9c6bf",
+      "word_interval": null
+    },
+    {
+      "file": "audio/book2/lesson-70/07-matador-teacher-slow.wav",
+      "text": "matador",
+      "voice": "lesson-57-teacher",
+      "language": "en",
+      "speed": 0.72,
+      "duration": 1.554,
+      "sha256": "5b8fc5cc7a28fb9892017f44db76a31129097f141be02ad5a0e2e10c08b1e999",
+      "synthesis_text": "The noun: matador.",
+      "raw_sha256": "4db2346e696ba62aef67b1a57836a6da7af4646f8d873012dc48114f3f8b198b",
+      "word_interval": [
+        1.115,
+        2.16
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/07-matador-teacher-normal.wav",
+      "text": "matador",
+      "voice": "lesson-57-teacher",
+      "language": "en",
+      "speed": 0.86,
+      "duration": 1.306,
+      "sha256": "99815dbed282641f1eef6f493c230999a8177d2eba2230e7e51b0fd6dcc6bcfc",
+      "synthesis_text": "The noun: matador.",
+      "raw_sha256": "4db2346e696ba62aef67b1a57836a6da7af4646f8d873012dc48114f3f8b198b",
+      "word_interval": [
+        1.115,
+        2.16
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/07-matador-teacher-meaning.wav",
+      "text": "名词，斗牛士。",
+      "voice": "lesson-57-teacher",
+      "language": "zh",
+      "speed": 1.0,
+      "duration": 1.939,
+      "sha256": "2969844b695a481786ae6e4ab7eafe9cddb537151c595d37cce960c077860c82",
+      "synthesis_text": "名词，斗牛士。",
+      "raw_sha256": "b0be06e262c1d94ceeb3434cd0a038a54fbc0f5e6037edcccd231feb3d4e0669",
+      "word_interval": null
+    },
+    {
+      "file": "audio/book2/lesson-70/08-remark-teacher-slow.wav",
+      "text": "remark",
+      "voice": "lesson-57-teacher",
+      "language": "en",
+      "speed": 0.72,
+      "duration": 1.402,
+      "sha256": "806cd358a5513b042fe590831d4ca5770af453b0414ae5c1f8f2e71f6d27fd30",
+      "synthesis_text": "The noun: remark.",
+      "raw_sha256": "5ed0e8b97662ff8adce0fb9465c9b4a786cd708e4c966cf4ff0a5ebd333f86cd",
+      "word_interval": [
+        1.315,
+        2.24
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/08-remark-teacher-normal.wav",
+      "text": "remark",
+      "voice": "lesson-57-teacher",
+      "language": "en",
+      "speed": 0.86,
+      "duration": 1.178,
+      "sha256": "5368ee14694c64a4cab04bd7473de390cfa33ae97b62e7816bcd45a278a946e7",
+      "synthesis_text": "The noun: remark.",
+      "raw_sha256": "5ed0e8b97662ff8adce0fb9465c9b4a786cd708e4c966cf4ff0a5ebd333f86cd",
+      "word_interval": [
+        1.315,
+        2.24
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/08-remark-teacher-meaning.wav",
+      "text": "名词，评论；言语。",
+      "voice": "lesson-57-teacher",
+      "language": "zh",
+      "speed": 1.0,
+      "duration": 2.979,
+      "sha256": "fdcb398b6b4c77ac57cd8559529e69c405c43935e898d8ac886f740cfe225e64",
+      "synthesis_text": "名词，评论；言语。",
+      "raw_sha256": "ed1a9ecf18370760dd149d658ff1c5c399d73031d1810c7ce04aba9331b6417d",
+      "word_interval": null
+    },
+    {
+      "file": "audio/book2/lesson-70/09-apparently-teacher-slow.wav",
+      "text": "apparently",
+      "voice": "lesson-57-teacher",
+      "language": "en",
+      "speed": 0.72,
+      "duration": 1.523,
+      "sha256": "8e71f99efbc5c079879b752bf47bdb2c1151e2feb8d87f8530034528fe51311b",
+      "synthesis_text": "The adverb: apparently.",
+      "raw_sha256": "bbf6f783124d953950ebfd15ea5186b8dcd2cfaaad95ade64e66d78d90000fc7",
+      "word_interval": [
+        1.16,
+        2.08
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/09-apparently-teacher-normal.wav",
+      "text": "apparently",
+      "voice": "lesson-57-teacher",
+      "language": "en",
+      "speed": 0.86,
+      "duration": 1.275,
+      "sha256": "703e2cdb53d28ca3c4eb8311a13cc26e0cd3a9c605808b0f4d1f355ad728a35e",
+      "synthesis_text": "The adverb: apparently.",
+      "raw_sha256": "bbf6f783124d953950ebfd15ea5186b8dcd2cfaaad95ade64e66d78d90000fc7",
+      "word_interval": [
+        1.16,
+        2.08
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/09-apparently-teacher-meaning.wav",
+      "text": "副词，明显地。",
+      "voice": "lesson-57-teacher",
+      "language": "zh",
+      "speed": 1.0,
+      "duration": 2.159,
+      "sha256": "cf2f7a4414f823ecf2f27270f859871c2b2015fba3e3e28f4f2f1cb12039b688",
+      "synthesis_text": "副词，明显地。",
+      "raw_sha256": "c381f947f8a965a507fc06b27571566b5bc47d043ea318f569c0f1c4316ecd3d",
+      "word_interval": null
+    },
+    {
+      "file": "audio/book2/lesson-70/10-sensitive-teacher-slow.wav",
+      "text": "sensitive",
+      "voice": "lesson-57-teacher",
+      "language": "en",
+      "speed": 0.72,
+      "duration": 1.507,
+      "sha256": "00e8e991020093d73fe352f60265b3ac7c8a4db099fbe085f6f063bdca84f7b8",
+      "synthesis_text": "The adjective: sensitive.",
+      "raw_sha256": "8c4337c5ddb827b6f4fef93ed7a7f48dc2fd1c1e5c3a6802862f3abcea90c899",
+      "word_interval": [
+        1.29,
+        2.24
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/10-sensitive-teacher-normal.wav",
+      "text": "sensitive",
+      "voice": "lesson-57-teacher",
+      "language": "en",
+      "speed": 0.86,
+      "duration": 1.265,
+      "sha256": "0541ddf64e8e3754653959123fa78bd0abf0c5d3a8c03f34a5e430cc4bebbf02",
+      "synthesis_text": "The adjective: sensitive.",
+      "raw_sha256": "8c4337c5ddb827b6f4fef93ed7a7f48dc2fd1c1e5c3a6802862f3abcea90c899",
+      "word_interval": [
+        1.29,
+        2.24
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/10-sensitive-teacher-meaning.wav",
+      "text": "形容词，敏感的。",
+      "voice": "lesson-57-teacher",
+      "language": "zh",
+      "speed": 1.0,
+      "duration": 2.469,
+      "sha256": "0e786224b58e3a84ea5b57ab4217694352644cc332d744b8229670937e5dfbbd",
+      "synthesis_text": "形容词，敏感的。",
+      "raw_sha256": "f69c76a7f6ad92860cd09d03286a6dfa2e77208fc5010f283d090ffeff59e6a3",
+      "word_interval": null
+    },
+    {
+      "file": "audio/book2/lesson-70/11-criticism-teacher-slow.wav",
+      "text": "criticism",
+      "voice": "lesson-57-teacher",
+      "language": "en",
+      "speed": 0.72,
+      "duration": 1.486,
+      "sha256": "9ab0ce693b798841993314e38c1a56621db2cf3d513742d4ebff95e9cc3b3b11",
+      "synthesis_text": "The noun: criticism.",
+      "raw_sha256": "aa0556fd81bcfcc953d94a9677dfd4910454e9eb767969a41c2441579c2bfdd5",
+      "word_interval": [
+        1.235,
+        2.16
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/11-criticism-teacher-normal.wav",
+      "text": "criticism",
+      "voice": "lesson-57-teacher",
+      "language": "en",
+      "speed": 0.86,
+      "duration": 1.247,
+      "sha256": "959748ae8573d05be20e9080a2e991399d2e58c3d707b9d25cab66f22a6fed41",
+      "synthesis_text": "The noun: criticism.",
+      "raw_sha256": "aa0556fd81bcfcc953d94a9677dfd4910454e9eb767969a41c2441579c2bfdd5",
+      "word_interval": [
+        1.235,
+        2.16
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/11-criticism-teacher-meaning.wav",
+      "text": "名词，批评。",
+      "voice": "lesson-57-teacher",
+      "language": "zh",
+      "speed": 1.0,
+      "duration": 2.009,
+      "sha256": "976bc3d3784b7872f712231a7ec82218b754129774c4982debbe7f5d88029012",
+      "synthesis_text": "名词，批评。",
+      "raw_sha256": "241aabfefb1214dc80d7e1721b6fecc0b8f8062334000b3f7c8f31c587deded8",
+      "word_interval": null
+    },
+    {
+      "file": "audio/book2/lesson-70/12-charge-teacher-slow.wav",
+      "text": "charge",
+      "voice": "lesson-57-teacher",
+      "language": "en",
+      "speed": 0.72,
+      "duration": 1.439,
+      "sha256": "595fc96b8541443baedb5a80839b86a818615884486ad31d5a11bc3e0788f6fb",
+      "synthesis_text": "The verb: charge.",
+      "raw_sha256": "d7a491258f5908e4b9edea436f97356ca0b93b667390d12333302d4326ddd9ea",
+      "word_interval": [
+        1.22,
+        2.16
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/12-charge-teacher-normal.wav",
+      "text": "charge",
+      "voice": "lesson-57-teacher",
+      "language": "en",
+      "speed": 0.86,
+      "duration": 1.206,
+      "sha256": "364ceb7a2cbddeb99111cc00ce4f7028245bfa76f26a94a2fbae90b4496b0b81",
+      "synthesis_text": "The verb: charge.",
+      "raw_sha256": "d7a491258f5908e4b9edea436f97356ca0b93b667390d12333302d4326ddd9ea",
+      "word_interval": [
+        1.22,
+        2.16
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/12-charge-teacher-meaning.wav",
+      "text": "动词，冲上去。",
+      "voice": "lesson-57-teacher",
+      "language": "zh",
+      "speed": 1.0,
+      "duration": 1.859,
+      "sha256": "097086340a4163102644bbb751188e50f0a9aec1b90ff52b7d92cc6ec0cd787d",
+      "synthesis_text": "动词，冲上去。",
+      "raw_sha256": "a1d364e8e69bb03106791c105b735d60b7ee658a5a90a22eca4a54771bf0b092",
+      "word_interval": null
+    },
+    {
+      "file": "audio/book2/lesson-70/13-clumsily-teacher-slow.wav",
+      "text": "clumsily",
+      "voice": "lesson-57-teacher",
+      "language": "en",
+      "speed": 0.72,
+      "duration": 1.654,
+      "sha256": "5982f49253ead75334746f7771a4f3663bc9d4b67e7fd2dc8c4cdf6c47790bfd",
+      "synthesis_text": "The adverb: clumsily.",
+      "raw_sha256": "af95ed309837bac5a04bb58009a92729756f7bdd5e139b528788b90825a470f2",
+      "word_interval": [
+        1.465,
+        2.48
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/13-clumsily-teacher-normal.wav",
+      "text": "clumsily",
+      "voice": "lesson-57-teacher",
+      "language": "en",
+      "speed": 0.86,
+      "duration": 1.385,
+      "sha256": "9eb1cb97eff3aafb9297e23b425083b2e41e4ff51bcdec67f93cd9972cb7b87d",
+      "synthesis_text": "The adverb: clumsily.",
+      "raw_sha256": "af95ed309837bac5a04bb58009a92729756f7bdd5e139b528788b90825a470f2",
+      "word_interval": [
+        1.465,
+        2.48
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/13-clumsily-teacher-meaning.wav",
+      "text": "副词，笨拙地。",
+      "voice": "lesson-57-teacher",
+      "language": "zh",
+      "speed": 1.0,
+      "duration": 1.979,
+      "sha256": "d54ff0620dbc515aa0975e47ffbec367293eb56815ea0290a1335be9a1638c1e",
+      "synthesis_text": "副词，笨拙地。",
+      "raw_sha256": "b75a6e6719af66e3ced31905bef0d04bd63c2792051f6dcd319343cdea87d0d0",
+      "word_interval": null
+    },
+    {
+      "file": "audio/book2/lesson-70/14-bow-teacher-slow.wav",
+      "text": "bow",
+      "voice": "lesson-57-teacher",
+      "language": "en",
+      "speed": 0.72,
+      "duration": 0.852,
+      "sha256": "b8f1534cbf9609d608c8165e803db57af030e5130f9854aaae102a63f550ddcf",
+      "synthesis_text": "Take a bow: bow.",
+      "raw_sha256": "4e6e23b91009ce080733ce2d61d22084e0be6f21d12fbcd60d00aa7f3438d116",
+      "word_interval": [
+        1.46,
+        2.0
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/14-bow-teacher-normal.wav",
+      "text": "bow",
+      "voice": "lesson-57-teacher",
+      "language": "en",
+      "speed": 0.86,
+      "duration": 0.717,
+      "sha256": "b92591cbe4ae97023dec822b9283bfebf2c824a902dabe4e6b98f529d1c97b57",
+      "synthesis_text": "Take a bow: bow.",
+      "raw_sha256": "4e6e23b91009ce080733ce2d61d22084e0be6f21d12fbcd60d00aa7f3438d116",
+      "word_interval": [
+        1.46,
+        2.0
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/14-bow-teacher-meaning.wav",
+      "text": "动词，鞠躬。",
+      "voice": "lesson-57-teacher",
+      "language": "zh",
+      "speed": 1.0,
+      "duration": 1.659,
+      "sha256": "2bf2bfee49c0a97ab2c0360db8b4bca52ad879467b25ac91e5743d356cb04926",
+      "synthesis_text": "动词，鞠躬。",
+      "raw_sha256": "09cf55e655779ce149bc365276f9d8c7b652931f28e814cdeb0ec13a9db84070",
+      "word_interval": null
+    },
+    {
+      "file": "audio/book2/lesson-70/15-safety-teacher-slow.wav",
+      "text": "safety",
+      "voice": "lesson-57-teacher",
+      "language": "en",
+      "speed": 0.72,
+      "duration": 1.271,
+      "sha256": "7a8c89e3d23583d2c2776ae961dc80727a5c84fa4e63a7501b5af7d4b9a94d36",
+      "synthesis_text": "The noun: safety.",
+      "raw_sha256": "c0e4e3b8512ce59ad6e3812a9e59f6f501e47144a4766f0d5f0475ab1d2bdee4",
+      "word_interval": [
+        1.33,
+        2.16
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/15-safety-teacher-normal.wav",
+      "text": "safety",
+      "voice": "lesson-57-teacher",
+      "language": "en",
+      "speed": 0.86,
+      "duration": 1.065,
+      "sha256": "ae635fe0292cf0576f12c881e4104bc7c33aaaca5bf632bae22e27ec0b636639",
+      "synthesis_text": "The noun: safety.",
+      "raw_sha256": "c0e4e3b8512ce59ad6e3812a9e59f6f501e47144a4766f0d5f0475ab1d2bdee4",
+      "word_interval": [
+        1.33,
+        2.16
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/15-safety-teacher-meaning.wav",
+      "text": "名词，安全地带。",
+      "voice": "lesson-57-teacher",
+      "language": "zh",
+      "speed": 1.0,
+      "duration": 2.609,
+      "sha256": "18be98334b1168b3adfb9fda716ad9c0ae456e14bc9b72658530b6fa13f7f647",
+      "synthesis_text": "名词，安全地带。",
+      "raw_sha256": "c8034347227995b753e8926b395ca47396696187777f92913938ecd23020f19e",
+      "word_interval": null
+    },
+    {
+      "file": "audio/book2/lesson-70/16-sympathetically-teacher-slow.wav",
+      "text": "sympathetically",
+      "voice": "lesson-57-teacher",
+      "language": "en",
+      "speed": 0.72,
+      "duration": 1.842,
+      "sha256": "f3c8e42d8c7235261056b3a553f862f7dd91782fdfbc5aa80d4c7efd74ce0e7b",
+      "synthesis_text": "The adverb: sympathetically.",
+      "raw_sha256": "2b0f9d6645012c7264f19af5e64dae9835370e60f7ce8ccd77c726a6bd437c56",
+      "word_interval": [
+        1.17,
+        2.32
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/16-sympathetically-teacher-normal.wav",
+      "text": "sympathetically",
+      "voice": "lesson-57-teacher",
+      "language": "en",
+      "speed": 0.86,
+      "duration": 1.544,
+      "sha256": "579bc377e274c58a47b7f760c76ee8f57203f6adba2d8f341f41b90e995f3c9e",
+      "synthesis_text": "The adverb: sympathetically.",
+      "raw_sha256": "2b0f9d6645012c7264f19af5e64dae9835370e60f7ce8ccd77c726a6bd437c56",
+      "word_interval": [
+        1.17,
+        2.32
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/16-sympathetically-teacher-meaning.wav",
+      "text": "副词，同情地。",
+      "voice": "lesson-57-teacher",
+      "language": "zh",
+      "speed": 1.0,
+      "duration": 2.059,
+      "sha256": "875c286f62c8dcb0dca9d14a5e567563ce6bd0df7397b4ac0e25a3d558a2fa07",
+      "synthesis_text": "副词，同情地。",
+      "raw_sha256": "7493416af4dcf79b353112b74f5e2607cad6cf0c24e667d4b03ed414f1e46a33",
+      "word_interval": null
+    }
+  ],
+  "full_audio": {
+    "file": "audio/book2/lesson-70/lesson-70-full.wav",
+    "sha256": "127fb9665246abeb59355ff02cebfebe27a6e6e67612aad70f952d09b581875b"
+  }
+}

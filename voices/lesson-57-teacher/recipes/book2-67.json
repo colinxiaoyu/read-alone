@@ -1,0 +1,34 @@
+{
+  "book": 2,
+  "lesson": 67,
+  "title": "Volcanoes",
+  "voice_profile": "voices/lesson-57-teacher/profile.json",
+  "seed_base": 6700,
+  "english_text": {
+    "Kivu": "Kivu.",
+    "Congo": "Congo.",
+    "Kituro": "Kituro."
+  },
+  "english_seeds": {
+    "volcano": 1067,
+    "Kivu": 6702,
+    "Congo": 5067,
+    "Kituro": 1068,
+    "erupt": 3067,
+    "manage": 2067,
+    "escape": 3067
+  },
+  "chinese_seeds": {
+    "Congo": 2067,
+    "manage": 1067
+  },
+  "chinese_text": {
+    "Congo": "名词，刚果。",
+    "erupt": "动词，火山喷发。"
+  },
+  "trim_file": "scripts/lesson-67-trims.json",
+  "raw_archive": "voices/lesson-57-teacher/lessons/book2-67/raw",
+  "approved_manifest": "public/audio/book2/lesson-67/generation.json",
+  "review_report": "voices/lesson-57-teacher/lessons/book2-67/raw/review-final.json",
+  "pronunciation_review": "voices/lesson-57-teacher/lessons/book2-67/pronunciation-review/summary.json"
+}

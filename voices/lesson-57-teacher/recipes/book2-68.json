@@ -1,0 +1,20 @@
+{
+  "book": 2,
+  "lesson": 68,
+  "title": "Persistent",
+  "voice_profile": "voices/lesson-57-teacher/profile.json",
+  "seed_base": 6800,
+  "english_text": {
+    "avoid": "avoid.",
+    "insist": "insist."
+  },
+  "english_seeds": {
+    "avoid": 5068,
+    "insist": 5068
+  },
+  "trim_file": "scripts/lesson-68-trims.json",
+  "raw_archive": "voices/lesson-57-teacher/lessons/book2-68/raw",
+  "approved_manifest": "public/audio/book2/lesson-68/generation.json",
+  "review_report": "voices/lesson-57-teacher/lessons/book2-68/raw/review-final.json",
+  "pronunciation_review": "voices/lesson-57-teacher/lessons/book2-68/pronunciation-review/summary.json"
+}

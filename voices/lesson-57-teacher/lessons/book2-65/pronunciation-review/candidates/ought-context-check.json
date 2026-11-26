@@ -1,0 +1,119 @@
+{
+ "ought-modal-verb-1065": {
+  "source_asr": "The modal verb ought.",
+  "cut_seconds": [
+   0.22,
+   1.92
+  ],
+  "cut_asr": "the modal verb ought.",
+  "f0_first_last": [
+   167,
+   156
+  ],
+  "fall_st": 9.4
+ },
+ "ought-modal-verb-2065": {
+  "source_asr": "the modal verb ought.",
+  "cut_seconds": [
+   0.28,
+   1.68
+  ],
+  "cut_asr": "the modal verb ought.",
+  "f0_first_last": [
+   189,
+   211
+  ],
+  "fall_st": 7.5
+ },
+ "ought-modal-verb-6512": {
+  "source_asr": "The modal verb ought.",
+  "cut_seconds": [
+   0.49,
+   2.56
+  ],
+  "cut_asr": "The modal verb ought.",
+  "f0_first_last": [
+   185,
+   122
+  ],
+  "fall_st": 17.2
+ },
+ "ought-ought-ought-1065": {
+  "source_asr": "art, art.",
+  "cut_seconds": [
+   1.15,
+   1.76
+  ],
+  "cut_asr": "odd.",
+  "f0_first_last": [
+   230,
+   106
+  ],
+  "fall_st": 5.3
+ },
+ "ought-ought-ought-2065": {
+  "source_asr": "art, ought.",
+  "cut_seconds": [
+   1.52,
+   2.08
+  ],
+  "cut_asr": "art.",
+  "f0_first_last": [
+   215,
+   172
+  ],
+  "fall_st": 3.0
+ },
+ "ought-ought-ought-6512": {
+  "source_asr": "Aught, ought",
+  "cut_seconds": [
+   1.18,
+   1.68
+  ],
+  "cut_asr": "Aut...",
+  "f0_first_last": [
+   164,
+   188
+  ],
+  "fall_st": 0.0
+ },
+ "ought-you-ought-to-1065": {
+  "source_asr": "You ought to.",
+  "cut_seconds": [
+   0.22,
+   0.68
+  ],
+  "cut_asr": "You are",
+  "f0_first_last": [
+   188,
+   335
+  ],
+  "fall_st": 0.4
+ },
+ "ought-you-ought-to-2065": {
+  "source_asr": "You ought to",
+  "cut_seconds": [
+   0.3,
+   0.72
+  ],
+  "cut_asr": "You are.",
+  "f0_first_last": [
+   201,
+   345
+  ],
+  "fall_st": 0.3
+ },
+ "ought-you-ought-to-6512": {
+  "source_asr": "You ought to.",
+  "cut_seconds": [
+   0.62,
+   1.06
+  ],
+  "cut_asr": "You are.",
+  "f0_first_last": [
+   206,
+   420
+  ],
+  "fall_st": 0.4
+ }
+}

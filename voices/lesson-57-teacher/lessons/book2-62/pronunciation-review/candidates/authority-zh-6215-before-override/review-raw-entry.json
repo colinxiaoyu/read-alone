@@ -1,0 +1,61 @@
+{
+  "source": "raw/review-raw.json",
+  "raw_sha256": "63084fe634099c6ad23ab7f5014d5a4e41538be04b8f221ad7ac182cac157559",
+  "clip": {
+    "file": "08-authority-zh-raw.wav",
+    "word": "authority",
+    "language": "zh",
+    "expected": "名词，(常用复数)当局。",
+    "recognized": "名詞常用復述當局",
+    "word_timestamps": [
+      {
+        "word": "名",
+        "start": 0.0,
+        "end": 0.24,
+        "probability": 0.8916997909545898
+      },
+      {
+        "word": "詞",
+        "start": 0.24,
+        "end": 0.72,
+        "probability": 0.9435905814170837
+      },
+      {
+        "word": "常",
+        "start": 0.72,
+        "end": 1.12,
+        "probability": 0.7814632058143616
+      },
+      {
+        "word": "用",
+        "start": 1.12,
+        "end": 1.32,
+        "probability": 0.9931158423423767
+      },
+      {
+        "word": "復",
+        "start": 1.32,
+        "end": 1.66,
+        "probability": 0.5608058944344521
+      },
+      {
+        "word": "述",
+        "start": 1.66,
+        "end": 1.9,
+        "probability": 0.7339073568582535
+      },
+      {
+        "word": "當",
+        "start": 1.9,
+        "end": 2.22,
+        "probability": 0.7585596442222595
+      },
+      {
+        "word": "局",
+        "start": 2.22,
+        "end": 2.56,
+        "probability": 0.9992747902870178
+      }
+    ]
+  }
+}

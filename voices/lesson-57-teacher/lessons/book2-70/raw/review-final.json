@@ -1,0 +1,931 @@
+{
+  "lesson": 70,
+  "mode": "final",
+  "method": "faster-whisper-small",
+  "interval_status": "suggestions_require_boundary_review",
+  "clips": [
+    {
+      "file": "audio/book2/lesson-70/01-bullfight-teacher-slow.wav",
+      "word": "bullfight",
+      "language": "en",
+      "expected": "bullfight",
+      "recognized": "Bullfight!",
+      "word_timestamps": [
+        {
+          "word": " Bullfight!",
+          "start": 0.0,
+          "end": 0.84,
+          "probability": 0.6741834878921509
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-70/01-bullfight-teacher-meaning.wav",
+      "word": "bullfight",
+      "language": "zh",
+      "expected": "名词，斗牛。",
+      "recognized": "名詞鬥牛",
+      "word_timestamps": [
+        {
+          "word": "名",
+          "start": 0.0,
+          "end": 0.32,
+          "probability": 0.9441179633140564
+        },
+        {
+          "word": "詞",
+          "start": 0.32,
+          "end": 0.78,
+          "probability": 0.992870420217514
+        },
+        {
+          "word": "鬥",
+          "start": 0.78,
+          "end": 1.22,
+          "probability": 0.5154614932835102
+        },
+        {
+          "word": "牛",
+          "start": 1.22,
+          "end": 1.48,
+          "probability": 0.9996435642242432
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/02-drunk-teacher-slow.wav",
+      "word": "drunk",
+      "language": "en",
+      "expected": "drunk",
+      "recognized": "Drunk",
+      "word_timestamps": [
+        {
+          "word": " Drunk",
+          "start": 0.0,
+          "end": 0.64,
+          "probability": 0.6420876234769821
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-70/02-drunk-teacher-meaning.wav",
+      "word": "drunk",
+      "language": "zh",
+      "expected": "名词，醉汉。",
+      "recognized": "名詞罪悍",
+      "word_timestamps": [
+        {
+          "word": "名",
+          "start": 0.0,
+          "end": 0.3,
+          "probability": 0.7373713850975037
+        },
+        {
+          "word": "詞",
+          "start": 0.3,
+          "end": 0.66,
+          "probability": 0.9813830554485321
+        },
+        {
+          "word": "罪",
+          "start": 0.66,
+          "end": 1.08,
+          "probability": 0.5786491185426712
+        },
+        {
+          "word": "悍",
+          "start": 1.08,
+          "end": 1.36,
+          "probability": 0.7959677875041962
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/03-wander-teacher-slow.wav",
+      "word": "wander",
+      "language": "en",
+      "expected": "wander",
+      "recognized": "Wander.",
+      "word_timestamps": [
+        {
+          "word": " Wander.",
+          "start": 0.0,
+          "end": 0.8,
+          "probability": 0.6985199749469757
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-70/03-wander-teacher-meaning.wav",
+      "word": "wander",
+      "language": "zh",
+      "expected": "动词，溜达，乱走。",
+      "recognized": "動詞溜打亂走",
+      "word_timestamps": [
+        {
+          "word": "動",
+          "start": 0.0,
+          "end": 0.3,
+          "probability": 0.5909061431884766
+        },
+        {
+          "word": "詞",
+          "start": 0.3,
+          "end": 0.74,
+          "probability": 0.9982394278049469
+        },
+        {
+          "word": "溜",
+          "start": 0.74,
+          "end": 1.16,
+          "probability": 0.747098758816719
+        },
+        {
+          "word": "打",
+          "start": 1.16,
+          "end": 1.46,
+          "probability": 0.5010466575622559
+        },
+        {
+          "word": "亂",
+          "start": 1.46,
+          "end": 1.92,
+          "probability": 0.9408569931983948
+        },
+        {
+          "word": "走",
+          "start": 1.92,
+          "end": 2.14,
+          "probability": 0.950690507888794
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/04-ring-teacher-slow.wav",
+      "word": "ring",
+      "language": "en",
+      "expected": "ring",
+      "recognized": "Ring",
+      "word_timestamps": [
+        {
+          "word": " Ring",
+          "start": 0.0,
+          "end": 0.6,
+          "probability": 0.3572721779346466
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-70/04-ring-teacher-meaning.wav",
+      "word": "ring",
+      "language": "zh",
+      "expected": "名词，圆形竞技场地。",
+      "recognized": "名詞 圓形競技場地",
+      "word_timestamps": [
+        {
+          "word": "名",
+          "start": 0.0,
+          "end": 0.36,
+          "probability": 0.808258056640625
+        },
+        {
+          "word": "詞",
+          "start": 0.36,
+          "end": 0.74,
+          "probability": 0.9503055214881897
+        },
+        {
+          "word": " 圓",
+          "start": 1.12,
+          "end": 1.32,
+          "probability": 0.6569503247737885
+        },
+        {
+          "word": "形",
+          "start": 1.32,
+          "end": 1.6,
+          "probability": 0.977852463722229
+        },
+        {
+          "word": "競",
+          "start": 1.6,
+          "end": 1.86,
+          "probability": 0.6260451525449753
+        },
+        {
+          "word": "技",
+          "start": 1.86,
+          "end": 2.04,
+          "probability": 0.9951298236846924
+        },
+        {
+          "word": "場",
+          "start": 2.04,
+          "end": 2.24,
+          "probability": 0.9986358284950256
+        },
+        {
+          "word": "地",
+          "start": 2.24,
+          "end": 2.48,
+          "probability": 0.999685525894165
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/05-unaware-teacher-slow.wav",
+      "word": "unaware",
+      "language": "en",
+      "expected": "unaware",
+      "recognized": "unaware",
+      "word_timestamps": [
+        {
+          "word": " unaware",
+          "start": 0.0,
+          "end": 0.68,
+          "probability": 0.557140052318573
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-70/05-unaware-teacher-meaning.wav",
+      "word": "unaware",
+      "language": "zh",
+      "expected": "形容词，不知道的，未觉察的。",
+      "recognized": "形容詞不知道的未覺察的",
+      "word_timestamps": [
+        {
+          "word": "形",
+          "start": 0.0,
+          "end": 0.32,
+          "probability": 0.9892113208770752
+        },
+        {
+          "word": "容",
+          "start": 0.32,
+          "end": 0.52,
+          "probability": 0.9976071119308472
+        },
+        {
+          "word": "詞",
+          "start": 0.52,
+          "end": 0.88,
+          "probability": 0.9953809082508087
+        },
+        {
+          "word": "不知道",
+          "start": 0.88,
+          "end": 1.44,
+          "probability": 0.2540226876735687
+        },
+        {
+          "word": "的",
+          "start": 1.44,
+          "end": 1.88,
+          "probability": 0.977224588394165
+        },
+        {
+          "word": "未",
+          "start": 1.88,
+          "end": 2.3,
+          "probability": 0.9515795707702637
+        },
+        {
+          "word": "覺",
+          "start": 2.3,
+          "end": 2.54,
+          "probability": 0.7087080478668213
+        },
+        {
+          "word": "察",
+          "start": 2.54,
+          "end": 2.84,
+          "probability": 0.9644685387611389
+        },
+        {
+          "word": "的",
+          "start": 2.84,
+          "end": 2.98,
+          "probability": 0.98080974817276
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/06-bull-teacher-slow.wav",
+      "word": "bull",
+      "language": "en",
+      "expected": "bull",
+      "recognized": "Bull",
+      "word_timestamps": [
+        {
+          "word": " Bull",
+          "start": 0.0,
+          "end": 0.46,
+          "probability": 0.15501022338867188
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-70/06-bull-teacher-meaning.wav",
+      "word": "bull",
+      "language": "zh",
+      "expected": "名词，公牛。",
+      "recognized": "名詞公牛",
+      "word_timestamps": [
+        {
+          "word": "名",
+          "start": 0.0,
+          "end": 0.34,
+          "probability": 0.9640005826950073
+        },
+        {
+          "word": "詞",
+          "start": 0.34,
+          "end": 0.78,
+          "probability": 0.9229161739349365
+        },
+        {
+          "word": "公",
+          "start": 0.78,
+          "end": 1.2,
+          "probability": 0.10362027585506439
+        },
+        {
+          "word": "牛",
+          "start": 1.2,
+          "end": 1.56,
+          "probability": 0.9576836824417114
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/07-matador-teacher-slow.wav",
+      "word": "matador",
+      "language": "en",
+      "expected": "matador",
+      "recognized": "Matador",
+      "word_timestamps": [
+        {
+          "word": " Matador",
+          "start": 0.0,
+          "end": 1.06,
+          "probability": 0.7651463449001312
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-70/07-matador-teacher-meaning.wav",
+      "word": "matador",
+      "language": "zh",
+      "expected": "名词，斗牛士。",
+      "recognized": "名詞《鬥牛室》",
+      "word_timestamps": [
+        {
+          "word": "名",
+          "start": 0.0,
+          "end": 0.32,
+          "probability": 0.9080525040626526
+        },
+        {
+          "word": "詞",
+          "start": 0.32,
+          "end": 0.76,
+          "probability": 0.9820917546749115
+        },
+        {
+          "word": "《",
+          "start": 0.76,
+          "end": 1.02,
+          "probability": 0.1453588306903839
+        },
+        {
+          "word": "鬥",
+          "start": 1.02,
+          "end": 1.26,
+          "probability": 0.7842930257320404
+        },
+        {
+          "word": "牛",
+          "start": 1.26,
+          "end": 1.4,
+          "probability": 0.9996776580810547
+        },
+        {
+          "word": "室",
+          "start": 1.4,
+          "end": 1.7,
+          "probability": 0.6255915313959122
+        },
+        {
+          "word": "》",
+          "start": 1.7,
+          "end": 1.8,
+          "probability": 0.9987621307373047
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/08-remark-teacher-slow.wav",
+      "word": "remark",
+      "language": "en",
+      "expected": "remark",
+      "recognized": "remark",
+      "word_timestamps": [
+        {
+          "word": " remark",
+          "start": 0.0,
+          "end": 0.78,
+          "probability": 0.43021804094314575
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-70/08-remark-teacher-meaning.wav",
+      "word": "remark",
+      "language": "zh",
+      "expected": "名词，评论；言语。",
+      "recognized": "名詞評論言語",
+      "word_timestamps": [
+        {
+          "word": "名",
+          "start": 0.0,
+          "end": 0.36,
+          "probability": 0.8636998534202576
+        },
+        {
+          "word": "詞",
+          "start": 0.36,
+          "end": 0.92,
+          "probability": 0.8841001689434052
+        },
+        {
+          "word": "評",
+          "start": 0.92,
+          "end": 1.4,
+          "probability": 0.6358343958854675
+        },
+        {
+          "word": "論",
+          "start": 1.4,
+          "end": 1.8,
+          "probability": 0.999665379524231
+        },
+        {
+          "word": "言",
+          "start": 1.8,
+          "end": 2.44,
+          "probability": 0.8557398319244385
+        },
+        {
+          "word": "語",
+          "start": 2.44,
+          "end": 2.76,
+          "probability": 0.9901716113090515
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/09-apparently-teacher-slow.wav",
+      "word": "apparently",
+      "language": "en",
+      "expected": "apparently",
+      "recognized": "apparently.",
+      "word_timestamps": [
+        {
+          "word": " apparently.",
+          "start": 0.0,
+          "end": 0.98,
+          "probability": 0.4852694869041443
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-70/09-apparently-teacher-meaning.wav",
+      "word": "apparently",
+      "language": "zh",
+      "expected": "副词，明显地。",
+      "recognized": "副詞明顯地",
+      "word_timestamps": [
+        {
+          "word": "副",
+          "start": 0.0,
+          "end": 0.34,
+          "probability": 0.6452953219413757
+        },
+        {
+          "word": "詞",
+          "start": 0.34,
+          "end": 0.7,
+          "probability": 0.940741628408432
+        },
+        {
+          "word": "明",
+          "start": 0.7,
+          "end": 1.26,
+          "probability": 0.6459708213806152
+        },
+        {
+          "word": "顯",
+          "start": 1.26,
+          "end": 1.64,
+          "probability": 0.9990895986557007
+        },
+        {
+          "word": "地",
+          "start": 1.64,
+          "end": 1.88,
+          "probability": 0.7486449480056763
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/10-sensitive-teacher-slow.wav",
+      "word": "sensitive",
+      "language": "en",
+      "expected": "sensitive",
+      "recognized": "Sensitive",
+      "word_timestamps": [
+        {
+          "word": " Sensitive",
+          "start": 0.0,
+          "end": 1.04,
+          "probability": 0.5516384467482567
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-70/10-sensitive-teacher-meaning.wav",
+      "word": "sensitive",
+      "language": "zh",
+      "expected": "形容词，敏感的。",
+      "recognized": "形容詞 敏感的",
+      "word_timestamps": [
+        {
+          "word": "形",
+          "start": 0.0,
+          "end": 0.38,
+          "probability": 0.9914143681526184
+        },
+        {
+          "word": "容",
+          "start": 0.38,
+          "end": 0.56,
+          "probability": 0.9994606375694275
+        },
+        {
+          "word": "詞",
+          "start": 0.56,
+          "end": 0.94,
+          "probability": 0.9653616547584534
+        },
+        {
+          "word": " 敏",
+          "start": 1.26,
+          "end": 1.48,
+          "probability": 0.967645525932312
+        },
+        {
+          "word": "感",
+          "start": 1.48,
+          "end": 1.76,
+          "probability": 0.9992719292640686
+        },
+        {
+          "word": "的",
+          "start": 1.76,
+          "end": 1.96,
+          "probability": 0.9694608449935913
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/11-criticism-teacher-slow.wav",
+      "word": "criticism",
+      "language": "en",
+      "expected": "criticism",
+      "recognized": "criticism",
+      "word_timestamps": [
+        {
+          "word": " criticism",
+          "start": 0.0,
+          "end": 0.76,
+          "probability": 0.5343738198280334
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-70/11-criticism-teacher-meaning.wav",
+      "word": "criticism",
+      "language": "zh",
+      "expected": "名词，批评。",
+      "recognized": "名詞批評",
+      "word_timestamps": [
+        {
+          "word": "名",
+          "start": 0.0,
+          "end": 0.4,
+          "probability": 0.8155239224433899
+        },
+        {
+          "word": "詞",
+          "start": 0.4,
+          "end": 0.92,
+          "probability": 0.6973580569028854
+        },
+        {
+          "word": "批",
+          "start": 0.92,
+          "end": 1.32,
+          "probability": 0.9550169706344604
+        },
+        {
+          "word": "評",
+          "start": 1.32,
+          "end": 1.6,
+          "probability": 0.9959455132484436
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/12-charge-teacher-slow.wav",
+      "word": "charge",
+      "language": "en",
+      "expected": "charge",
+      "recognized": "Charge",
+      "word_timestamps": [
+        {
+          "word": " Charge",
+          "start": 0.0,
+          "end": 0.74,
+          "probability": 0.764143168926239
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-70/12-charge-teacher-meaning.wav",
+      "word": "charge",
+      "language": "zh",
+      "expected": "动词，冲上去。",
+      "recognized": "動詞衝上去",
+      "word_timestamps": [
+        {
+          "word": "動",
+          "start": 0.0,
+          "end": 0.18,
+          "probability": 0.4310663342475891
+        },
+        {
+          "word": "詞",
+          "start": 0.18,
+          "end": 0.6,
+          "probability": 0.9940196573734283
+        },
+        {
+          "word": "衝",
+          "start": 0.6,
+          "end": 1.16,
+          "probability": 0.9092488288879395
+        },
+        {
+          "word": "上",
+          "start": 1.16,
+          "end": 1.38,
+          "probability": 0.9964255690574646
+        },
+        {
+          "word": "去",
+          "start": 1.38,
+          "end": 1.64,
+          "probability": 0.9955106973648071
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/13-clumsily-teacher-slow.wav",
+      "word": "clumsily",
+      "language": "en",
+      "expected": "clumsily",
+      "recognized": "Clumsily.",
+      "word_timestamps": [
+        {
+          "word": " Clumsily.",
+          "start": 0.0,
+          "end": 1.18,
+          "probability": 0.7507575651009878
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-70/13-clumsily-teacher-meaning.wav",
+      "word": "clumsily",
+      "language": "zh",
+      "expected": "副词，笨拙地。",
+      "recognized": "父辞,笨拙地",
+      "word_timestamps": [
+        {
+          "word": "父",
+          "start": 0.0,
+          "end": 0.34,
+          "probability": 0.12676283717155457
+        },
+        {
+          "word": "辞,",
+          "start": 0.34,
+          "end": 0.68,
+          "probability": 0.6600113809108734
+        },
+        {
+          "word": "笨",
+          "start": 1.0,
+          "end": 1.26,
+          "probability": 0.8271675705909729
+        },
+        {
+          "word": "拙",
+          "start": 1.26,
+          "end": 1.54,
+          "probability": 0.9101605117321014
+        },
+        {
+          "word": "地",
+          "start": 1.54,
+          "end": 1.72,
+          "probability": 0.6832246780395508
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/14-bow-teacher-slow.wav",
+      "word": "bow",
+      "language": "en",
+      "expected": "bow",
+      "recognized": "BOW",
+      "word_timestamps": [
+        {
+          "word": " BOW",
+          "start": 0.0,
+          "end": 0.56,
+          "probability": 0.21680878102779388
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-70/14-bow-teacher-meaning.wav",
+      "word": "bow",
+      "language": "zh",
+      "expected": "动词，鞠躬。",
+      "recognized": "凍瓷 鞠躬",
+      "word_timestamps": [
+        {
+          "word": "凍",
+          "start": 0.0,
+          "end": 0.32,
+          "probability": 0.5621551796793938
+        },
+        {
+          "word": "瓷",
+          "start": 0.32,
+          "end": 0.6,
+          "probability": 0.7967790166536967
+        },
+        {
+          "word": " 鞠",
+          "start": 0.92,
+          "end": 1.1,
+          "probability": 0.7712245384852091
+        },
+        {
+          "word": "躬",
+          "start": 1.1,
+          "end": 1.34,
+          "probability": 0.9935939908027649
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/15-safety-teacher-slow.wav",
+      "word": "safety",
+      "language": "en",
+      "expected": "safety",
+      "recognized": "Safety.",
+      "word_timestamps": [
+        {
+          "word": " Safety.",
+          "start": 0.0,
+          "end": 0.78,
+          "probability": 0.6103698015213013
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-70/15-safety-teacher-meaning.wav",
+      "word": "safety",
+      "language": "zh",
+      "expected": "名词，安全地带。",
+      "recognized": "名詞 安全地帶",
+      "word_timestamps": [
+        {
+          "word": "名",
+          "start": 0.0,
+          "end": 0.42,
+          "probability": 0.8165779113769531
+        },
+        {
+          "word": "詞",
+          "start": 0.42,
+          "end": 0.94,
+          "probability": 0.9560312628746033
+        },
+        {
+          "word": " 安全",
+          "start": 1.2,
+          "end": 1.76,
+          "probability": 0.9850530028343201
+        },
+        {
+          "word": "地",
+          "start": 1.76,
+          "end": 2.1,
+          "probability": 0.7832281589508057
+        },
+        {
+          "word": "帶",
+          "start": 2.1,
+          "end": 2.34,
+          "probability": 0.9332441687583923
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-70/16-sympathetically-teacher-slow.wav",
+      "word": "sympathetically",
+      "language": "en",
+      "expected": "sympathetically",
+      "recognized": "sympathetically.",
+      "word_timestamps": [
+        {
+          "word": " sympathetically.",
+          "start": 0.0,
+          "end": 1.42,
+          "probability": 0.748328447341919
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-70/16-sympathetically-teacher-meaning.wav",
+      "word": "sympathetically",
+      "language": "zh",
+      "expected": "副词，同情地。",
+      "recognized": "父辞同情地",
+      "word_timestamps": [
+        {
+          "word": "父",
+          "start": 0.0,
+          "end": 0.34,
+          "probability": 0.5440412759780884
+        },
+        {
+          "word": "辞",
+          "start": 0.34,
+          "end": 0.72,
+          "probability": 0.582658439874649
+        },
+        {
+          "word": "同",
+          "start": 0.72,
+          "end": 1.26,
+          "probability": 0.6231023073196411
+        },
+        {
+          "word": "情",
+          "start": 1.26,
+          "end": 1.58,
+          "probability": 0.9825763702392578
+        },
+        {
+          "word": "地",
+          "start": 1.58,
+          "end": 1.8,
+          "probability": 0.6834009289741516
+        }
+      ]
+    }
+  ],
+  "suggested_trims": {}
+}

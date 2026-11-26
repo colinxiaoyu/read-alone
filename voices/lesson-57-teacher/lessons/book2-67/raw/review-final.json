@@ -1,0 +1,705 @@
+{
+  "lesson": 67,
+  "mode": "final",
+  "method": "faster-whisper-small",
+  "interval_status": "suggestions_require_boundary_review",
+  "clips": [
+    {
+      "file": "audio/book2/lesson-67/01-volcano-teacher-slow.wav",
+      "word": "volcano",
+      "language": "en",
+      "expected": "volcano",
+      "recognized": "volcano",
+      "word_timestamps": [
+        {
+          "word": " volcano",
+          "start": 0.0,
+          "end": 0.78,
+          "probability": 0.8968861699104309
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-67/01-volcano-teacher-meaning.wav",
+      "word": "volcano",
+      "language": "zh",
+      "expected": "名词，火山。",
+      "recognized": "名詞火山",
+      "word_timestamps": [
+        {
+          "word": "名",
+          "start": 0.0,
+          "end": 0.32,
+          "probability": 0.5237103700637817
+        },
+        {
+          "word": "詞",
+          "start": 0.32,
+          "end": 0.76,
+          "probability": 0.8093494176864624
+        },
+        {
+          "word": "火",
+          "start": 0.76,
+          "end": 1.24,
+          "probability": 0.36084887385368347
+        },
+        {
+          "word": "山",
+          "start": 1.24,
+          "end": 1.6,
+          "probability": 0.9925228953361511
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-67/02-active-teacher-slow.wav",
+      "word": "active",
+      "language": "en",
+      "expected": "active",
+      "recognized": "Active.",
+      "word_timestamps": [
+        {
+          "word": " Active.",
+          "start": 0.0,
+          "end": 0.74,
+          "probability": 0.5188764333724976
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-67/02-active-teacher-meaning.wav",
+      "word": "active",
+      "language": "zh",
+      "expected": "形容词，活动的。",
+      "recognized": "形容詞活動的",
+      "word_timestamps": [
+        {
+          "word": "形",
+          "start": 0.0,
+          "end": 0.32,
+          "probability": 0.439024955034256
+        },
+        {
+          "word": "容",
+          "start": 0.32,
+          "end": 0.48,
+          "probability": 0.9916443228721619
+        },
+        {
+          "word": "詞",
+          "start": 0.48,
+          "end": 0.86,
+          "probability": 0.9439760744571686
+        },
+        {
+          "word": "活",
+          "start": 0.86,
+          "end": 1.22,
+          "probability": 0.47978004813194275
+        },
+        {
+          "word": "動",
+          "start": 1.22,
+          "end": 1.44,
+          "probability": 0.9988952279090881
+        },
+        {
+          "word": "的",
+          "start": 1.44,
+          "end": 1.6,
+          "probability": 0.9653815627098083
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-67/03-kivu-teacher-slow.wav",
+      "word": "Kivu",
+      "language": "en",
+      "expected": "Kivu",
+      "recognized": "kivu",
+      "word_timestamps": [
+        {
+          "word": " kivu",
+          "start": 0.0,
+          "end": 0.88,
+          "probability": 0.5089372172951698
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-67/03-kivu-teacher-meaning.wav",
+      "word": "Kivu",
+      "language": "zh",
+      "expected": "名词，基伍湖。",
+      "recognized": "名詞 雞五湖",
+      "word_timestamps": [
+        {
+          "word": "名",
+          "start": 0.0,
+          "end": 0.32,
+          "probability": 0.893779456615448
+        },
+        {
+          "word": "詞",
+          "start": 0.32,
+          "end": 0.8,
+          "probability": 0.9652100801467896
+        },
+        {
+          "word": " 雞",
+          "start": 1.08,
+          "end": 1.28,
+          "probability": 0.6197311505675316
+        },
+        {
+          "word": "五",
+          "start": 1.28,
+          "end": 1.46,
+          "probability": 0.7053164839744568
+        },
+        {
+          "word": "湖",
+          "start": 1.46,
+          "end": 1.74,
+          "probability": 0.8031110167503357
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-67/04-congo-teacher-slow.wav",
+      "word": "Congo",
+      "language": "en",
+      "expected": "Congo",
+      "recognized": "Congo",
+      "word_timestamps": [
+        {
+          "word": " Congo",
+          "start": 0.0,
+          "end": 0.64,
+          "probability": 0.7684018611907959
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-67/04-congo-teacher-meaning.wav",
+      "word": "Congo",
+      "language": "zh",
+      "expected": "名词，刚果。",
+      "recognized": "名詞剛果",
+      "word_timestamps": [
+        {
+          "word": "名",
+          "start": 0.0,
+          "end": 0.42,
+          "probability": 0.6753574013710022
+        },
+        {
+          "word": "詞",
+          "start": 0.42,
+          "end": 0.9,
+          "probability": 0.9264658093452454
+        },
+        {
+          "word": "剛",
+          "start": 0.9,
+          "end": 1.32,
+          "probability": 0.10986856371164322
+        },
+        {
+          "word": "果",
+          "start": 1.32,
+          "end": 1.78,
+          "probability": 0.9703274369239807
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-67/05-kituro-teacher-slow.wav",
+      "word": "Kituro",
+      "language": "en",
+      "expected": "Kituro",
+      "recognized": "KITURO",
+      "word_timestamps": [
+        {
+          "word": " KITURO",
+          "start": 0.0,
+          "end": 1.16,
+          "probability": 0.34983567893505096
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-67/05-kituro-teacher-meaning.wav",
+      "word": "Kituro",
+      "language": "zh",
+      "expected": "名词，基图罗。",
+      "recognized": "名詞《基圖羅》",
+      "word_timestamps": [
+        {
+          "word": "名",
+          "start": 0.0,
+          "end": 0.3,
+          "probability": 0.37707534432411194
+        },
+        {
+          "word": "詞",
+          "start": 0.3,
+          "end": 0.68,
+          "probability": 0.9138220250606537
+        },
+        {
+          "word": "《",
+          "start": 0.68,
+          "end": 1.0,
+          "probability": 0.06926645338535309
+        },
+        {
+          "word": "基",
+          "start": 1.0,
+          "end": 1.18,
+          "probability": 0.4417513906955719
+        },
+        {
+          "word": "圖",
+          "start": 1.18,
+          "end": 1.42,
+          "probability": 0.8134844601154327
+        },
+        {
+          "word": "羅",
+          "start": 1.42,
+          "end": 1.64,
+          "probability": 0.9666377305984497
+        },
+        {
+          "word": "》",
+          "start": 1.64,
+          "end": 1.88,
+          "probability": 0.9864795804023743
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-67/06-erupt-teacher-slow.wav",
+      "word": "erupt",
+      "language": "en",
+      "expected": "erupt",
+      "recognized": "erupt.",
+      "word_timestamps": [
+        {
+          "word": " erupt.",
+          "start": 0.0,
+          "end": 0.92,
+          "probability": 0.7473357915878296
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-67/06-erupt-teacher-meaning.wav",
+      "word": "erupt",
+      "language": "zh",
+      "expected": "动词，火山喷发。",
+      "recognized": "動詞火山噴發",
+      "word_timestamps": [
+        {
+          "word": "動",
+          "start": 0.0,
+          "end": 0.22,
+          "probability": 0.4690585136413574
+        },
+        {
+          "word": "詞",
+          "start": 0.22,
+          "end": 0.58,
+          "probability": 0.9939733445644379
+        },
+        {
+          "word": "火",
+          "start": 0.58,
+          "end": 0.92,
+          "probability": 0.5068606734275818
+        },
+        {
+          "word": "山",
+          "start": 0.92,
+          "end": 1.14,
+          "probability": 0.9894710779190063
+        },
+        {
+          "word": "噴",
+          "start": 1.14,
+          "end": 1.38,
+          "probability": 0.972673624753952
+        },
+        {
+          "word": "發",
+          "start": 1.38,
+          "end": 1.56,
+          "probability": 0.9719356894493103
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-67/07-violently-teacher-slow.wav",
+      "word": "violently",
+      "language": "en",
+      "expected": "violently",
+      "recognized": "violently",
+      "word_timestamps": [
+        {
+          "word": " violently",
+          "start": 0.0,
+          "end": 1.0,
+          "probability": 0.8983522057533264
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-67/07-violently-teacher-meaning.wav",
+      "word": "violently",
+      "language": "zh",
+      "expected": "副词，猛烈地，剧烈地。",
+      "recognized": "父辞,猛烈地,巨烈地",
+      "word_timestamps": [
+        {
+          "word": "父",
+          "start": 0.0,
+          "end": 0.3,
+          "probability": 0.23512691259384155
+        },
+        {
+          "word": "辞,",
+          "start": 0.3,
+          "end": 0.7,
+          "probability": 0.7344551384449005
+        },
+        {
+          "word": "猛",
+          "start": 1.12,
+          "end": 1.38,
+          "probability": 0.9854419827461243
+        },
+        {
+          "word": "烈",
+          "start": 1.38,
+          "end": 1.72,
+          "probability": 0.8898171186447144
+        },
+        {
+          "word": "地,",
+          "start": 1.72,
+          "end": 1.92,
+          "probability": 0.7561972737312317
+        },
+        {
+          "word": "巨",
+          "start": 2.3,
+          "end": 2.5,
+          "probability": 0.6396991163492203
+        },
+        {
+          "word": "烈",
+          "start": 2.5,
+          "end": 2.82,
+          "probability": 0.9988235533237457
+        },
+        {
+          "word": "地",
+          "start": 2.82,
+          "end": 3.02,
+          "probability": 0.9978986978530884
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-67/08-manage-teacher-slow.wav",
+      "word": "manage",
+      "language": "en",
+      "expected": "manage",
+      "recognized": "Manage.",
+      "word_timestamps": [
+        {
+          "word": " Manage.",
+          "start": 0.0,
+          "end": 1.08,
+          "probability": 0.7768210172653198
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-67/08-manage-teacher-meaning.wav",
+      "word": "manage",
+      "language": "zh",
+      "expected": "动词，设法。",
+      "recognized": "动词 设法",
+      "word_timestamps": [
+        {
+          "word": "动",
+          "start": 0.0,
+          "end": 0.3,
+          "probability": 0.22135689854621887
+        },
+        {
+          "word": "词",
+          "start": 0.3,
+          "end": 0.7,
+          "probability": 0.9015155136585236
+        },
+        {
+          "word": " 设",
+          "start": 0.9,
+          "end": 1.28,
+          "probability": 0.9644969999790192
+        },
+        {
+          "word": "法",
+          "start": 1.28,
+          "end": 1.54,
+          "probability": 0.9994831085205078
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-67/09-brilliant-teacher-slow.wav",
+      "word": "brilliant",
+      "language": "en",
+      "expected": "brilliant",
+      "recognized": "Brilliant!",
+      "word_timestamps": [
+        {
+          "word": " Brilliant!",
+          "start": 0.0,
+          "end": 0.68,
+          "probability": 0.7758277654647827
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-67/09-brilliant-teacher-meaning.wav",
+      "word": "brilliant",
+      "language": "zh",
+      "expected": "形容词，精彩的。",
+      "recognized": "形容詞精彩的",
+      "word_timestamps": [
+        {
+          "word": "形",
+          "start": 0.0,
+          "end": 0.52,
+          "probability": 0.9690846800804138
+        },
+        {
+          "word": "容",
+          "start": 0.52,
+          "end": 0.7,
+          "probability": 0.9992489218711853
+        },
+        {
+          "word": "詞",
+          "start": 0.7,
+          "end": 1.06,
+          "probability": 0.8576186001300812
+        },
+        {
+          "word": "精",
+          "start": 1.06,
+          "end": 1.48,
+          "probability": 0.5649879574775696
+        },
+        {
+          "word": "彩",
+          "start": 1.48,
+          "end": 1.86,
+          "probability": 0.9728122651576996
+        },
+        {
+          "word": "的",
+          "start": 1.86,
+          "end": 2.0,
+          "probability": 0.9055901169776917
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-67/10-liquid-teacher-slow.wav",
+      "word": "liquid",
+      "language": "en",
+      "expected": "liquid",
+      "recognized": "Liquid.",
+      "word_timestamps": [
+        {
+          "word": " Liquid.",
+          "start": 0.0,
+          "end": 0.8,
+          "probability": 0.36875206232070923
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-67/10-liquid-teacher-meaning.wav",
+      "word": "liquid",
+      "language": "zh",
+      "expected": "形容词，液态的。",
+      "recognized": "形容詞 液態的",
+      "word_timestamps": [
+        {
+          "word": "形",
+          "start": 0.0,
+          "end": 0.58,
+          "probability": 0.8904822468757629
+        },
+        {
+          "word": "容",
+          "start": 0.58,
+          "end": 0.76,
+          "probability": 0.9967484474182129
+        },
+        {
+          "word": "詞",
+          "start": 0.76,
+          "end": 1.3,
+          "probability": 0.9777022898197174
+        },
+        {
+          "word": " 液",
+          "start": 1.44,
+          "end": 1.62,
+          "probability": 0.694019615650177
+        },
+        {
+          "word": "態",
+          "start": 1.62,
+          "end": 1.9,
+          "probability": 0.9856448173522949
+        },
+        {
+          "word": "的",
+          "start": 1.9,
+          "end": 2.1,
+          "probability": 0.9595640897750854
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-67/11-escape-teacher-slow.wav",
+      "word": "escape",
+      "language": "en",
+      "expected": "escape",
+      "recognized": "Escape",
+      "word_timestamps": [
+        {
+          "word": " Escape",
+          "start": 0.0,
+          "end": 0.78,
+          "probability": 0.2164919227361679
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-67/11-escape-teacher-meaning.wav",
+      "word": "escape",
+      "language": "zh",
+      "expected": "动词，逃脱。",
+      "recognized": "動詞逃脫",
+      "word_timestamps": [
+        {
+          "word": "動",
+          "start": 0.0,
+          "end": 0.28,
+          "probability": 0.3334333002567291
+        },
+        {
+          "word": "詞",
+          "start": 0.28,
+          "end": 0.7,
+          "probability": 0.8735507130622864
+        },
+        {
+          "word": "逃",
+          "start": 0.7,
+          "end": 1.22,
+          "probability": 0.7918217480182648
+        },
+        {
+          "word": "脫",
+          "start": 1.22,
+          "end": 1.44,
+          "probability": 0.9990574717521667
+        }
+      ]
+    },
+    {
+      "file": "audio/book2/lesson-67/12-alive-teacher-slow.wav",
+      "word": "alive",
+      "language": "en",
+      "expected": "alive",
+      "recognized": "Alive!",
+      "word_timestamps": [
+        {
+          "word": " Alive!",
+          "start": 0.0,
+          "end": 1.0,
+          "probability": 0.7622965276241302
+        }
+      ],
+      "matches": true
+    },
+    {
+      "file": "audio/book2/lesson-67/12-alive-teacher-meaning.wav",
+      "word": "alive",
+      "language": "zh",
+      "expected": "形容词，活着的。",
+      "recognized": "形容詞 活著的",
+      "word_timestamps": [
+        {
+          "word": "形",
+          "start": 0.0,
+          "end": 0.32,
+          "probability": 0.9902250170707703
+        },
+        {
+          "word": "容",
+          "start": 0.32,
+          "end": 0.5,
+          "probability": 0.9984040856361389
+        },
+        {
+          "word": "詞",
+          "start": 0.5,
+          "end": 0.84,
+          "probability": 0.9964113831520081
+        },
+        {
+          "word": " 活",
+          "start": 1.14,
+          "end": 1.34,
+          "probability": 0.9892400503158569
+        },
+        {
+          "word": "著",
+          "start": 1.34,
+          "end": 1.58,
+          "probability": 0.9673835039138794
+        },
+        {
+          "word": "的",
+          "start": 1.58,
+          "end": 1.7,
+          "probability": 0.9709742665290833
+        }
+      ]
+    }
+  ],
+  "suggested_trims": {}
+}

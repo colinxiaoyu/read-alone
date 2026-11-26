@@ -1,7 +1,7 @@
 {
   "lesson": 62,
   "mode": "final",
-  "method": "faster-whisper-/Users/colin/.cache/huggingface/hub/models--Systran--faster-whisper-small/snapshots/536b0662742c02347bc0e980a01041f333bce120",
+  "method": "faster-whisper-small",
   "interval_status": "suggestions_require_boundary_review",
   "clips": [
     {
@@ -9,13 +9,13 @@
       "word": "control",
       "language": "en",
       "expected": "control",
-      "recognized": "Control",
+      "recognized": "Control.",
       "word_timestamps": [
         {
-          "word": " Control",
+          "word": " Control.",
           "start": 0.0,
-          "end": 0.74,
-          "probability": 0.475358247756958
+          "end": 0.76,
+          "probability": 0.4493781626224518
         }
       ],
       "matches": true
@@ -25,31 +25,31 @@
       "word": "control",
       "language": "zh",
       "expected": "名词，控制。",
-      "recognized": "名詞 控制",
+      "recognized": "名詞控制",
       "word_timestamps": [
         {
           "word": "名",
           "start": 0.0,
           "end": 0.34,
-          "probability": 0.4830010235309601
+          "probability": 0.5114564895629883
         },
         {
           "word": "詞",
           "start": 0.34,
           "end": 0.74,
-          "probability": 0.7698603868484497
+          "probability": 0.810213565826416
         },
         {
-          "word": " 控",
-          "start": 1.12,
-          "end": 1.36,
-          "probability": 0.9831262230873108
+          "word": "控",
+          "start": 0.74,
+          "end": 1.32,
+          "probability": 0.23684702813625336
         },
         {
           "word": "制",
-          "start": 1.36,
+          "start": 1.32,
           "end": 1.66,
-          "probability": 0.9829295873641968
+          "probability": 0.9915696978569031
         }
       ]
     },
@@ -64,7 +64,7 @@
           "word": " SMALL",
           "start": 0.0,
           "end": 0.8,
-          "probability": 0.2659793496131897
+          "probability": 0.25399454683065414
         }
       ],
       "matches": false
@@ -80,19 +80,19 @@
           "word": "鸣",
           "start": 0.0,
           "end": 0.42,
-          "probability": 0.7342404822508494
+          "probability": 0.7099001109600067
         },
         {
           "word": "死",
           "start": 0.42,
           "end": 0.8,
-          "probability": 0.6015756726264954
+          "probability": 0.6487284898757935
         },
         {
           "word": " 烟",
           "start": 1.2,
           "end": 1.44,
-          "probability": 0.878515362739563
+          "probability": 0.8669169545173645
         }
       ]
     },
@@ -101,13 +101,13 @@
       "word": "desolate",
       "language": "en",
       "expected": "desolate",
-      "recognized": "Desolate",
+      "recognized": "desolate",
       "word_timestamps": [
         {
-          "word": " Desolate",
+          "word": " desolate",
           "start": 0.0,
-          "end": 1.1,
-          "probability": 0.6957649439573288
+          "end": 1.12,
+          "probability": 0.715128093957901
         }
       ],
       "matches": true
@@ -123,37 +123,37 @@
           "word": "形",
           "start": 0.0,
           "end": 0.44,
-          "probability": 0.9923211932182312
+          "probability": 0.9946889877319336
         },
         {
           "word": "容",
           "start": 0.44,
           "end": 0.58,
-          "probability": 0.9989838004112244
+          "probability": 0.9987597465515137
         },
         {
           "word": "詞",
           "start": 0.58,
           "end": 1.06,
-          "probability": 0.9400478899478912
+          "probability": 0.9437872767448425
         },
         {
           "word": " 荒",
           "start": 1.14,
           "end": 1.42,
-          "probability": 0.9637702703475952
+          "probability": 0.9664765000343323
         },
         {
           "word": "涼",
           "start": 1.42,
           "end": 1.82,
-          "probability": 0.9570052027702332
+          "probability": 0.9613749384880066
         },
         {
           "word": "的",
           "start": 1.82,
           "end": 1.94,
-          "probability": 0.9537880420684814
+          "probability": 0.9554027318954468
         }
       ]
     },
@@ -168,7 +168,7 @@
           "word": " Threaten",
           "start": 0.0,
           "end": 1.4,
-          "probability": 0.6364589581886927
+          "probability": 0.6198518375555674
         }
       ],
       "matches": true
@@ -184,25 +184,25 @@
           "word": "动",
           "start": 0.0,
           "end": 0.2,
-          "probability": 0.1876395344734192
+          "probability": 0.19392214715480804
         },
         {
           "word": "词",
           "start": 0.2,
           "end": 0.58,
-          "probability": 0.9309252202510834
+          "probability": 0.9376236200332642
         },
         {
           "word": "威",
           "start": 0.58,
           "end": 1.16,
-          "probability": 0.6493886560201645
+          "probability": 0.6507191807031631
         },
         {
           "word": "胁",
           "start": 1.16,
-          "end": 1.62,
-          "probability": 0.9699066579341888
+          "end": 1.64,
+          "probability": 0.9746706485748291
         }
       ]
     },
@@ -217,7 +217,7 @@
           "word": " Surrounding",
           "start": 0.0,
           "end": 1.46,
-          "probability": 0.7112882137298584
+          "probability": 0.7127791692813238
         }
       ],
       "matches": true
@@ -233,37 +233,37 @@
           "word": "形",
           "start": 0.0,
           "end": 0.58,
-          "probability": 0.9972530007362366
+          "probability": 0.997234046459198
         },
         {
           "word": "容",
           "start": 0.58,
           "end": 0.68,
-          "probability": 0.9985581040382385
+          "probability": 0.9984129667282104
         },
         {
           "word": "詞",
           "start": 0.68,
           "end": 1.04,
-          "probability": 0.855872631072998
+          "probability": 0.8654097318649292
         },
         {
           "word": "周",
           "start": 1.04,
           "end": 1.4,
-          "probability": 0.9551647305488586
+          "probability": 0.9466112852096558
         },
         {
           "word": "圍",
           "start": 1.4,
           "end": 1.68,
-          "probability": 0.9937076270580292
+          "probability": 0.9934891760349274
         },
         {
           "word": "的",
           "start": 1.68,
           "end": 1.82,
-          "probability": 0.9686257243156433
+          "probability": 0.9738274216651917
         }
       ]
     },
@@ -278,7 +278,7 @@
           "word": " Destruction",
           "start": 0.0,
           "end": 0.96,
-          "probability": 0.7001634687185287
+          "probability": 0.7270806431770325
         }
       ],
       "matches": true
@@ -294,37 +294,37 @@
           "word": "名",
           "start": 0.0,
           "end": 0.3,
-          "probability": 0.8950714468955994
+          "probability": 0.9116100072860718
         },
         {
           "word": "詞",
           "start": 0.3,
           "end": 0.76,
-          "probability": 0.9329287111759186
+          "probability": 0.9210961163043976
         },
         {
           "word": "破",
           "start": 0.76,
           "end": 1.28,
-          "probability": 0.9067290425300598
+          "probability": 0.9108052849769592
         },
         {
           "word": "壞",
           "start": 1.28,
-          "end": 1.7,
-          "probability": 0.9997807741165161
+          "end": 1.72,
+          "probability": 0.999761313199997
         },
         {
           "word": "毀",
-          "start": 1.7,
+          "start": 1.72,
           "end": 2.14,
-          "probability": 0.9563407301902771
+          "probability": 0.9494068622589111
         },
         {
           "word": "滅",
           "start": 2.14,
           "end": 2.44,
-          "probability": 0.9988378584384918
+          "probability": 0.9987142086029053
         }
       ]
     },
@@ -333,13 +333,13 @@
       "word": "flood",
       "language": "en",
       "expected": "flood",
-      "recognized": "Flood",
+      "recognized": "Flood.",
       "word_timestamps": [
         {
-          "word": " Flood",
+          "word": " Flood.",
           "start": 0.0,
           "end": 1.02,
-          "probability": 0.49940572679042816
+          "probability": 0.48793119192123413
         }
       ],
       "matches": true
@@ -355,37 +355,37 @@
           "word": "名",
           "start": 0.0,
           "end": 0.34,
-          "probability": 0.8704710602760315
+          "probability": 0.8652541041374207
         },
         {
           "word": "詞",
           "start": 0.34,
           "end": 0.82,
-          "probability": 0.9413465261459351
+          "probability": 0.9456810057163239
         },
         {
           "word": " 洪",
           "start": 1.12,
-          "end": 1.38,
-          "probability": 0.8676844835281372
+          "end": 1.36,
+          "probability": 0.8760898411273956
         },
         {
           "word": "水",
-          "start": 1.38,
+          "start": 1.36,
           "end": 1.72,
-          "probability": 0.9950514435768127
+          "probability": 0.9950778484344482
         },
         {
           "word": " 水",
-          "start": 2.18,
+          "start": 2.16,
           "end": 2.3,
-          "probability": 0.9953247308731079
+          "probability": 0.9950824975967407
         },
         {
           "word": "災",
           "start": 2.3,
           "end": 2.64,
-          "probability": 0.9891881346702576
+          "probability": 0.9874520003795624
         }
       ]
     },
@@ -399,8 +399,8 @@
         {
           "word": " Authority",
           "start": 0.0,
-          "end": 0.92,
-          "probability": 0.4430494010448456
+          "end": 0.96,
+          "probability": 0.45331326127052307
         }
       ],
       "matches": true
@@ -409,56 +409,56 @@
       "file": "audio/book2/lesson-62/08-authority-teacher-meaning.wav",
       "word": "authority",
       "language": "zh",
-      "expected": "名词，(常用复数)当局。",
-      "recognized": "名詞常用復述當局",
+      "expected": "名词，常用复数，当局。",
+      "recognized": "名詞常用複數當局",
       "word_timestamps": [
         {
           "word": "名",
           "start": 0.0,
           "end": 0.32,
-          "probability": 0.90050208568573
+          "probability": 0.7273111939430237
         },
         {
           "word": "詞",
           "start": 0.32,
-          "end": 0.82,
-          "probability": 0.9435035586357117
+          "end": 0.76,
+          "probability": 0.9391973316669464
         },
         {
           "word": "常",
-          "start": 0.82,
-          "end": 1.2,
-          "probability": 0.8866607546806335
+          "start": 0.76,
+          "end": 1.12,
+          "probability": 0.8741809725761414
         },
         {
           "word": "用",
-          "start": 1.2,
-          "end": 1.38,
-          "probability": 0.9963836669921875
+          "start": 1.12,
+          "end": 1.3,
+          "probability": 0.9982821941375732
         },
         {
-          "word": "復",
-          "start": 1.38,
-          "end": 1.74,
-          "probability": 0.5591262653470039
+          "word": "複",
+          "start": 1.3,
+          "end": 1.54,
+          "probability": 0.7130358715852102
         },
         {
-          "word": "述",
-          "start": 1.74,
-          "end": 1.98,
-          "probability": 0.7042812705039978
+          "word": "數",
+          "start": 1.54,
+          "end": 1.76,
+          "probability": 0.7703395485877991
         },
         {
           "word": "當",
-          "start": 1.98,
-          "end": 2.28,
-          "probability": 0.9132312536239624
+          "start": 1.76,
+          "end": 2.12,
+          "probability": 0.8862063884735107
         },
         {
           "word": "局",
-          "start": 2.28,
-          "end": 2.62,
-          "probability": 0.9996047616004944
+          "start": 2.12,
+          "end": 2.44,
+          "probability": 0.9983207583427429
         }
       ]
     },
@@ -473,13 +473,13 @@
           "word": " Grass",
           "start": 0.0,
           "end": 1.16,
-          "probability": 0.18289822340011597
+          "probability": 0.18602365255355835
         },
         {
           "word": " seed.",
           "start": 1.16,
           "end": 1.76,
-          "probability": 0.8911710381507874
+          "probability": 0.8996398448944092
         }
       ],
       "matches": true
@@ -495,25 +495,25 @@
           "word": "名",
           "start": 0.0,
           "end": 0.3,
-          "probability": 0.6644079089164734
+          "probability": 0.6817086935043335
         },
         {
           "word": "詞",
           "start": 0.3,
           "end": 0.74,
-          "probability": 0.9298625886440277
+          "probability": 0.921797901391983
         },
         {
           "word": " 曹",
           "start": 0.94,
           "end": 1.32,
-          "probability": 0.710827648639679
+          "probability": 0.6981267184019089
         },
         {
           "word": "子",
           "start": 1.32,
           "end": 1.56,
-          "probability": 0.9537636637687683
+          "probability": 0.9531636238098145
         }
       ]
     },
@@ -522,13 +522,13 @@
       "word": "spray",
       "language": "en",
       "expected": "spray",
-      "recognized": "Spray",
+      "recognized": "Spray.",
       "word_timestamps": [
         {
-          "word": " Spray",
+          "word": " Spray.",
           "start": 0.0,
           "end": 0.92,
-          "probability": 0.7667557895183563
+          "probability": 0.7795946300029755
         }
       ],
       "matches": true
@@ -544,25 +544,25 @@
           "word": "動",
           "start": 0.0,
           "end": 0.2,
-          "probability": 0.6701096892356873
+          "probability": 0.6950926780700684
         },
         {
           "word": "詞",
           "start": 0.2,
           "end": 0.54,
-          "probability": 0.9964054226875305
+          "probability": 0.9965737760066986
         },
         {
           "word": "噴",
           "start": 0.54,
           "end": 0.9,
-          "probability": 0.8999872207641602
+          "probability": 0.8950183689594269
         },
         {
           "word": "灑",
           "start": 0.9,
           "end": 1.08,
-          "probability": 0.9209529161453247
+          "probability": 0.9135825932025909
         }
       ]
     },
@@ -577,7 +577,7 @@
           "word": " quantity",
           "start": 0.0,
           "end": 0.74,
-          "probability": 0.47422346472740173
+          "probability": 0.4532647430896759
         }
       ],
       "matches": true
@@ -593,19 +593,19 @@
           "word": "名",
           "start": 0.0,
           "end": 0.4,
-          "probability": 0.6995331645011902
+          "probability": 0.6997407674789429
         },
         {
           "word": "詞",
           "start": 0.4,
           "end": 0.9,
-          "probability": 0.9245140552520752
+          "probability": 0.9303708970546722
         },
         {
           "word": " 量",
           "start": 1.2,
           "end": 1.46,
-          "probability": 0.5342518091201782
+          "probability": 0.5170137882232666
         }
       ]
     },
@@ -619,8 +619,8 @@
         {
           "word": " Root",
           "start": 0.0,
-          "end": 0.7,
-          "probability": 0.3870740123093128
+          "end": 0.68,
+          "probability": 0.35016970336437225
         }
       ],
       "matches": true
@@ -636,19 +636,19 @@
           "word": "名",
           "start": 0.0,
           "end": 0.32,
-          "probability": 0.9366109371185303
+          "probability": 0.9189130067825317
         },
         {
           "word": "詞",
           "start": 0.32,
           "end": 0.76,
-          "probability": 0.7903124392032623
+          "probability": 0.7926039695739746
         },
         {
           "word": " 跟",
           "start": 1.04,
-          "end": 1.2,
-          "probability": 0.3728460669517517
+          "end": 1.18,
+          "probability": 0.3749985694885254
         }
       ]
     },
@@ -663,7 +663,7 @@
           "word": " Century",
           "start": 0.0,
           "end": 0.74,
-          "probability": 0.3772604167461395
+          "probability": 0.379160076379776
         }
       ],
       "matches": true
@@ -679,25 +679,25 @@
           "word": "名",
           "start": 0.0,
           "end": 0.28,
-          "probability": 0.867587685585022
+          "probability": 0.867077648639679
         },
         {
           "word": "詞",
           "start": 0.28,
           "end": 0.7,
-          "probability": 0.9380085170269012
+          "probability": 0.9347497522830963
         },
         {
           "word": "世",
           "start": 0.7,
           "end": 1.22,
-          "probability": 0.31690195202827454
+          "probability": 0.3165302872657776
         },
         {
           "word": "紀",
           "start": 1.22,
           "end": 1.56,
-          "probability": 0.830336332321167
+          "probability": 0.8333770036697388
         }
       ]
     },
@@ -712,7 +712,7 @@
           "word": " patch",
           "start": 0.0,
           "end": 0.48,
-          "probability": 0.3680245578289032
+          "probability": 0.3642190396785736
         }
       ],
       "matches": true
@@ -728,25 +728,25 @@
           "word": "名",
           "start": 0.0,
           "end": 0.24,
-          "probability": 0.8647295236587524
+          "probability": 0.8718060851097107
         },
         {
           "word": "詞",
           "start": 0.24,
-          "end": 0.64,
-          "probability": 0.9682377874851227
+          "end": 0.66,
+          "probability": 0.9703008234500885
         },
         {
           "word": "小",
-          "start": 0.64,
+          "start": 0.66,
           "end": 1.16,
-          "probability": 0.3728238344192505
+          "probability": 0.3737618923187256
         },
         {
           "word": "片",
           "start": 1.16,
           "end": 1.52,
-          "probability": 0.9267473220825195
+          "probability": 0.926750898361206
         }
       ]
     },
@@ -761,7 +761,7 @@
           "word": " Blacken?",
           "start": 0.0,
           "end": 1.1,
-          "probability": 0.5588787496089935
+          "probability": 0.5438158512115479
         }
       ],
       "matches": true
@@ -771,43 +771,43 @@
       "word": "blacken",
       "language": "zh",
       "expected": "动词，变黑，发暗。",
-      "recognized": "動詞變黑發案",
+      "recognized": "動詞 辯黑 發案",
       "word_timestamps": [
         {
           "word": "動",
           "start": 0.0,
           "end": 0.3,
-          "probability": 0.46696627140045166
+          "probability": 0.5014644861221313
         },
         {
           "word": "詞",
           "start": 0.3,
-          "end": 0.8,
-          "probability": 0.9970386624336243
+          "end": 0.78,
+          "probability": 0.9969760179519653
         },
         {
-          "word": "變",
-          "start": 0.8,
-          "end": 1.2,
-          "probability": 0.3218455910682678
+          "word": " 辯",
+          "start": 1.1,
+          "end": 1.28,
+          "probability": 0.708280548453331
         },
         {
           "word": "黑",
-          "start": 1.2,
-          "end": 1.58,
-          "probability": 0.9954108595848083
+          "start": 1.28,
+          "end": 1.6,
+          "probability": 0.9847862124443054
         },
         {
-          "word": "發",
-          "start": 1.58,
-          "end": 2.06,
-          "probability": 0.4790499806404114
+          "word": " 發",
+          "start": 1.92,
+          "end": 2.08,
+          "probability": 0.5209106802940369
         },
         {
           "word": "案",
-          "start": 2.06,
+          "start": 2.08,
           "end": 2.34,
-          "probability": 0.9135707020759583
+          "probability": 0.8910978436470032
         }
       ]
     }

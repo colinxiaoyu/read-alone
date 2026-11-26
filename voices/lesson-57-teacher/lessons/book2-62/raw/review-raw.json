@@ -425,56 +425,56 @@
       "file": "08-authority-zh-raw.wav",
       "word": "authority",
       "language": "zh",
-      "expected": "名词，(常用复数)当局。",
-      "recognized": "名詞常用復述當局",
+      "expected": "名词，常用复数，当局。",
+      "recognized": "名詞常用複數當局",
       "word_timestamps": [
         {
           "word": "名",
           "start": 0.0,
           "end": 0.24,
-          "probability": 0.8916997909545898
+          "probability": 0.8334634304046631
         },
         {
           "word": "詞",
           "start": 0.24,
-          "end": 0.72,
-          "probability": 0.9435905814170837
+          "end": 0.68,
+          "probability": 0.9442178905010223
         },
         {
           "word": "常",
-          "start": 0.72,
-          "end": 1.12,
-          "probability": 0.7814632058143616
+          "start": 0.68,
+          "end": 1.04,
+          "probability": 0.8886823058128357
         },
         {
           "word": "用",
-          "start": 1.12,
-          "end": 1.32,
-          "probability": 0.9931158423423767
+          "start": 1.04,
+          "end": 1.22,
+          "probability": 0.9986063838005066
         },
         {
-          "word": "復",
-          "start": 1.32,
-          "end": 1.66,
-          "probability": 0.5608058944344521
+          "word": "複",
+          "start": 1.22,
+          "end": 1.46,
+          "probability": 0.7160024891297022
         },
         {
-          "word": "述",
-          "start": 1.66,
-          "end": 1.9,
-          "probability": 0.7339073568582535
+          "word": "數",
+          "start": 1.46,
+          "end": 1.68,
+          "probability": 0.7403979897499084
         },
         {
           "word": "當",
-          "start": 1.9,
-          "end": 2.22,
-          "probability": 0.7585596442222595
+          "start": 1.68,
+          "end": 2.04,
+          "probability": 0.8882191181182861
         },
         {
           "word": "局",
-          "start": 2.22,
-          "end": 2.56,
-          "probability": 0.9992747902870178
+          "start": 2.04,
+          "end": 2.36,
+          "probability": 0.9972479939460754
         }
       ]
     },

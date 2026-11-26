@@ -1,65 +1,71 @@
 {
   "lesson": 66,
-  "method": "faster-whisper-small",
+  "method": "faster-whisper-small (int8, CPU, 1 thread, beam 3, no VAD) on Mac Studio",
   "mode": "normal",
   "clips": [
     {
       "word": "Lancaster",
       "file": "audio/book2/lesson-66/01-lancaster-teacher-normal.wav",
-      "recognized": "Lancaster",
-      "matches": true,
+      "recognized": "Lang Caster",
+      "matches": false,
       "question_intonation_flag": false,
       "word_timestamps": [
         {
-          "word": " Lancaster",
+          "word": " Lang",
           "start": 0.0,
-          "end": 1.28,
-          "probability": 0.6556070744991302
+          "end": 0.52,
+          "probability": 0.44
+        },
+        {
+          "word": " Caster",
+          "start": 0.52,
+          "end": 1.3,
+          "probability": 0.613
         }
       ]
     },
     {
       "word": "bomber",
       "file": "audio/book2/lesson-66/02-bomber-teacher-normal.wav",
-      "recognized": "Bomber",
+      "recognized": "Bomber.",
       "matches": true,
       "question_intonation_flag": false,
       "word_timestamps": [
         {
-          "word": " Bomber",
+          "word": " Bomber.",
           "start": 0.0,
           "end": 0.72,
-          "probability": 0.7905091941356659
+          "probability": 0.817
         }
       ]
     },
     {
       "word": "remote",
       "file": "audio/book2/lesson-66/03-remote-teacher-normal.wav",
-      "recognized": "Remote.",
+      "recognized": "Remote",
       "matches": true,
       "question_intonation_flag": false,
       "word_timestamps": [
         {
-          "word": " Remote.",
+          "word": " Remote",
           "start": 0.0,
           "end": 0.64,
-          "probability": 0.47408485412597656
+          "probability": 0.45
         }
       ]
     },
     {
       "word": "Pacific",
       "file": "audio/book2/lesson-66/04-pacific-teacher-normal.wav",
-      "recognized": "Pacific.",
+      "recognized": "Pacific",
       "matches": true,
       "question_intonation_flag": false,
       "word_timestamps": [
         {
-          "word": " Pacific.",
+          "word": " Pacific",
           "start": 0.0,
-          "end": 0.42,
-          "probability": 0.9096662998199463
+          "end": 0.48,
+          "probability": 0.902
         }
       ]
     },
@@ -73,8 +79,8 @@
         {
           "word": " Damage.",
           "start": 0.0,
-          "end": 0.88,
-          "probability": 0.7121995240449905
+          "end": 0.7,
+          "probability": 0.737
         }
       ]
     },
@@ -89,7 +95,7 @@
           "word": " Wreck",
           "start": 0.0,
           "end": 0.54,
-          "probability": 0.721046507358551
+          "probability": 0.71
         }
       ]
     },
@@ -104,7 +110,7 @@
           "word": " Rediscover.",
           "start": 0.0,
           "end": 0.9,
-          "probability": 0.8588459491729736
+          "probability": 0.857
         }
       ]
     },
@@ -119,7 +125,7 @@
           "word": " Aerial.",
           "start": 0.0,
           "end": 0.72,
-          "probability": 0.7792156636714935
+          "probability": 0.765
         }
       ]
     },
@@ -134,7 +140,7 @@
           "word": " Survey.",
           "start": 0.0,
           "end": 0.56,
-          "probability": 0.5036943554878235
+          "probability": 0.524
         }
       ]
     },
@@ -149,7 +155,7 @@
           "word": " Rescue",
           "start": 0.0,
           "end": 0.72,
-          "probability": 0.6894321441650391
+          "probability": 0.658
         }
       ]
     },
@@ -164,22 +170,22 @@
           "word": " Package",
           "start": 0.0,
           "end": 0.82,
-          "probability": 0.664481908082962
+          "probability": 0.668
         }
       ]
     },
     {
       "word": "enthusiast",
       "file": "audio/book2/lesson-66/12-enthusiast-teacher-normal.wav",
-      "recognized": "Enthusiast.",
+      "recognized": "Enthusiast",
       "matches": true,
       "question_intonation_flag": false,
       "word_timestamps": [
         {
-          "word": " Enthusiast.",
+          "word": " Enthusiast",
           "start": 0.0,
           "end": 1.12,
-          "probability": 0.7875354513525963
+          "probability": 0.781
         }
       ]
     },
@@ -194,7 +200,7 @@
           "word": " Restore",
           "start": 0.0,
           "end": 0.82,
-          "probability": 0.814443826675415
+          "probability": 0.844
         }
       ]
     },
@@ -208,8 +214,8 @@
         {
           "word": " Imagine.",
           "start": 0.0,
-          "end": 0.66,
-          "probability": 0.905123233795166
+          "end": 0.48,
+          "probability": 0.903
         }
       ]
     },
@@ -224,7 +230,7 @@
           "word": " Packing",
           "start": 0.0,
           "end": 0.6,
-          "probability": 0.6981205344200134
+          "probability": 0.687
         }
       ]
     },
@@ -239,7 +245,7 @@
           "word": " Colony.",
           "start": 0.0,
           "end": 0.78,
-          "probability": 0.6902709156274796
+          "probability": 0.69
         }
       ]
     },
@@ -254,7 +260,7 @@
           "word": " B",
           "start": 0.0,
           "end": 0.32,
-          "probability": 0.6018128395080566
+          "probability": 0.581
         }
       ]
     },
@@ -268,8 +274,8 @@
         {
           "word": " Hive",
           "start": 0.0,
-          "end": 0.74,
-          "probability": 0.4731876701116562
+          "end": 0.76,
+          "probability": 0.475
         }
       ]
     },
@@ -284,28 +290,22 @@
           "word": " Preserve",
           "start": 0.0,
           "end": 0.74,
-          "probability": 0.7493510246276855
+          "probability": 0.737
         }
       ]
     },
     {
       "word": "beeswax",
       "file": "audio/book2/lesson-66/20-beeswax-teacher-normal.wav",
-      "recognized": "Bees Wax.",
-      "matches": false,
+      "recognized": "beeswax.",
+      "matches": true,
       "question_intonation_flag": false,
       "word_timestamps": [
         {
-          "word": " Bees",
+          "word": " beeswax.",
           "start": 0.0,
-          "end": 0.66,
-          "probability": 0.46336713433265686
-        },
-        {
-          "word": " Wax.",
-          "start": 0.66,
-          "end": 1.1,
-          "probability": 0.6541596800088882
+          "end": 1.0,
+          "probability": 0.709
         }
       ]
     }

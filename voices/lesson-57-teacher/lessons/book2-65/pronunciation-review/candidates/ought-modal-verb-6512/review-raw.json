@@ -1,0 +1,47 @@
+{
+  "lesson": 65,
+  "mode": "raw",
+  "method": "faster-whisper-small",
+  "interval_status": "suggestions_require_boundary_review",
+  "clips": [
+    {
+      "file": "07-ought-en-raw.wav",
+      "word": "ought",
+      "language": "en",
+      "expected": "The modal verb: ought.",
+      "recognized": "The modal verb ought.",
+      "word_timestamps": [
+        {
+          "word": " The",
+          "start": 0.0,
+          "end": 0.64,
+          "probability": 0.5030138492584229
+        },
+        {
+          "word": " modal",
+          "start": 0.64,
+          "end": 1.06,
+          "probability": 0.9637188911437988
+        },
+        {
+          "word": " verb",
+          "start": 1.06,
+          "end": 1.66,
+          "probability": 0.9956771731376648
+        },
+        {
+          "word": " ought.",
+          "start": 1.66,
+          "end": 2.24,
+          "probability": 0.30748748779296875
+        }
+      ]
+    }
+  ],
+  "suggested_trims": {
+    "ought": [
+      1.91,
+      2.56
+    ]
+  }
+}

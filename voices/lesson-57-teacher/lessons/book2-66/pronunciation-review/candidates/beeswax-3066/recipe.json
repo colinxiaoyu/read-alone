@@ -1,0 +1,19 @@
+{
+  "book": 2,
+  "lesson": 66,
+  "title": "Sweet as honey!",
+  "voice_profile": "voices/lesson-57-teacher/profile.json",
+  "seed_base": 6600,
+  "english_text": {
+    "survey": "The noun: survey.",
+    "beeswax": "beeswax."
+  },
+  "chinese_seeds": {
+    "Pacific": 1066
+  },
+  "trim_file": "scripts/lesson-66-trims.json",
+  "raw_archive": "voices/lesson-57-teacher/lessons/book2-66/raw",
+  "english_seeds": {
+    "beeswax": 3066
+  }
+}

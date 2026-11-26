@@ -107,7 +107,9 @@
       "file": "08-authority-zh-raw.wav",
       "word": "authority",
       "language": "zh",
-      "text": "名词，(常用复数)当局。"
+      "text": "名词，常用复数，当局。",
+      "chinese_text_override": true,
+      "default_text": "名词，(常用复数)当局。"
     },
     {
       "file": "09-grass-seed-en-raw.wav",

@@ -1,0 +1,329 @@
+{
+  "lesson": 67,
+  "clips": [
+    {
+      "file": "audio/book2/lesson-67/01-volcano-teacher-slow.wav",
+      "peak": 0.819,
+      "duration_seconds": 1.6066666666666667,
+      "leading_silence_seconds": 0.21,
+      "trailing_silence_seconds": 0.207,
+      "finite_samples": true,
+      "no_clipping": true
+    },
+    {
+      "file": "audio/book2/lesson-67/01-volcano-teacher-normal.wav",
+      "peak": 0.8188,
+      "duration_seconds": 1.3438333333333334,
+      "leading_silence_seconds": 0.18,
+      "trailing_silence_seconds": 0.174,
+      "finite_samples": true,
+      "no_clipping": true
+    },
+    {
+      "file": "audio/book2/lesson-67/01-volcano-teacher-meaning.wav",
+      "peak": 0.6533,
+      "duration_seconds": 2.018666666666667,
+      "leading_silence_seconds": 0.16,
+      "trailing_silence_seconds": 0.159,
+      "finite_samples": true,
+      "no_clipping": true
+    },
+    {
+      "file": "audio/book2/lesson-67/02-active-teacher-slow.wav",
+      "peak": 0.8094,
+      "duration_seconds": 1.2131666666666667,
+      "leading_silence_seconds": 0.21,
+      "trailing_silence_seconds": 0.173,
+      "finite_samples": true,
+      "no_clipping": true
+    },
+    {
+      "file": "audio/book2/lesson-67/02-active-teacher-normal.wav",
+      "peak": 0.7177,
+      "duration_seconds": 1.0190416666666666,
+      "leading_silence_seconds": 0.18,
+      "trailing_silence_seconds": 0.149,
+      "finite_samples": true,
+      "no_clipping": true
+    },
+    {
+      "file": "audio/book2/lesson-67/02-active-teacher-meaning.wav",
+      "peak": 0.7158,
+      "duration_seconds": 1.7786666666666666,
+      "leading_silence_seconds": 0.12,
+      "trailing_silence_seconds": 0.099,
+      "finite_samples": true,
+      "no_clipping": true
+    },
+    {
+      "file": "audio/book2/lesson-67/03-kivu-teacher-slow.wav",
+      "peak": 0.7951,
+      "duration_seconds": 1.2291666666666667,
+      "leading_silence_seconds": 0.22,
+      "trailing_silence_seconds": 0.209,
+      "finite_samples": true,
+      "no_clipping": true
+    },
+    {
+      "file": "audio/book2/lesson-67/03-kivu-teacher-normal.wav",
+      "peak": 0.7889,
+      "duration_seconds": 1.032,
+      "leading_silence_seconds": 0.19,
+      "trailing_silence_seconds": 0.182,
+      "finite_samples": true,
+      "no_clipping": true
+    },
+    {
+      "file": "audio/book2/lesson-67/03-kivu-teacher-meaning.wav",
+      "peak": 0.544,
+      "duration_seconds": 1.9386666666666668,
+      "leading_silence_seconds": 0.09,
+      "trailing_silence_seconds": 0.149,
+      "finite_samples": true,
+      "no_clipping": true
+    },
+    {
+      "file": "audio/book2/lesson-67/04-congo-teacher-slow.wav",
+      "peak": 0.7307,
+      "duration_seconds": 1.2131666666666667,
+      "leading_silence_seconds": 0.22,
+      "trailing_silence_seconds": 0.213,
+      "finite_samples": true,
+      "no_clipping": true
+    },
+    {
+      "file": "audio/book2/lesson-67/04-congo-teacher-normal.wav",
+      "peak": 0.7285,
+      "duration_seconds": 1.0190416666666666,
+      "leading_silence_seconds": 0.18,
+      "trailing_silence_seconds": 0.179,
+      "finite_samples": true,
+      "no_clipping": true
+    },
+    {
+      "file": "audio/book2/lesson-67/04-congo-teacher-meaning.wav",
+      "peak": 0.6958,
+      "duration_seconds": 2.1586666666666665,
+      "leading_silence_seconds": 0.15,
+      "trailing_silence_seconds": 0.169,
+      "finite_samples": true,
+      "no_clipping": true
+    },
+    {
+      "file": "audio/book2/lesson-67/05-kituro-teacher-slow.wav",
+      "peak": 0.6654,
+      "duration_seconds": 1.5067916666666668,
+      "leading_silence_seconds": 0.22,
+      "trailing_silence_seconds": 0.227,
+      "finite_samples": true,
+      "no_clipping": true
+    },
+    {
+      "file": "audio/book2/lesson-67/05-kituro-teacher-normal.wav",
+      "peak": 0.6621,
+      "duration_seconds": 1.264875,
+      "leading_silence_seconds": 0.18,
+      "trailing_silence_seconds": 0.195,
+      "finite_samples": true,
+      "no_clipping": true
+    },
+    {
+      "file": "audio/book2/lesson-67/05-kituro-teacher-meaning.wav",
+      "peak": 0.5771,
+      "duration_seconds": 1.9986666666666666,
+      "leading_silence_seconds": 0.16,
+      "trailing_silence_seconds": 0.159,
+      "finite_samples": true,
+      "no_clipping": true
+    },
+    {
+      "file": "audio/book2/lesson-67/06-erupt-teacher-slow.wav",
+      "peak": 0.4693,
+      "duration_seconds": 1.2241666666666666,
+      "leading_silence_seconds": 0.2,
+      "trailing_silence_seconds": 0.254,
+      "finite_samples": true,
+      "no_clipping": true
+    },
+    {
+      "file": "audio/book2/lesson-67/06-erupt-teacher-normal.wav",
+      "peak": 0.4691,
+      "duration_seconds": 1.027,
+      "leading_silence_seconds": 0.17,
+      "trailing_silence_seconds": 0.217,
+      "finite_samples": true,
+      "no_clipping": true
+    },
+    {
+      "file": "audio/book2/lesson-67/06-erupt-teacher-meaning.wav",
+      "peak": 0.6247,
+      "duration_seconds": 1.7786666666666666,
+      "leading_silence_seconds": 0.1,
+      "trailing_silence_seconds": 0.099,
+      "finite_samples": true,
+      "no_clipping": true
+    },
+    {
+      "file": "audio/book2/lesson-67/07-violently-teacher-slow.wav",
+      "peak": 0.7992,
+      "duration_seconds": 1.8633333333333333,
+      "leading_silence_seconds": 0.21,
+      "trailing_silence_seconds": 0.193,
+      "finite_samples": true,
+      "no_clipping": true
+    },
+    {
+      "file": "audio/book2/lesson-67/07-violently-teacher-normal.wav",
+      "peak": 0.7965,
+      "duration_seconds": 1.5616666666666668,
+      "leading_silence_seconds": 0.17,
+      "trailing_silence_seconds": 0.162,
+      "finite_samples": true,
+      "no_clipping": true
+    },
+    {
+      "file": "audio/book2/lesson-67/07-violently-teacher-meaning.wav",
+      "peak": 0.8188,
+      "duration_seconds": 3.328666666666667,
+      "leading_silence_seconds": 0.1,
+      "trailing_silence_seconds": 0.159,
+      "finite_samples": true,
+      "no_clipping": true
+    },
+    {
+      "file": "audio/book2/lesson-67/08-manage-teacher-slow.wav",
+      "peak": 0.8186,
+      "duration_seconds": 1.3859583333333334,
+      "leading_silence_seconds": 0.21,
+      "trailing_silence_seconds": 0.236,
+      "finite_samples": true,
+      "no_clipping": true
+    },
+    {
+      "file": "audio/book2/lesson-67/08-manage-teacher-normal.wav",
+      "peak": 0.8198,
+      "duration_seconds": 1.1649583333333333,
+      "leading_silence_seconds": 0.18,
+      "trailing_silence_seconds": 0.195,
+      "finite_samples": true,
+      "no_clipping": true
+    },
+    {
+      "file": "audio/book2/lesson-67/08-manage-teacher-meaning.wav",
+      "peak": 0.8188,
+      "duration_seconds": 1.8286666666666667,
+      "leading_silence_seconds": 0.16,
+      "trailing_silence_seconds": 0.129,
+      "finite_samples": true,
+      "no_clipping": true
+    },
+    {
+      "file": "audio/book2/lesson-67/09-brilliant-teacher-slow.wav",
+      "peak": 0.7654,
+      "duration_seconds": 1.5327916666666668,
+      "leading_silence_seconds": 0.21,
+      "trailing_silence_seconds": 0.233,
+      "finite_samples": true,
+      "no_clipping": true
+    },
+    {
+      "file": "audio/book2/lesson-67/09-brilliant-teacher-normal.wav",
+      "peak": 0.778,
+      "duration_seconds": 1.287875,
+      "leading_silence_seconds": 0.18,
+      "trailing_silence_seconds": 0.198,
+      "finite_samples": true,
+      "no_clipping": true
+    },
+    {
+      "file": "audio/book2/lesson-67/09-brilliant-teacher-meaning.wav",
+      "peak": 0.736,
+      "duration_seconds": 2.268666666666667,
+      "leading_silence_seconds": 0.16,
+      "trailing_silence_seconds": 0.179,
+      "finite_samples": true,
+      "no_clipping": true
+    },
+    {
+      "file": "audio/book2/lesson-67/10-liquid-teacher-slow.wav",
+      "peak": 0.7226,
+      "duration_seconds": 1.36,
+      "leading_silence_seconds": 0.2,
+      "trailing_silence_seconds": 0.21,
+      "finite_samples": true,
+      "no_clipping": true
+    },
+    {
+      "file": "audio/book2/lesson-67/10-liquid-teacher-normal.wav",
+      "peak": 0.7224,
+      "duration_seconds": 1.1419583333333334,
+      "leading_silence_seconds": 0.18,
+      "trailing_silence_seconds": 0.182,
+      "finite_samples": true,
+      "no_clipping": true
+    },
+    {
+      "file": "audio/book2/lesson-67/10-liquid-teacher-meaning.wav",
+      "peak": 0.7427,
+      "duration_seconds": 2.2586666666666666,
+      "leading_silence_seconds": 0.12,
+      "trailing_silence_seconds": 0.109,
+      "finite_samples": true,
+      "no_clipping": true
+    },
+    {
+      "file": "audio/book2/lesson-67/11-escape-teacher-slow.wav",
+      "peak": 0.7922,
+      "duration_seconds": 1.3969583333333333,
+      "leading_silence_seconds": 0.2,
+      "trailing_silence_seconds": 0.247,
+      "finite_samples": true,
+      "no_clipping": true
+    },
+    {
+      "file": "audio/book2/lesson-67/11-escape-teacher-normal.wav",
+      "peak": 0.7833,
+      "duration_seconds": 1.1699583333333334,
+      "leading_silence_seconds": 0.18,
+      "trailing_silence_seconds": 0.2,
+      "finite_samples": true,
+      "no_clipping": true
+    },
+    {
+      "file": "audio/book2/lesson-67/11-escape-teacher-meaning.wav",
+      "peak": 0.8199,
+      "duration_seconds": 1.7186666666666666,
+      "leading_silence_seconds": 0.16,
+      "trailing_silence_seconds": 0.139,
+      "finite_samples": true,
+      "no_clipping": true
+    },
+    {
+      "file": "audio/book2/lesson-67/12-alive-teacher-slow.wav",
+      "peak": 0.734,
+      "duration_seconds": 1.4019583333333334,
+      "leading_silence_seconds": 0.23,
+      "trailing_silence_seconds": 0.182,
+      "finite_samples": true,
+      "no_clipping": true
+    },
+    {
+      "file": "audio/book2/lesson-67/12-alive-teacher-normal.wav",
+      "peak": 0.7649,
+      "duration_seconds": 1.1779166666666667,
+      "leading_silence_seconds": 0.19,
+      "trailing_silence_seconds": 0.158,
+      "finite_samples": true,
+      "no_clipping": true
+    },
+    {
+      "file": "audio/book2/lesson-67/12-alive-teacher-meaning.wav",
+      "peak": 0.7328,
+      "duration_seconds": 1.9786666666666666,
+      "leading_silence_seconds": 0.14,
+      "trailing_silence_seconds": 0.139,
+      "finite_samples": true,
+      "no_clipping": true
+    }
+  ]
+}

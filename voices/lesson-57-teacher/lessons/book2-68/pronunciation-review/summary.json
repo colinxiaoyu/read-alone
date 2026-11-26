@@ -1,0 +1,89 @@
+{
+ "lesson": 68,
+ "title": "Persistent",
+ "review_method": "faster-whisper-small (Linux review venv) on trimmed raw, slow and normal clips; RMS silence boundaries",
+ "english": {
+  "slow_exact_matches": 3,
+  "normal_exact_matches": 3,
+  "target_words": 3,
+  "question_mark_transcriptions": 0,
+  "accepted_transcription_variants": {}
+ },
+ "chinese": {
+  "entries_checked": 3,
+  "chinese_text_overrides": {},
+  "accepted_homophone_transcriptions": {}
+ },
+ "candidates": {
+  "english": {
+   "avoid": {
+    "The verb: avoid. 6802/1068/2068/3068": "no pause before target",
+    "avoid. 5068": "selected",
+    "avoid. 4068/6068": "ok"
+   },
+   "insist": {
+    "The verb: insist. 6804/1068/2068/3068": "ASR insists",
+    "insist. 5068": "selected",
+    "insist. 4068/6068": "ok"
+   }
+  }
+ },
+ "word_boundaries": {
+  "trim_file": "scripts/lesson-68-trims.json",
+  "raw_waveforms": "wave-boundaries.json"
+ },
+ "format": "24 kHz mono PCM16",
+ "no_clipping": true,
+ "automatic_review_complete": true,
+ "human_listening_signoff_recorded": false,
+ "selected_raw": [
+  {
+   "file": "01-persistent-en-raw.wav",
+   "word": "persistent",
+   "language": "en",
+   "text": "The adjective: persistent.",
+   "seed": 6800,
+   "sha256": "144566754307d20f5787b289369187ecf0f9ae4bd6fa03138e71b4a9258709b5"
+  },
+  {
+   "file": "01-persistent-zh-raw.wav",
+   "word": "persistent",
+   "language": "zh",
+   "text": "形容词，坚持的，固执的。",
+   "seed": 6801,
+   "sha256": "ace6edaf506cfdfc46ba3bc8ee48eae82f61777c1ec61232547416d9d4b3eb7f"
+  },
+  {
+   "file": "02-avoid-en-raw.wav",
+   "word": "avoid",
+   "language": "en",
+   "text": "avoid.",
+   "seed": 5068,
+   "sha256": "e5c6c5b4e362be005eeb9f3eb6c0d80ca2bcc4b9e00b84f62e1cfb9ea19a887e"
+  },
+  {
+   "file": "02-avoid-zh-raw.wav",
+   "word": "avoid",
+   "language": "zh",
+   "text": "动词，避开。",
+   "seed": 6803,
+   "sha256": "5c76dd0d329b9354a342ddb26c10b4f2f77b6c57efe3b378b28b8197f3905be4"
+  },
+  {
+   "file": "03-insist-en-raw.wav",
+   "word": "insist",
+   "language": "en",
+   "text": "insist.",
+   "seed": 5068,
+   "sha256": "ff2ee333ef257506a700c82e42e6650a168422502d59b7f2294d32f249cc4822"
+  },
+  {
+   "file": "03-insist-zh-raw.wav",
+   "word": "insist",
+   "language": "zh",
+   "text": "动词，坚持做。",
+   "seed": 6805,
+   "sha256": "182bbd79f00b1a5f9db86d7257d6c45ca4a96f44a48a5565af6020ff790e50b7"
+  }
+ ]
+}

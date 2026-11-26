@@ -1,0 +1,86 @@
+{
+  "lesson": 68,
+  "clips": [
+    {
+      "file": "audio/book2/lesson-68/01-persistent-teacher-slow.wav",
+      "peak": 0.5946,
+      "duration_seconds": 1.847375,
+      "leading_silence_seconds": 0.22,
+      "trailing_silence_seconds": 0.237,
+      "finite_samples": true,
+      "no_clipping": true
+    },
+    {
+      "file": "audio/book2/lesson-68/01-persistent-teacher-normal.wav",
+      "peak": 0.5972,
+      "duration_seconds": 1.5487083333333334,
+      "leading_silence_seconds": 0.18,
+      "trailing_silence_seconds": 0.199,
+      "finite_samples": true,
+      "no_clipping": true
+    },
+    {
+      "file": "audio/book2/lesson-68/01-persistent-teacher-meaning.wav",
+      "peak": 0.8188,
+      "duration_seconds": 2.6986666666666665,
+      "leading_silence_seconds": 0.14,
+      "trailing_silence_seconds": 0.169,
+      "finite_samples": true,
+      "no_clipping": true
+    },
+    {
+      "file": "audio/book2/lesson-68/02-avoid-teacher-slow.wav",
+      "peak": 0.7888,
+      "duration_seconds": 1.2131666666666667,
+      "leading_silence_seconds": 0.22,
+      "trailing_silence_seconds": 0.143,
+      "finite_samples": true,
+      "no_clipping": true
+    },
+    {
+      "file": "audio/book2/lesson-68/02-avoid-teacher-normal.wav",
+      "peak": 0.8001,
+      "duration_seconds": 1.0190416666666666,
+      "leading_silence_seconds": 0.18,
+      "trailing_silence_seconds": 0.119,
+      "finite_samples": true,
+      "no_clipping": true
+    },
+    {
+      "file": "audio/book2/lesson-68/02-avoid-teacher-meaning.wav",
+      "peak": 0.6923,
+      "duration_seconds": 1.4586666666666666,
+      "leading_silence_seconds": 0.07,
+      "trailing_silence_seconds": 0.139,
+      "finite_samples": true,
+      "no_clipping": true
+    },
+    {
+      "file": "audio/book2/lesson-68/03-insist-teacher-slow.wav",
+      "peak": 0.812,
+      "duration_seconds": 1.54875,
+      "leading_silence_seconds": 0.22,
+      "trailing_silence_seconds": 0.179,
+      "finite_samples": true,
+      "no_clipping": true
+    },
+    {
+      "file": "audio/book2/lesson-68/03-insist-teacher-normal.wav",
+      "peak": 0.8199,
+      "duration_seconds": 1.297875,
+      "leading_silence_seconds": 0.18,
+      "trailing_silence_seconds": 0.148,
+      "finite_samples": true,
+      "no_clipping": true
+    },
+    {
+      "file": "audio/book2/lesson-68/03-insist-teacher-meaning.wav",
+      "peak": 0.5903,
+      "duration_seconds": 1.6186666666666667,
+      "leading_silence_seconds": 0.07,
+      "trailing_silence_seconds": 0.129,
+      "finite_samples": true,
+      "no_clipping": true
+    }
+  ]
+}

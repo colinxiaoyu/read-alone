@@ -1,0 +1,35 @@
+{
+  "lesson": 66,
+  "mode": "raw",
+  "method": "faster-whisper-small",
+  "interval_status": "suggestions_require_boundary_review",
+  "clips": [
+    {
+      "file": "20-beeswax-en-raw.wav",
+      "word": "beeswax",
+      "language": "en",
+      "expected": "beeswax.",
+      "recognized": "Beast Wax.",
+      "word_timestamps": [
+        {
+          "word": " Beast",
+          "start": 0.0,
+          "end": 0.54,
+          "probability": 0.3987250328063965
+        },
+        {
+          "word": " Wax.",
+          "start": 0.54,
+          "end": 1.04,
+          "probability": 0.8078336417675018
+        }
+      ]
+    }
+  ],
+  "suggested_trims": {
+    "beeswax": [
+      0,
+      1.2
+    ]
+  }
+}

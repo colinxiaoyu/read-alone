@@ -1,0 +1,148 @@
+{
+  "book": 2,
+  "lesson": 69,
+  "title": "But not murder!",
+  "voices": {
+    "english": "lesson-57-teacher",
+    "chinese": "lesson-57-teacher"
+  },
+  "voice_labels": {
+    "english": "老师音色慢读",
+    "chinese": "老师音色普通话"
+  },
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "words": [
+    {
+      "id": "book2-69-01",
+      "word": "murder",
+      "phonetic": "[ 'mə:də ]",
+      "pos": "n.",
+      "meaning": "谋杀",
+      "audio": {
+        "slow": "audio/book2/lesson-69/01-murder-teacher-slow.wav",
+        "normal": "audio/book2/lesson-69/01-murder-teacher-normal.wav",
+        "meaning": "audio/book2/lesson-69/01-murder-teacher-meaning.wav"
+      }
+    },
+    {
+      "id": "book2-69-02",
+      "word": "instruct",
+      "phonetic": "[ in'strʌkt ]",
+      "pos": "v.",
+      "meaning": "命令，指示",
+      "audio": {
+        "slow": "audio/book2/lesson-69/02-instruct-teacher-slow.wav",
+        "normal": "audio/book2/lesson-69/02-instruct-teacher-normal.wav",
+        "meaning": "audio/book2/lesson-69/02-instruct-teacher-meaning.wav"
+      }
+    },
+    {
+      "id": "book2-69-03",
+      "word": "acquire",
+      "phonetic": "[ ə'kwaiə ]",
+      "pos": "v.",
+      "meaning": "取得，获得",
+      "audio": {
+        "slow": "audio/book2/lesson-69/03-acquire-teacher-slow.wav",
+        "normal": "audio/book2/lesson-69/03-acquire-teacher-normal.wav",
+        "meaning": "audio/book2/lesson-69/03-acquire-teacher-meaning.wav"
+      }
+    },
+    {
+      "id": "book2-69-04",
+      "word": "confidence",
+      "phonetic": "[ 'kɔnfidəns ]",
+      "pos": "n.",
+      "meaning": "信心",
+      "audio": {
+        "slow": "audio/book2/lesson-69/04-confidence-teacher-slow.wav",
+        "normal": "audio/book2/lesson-69/04-confidence-teacher-normal.wav",
+        "meaning": "audio/book2/lesson-69/04-confidence-teacher-meaning.wav"
+      }
+    },
+    {
+      "id": "book2-69-05",
+      "word": "examiner",
+      "phonetic": "[ ig'zæminə ]",
+      "pos": "n.",
+      "meaning": "主考人",
+      "audio": {
+        "slow": "audio/book2/lesson-69/05-examiner-teacher-slow.wav",
+        "normal": "audio/book2/lesson-69/05-examiner-teacher-normal.wav",
+        "meaning": "audio/book2/lesson-69/05-examiner-teacher-meaning.wav"
+      }
+    },
+    {
+      "id": "book2-69-06",
+      "word": "suppose",
+      "phonetic": "[ sə'pəuz ]",
+      "pos": "v.",
+      "meaning": "假设",
+      "audio": {
+        "slow": "audio/book2/lesson-69/06-suppose-teacher-slow.wav",
+        "normal": "audio/book2/lesson-69/06-suppose-teacher-normal.wav",
+        "meaning": "audio/book2/lesson-69/06-suppose-teacher-meaning.wav"
+      }
+    },
+    {
+      "id": "book2-69-07",
+      "word": "tap",
+      "phonetic": "[ tæp ]",
+      "pos": "v.",
+      "meaning": "轻敲",
+      "audio": {
+        "slow": "audio/book2/lesson-69/07-tap-teacher-slow.wav",
+        "normal": "audio/book2/lesson-69/07-tap-teacher-normal.wav",
+        "meaning": "audio/book2/lesson-69/07-tap-teacher-meaning.wav"
+      }
+    },
+    {
+      "id": "book2-69-08",
+      "word": "react",
+      "phonetic": "[ ri'ækt ]",
+      "pos": "v.",
+      "meaning": "反应",
+      "audio": {
+        "slow": "audio/book2/lesson-69/08-react-teacher-slow.wav",
+        "normal": "audio/book2/lesson-69/08-react-teacher-normal.wav",
+        "meaning": "audio/book2/lesson-69/08-react-teacher-meaning.wav"
+      }
+    },
+    {
+      "id": "book2-69-09",
+      "word": "brake",
+      "phonetic": "[ breik ]",
+      "pos": "n.",
+      "meaning": "刹车",
+      "audio": {
+        "slow": "audio/book2/lesson-69/09-brake-teacher-slow.wav",
+        "normal": "audio/book2/lesson-69/09-brake-teacher-normal.wav",
+        "meaning": "audio/book2/lesson-69/09-brake-teacher-meaning.wav"
+      }
+    },
+    {
+      "id": "book2-69-10",
+      "word": "pedal",
+      "phonetic": "[ 'pedəl ]",
+      "pos": "n.",
+      "meaning": "踏板",
+      "audio": {
+        "slow": "audio/book2/lesson-69/10-pedal-teacher-slow.wav",
+        "normal": "audio/book2/lesson-69/10-pedal-teacher-normal.wav",
+        "meaning": "audio/book2/lesson-69/10-pedal-teacher-meaning.wav"
+      }
+    },
+    {
+      "id": "book2-69-11",
+      "word": "mournful",
+      "phonetic": "[ 'mɔ:nful ]",
+      "pos": "adj.",
+      "meaning": "悲哀的",
+      "audio": {
+        "slow": "audio/book2/lesson-69/11-mournful-teacher-slow.wav",
+        "normal": "audio/book2/lesson-69/11-mournful-teacher-normal.wav",
+        "meaning": "audio/book2/lesson-69/11-mournful-teacher-meaning.wav"
+      }
+    }
+  ]
+}

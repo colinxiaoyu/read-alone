@@ -1,0 +1,43 @@
+{
+ "book": 2,
+ "lesson": 68,
+ "title": "Persistent",
+ "generated_at_utc": "2026-11-26T15:52:36.338954+00:00",
+ "voice_profile": "voices/lesson-57-teacher/profile.json",
+ "recipe": "voices/lesson-57-teacher/recipes/book2-68.json",
+ "trim_file": "scripts/lesson-68-trims.json",
+ "raw_archive": "voices/lesson-57-teacher/lessons/book2-68/raw",
+ "public_data": "public/data/book2/lesson-68.json",
+ "manifest": "public/audio/book2/lesson-68/generation.json",
+ "words": 3,
+ "word_clips": 9,
+ "raw_clips": 6,
+ "full_audio_duration_seconds": 27.450916666666668,
+ "chinese_text_overrides": {},
+ "checks": {
+  "unit_tests": {
+   "command": "npm test (macOS)",
+   "passed": 20,
+   "failed": 0
+  },
+  "builds": {
+   "macOS": "npm run build passed"
+  },
+  "audio_format_hashes_and_sequence": "validation.json",
+  "dist_matches_public": "dist-validation.json",
+  "browser": "browser-check.json",
+  "pronunciation": "pronunciation-review/summary.json",
+  "archived_raw_byte_identical_reproduction": true,
+  "lessons_62_66_byte_identical_reproduction_after_script_change": true
+ },
+ "files": {
+  "public/data/book2/lesson-68.json": "a886e9c403123d0a17d9bc17a0cb67629104c3af2bc6364d691f48838feabf93",
+  "public/audio/book2/lesson-68/generation.json": "d1143d87707741b5574bc924fa9165e8f428e442b8c64da3c49fd209f0d85782",
+  "public/audio/book2/lesson-68/lesson-68-full.wav": "b4372385ce1a638dc23df0f3f1f857ef9adb875d72d44830abcde1a45faf5602",
+  "voices/lesson-57-teacher/recipes/book2-68.json": "c8ed8c7e1b4784f292f121ea6049763e91ae505f268ac279a68e1c54417c1cc1",
+  "scripts/lesson-68-trims.json": "2e70cea4e220924719550ac8bdca9086bc59fe1cae310eb9060bd8a03f5cfb2f",
+  "scripts/generate_cloned_audio.py": "922905401a1d5fb44689ca3830faab297a890175685eafb76993ae6efd1c3191",
+  "scripts/validate_lesson_audio.py": "977df22be3e5bfab661c41f4fac6e08e0dcd1092f236cf8e4326c2775ba7d29f",
+  "src/lessons.js": "bc849afe6b7a8ad353fcd12c536ef35396de4a23e4419c3c48747b9880c145e9"
+ }
+}

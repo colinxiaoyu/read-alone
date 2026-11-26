@@ -1,0 +1,20 @@
+[
+ {
+  "word": "persistent",
+  "kind": "normal",
+  "recognized": "persistent",
+  "strict_match": true
+ },
+ {
+  "word": "avoid",
+  "kind": "normal",
+  "recognized": "Avoid.",
+  "strict_match": true
+ },
+ {
+  "word": "insist",
+  "kind": "normal",
+  "recognized": "Insist!",
+  "strict_match": true
+ }
+]

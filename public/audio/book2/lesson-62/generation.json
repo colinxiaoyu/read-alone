@@ -107,7 +107,9 @@
       "file": "08-authority-zh-raw.wav",
       "word": "authority",
       "language": "zh",
-      "text": "名词，(常用复数)当局。"
+      "text": "名词，常用复数，当局。",
+      "chinese_text_override": true,
+      "default_text": "名词，(常用复数)当局。"
     },
     {
       "file": "09-grass-seed-en-raw.wav",
@@ -541,15 +543,17 @@
     },
     {
       "file": "audio/book2/lesson-62/08-authority-teacher-meaning.wav",
-      "text": "名词，(常用复数)当局。",
+      "text": "名词，常用复数，当局。",
       "voice": "lesson-57-teacher",
       "language": "zh",
       "speed": 1.0,
-      "duration": 2.899,
-      "sha256": "28995d07ce1c3535ada6a0b24c077308d51fbf652bc881e4d29533564cb065c6",
-      "synthesis_text": "名词，(常用复数)当局。",
-      "raw_sha256": "63084fe634099c6ad23ab7f5014d5a4e41538be04b8f221ad7ac182cac157559",
-      "word_interval": null
+      "duration": 2.739,
+      "sha256": "f8e8779139d8bc19a2701a0308a48aaa36639b3182674d8159fc37ec55f85f22",
+      "synthesis_text": "名词，常用复数，当局。",
+      "raw_sha256": "0cada0d80821fd9ab743e0219e031ba6c08eb95a9359112d5e7d8b9726d038d7",
+      "word_interval": null,
+      "chinese_text_override": true,
+      "default_text": "名词，(常用复数)当局。"
     },
     {
       "file": "audio/book2/lesson-62/09-grass-seed-teacher-slow.wav",
@@ -848,6 +852,6 @@
   ],
   "full_audio": {
     "file": "audio/book2/lesson-62/lesson-62-full.wav",
-    "sha256": "a81ad02ea8c851f66b8a922bd0cab91fadb3d0b25b666eb6a734a1f6a1232353"
+    "sha256": "852f13cbba21039a7d4c3c2079253d39673fb3d0a712c2e932019ae9f642c96f"
   }
 }

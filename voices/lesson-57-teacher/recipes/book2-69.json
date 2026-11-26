@@ -1,0 +1,24 @@
+{
+  "book": 2,
+  "lesson": 69,
+  "title": "But not murder!",
+  "voice_profile": "voices/lesson-57-teacher/profile.json",
+  "seed_base": 6900,
+  "english_text": {
+    "react": "react."
+  },
+  "english_seeds": {
+    "acquire": 1069,
+    "confidence": 1069,
+    "react": 4069
+  },
+  "chinese_seeds": {
+    "examiner": 1069,
+    "mournful": 1069
+  },
+  "trim_file": "scripts/lesson-69-trims.json",
+  "raw_archive": "voices/lesson-57-teacher/lessons/book2-69/raw",
+  "approved_manifest": "public/audio/book2/lesson-69/generation.json",
+  "review_report": "voices/lesson-57-teacher/lessons/book2-69/raw/review-final.json",
+  "pronunciation_review": "voices/lesson-57-teacher/lessons/book2-69/pronunciation-review/summary.json"
+}

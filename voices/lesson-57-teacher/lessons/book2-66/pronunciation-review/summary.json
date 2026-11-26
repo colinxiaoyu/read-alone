@@ -1,7 +1,7 @@
 {
   "lesson": 66,
   "title": "Sweet as honey!",
-  "review_method": "faster-whisper-small with RMS, frequency-energy and waveform boundary checks",
+  "review_method": "faster-whisper-small (Mac, int8, 1 thread) with RMS, high-frequency energy, f0 and waveform boundary checks",
   "english": {
     "slow_exact_matches": 19,
     "normal_exact_matches": 18,
@@ -9,15 +9,16 @@
     "question_mark_transcriptions": 0,
     "accepted_transcription_variants": {
       "bee": {
-        "slow": "B.",
+        "slow": "B",
         "normal": "B",
         "reason": "Same pronunciation /biː/."
       },
-      "beeswax": {
-        "normal": "Bees Wax.",
-        "reason": "ASR split the compound into two tokens."
+      "Lancaster": {
+        "normal": "Lang Caster",
+        "reason": "ASR split the word; slow is an exact match and the syllables are complete."
       }
-    }
+    },
+    "asr_results": "final-asr-2026-11-26.json"
   },
   "chinese": {
     "entries_checked": 20,
@@ -29,8 +30,33 @@
     "accepted_homophone_transcriptions": {
       "bee": "名詞封",
       "hive": "名詞封房",
-      "beeswax": "名詞 瘋辣"
-    }
+      "beeswax": "名詞 瘋辣",
+      "bomber": "名詞烘炸雞",
+      "wreck": "名詞《禅海》"
+    },
+    "final_recognized": {
+      "Lancaster": "名詞《蘭開斯特》",
+      "bomber": "名詞烘炸雞",
+      "remote": "形容詞偏僻的",
+      "Pacific": "名詞太平洋",
+      "damage": "動詞毀壞",
+      "wreck": "名詞《禅海》",
+      "rediscover": "動詞重新發現",
+      "aerial": "形容詞 航空的",
+      "survey": "名詞調查",
+      "rescue": "動詞 營救",
+      "package": "動詞把打包",
+      "enthusiast": "名詞熱心人",
+      "restore": "動詞修復",
+      "imagine": "動詞想像",
+      "packing": "名詞包裝箱",
+      "colony": "名詞群",
+      "bee": "名詞封",
+      "hive": "名詞 封房",
+      "preserve": "動詞保護",
+      "beeswax": "名詞瘋辣"
+    },
+    "package_ellipsis": "「把…打包」读作「把」+约 0.3 s 停顿+「打包」，省略号未被读出；「打」偏弱，待试听。"
   },
   "word_boundaries": {
     "trim_file": "scripts/lesson-66-trims.json",
@@ -41,7 +67,32 @@
       "onset_seconds": 0.715,
       "first_vowel_peak_rms": 0.0434,
       "second_vowel_peak_rms": 0.0282
-    }
+    },
+    "changes_2026_11_26": {
+      "damage": {
+        "before": [
+          0.975,
+          1.84
+        ],
+        "after": [
+          1.21,
+          1.84
+        ],
+        "reason": "raw 1.14–1.19 s 有一段与词分离的浊音杂音（f0 166→141 Hz，约 −20 dB），其后 1.20–1.245 s 静音，1.25 s 才是 /d/ 除阻；新起点落在静音里。"
+      },
+      "beeswax": {
+        "before": [
+          0.9,
+          2.0
+        ],
+        "after": [
+          1.0,
+          2.0
+        ],
+        "reason": "raw 0.90–0.96 s 是上文 noun 的鼻音尾巴（f0 223→195 Hz，与 noun 连续），已切掉；1.00–1.075 s 的 /b/ 前浊音保留，切到 1.075 时 ASR 变成 “These Wax”。"
+      }
+    },
+    "raw_waveforms_note": "wave-boundaries.json 与 signal-details.json 是按旧 trims 测的；damage、beeswax 的新边界见 changes_2026_11_26。"
   },
   "format": "24 kHz mono PCM16",
   "no_clipping": true,
@@ -377,5 +428,21 @@
     "format": "24 kHz mono PCM16",
     "hashes_and_playback_sequence": "verified",
     "approved_audio_identical": true
-  }
+  },
+  "beeswax_candidates": {
+    "directory": "candidates/beeswax-<seed>/",
+    "text": "beeswax.",
+    "final_pipeline_asr": {
+      "1066": "Peace Wax. / Peace Wax.",
+      "2066": "beeswax / beeswax",
+      "4066": "Beast Wax / Beeswax",
+      "5066": "Peace Wax. / Peace Wax.",
+      "6638": "Peace Wax! / Peace Wax.",
+      "7066": "Be Swax! / Be Swax!",
+      "8066": "Beast Wax / Beast Wax",
+      "3066": "not finalized; raw f0 323→413 Hz"
+    },
+    "status": "not adopted; for listening"
+  },
+  "audit": "docs/review/2026-11-26-lesson-62-66-audio-audit.md"
 }

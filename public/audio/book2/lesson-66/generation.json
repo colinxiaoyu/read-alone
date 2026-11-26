@@ -449,12 +449,12 @@
       "voice": "lesson-57-teacher",
       "language": "en",
       "speed": 0.72,
-      "duration": 1.334,
-      "sha256": "9d2d06dc4590395e4e3fa4247ce02d285f2be8c3bff2669d23e0e996eada950d",
+      "duration": 1.119,
+      "sha256": "f68a3ae2b01e1f8a83cab1cc188833051848007791303f068f3e497d8bdd7633",
       "synthesis_text": "The verb: damage.",
       "raw_sha256": "43e2e3e60774603b7e521c0d6b34224c42af5f3274f9e349a3ff39c6b6a57c9a",
       "word_interval": [
-        0.975,
+        1.21,
         1.84
       ]
     },
@@ -464,12 +464,12 @@
       "voice": "lesson-57-teacher",
       "language": "en",
       "speed": 0.86,
-      "duration": 1.119,
-      "sha256": "e313727f5ec2f780777fcdf509e5ad8831c1e8e0250abed5a323df2d6f48bba6",
+      "duration": 0.937,
+      "sha256": "688a0b89e17e1b599f80d21df0c430be5bd443104f2940bbe111258384c2dffb",
       "synthesis_text": "The verb: damage.",
       "raw_sha256": "43e2e3e60774603b7e521c0d6b34224c42af5f3274f9e349a3ff39c6b6a57c9a",
       "word_interval": [
-        0.975,
+        1.21,
         1.84
       ]
     },
@@ -1079,12 +1079,12 @@
       "voice": "lesson-57-teacher",
       "language": "en",
       "speed": 0.72,
-      "duration": 1.768,
-      "sha256": "5848be878bb015757de3b93f4ca414741b92e94821383670055dc6967c0c8063",
+      "duration": 1.633,
+      "sha256": "0adb87f529b026c3f6083352b961c7a9eb1af21d45dd44a3703f7466000d6cc7",
       "synthesis_text": "The noun: beeswax.",
       "raw_sha256": "8c82da62acf97f994bd9307c4c0016876312186031e673c809f0f4beaf8b6c12",
       "word_interval": [
-        0.9,
+        1.0,
         2.0
       ]
     },
@@ -1094,12 +1094,12 @@
       "voice": "lesson-57-teacher",
       "language": "en",
       "speed": 0.86,
-      "duration": 1.485,
-      "sha256": "ed04f6f93c57e4da50b4eb8a6fd2afee303db65fc5b3e03e95890a077e29a39b",
+      "duration": 1.37,
+      "sha256": "ebf9afa1685a3e941792fe1055670c55077049a5e27796d3d027c92fad340719",
       "synthesis_text": "The noun: beeswax.",
       "raw_sha256": "8c82da62acf97f994bd9307c4c0016876312186031e673c809f0f4beaf8b6c12",
       "word_interval": [
-        0.9,
+        1.0,
         2.0
       ]
     },
@@ -1118,6 +1118,6 @@
   ],
   "full_audio": {
     "file": "audio/book2/lesson-66/lesson-66-full.wav",
-    "sha256": "1a82b20d7265fb1566db84aeb9ff4fd721b359dd25b1bc6b16665ff1ca728c09"
+    "sha256": "dab80f58cd1ad9a40d5bdd452c643a41562e21504052c05fe0f9c5dc040273c6"
   }
 }

@@ -1,0 +1,98 @@
+[
+ {
+  "word": "bullfight",
+  "kind": "normal",
+  "recognized": "Bullfight!",
+  "strict_match": true
+ },
+ {
+  "word": "drunk",
+  "kind": "normal",
+  "recognized": "Drunk",
+  "strict_match": true
+ },
+ {
+  "word": "wander",
+  "kind": "normal",
+  "recognized": "Wander.",
+  "strict_match": true
+ },
+ {
+  "word": "ring",
+  "kind": "normal",
+  "recognized": "Ring",
+  "strict_match": true
+ },
+ {
+  "word": "unaware",
+  "kind": "normal",
+  "recognized": "Unaware",
+  "strict_match": true
+ },
+ {
+  "word": "bull",
+  "kind": "normal",
+  "recognized": "Bull",
+  "strict_match": true
+ },
+ {
+  "word": "matador",
+  "kind": "normal",
+  "recognized": "Matador",
+  "strict_match": true
+ },
+ {
+  "word": "remark",
+  "kind": "normal",
+  "recognized": "Remark.",
+  "strict_match": true
+ },
+ {
+  "word": "apparently",
+  "kind": "normal",
+  "recognized": "Apparently.",
+  "strict_match": true
+ },
+ {
+  "word": "sensitive",
+  "kind": "normal",
+  "recognized": "Sensitive",
+  "strict_match": true
+ },
+ {
+  "word": "criticism",
+  "kind": "normal",
+  "recognized": "criticism.",
+  "strict_match": true
+ },
+ {
+  "word": "charge",
+  "kind": "normal",
+  "recognized": "Charge",
+  "strict_match": true
+ },
+ {
+  "word": "clumsily",
+  "kind": "normal",
+  "recognized": "Clumsily.",
+  "strict_match": true
+ },
+ {
+  "word": "bow",
+  "kind": "normal",
+  "recognized": "Bow.",
+  "strict_match": true
+ },
+ {
+  "word": "safety",
+  "kind": "normal",
+  "recognized": "Safety.",
+  "strict_match": true
+ },
+ {
+  "word": "sympathetically",
+  "kind": "normal",
+  "recognized": "sympathetically.",
+  "strict_match": true
+ }
+]

@@ -1,0 +1,41 @@
+{
+  "lesson": 65,
+  "mode": "raw",
+  "method": "faster-whisper-small",
+  "interval_status": "suggestions_require_boundary_review",
+  "clips": [
+    {
+      "file": "07-ought-en-raw.wav",
+      "word": "ought",
+      "language": "en",
+      "expected": "You ought to.",
+      "recognized": "You ought to.",
+      "word_timestamps": [
+        {
+          "word": " You",
+          "start": 0.0,
+          "end": 0.36,
+          "probability": 0.6500832438468933
+        },
+        {
+          "word": " ought",
+          "start": 0.36,
+          "end": 0.66,
+          "probability": 0.8030990958213806
+        },
+        {
+          "word": " to.",
+          "start": 0.66,
+          "end": 0.96,
+          "probability": 0.9827609658241272
+        }
+      ]
+    }
+  ],
+  "suggested_trims": {
+    "ought": [
+      0.36,
+      1.12
+    ]
+  }
+}

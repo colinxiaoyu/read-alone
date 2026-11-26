@@ -4,6 +4,10 @@ export const lessons = [
   { lesson: 64, title: 'The Channel Tunnel' },
   { lesson: 65, title: 'Jumbo versus the police' },
   { lesson: 66, title: 'Sweet as honey!' },
+  { lesson: 67, title: 'Volcanoes' },
+  { lesson: 68, title: 'Persistent' },
+  { lesson: 69, title: 'But not murder!' },
+  { lesson: 70, title: 'Red for danger' },
 ];
 
 const storageKey = 'read-alone.lesson.v1';

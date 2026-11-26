@@ -1,0 +1,52 @@
+{
+  "book": 2,
+  "lesson": 68,
+  "title": "Persistent",
+  "voices": {
+    "english": "lesson-57-teacher",
+    "chinese": "lesson-57-teacher"
+  },
+  "voice_labels": {
+    "english": "老师音色慢读",
+    "chinese": "老师音色普通话"
+  },
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "words": [
+    {
+      "id": "book2-68-01",
+      "word": "persistent",
+      "phonetic": "[ pə'sistənt ]",
+      "pos": "adj.",
+      "meaning": "坚持的，固执的",
+      "audio": {
+        "slow": "audio/book2/lesson-68/01-persistent-teacher-slow.wav",
+        "normal": "audio/book2/lesson-68/01-persistent-teacher-normal.wav",
+        "meaning": "audio/book2/lesson-68/01-persistent-teacher-meaning.wav"
+      }
+    },
+    {
+      "id": "book2-68-02",
+      "word": "avoid",
+      "phonetic": "[ ə'vɔid ]",
+      "pos": "v.",
+      "meaning": "避开",
+      "audio": {
+        "slow": "audio/book2/lesson-68/02-avoid-teacher-slow.wav",
+        "normal": "audio/book2/lesson-68/02-avoid-teacher-normal.wav",
+        "meaning": "audio/book2/lesson-68/02-avoid-teacher-meaning.wav"
+      }
+    },
+    {
+      "id": "book2-68-03",
+      "word": "insist",
+      "phonetic": "[ in'sist ]",
+      "pos": "v.",
+      "meaning": "坚持做",
+      "audio": {
+        "slow": "audio/book2/lesson-68/03-insist-teacher-slow.wav",
+        "normal": "audio/book2/lesson-68/03-insist-teacher-normal.wav",
+        "meaning": "audio/book2/lesson-68/03-insist-teacher-meaning.wav"
+      }
+    }
+  ]
+}

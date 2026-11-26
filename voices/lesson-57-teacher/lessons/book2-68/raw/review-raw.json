@@ -1,0 +1,214 @@
+{
+  "lesson": 68,
+  "mode": "raw",
+  "method": "faster-whisper-small",
+  "interval_status": "suggestions_require_boundary_review",
+  "clips": [
+    {
+      "file": "01-persistent-en-raw.wav",
+      "word": "persistent",
+      "language": "en",
+      "expected": "The adjective: persistent.",
+      "recognized": "The Adjective Persistent",
+      "word_timestamps": [
+        {
+          "word": " The",
+          "start": 0.0,
+          "end": 0.7,
+          "probability": 0.6517826914787292
+        },
+        {
+          "word": " Adjective",
+          "start": 0.7,
+          "end": 1.46,
+          "probability": 0.7339198887348175
+        },
+        {
+          "word": " Persistent",
+          "start": 1.46,
+          "end": 2.46,
+          "probability": 0.5783414840698242
+        }
+      ]
+    },
+    {
+      "file": "01-persistent-zh-raw.wav",
+      "word": "persistent",
+      "language": "zh",
+      "expected": "形容词，坚持的，固执的。",
+      "recognized": "形容詞 堅持的 固執的",
+      "word_timestamps": [
+        {
+          "word": "形",
+          "start": 0.0,
+          "end": 0.7,
+          "probability": 0.9962100982666016
+        },
+        {
+          "word": "容",
+          "start": 0.7,
+          "end": 0.84,
+          "probability": 0.9988002777099609
+        },
+        {
+          "word": "詞",
+          "start": 0.84,
+          "end": 1.14,
+          "probability": 0.8615857660770416
+        },
+        {
+          "word": " 堅",
+          "start": 1.46,
+          "end": 1.64,
+          "probability": 0.9604455828666687
+        },
+        {
+          "word": "持",
+          "start": 1.64,
+          "end": 1.92,
+          "probability": 0.997765064239502
+        },
+        {
+          "word": "的",
+          "start": 1.92,
+          "end": 2.08,
+          "probability": 0.8659185171127319
+        },
+        {
+          "word": " 固",
+          "start": 2.36,
+          "end": 2.5,
+          "probability": 0.9808183014392853
+        },
+        {
+          "word": "執",
+          "start": 2.5,
+          "end": 2.7,
+          "probability": 0.963508665561676
+        },
+        {
+          "word": "的",
+          "start": 2.7,
+          "end": 2.84,
+          "probability": 0.9888733625411987
+        }
+      ]
+    },
+    {
+      "file": "02-avoid-en-raw.wav",
+      "word": "avoid",
+      "language": "en",
+      "expected": "avoid.",
+      "recognized": "Avoid.",
+      "word_timestamps": [
+        {
+          "word": " Avoid.",
+          "start": 0.0,
+          "end": 0.62,
+          "probability": 0.7101061344146729
+        }
+      ]
+    },
+    {
+      "file": "02-avoid-zh-raw.wav",
+      "word": "avoid",
+      "language": "zh",
+      "expected": "动词，避开。",
+      "recognized": "動詞避開",
+      "word_timestamps": [
+        {
+          "word": "動",
+          "start": 0.0,
+          "end": 0.14,
+          "probability": 0.5157772302627563
+        },
+        {
+          "word": "詞",
+          "start": 0.14,
+          "end": 0.52,
+          "probability": 0.9936973750591278
+        },
+        {
+          "word": "避",
+          "start": 0.52,
+          "end": 0.84,
+          "probability": 0.8789209127426147
+        },
+        {
+          "word": "開",
+          "start": 0.84,
+          "end": 1.06,
+          "probability": 0.9995025396347046
+        }
+      ]
+    },
+    {
+      "file": "03-insist-en-raw.wav",
+      "word": "insist",
+      "language": "en",
+      "expected": "insist.",
+      "recognized": "Insist.",
+      "word_timestamps": [
+        {
+          "word": " Insist.",
+          "start": 0.0,
+          "end": 1.04,
+          "probability": 0.6563544720411301
+        }
+      ]
+    },
+    {
+      "file": "03-insist-zh-raw.wav",
+      "word": "insist",
+      "language": "zh",
+      "expected": "动词，坚持做。",
+      "recognized": "動詞 堅持做",
+      "word_timestamps": [
+        {
+          "word": "動",
+          "start": 0.0,
+          "end": 0.12,
+          "probability": 0.665877103805542
+        },
+        {
+          "word": "詞",
+          "start": 0.12,
+          "end": 0.48,
+          "probability": 0.9875219762325287
+        },
+        {
+          "word": " 堅",
+          "start": 0.66,
+          "end": 0.84,
+          "probability": 0.9842890501022339
+        },
+        {
+          "word": "持",
+          "start": 0.84,
+          "end": 1.06,
+          "probability": 0.9980005621910095
+        },
+        {
+          "word": "做",
+          "start": 1.06,
+          "end": 1.28,
+          "probability": 0.7216465473175049
+        }
+      ]
+    }
+  ],
+  "suggested_trims": {
+    "persistent": [
+      1.635,
+      2.88
+    ],
+    "avoid": [
+      0,
+      0.88
+    ],
+    "insist": [
+      0,
+      1.12
+    ]
+  }
+}

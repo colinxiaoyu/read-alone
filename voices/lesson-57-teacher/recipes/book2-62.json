@@ -24,6 +24,9 @@
     "patch": "patch.",
     "blacken": "blacken."
   },
+  "chinese_text": {
+    "authority": "名词，常用复数，当局。"
+  },
   "trim_file": "scripts/lesson-62-trims.json",
   "raw_archive": "voices/lesson-57-teacher/lessons/book2-62/raw",
   "approved_manifest": "public/audio/book2/lesson-62/generation.json",
