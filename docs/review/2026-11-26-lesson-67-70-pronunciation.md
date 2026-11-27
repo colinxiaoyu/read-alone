@@ -1,5 +1,7 @@
 # 第 67–70 课单词音频待确认项
 
+> **定稿（2026-11-27）**：colin 不做试听裁定，下列待试听 / 待裁定条目一律按当前网页成品定稿，候选不再替换；未选用的候选、改前音频和一次性测量脚本已删除，文中相应路径不再存在。
+
 英文严格 ASR（slow、normal 两档）的口径：去掉大小写和标点后和目标词一致，且不带 `?`。原始片段先截出目标词再识别，截点要落在 ≥0.1 s 的静音里；截点前没有停顿、或者识别出多余音的，换 seed 或改成单词单独一句重新合成。normal 档用临时脚本另外识别（`review_cloned_audio.py --mode final` 只查 slow），结果在各课 `raw/review-normal.json`。识别在 Linux 的 review 环境里跑，Mac 上没有装 faster-whisper。
 
 - 67 课 Volcanoes：12 词。slow 12/12，normal 11/12（Kivu 的 normal 档识别成 `Kīvū`，同一个词带长音符号，正则只认 ASCII 字母才判了不通过）。
