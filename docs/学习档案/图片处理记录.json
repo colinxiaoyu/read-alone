@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-11-26",
+  "updatedOn": "2026-11-28",
   "sources": [
     {
       "id": "S001",
@@ -442,6 +442,81 @@
       "reviewRecord": "审核记录/2026-11-26-审核结论.md",
       "targetedVisualCheck": "红圈内A可辨，左侧更早划痕不可辨，圈外蓝字D；首答顺序未知。箭头指末次减去的780，竖式行已按照片补正。",
       "omittedContent": "第1题移走立方体、第4题购物估算不作为本轮诊断；第4题选项在画外。第2题积不变对照与第3题竖式金额已保存。"
+    },
+    {
+      "id": "S023",
+      "filename": "5591795869939_.pic.jpg",
+      "sha256": "042a2ded96d3d010a4e3f9ee9a81eae351860cadca5ffe15c1beb0b5fb227346",
+      "bytes": 210291,
+      "importedOn": "2026-11-28",
+      "originalAttemptDate": null,
+      "material": "人教PEP五上英语Unit 4 Healthy habits语法专练",
+      "recordIds": [
+        "E015",
+        "E016",
+        "E017",
+        "E024",
+        "E025",
+        "C021",
+        "C022"
+      ],
+      "coverage": "第1页（共4页）：一、用所给词形式填空1–10；二、单选1–6。",
+      "contentVerified": true,
+      "reviewStatus": "pending-review",
+      "fileStatus": "kept",
+      "deletedOn": null,
+      "reviewRecord": null,
+      "omittedContent": "第1页无未纳入内容；二-1～6 合并为 C022。",
+      "parentNote": "画圈的都是写错过的。"
+    },
+    {
+      "id": "S024",
+      "filename": "5601795869958_.pic.jpg",
+      "sha256": "587649197e1715ed25c6765115a8c1269b521963a3948dcd9608bca3613cf0c9",
+      "bytes": 201494,
+      "importedOn": "2026-11-28",
+      "originalAttemptDate": null,
+      "material": "人教PEP五上英语Unit 4 Healthy habits语法专练",
+      "recordIds": [
+        "E018",
+        "E019",
+        "E020",
+        "E021",
+        "E022",
+        "E026",
+        "U002",
+        "C023"
+      ],
+      "coverage": "第2页：二、单选7–10；三、句型转换1–9。",
+      "contentVerified": true,
+      "reviewStatus": "pending-review",
+      "fileStatus": "kept",
+      "deletedOn": null,
+      "reviewRecord": null,
+      "omittedContent": "二-8 选 after 正确，属介词搭配，不并入本轮语法诊断。",
+      "parentNote": "画圈的都是写错过的。"
+    },
+    {
+      "id": "S025",
+      "filename": "5611795869972_.pic.jpg",
+      "sha256": "b140765c9dd5a31156385bb17677ad29ba74afc04c158abdfe81e08c1495c844",
+      "bytes": 147407,
+      "importedOn": "2026-11-28",
+      "originalAttemptDate": null,
+      "material": "人教PEP五上英语Unit 4 Healthy habits语法专练",
+      "recordIds": [
+        "E023",
+        "E027",
+        "C024"
+      ],
+      "coverage": "第3页：三-10；四、连词成句1–10。",
+      "contentVerified": true,
+      "reviewStatus": "pending-review",
+      "fileStatus": "kept",
+      "deletedOn": null,
+      "reviewRecord": null,
+      "omittedContent": "第4页未拍摄，内容未知。",
+      "parentNote": "画圈的都是写错过的。"
     }
   ]
 }

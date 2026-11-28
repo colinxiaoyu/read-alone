@@ -7,7 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 ARCHIVE = ROOT / "docs/学习档案"
-INBOX = ROOT / "docs/试卷"
+INBOXES = [ROOT / "docs/试卷", ROOT / "docs/照片"]
 
 def read(name):
     return json.loads((ARCHIVE / name).read_text())
@@ -19,7 +19,7 @@ def scan():
     sources = read("图片处理记录.json")["sources"]
     known = {s["sha256"]: s for s in sources}
     rows = []
-    for path in sorted(INBOX.rglob("*")):
+    for path in sorted(p for inbox in INBOXES for p in inbox.rglob("*")):
         if path.suffix.lower() not in {".jpg", ".jpeg", ".png", ".heic", ".webp"} or not path.is_file():
             continue
         found = known.get(digest(path))
@@ -29,7 +29,7 @@ def scan():
 def render():
     data = read("题目档案.json")
     sources = {s["id"]: s for s in read("图片处理记录.json")["sources"]}
-    labels = {"observed-error": "可辨的错误答案或过程", "observed-correct": "可见结果正确", "unverified-response": "原作答待核", "ambiguous-item": "题目条件待核", "marked-error-answer-illegible": "有判错痕迹，原答案不明", "process-error-sequence-unknown": "可见过程错误，订正先后不明", "marked-correct-unverified": "照片标为正确，条件不足以复核"}
+    labels = {"observed-error": "可辨的错误答案或过程", "observed-correct": "可见结果正确", "unverified-response": "原作答待核", "ambiguous-item": "题目条件待核", "marked-error-answer-illegible": "有判错痕迹，原答案不明", "process-error-sequence-unknown": "可见过程错误，订正先后不明", "marked-correct-unverified": "照片标为正确，条件不足以复核", "unmarked-discrepancy": "未判错但核对不符", "mark-unclear": "有圈画但含义待核"}
     lines = ["# 题目与证据档案", "", "数据源：题目档案.json。修改数据后运行 `python3 scripts/study_archive.py render` 更新本文件。", "", data["scope"], "", "本批材料的作答日期、帮助情况和独立首答顺序未知；下列正确结果不等同于已掌握。", ""]
     for r in data["records"]:
         s = sources[r["sourceId"]]
@@ -57,8 +57,9 @@ def check():
             assert (ARCHIVE / r["diagram"]["asset"]).is_file(), r["id"]
     for s in sources:
         assert set(s["recordIds"]) == {r["id"] for r in records.values() if r["sourceId"] == s["id"]}, s["id"]
-        path = INBOX / s["filename"]
-        if path.exists():
+        found = [inbox / s["filename"] for inbox in INBOXES if (inbox / s["filename"]).exists()]
+        if found:
+            path = found[0]
             assert digest(path) == s["sha256"], f'图片内容已变化：{s["filename"]}'
         else:
             assert s["fileStatus"] == "deleted-after-review", f'图片意外缺失：{s["filename"]}'

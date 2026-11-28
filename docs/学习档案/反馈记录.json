@@ -1,6 +1,55 @@
 {
   "schemaVersion": 1,
   "learnerId": "child-001",
-  "updatedOn": "2026-11-26",
-  "sessions": []
+  "updatedOn": "2026-11-28",
+  "sessions": [
+    {
+      "id": "FB-20261128-01",
+      "source": "docs/错题反馈/错题反馈-en-do-2026-11-28.txt",
+      "channel": "浏览器错题练习导出",
+      "practicedAt": "2026-11-28T12:58:38.595Z",
+      "skill": "en-do",
+      "relatedRecords": [
+        "E008"
+      ],
+      "responses": [
+        {
+          "item": "en-do-1",
+          "prompt": "What ___ you do after school?",
+          "stage": "首次检查",
+          "answer": "are",
+          "correctAnswer": "do",
+          "correct": false,
+          "independent": true,
+          "hint": false,
+          "parentHelp": false
+        },
+        {
+          "item": "en-do-2",
+          "prompt": "___ your sister play tennis on Sundays?",
+          "stage": "讲解后练习",
+          "answer": "Does",
+          "correctAnswer": "Does",
+          "correct": true,
+          "independent": false,
+          "hint": false,
+          "parentHelp": false
+        },
+        {
+          "item": "en-do-3",
+          "prompt": "What ___ they do at the weekend?",
+          "stage": "讲解后练习",
+          "answer": "are",
+          "correctAnswer": "do",
+          "correct": false,
+          "independent": false,
+          "hint": false,
+          "parentHelp": false
+        }
+      ],
+      "parentComment": "合适（2026-11-28T13:03:56.505Z）",
+      "nextRetest": "2026-11-29",
+      "note": "导出文件中的“讲解后练习”不算独立首答。"
+    }
+  ]
 }
