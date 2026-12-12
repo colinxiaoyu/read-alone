@@ -1,0 +1,343 @@
+{
+  "book": 1,
+  "lesson": 31,
+  "review_rules": 2,
+  "title": "Where's Sally?",
+  "seed_base": 103100,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {},
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-31/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-31/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "garden": {
+      "expected": [
+        "ɡ ɑː d n",
+        "ɡ ɑːɹ d n"
+      ],
+      "confusable": [
+        "ɑː d n",
+        "ɡ ʌ d n",
+        "ɡ æ d n",
+        "ɡ ɔː d n",
+        "ɡ ɑː n",
+        "ɡ ɑː d",
+        "ɡ ɑː d ŋ",
+        "k ɑː d n",
+        "ɑːɹ d n",
+        "ɡ ɑːɹ n",
+        "ɡ ɑːɹ d",
+        "ɡ ɑːɹ d ŋ",
+        "k ɑːɹ d n",
+        "ɑ d n",
+        "ɡ æː d n",
+        "ɡ ɔ d n",
+        "ɡ ɑ n",
+        "ɡ ɑ d",
+        "ɡ ɑ d ŋ",
+        "k ɑ d n"
+      ],
+      "expected_basis": {
+        "ɡ ɑː d n": "word list [ 'gɑ:dn ]",
+        "ɡ ɑːɹ d n": "word list [ 'gɑ:dn ]"
+      },
+      "expected_stress": {
+        "ɡ ɑː d n": [
+          1
+        ],
+        "ɡ ɑːɹ d n": [
+          1
+        ]
+      }
+    },
+    "under": {
+      "expected": [
+        "ʌ n d ə",
+        "ʌ n d ɚ"
+      ],
+      "confusable": [
+        "ʊ n d ə",
+        "oʊ n d ə",
+        "ɑː n d ə",
+        "æ n d ə",
+        "ə n d ə",
+        "ʌ d ə",
+        "ʌ n ə",
+        "ʌ n d ɔ",
+        "ʌ n d ɔː",
+        "ʌ n d ɑ",
+        "ʌ n d æ",
+        "ʌ n d oʊ",
+        "n d ə",
+        "ʌ n d",
+        "ʊ n d ɚ",
+        "oʊ n d ɚ",
+        "ɑː n d ɚ",
+        "æ n d ɚ",
+        "ə n d ɚ",
+        "ʌ d ɚ",
+        "ʌ n ɚ",
+        "ʌ n d ɑː",
+        "n d ɚ",
+        "ʊː n d ə",
+        "ɑ n d ə",
+        "æː n d ə",
+        "ʌ n d æː",
+        "ʊː n d ɚ",
+        "ɑ n d ɚ",
+        "æː n d ɚ"
+      ],
+      "expected_basis": {
+        "ʌ n d ə": "word list [ 'ʌndə ]",
+        "ʌ n d ɚ": "word list [ 'ʌndə ]"
+      },
+      "expected_stress": {
+        "ʌ n d ə": [
+          0
+        ],
+        "ʌ n d ɚ": [
+          0
+        ]
+      }
+    },
+    "tree": {
+      "expected": [
+        "t ɹ iː"
+      ],
+      "confusable": [
+        "ɹ iː",
+        "t iː",
+        "t ɹ ɪ",
+        "t ɹ eɪ",
+        "t ɹ ɛ",
+        "t ɹ",
+        "d ɹ iː",
+        "ɹ i",
+        "t i",
+        "t ɹ ɪː",
+        "t ɹ ɛː",
+        "d ɹ i"
+      ],
+      "expected_basis": {
+        "t ɹ iː": "word list [ tri: ]"
+      },
+      "expected_stress": {
+        "t ɹ iː": [
+          2
+        ]
+      }
+    },
+    "climb": {
+      "expected": [
+        "k l aɪ m"
+      ],
+      "confusable": [
+        "l aɪ m",
+        "k aɪ m",
+        "k l eɪ m",
+        "k l ɔɪ m",
+        "k l ɑː m",
+        "k l aɪ",
+        "k l aɪ n",
+        "ɡ l aɪ m",
+        "k l ɑ m"
+      ],
+      "expected_basis": {
+        "k l aɪ m": "word list [ klaim ]"
+      },
+      "expected_stress": {
+        "k l aɪ m": [
+          2
+        ]
+      }
+    },
+    "who": {
+      "expected": [
+        "h uː"
+      ],
+      "confusable": [
+        "uː",
+        "h ʊ",
+        "h oʊ",
+        "h ʌ",
+        "h iː",
+        "h",
+        "h i",
+        "u",
+        "ʉ",
+        "h ʊː"
+      ],
+      "expected_basis": {
+        "h uː": "word list [ hu: ]"
+      },
+      "expected_stress": {
+        "h uː": [
+          1
+        ]
+      }
+    },
+    "run": {
+      "expected": [
+        "ɹ ʌ n"
+      ],
+      "confusable": [
+        "ʌ n",
+        "ɹ ʊ n",
+        "ɹ oʊ n",
+        "ɹ ɑː n",
+        "ɹ æ n",
+        "ɹ ə n",
+        "ɹ ʌ",
+        "ɹ ʌ ŋ",
+        "l ʌ n",
+        "ɹ ʊː n",
+        "ɹ ɑ n",
+        "ɹ æː n"
+      ],
+      "expected_basis": {
+        "ɹ ʌ n": "word list [ rʌn ]"
+      },
+      "expected_stress": {
+        "ɹ ʌ n": [
+          1
+        ]
+      }
+    },
+    "grass": {
+      "expected": [
+        "ɡ ɹ ɑː s"
+      ],
+      "confusable": [
+        "ɹ ɑː s",
+        "ɡ ɑː s",
+        "ɡ ɹ ʌ s",
+        "ɡ ɹ æ s",
+        "ɡ ɹ ɔː s",
+        "ɡ ɹ ɑː",
+        "ɡ ɹ ɑː z",
+        "k ɹ ɑː s",
+        "ɹ ɑ s",
+        "ɡ ɑ s",
+        "ɡ ɹ æː s",
+        "ɡ ɹ ɔ s",
+        "ɡ ɹ ɑ",
+        "ɡ ɹ ɑ z",
+        "k ɹ ɑ s"
+      ],
+      "expected_basis": {
+        "ɡ ɹ ɑː s": "word list [ grɑ:s ]"
+      },
+      "expected_stress": {
+        "ɡ ɹ ɑː s": [
+          2
+        ]
+      }
+    },
+    "after": {
+      "expected": [
+        "ɑː f t ə",
+        "ɑː f t ɚ"
+      ],
+      "confusable": [
+        "ʌ f t ə",
+        "æ f t ə",
+        "ɔː f t ə",
+        "ɑː t ə",
+        "ɑː f ə",
+        "ɑː f t ɔ",
+        "ɑː f t ɔː",
+        "ɑː f t ɑ",
+        "ɑː f t æ",
+        "ɑː f t oʊ",
+        "ə f t ə",
+        "f t ə",
+        "ɑː f t",
+        "ʌ f t ɚ",
+        "æ f t ɚ",
+        "ɔː f t ɚ",
+        "ɑː t ɚ",
+        "ɑː f ɚ",
+        "ɑː f t ɑː",
+        "ə f t ɚ",
+        "f t ɚ",
+        "æː f t ə",
+        "ɔ f t ə",
+        "ɑ t ə",
+        "ɑ f ə",
+        "ɑ f t ɔː",
+        "ɑ f t ɔ",
+        "ɑ f t ɑː",
+        "ɑ f t ɑ",
+        "ɑː f t æː",
+        "ɑ f t æ",
+        "ɑ f t æː",
+        "ɑ f t oʊ",
+        "ɑ f t",
+        "æː f t ɚ",
+        "ɔ f t ɚ",
+        "ɑ t ɚ",
+        "ɑ f ɚ"
+      ],
+      "expected_basis": {
+        "ɑː f t ə": "word list [ 'ɑ:ftə ]",
+        "ɑː f t ɚ": "word list [ 'ɑ:ftə ]"
+      },
+      "expected_stress": {
+        "ɑː f t ə": [
+          0
+        ],
+        "ɑː f t ɚ": [
+          0
+        ]
+      }
+    },
+    "cat": {
+      "expected": [
+        "k æ t"
+      ],
+      "confusable": [
+        "æ t",
+        "k ɛ t",
+        "k ʌ t",
+        "k ɑː t",
+        "k ə t",
+        "k æ",
+        "k æ d",
+        "ɡ æ t",
+        "æː t",
+        "k ɛː t",
+        "k ɑ t",
+        "k æː",
+        "k æː d",
+        "ɡ æː t"
+      ],
+      "expected_basis": {
+        "k æ t": "word list [ kæt ]"
+      },
+      "expected_stress": {
+        "k æ t": [
+          1
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {},
+    "target_sources": {
+      "garden": "word list: [ 'gɑ:dn ]",
+      "under": "word list: [ 'ʌndə ]",
+      "tree": "word list: [ tri: ]",
+      "climb": "word list: [ klaim ]",
+      "who": "word list: [ hu: ]",
+      "run": "word list: [ rʌn ]",
+      "grass": "word list: [ grɑ:s ]",
+      "after": "word list: [ 'ɑ:ftə ]",
+      "cat": "word list: [ kæt ]"
+    }
+  }
+}

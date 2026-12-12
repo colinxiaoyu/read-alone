@@ -1,4 +1,4 @@
 interface:
-  display_name: "Read Alone 下一课音频"
-  short_description: "复用已确认的老师音色，生成下一课单词音频并接入跟读网页"
-  default_prompt: "使用 $read-alone-next-lesson 按本项目保存的老师音色生成下一课音频，并接入网页跟读。"
+  display_name: "Read Alone 下一课视频"
+  short_description: "复用固定音色，校正发音并生成下一课单词跟读视频"
+  default_prompt: "使用 $read-alone-next-lesson 按项目保存的固定音色生成下一课，核查发音并交付宽屏跟读视频。"

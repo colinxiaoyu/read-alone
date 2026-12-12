@@ -1,0 +1,311 @@
+{
+  "book": 1,
+  "lesson": 127,
+  "review_rules": 2,
+  "title": "A famous actress",
+  "seed_base": 112700,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {
+    "at least": "短语，至少。"
+  },
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-127/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-127/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "famous": {
+      "expected": [
+        "f eɪ m ə s"
+      ],
+      "confusable": [
+        "eɪ m ə s",
+        "f iː m ə s",
+        "f ɪ m ə s",
+        "f ɛ m ə s",
+        "f aɪ m ə s",
+        "f eɪ ə s",
+        "f eɪ m ɔ s",
+        "f eɪ m ɔː s",
+        "f eɪ m ɑ s",
+        "f eɪ m æ s",
+        "f eɪ m oʊ s",
+        "f eɪ m ə",
+        "f eɪ m ə z",
+        "f i m ə s",
+        "f ɪː m ə s",
+        "f ɛː m ə s",
+        "f eɪ m ɑː s",
+        "f eɪ m æː s"
+      ],
+      "expected_basis": {
+        "f eɪ m ə s": "word list [ 'feiməs ]"
+      },
+      "expected_stress": {
+        "f eɪ m ə s": [
+          1
+        ]
+      }
+    },
+    "actress": {
+      "expected": [
+        "æ k t ɹ ɪ s",
+        "æ k t ɹ ə s"
+      ],
+      "confusable": [
+        "ɛ k t ɹ ɪ s",
+        "ʌ k t ɹ ɪ s",
+        "ɑː k t ɹ ɪ s",
+        "ə k t ɹ ɪ s",
+        "æ t ɹ ɪ s",
+        "æ k ɹ ɪ s",
+        "æ k t ɪ s",
+        "æ k t ɹ iː s",
+        "æ k t ɹ eɪ s",
+        "æ k t ɹ ɪ",
+        "k t ɹ ɪ s",
+        "æ k t ɹ ɪ z",
+        "ɛ k t ɹ ə s",
+        "ʌ k t ɹ ə s",
+        "ɑː k t ɹ ə s",
+        "ə k t ɹ ə s",
+        "æ t ɹ ə s",
+        "æ k ɹ ə s",
+        "æ k t ə s",
+        "æ k t ɹ ɔ s",
+        "æ k t ɹ ɔː s",
+        "æ k t ɹ ɑ s",
+        "æ k t ɹ æ s",
+        "æ k t ɹ oʊ s",
+        "æ k t ɹ ə",
+        "k t ɹ ə s",
+        "æ k t ɹ ə z",
+        "ɛ k t ɹ ɪː s",
+        "ɛː k t ɹ ɪ s",
+        "ɛː k t ɹ ɪː s",
+        "ʌ k t ɹ ɪː s",
+        "ɑː k t ɹ ɪː s",
+        "ɑ k t ɹ ɪ s",
+        "ɑ k t ɹ ɪː s",
+        "ə k t ɹ ɪː s",
+        "æ t ɹ ɪː s",
+        "æː t ɹ ɪ s",
+        "æː t ɹ ɪː s",
+        "æ k ɹ ɪː s",
+        "æː k ɹ ɪ s",
+        "æː k ɹ ɪː s",
+        "æ k t ɪː s",
+        "æː k t ɪ s",
+        "æː k t ɪː s",
+        "æː k t ɹ iː s",
+        "æː k t ɹ i s",
+        "æː k t ɹ eɪ s",
+        "æ k t ɹ ɪː",
+        "æː k t ɹ ɪ",
+        "æː k t ɹ ɪː",
+        "k t ɹ ɪː s",
+        "æ k t ɹ ɪː z",
+        "æː k t ɹ ɪ z",
+        "æː k t ɹ ɪː z",
+        "ɛː k t ɹ ə s",
+        "ɑ k t ɹ ə s",
+        "æː t ɹ ə s",
+        "æː k ɹ ə s",
+        "æː k t ə s",
+        "æː k t ɹ ɔː s",
+        "æː k t ɹ ɔ s",
+        "æ k t ɹ ɑː s",
+        "æː k t ɹ ɑː s",
+        "æː k t ɹ ɑ s",
+        "æ k t ɹ æː s",
+        "æː k t ɹ æ s",
+        "æː k t ɹ æː s",
+        "æː k t ɹ oʊ s",
+        "æː k t ɹ ə",
+        "æː k t ɹ ə z"
+      ],
+      "expected_basis": {
+        "æ k t ɹ ɪ s": "word list [ 'æktris ]",
+        "æ k t ɹ ə s": "word list [ 'æktris ]"
+      },
+      "expected_stress": {
+        "æ k t ɹ ɪ s": [
+          0
+        ],
+        "æ k t ɹ ə s": [
+          0
+        ]
+      }
+    },
+    "at least": {
+      "expected": [
+        "ə t l iː s t"
+      ],
+      "confusable": [
+        "ʌ t l iː s t",
+        "ɔ t l iː s t",
+        "ɔː t l iː s t",
+        "ɑ t l iː s t",
+        "æ t l iː s t",
+        "oʊ t l iː s t",
+        "ə l iː s t",
+        "ə t iː s t",
+        "ə t l ɪ s t",
+        "ə t l eɪ s t",
+        "ə t l ɛ s t",
+        "ə t l iː t",
+        "ə t l iː s",
+        "eɪ t l iː s t",
+        "t l iː s t",
+        "ə t l iː s d",
+        "ʌ t l i s t",
+        "ɔː t l i s t",
+        "ɔ t l i s t",
+        "ɑː t l iː s t",
+        "ɑː t l i s t",
+        "ɑ t l i s t",
+        "æ t l i s t",
+        "æː t l iː s t",
+        "æː t l i s t",
+        "oʊ t l i s t",
+        "ə l i s t",
+        "ə t i s t",
+        "ə t l ɪː s t",
+        "ə t l ɛː s t",
+        "ə t l i t",
+        "ə t l i s",
+        "eɪ t l i s t",
+        "t l i s t",
+        "ə t l i s d"
+      ],
+      "expected_basis": {
+        "ə t l iː s t": "IPA override words/book1_ipa_overrides.json [ ət liːst ]"
+      },
+      "expected_stress": {
+        "ə t l iː s t": [
+          0,
+          3
+        ]
+      }
+    },
+    "actor": {
+      "expected": [
+        "æ k t ə",
+        "æ k t ɚ"
+      ],
+      "confusable": [
+        "ɛ k t ə",
+        "ʌ k t ə",
+        "ɑː k t ə",
+        "ə k t ə",
+        "æ t ə",
+        "æ k ə",
+        "æ k t ɔ",
+        "æ k t ɔː",
+        "æ k t ɑ",
+        "æ k t æ",
+        "æ k t oʊ",
+        "k t ə",
+        "æ k t",
+        "ɛ k t ɚ",
+        "ʌ k t ɚ",
+        "ɑː k t ɚ",
+        "ə k t ɚ",
+        "æ t ɚ",
+        "æ k ɚ",
+        "æ k t ɑː",
+        "k t ɚ",
+        "ɛː k t ə",
+        "ɑ k t ə",
+        "æː t ə",
+        "æː k ə",
+        "æː k t ɔː",
+        "æː k t ɔ",
+        "æː k t ɑː",
+        "æː k t ɑ",
+        "æ k t æː",
+        "æː k t æ",
+        "æː k t æː",
+        "æː k t oʊ",
+        "æː k t",
+        "ɛː k t ɚ",
+        "ɑ k t ɚ",
+        "æː t ɚ",
+        "æː k ɚ"
+      ],
+      "expected_basis": {
+        "æ k t ə": "word list [ 'æktə ]",
+        "æ k t ɚ": "word list [ 'æktə ]"
+      },
+      "expected_stress": {
+        "æ k t ə": [
+          0
+        ],
+        "æ k t ɚ": [
+          0
+        ]
+      }
+    },
+    "read": {
+      "expected": [
+        "ɹ iː d"
+      ],
+      "confusable": [
+        "iː d",
+        "ɹ ɪ d",
+        "ɹ eɪ d",
+        "ɹ ɛ d",
+        "ɹ iː",
+        "ɹ iː t",
+        "l iː d",
+        "i d",
+        "ɹ ɪː d",
+        "ɹ ɛː d",
+        "ɹ i",
+        "ɹ i t",
+        "l i d"
+      ],
+      "expected_basis": {
+        "ɹ iː d": "word list [ ri:d ]"
+      },
+      "expected_stress": {
+        "ɹ iː d": [
+          1
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [
+      "at least"
+    ],
+    "manual": {},
+    "target_sources": {
+      "famous": "word list: [ 'feiməs ]",
+      "actress": "word list: [ 'æktris ]",
+      "at least": "IPA override, words/book1_ipa_overrides.json: IPA override words/book1_ipa_overrides.json: [ ət liːst ]",
+      "actor": "word list: [ 'æktə ]",
+      "read": "word list: [ ri:d ]"
+    },
+    "ipa_override_sources": {
+      "at least": {
+        "ipa": "ət liːst",
+        "sources": [
+          {
+            "part": "at",
+            "ipa": "æt",
+            "source": "Oxford Learner's Dictionaries (BrE) https://www.oxfordlearnersdictionaries.com/definition/english/at -> /ət/, strong form /æt/"
+          },
+          {
+            "part": "least",
+            "ipa": "liːst",
+            "source": "words/nce_words.json: book 1 lesson 110 entry 'least'"
+          }
+        ],
+        "note": "按组成词音标拼接；at 取强读式 短语里的功能词按连读弱读式。"
+      }
+    }
+  }
+}

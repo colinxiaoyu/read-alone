@@ -1,0 +1,247 @@
+{
+  "book": 1,
+  "lesson": 68,
+  "review_rules": 2,
+  "title": "What's the time?",
+  "seed_base": 106800,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {},
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-68/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-68/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "church": {
+      "expected": [
+        "tʃ ɜː tʃ",
+        "tʃ ɚ tʃ"
+      ],
+      "confusable": [
+        "ɜː tʃ",
+        "tʃ ɑː tʃ",
+        "tʃ ɔː tʃ",
+        "tʃ ɛ tʃ",
+        "tʃ ɜː",
+        "tʃ ɜː ʃ",
+        "ʃ ɜː tʃ",
+        "ɚ tʃ",
+        "tʃ ɚ",
+        "tʃ ɚ ʃ",
+        "ʃ ɚ tʃ",
+        "ɜ tʃ",
+        "tʃ ɑ tʃ",
+        "tʃ ɔ tʃ",
+        "tʃ ɛː tʃ",
+        "tʃ ɜ",
+        "tʃ ɜ ʃ",
+        "ʃ ɜ tʃ"
+      ],
+      "expected_basis": {
+        "tʃ ɜː tʃ": "word list [ tʃə:tʃ ]",
+        "tʃ ɚ tʃ": "word list [ tʃə:tʃ ]"
+      },
+      "expected_stress": {
+        "tʃ ɜː tʃ": [
+          1
+        ],
+        "tʃ ɚ tʃ": [
+          1
+        ]
+      }
+    },
+    "dairy": {
+      "expected": [
+        "d eə ɹ i",
+        "d eə ɹ ɪ"
+      ],
+      "confusable": [
+        "eə ɹ i",
+        "d ɪɹ ɹ i",
+        "d æ ɹ i",
+        "d ɛ ɹ i",
+        "d eə i",
+        "d eə ɹ eɪ",
+        "d eə ɹ",
+        "t eə ɹ i",
+        "eə ɹ ɪ",
+        "d ɪɹ ɹ ɪ",
+        "d æ ɹ ɪ",
+        "d ɛ ɹ ɪ",
+        "d eə ɪ",
+        "d eə ɹ iː",
+        "t eə ɹ ɪ",
+        "eə ɹ iː",
+        "d ɪɹ ɹ iː",
+        "d æ ɹ iː",
+        "d æː ɹ iː",
+        "d æː ɹ i",
+        "d ɛ ɹ iː",
+        "d ɛː ɹ iː",
+        "d ɛː ɹ i",
+        "d eə iː",
+        "t eə ɹ iː",
+        "eə ɹ ɪː",
+        "d ɪɹ ɹ ɪː",
+        "d æ ɹ ɪː",
+        "d æː ɹ ɪ",
+        "d æː ɹ ɪː",
+        "d ɛ ɹ ɪː",
+        "d ɛː ɹ ɪ",
+        "d ɛː ɹ ɪː",
+        "d eə ɪː",
+        "t eə ɹ ɪː"
+      ],
+      "expected_basis": {
+        "d eə ɹ i": "word list [ 'deəri ]",
+        "d eə ɹ ɪ": "word list [ 'deəri ]"
+      },
+      "expected_stress": {
+        "d eə ɹ i": [
+          1
+        ],
+        "d eə ɹ ɪ": [
+          1
+        ]
+      }
+    },
+    "baker": {
+      "expected": [
+        "b eɪ k ə",
+        "b eɪ k ɚ"
+      ],
+      "confusable": [
+        "eɪ k ə",
+        "b iː k ə",
+        "b ɪ k ə",
+        "b ɛ k ə",
+        "b aɪ k ə",
+        "b eɪ ə",
+        "b eɪ k ɔ",
+        "b eɪ k ɔː",
+        "b eɪ k ɑ",
+        "b eɪ k æ",
+        "b eɪ k oʊ",
+        "b eɪ k",
+        "p eɪ k ə",
+        "eɪ k ɚ",
+        "b iː k ɚ",
+        "b ɪ k ɚ",
+        "b ɛ k ɚ",
+        "b aɪ k ɚ",
+        "b eɪ ɚ",
+        "b eɪ k ɑː",
+        "p eɪ k ɚ",
+        "b i k ə",
+        "b ɪː k ə",
+        "b ɛː k ə",
+        "b eɪ k æː",
+        "b i k ɚ",
+        "b ɪː k ɚ",
+        "b ɛː k ɚ"
+      ],
+      "expected_basis": {
+        "b eɪ k ə": "word list [ 'beikə ]",
+        "b eɪ k ɚ": "word list [ 'beikə ]"
+      },
+      "expected_stress": {
+        "b eɪ k ə": [
+          1
+        ],
+        "b eɪ k ɚ": [
+          1
+        ]
+      }
+    },
+    "grocer": {
+      "expected": [
+        "ɡ ɹ oʊ s ə",
+        "ɡ ɹ oʊ s ɚ",
+        "ɡ ɹ əʊ s ə",
+        "ɡ ɹ əʊ s ɚ"
+      ],
+      "confusable": [
+        "ɹ oʊ s ə",
+        "ɡ oʊ s ə",
+        "ɡ ɹ uː s ə",
+        "ɡ ɹ ʊ s ə",
+        "ɡ ɹ ʌ s ə",
+        "ɡ ɹ ɔː s ə",
+        "ɡ ɹ oʊ ə",
+        "ɡ ɹ oʊ s ɔ",
+        "ɡ ɹ oʊ s ɔː",
+        "ɡ ɹ oʊ s ɑ",
+        "ɡ ɹ oʊ s æ",
+        "ɡ ɹ oʊ s oʊ",
+        "ɡ ɹ oʊ s",
+        "k ɹ oʊ s ə",
+        "ɹ oʊ s ɚ",
+        "ɡ oʊ s ɚ",
+        "ɡ ɹ uː s ɚ",
+        "ɡ ɹ ʊ s ɚ",
+        "ɡ ɹ ʌ s ɚ",
+        "ɡ ɹ ɔː s ɚ",
+        "ɡ ɹ oʊ ɚ",
+        "ɡ ɹ oʊ s ɑː",
+        "k ɹ oʊ s ɚ",
+        "ɹ əʊ s ə",
+        "ɡ əʊ s ə",
+        "ɡ ɹ əʊ ə",
+        "ɡ ɹ əʊ s ɔ",
+        "ɡ ɹ əʊ s ɔː",
+        "ɡ ɹ əʊ s ɑ",
+        "ɡ ɹ əʊ s æ",
+        "ɡ ɹ əʊ s oʊ",
+        "ɡ ɹ əʊ s",
+        "k ɹ əʊ s ə",
+        "ɹ əʊ s ɚ",
+        "ɡ əʊ s ɚ",
+        "ɡ ɹ əʊ ɚ",
+        "ɡ ɹ əʊ s ɑː",
+        "k ɹ əʊ s ɚ",
+        "ɡ ɹ u s ə",
+        "ɡ ɹ ʉ s ə",
+        "ɡ ɹ ʊː s ə",
+        "ɡ ɹ ɔ s ə",
+        "ɡ ɹ oʊ s æː",
+        "ɡ ɹ u s ɚ",
+        "ɡ ɹ ʉ s ɚ",
+        "ɡ ɹ ʊː s ɚ",
+        "ɡ ɹ ɔ s ɚ",
+        "ɡ ɹ əʊ s æː"
+      ],
+      "expected_basis": {
+        "ɡ ɹ oʊ s ə": "word list [ 'grəusə ]",
+        "ɡ ɹ oʊ s ɚ": "word list [ 'grəusə ]",
+        "ɡ ɹ əʊ s ə": "word list [ 'grəusə ]",
+        "ɡ ɹ əʊ s ɚ": "word list [ 'grəusə ]"
+      },
+      "expected_stress": {
+        "ɡ ɹ oʊ s ə": [
+          2
+        ],
+        "ɡ ɹ oʊ s ɚ": [
+          2
+        ],
+        "ɡ ɹ əʊ s ə": [
+          2
+        ],
+        "ɡ ɹ əʊ s ɚ": [
+          2
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {},
+    "target_sources": {
+      "church": "word list: [ tʃə:tʃ ]",
+      "dairy": "word list: [ 'deəri ]",
+      "baker": "word list: [ 'beikə ]",
+      "grocer": "word list: [ 'grəusə ]"
+    }
+  }
+}

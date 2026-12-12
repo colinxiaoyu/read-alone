@@ -1,0 +1,333 @@
+{
+  "book": 1,
+  "lesson": 91,
+  "review_rules": 2,
+  "title": "Poor Ian!",
+  "seed_base": 109100,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {},
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-91/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-91/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "still": {
+      "expected": [
+        "s t ɪ l"
+      ],
+      "confusable": [
+        "t ɪ l",
+        "s ɪ l",
+        "s t iː l",
+        "s t eɪ l",
+        "s t ɛ l",
+        "s t ɪ",
+        "s t ɪ n",
+        "ʃ t ɪ l",
+        "s t i l",
+        "t ɪː l",
+        "s ɪː l",
+        "s t ɛː l",
+        "s t ɪː",
+        "s t ɪː n",
+        "ʃ t ɪː l"
+      ],
+      "expected_basis": {
+        "s t ɪ l": "word list [ stil ]"
+      },
+      "expected_stress": {
+        "s t ɪ l": [
+          2
+        ]
+      }
+    },
+    "move": {
+      "expected": [
+        "m uː v"
+      ],
+      "confusable": [
+        "uː v",
+        "m ʊ v",
+        "m oʊ v",
+        "m ʌ v",
+        "m iː v",
+        "m uː",
+        "m uː f",
+        "n uː v",
+        "m i v",
+        "u v",
+        "ʉ v",
+        "m ʊː v",
+        "m u",
+        "m ʉ",
+        "m u f",
+        "m ʉ f",
+        "n u v",
+        "n ʉ v"
+      ],
+      "expected_basis": {
+        "m uː v": "word list [ mu:v ]"
+      },
+      "expected_stress": {
+        "m uː v": [
+          1
+        ]
+      }
+    },
+    "miss": {
+      "expected": [
+        "m ɪ s"
+      ],
+      "confusable": [
+        "ɪ s",
+        "m iː s",
+        "m eɪ s",
+        "m ɛ s",
+        "m ɪ",
+        "m ɪ z",
+        "n ɪ s",
+        "m i s",
+        "ɪː s",
+        "m ɛː s",
+        "m ɪː",
+        "m ɪː z",
+        "n ɪː s"
+      ],
+      "expected_basis": {
+        "m ɪ s": "word list [ mis ]"
+      },
+      "expected_stress": {
+        "m ɪ s": [
+          1
+        ]
+      }
+    },
+    "neighbour": {
+      "expected": [
+        "n eɪ b ə",
+        "n eɪ b ɚ"
+      ],
+      "confusable": [
+        "eɪ b ə",
+        "n iː b ə",
+        "n ɪ b ə",
+        "n ɛ b ə",
+        "n aɪ b ə",
+        "n eɪ ə",
+        "n eɪ b ɔ",
+        "n eɪ b ɔː",
+        "n eɪ b ɑ",
+        "n eɪ b æ",
+        "n eɪ b oʊ",
+        "n eɪ b",
+        "l eɪ b ə",
+        "eɪ b ɚ",
+        "n iː b ɚ",
+        "n ɪ b ɚ",
+        "n ɛ b ɚ",
+        "n aɪ b ɚ",
+        "n eɪ ɚ",
+        "n eɪ b ɑː",
+        "l eɪ b ɚ",
+        "n i b ə",
+        "n ɪː b ə",
+        "n ɛː b ə",
+        "n eɪ b æː",
+        "n i b ɚ",
+        "n ɪː b ɚ",
+        "n ɛː b ɚ"
+      ],
+      "expected_basis": {
+        "n eɪ b ə": "word list [ 'neibə ]",
+        "n eɪ b ɚ": "word list [ 'neibə ]"
+      },
+      "expected_stress": {
+        "n eɪ b ə": [
+          1
+        ],
+        "n eɪ b ɚ": [
+          1
+        ]
+      }
+    },
+    "person": {
+      "expected": [
+        "p ɜː s n",
+        "p ɚ s n"
+      ],
+      "confusable": [
+        "ɜː s n",
+        "p ɑː s n",
+        "p ɔː s n",
+        "p ɛ s n",
+        "p ɜː n",
+        "p ɜː s",
+        "p ɜː s ŋ",
+        "b ɜː s n",
+        "ɚ s n",
+        "p ɚ n",
+        "p ɚ s",
+        "p ɚ s ŋ",
+        "b ɚ s n",
+        "ɜ s n",
+        "p ɑ s n",
+        "p ɔ s n",
+        "p ɛː s n",
+        "p ɜ n",
+        "p ɜ s",
+        "p ɜ s ŋ",
+        "b ɜ s n"
+      ],
+      "expected_basis": {
+        "p ɜː s n": "word list [ 'pə:sn ]",
+        "p ɚ s n": "word list [ 'pə:sn ]"
+      },
+      "expected_stress": {
+        "p ɜː s n": [
+          1
+        ],
+        "p ɚ s n": [
+          1
+        ]
+      }
+    },
+    "people": {
+      "expected": [
+        "p iː p əl",
+        "p iː p ɪ l",
+        "p iː p l"
+      ],
+      "confusable": [
+        "iː p əl",
+        "p ɪ p əl",
+        "p eɪ p əl",
+        "p ɛ p əl",
+        "p iː əl",
+        "p iː p ʊ",
+        "p iː p oʊ",
+        "p iː p",
+        "b iː p əl",
+        "iː p ɪ l",
+        "p ɪ p ɪ l",
+        "p eɪ p ɪ l",
+        "p ɛ p ɪ l",
+        "p iː ɪ l",
+        "p iː p iː l",
+        "p iː p eɪ l",
+        "p iː p ɪ",
+        "p iː p ɪ n",
+        "b iː p ɪ l",
+        "iː p l",
+        "p ɪ p l",
+        "p eɪ p l",
+        "p ɛ p l",
+        "p iː l",
+        "p iː p n",
+        "b iː p l",
+        "i p əl",
+        "p ɪː p əl",
+        "p ɛː p əl",
+        "p i əl",
+        "p iː p ʊː",
+        "p i p ʊ",
+        "p i p ʊː",
+        "p i p oʊ",
+        "p i p",
+        "b i p əl",
+        "iː p ɪː l",
+        "i p ɪ l",
+        "i p ɪː l",
+        "p ɪ p ɪː l",
+        "p ɪː p ɪ l",
+        "p ɪː p ɪː l",
+        "p eɪ p ɪː l",
+        "p ɛ p ɪː l",
+        "p ɛː p ɪ l",
+        "p ɛː p ɪː l",
+        "p iː ɪː l",
+        "p i ɪ l",
+        "p i ɪː l",
+        "p i p iː l",
+        "p i p i l",
+        "p i p eɪ l",
+        "p iː p ɪː",
+        "p i p ɪ",
+        "p i p ɪː",
+        "p iː p ɪː n",
+        "p i p ɪ n",
+        "p i p ɪː n",
+        "b iː p ɪː l",
+        "b i p ɪ l",
+        "b i p ɪː l",
+        "i p l",
+        "p ɪː p l",
+        "p ɛː p l",
+        "p i l",
+        "p i p n",
+        "b i p l"
+      ],
+      "expected_basis": {
+        "p iː p əl": "word list [ 'pi:pl ]",
+        "p iː p ɪ l": "word list [ 'pi:pl ]",
+        "p iː p l": "word list [ 'pi:pl ]"
+      },
+      "expected_stress": {
+        "p iː p əl": [
+          1
+        ],
+        "p iː p ɪ l": [
+          1
+        ],
+        "p iː p l": [
+          1
+        ]
+      }
+    },
+    "poor": {
+      "expected": [
+        "p ʊɹ",
+        "p ʊə"
+      ],
+      "confusable": [
+        "ʊɹ",
+        "p ɔː",
+        "p uː",
+        "p",
+        "b ʊɹ",
+        "ʊə",
+        "b ʊə",
+        "p ɔ",
+        "p u",
+        "p ʉ"
+      ],
+      "expected_basis": {
+        "p ʊɹ": "word list [ puə ]",
+        "p ʊə": "word list [ puə ]"
+      },
+      "expected_stress": {
+        "p ʊɹ": [
+          1
+        ],
+        "p ʊə": [
+          1
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {},
+    "target_sources": {
+      "still": "word list: [ stil ]",
+      "move": "word list: [ mu:v ]",
+      "miss": "word list: [ mis ]",
+      "neighbour": "word list: [ 'neibə ]",
+      "person": "word list: [ 'pə:sn ]",
+      "people": "word list: [ 'pi:pl ]",
+      "poor": "word list: [ puə ]"
+    }
+  }
+}

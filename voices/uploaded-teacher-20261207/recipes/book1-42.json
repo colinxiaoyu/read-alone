@@ -1,0 +1,159 @@
+{
+  "book": 1,
+  "lesson": 42,
+  "review_rules": 2,
+  "title": "Is there a...in/on that...?",
+  "seed_base": 104200,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {
+    "any": "限定词，一些。",
+    "some": "限定词，一些。"
+  },
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-42/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-42/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "bird": {
+      "expected": [
+        "b ɜː d",
+        "b ɚ d"
+      ],
+      "confusable": [
+        "ɜː d",
+        "b ɑː d",
+        "b ɔː d",
+        "b ɛ d",
+        "b ɜː",
+        "b ɜː t",
+        "p ɜː d",
+        "ɚ d",
+        "b ɚ",
+        "b ɚ t",
+        "p ɚ d",
+        "ɜ d",
+        "b ɑ d",
+        "b ɔ d",
+        "b ɛː d",
+        "b ɜ",
+        "b ɜ t",
+        "p ɜ d"
+      ],
+      "expected_basis": {
+        "b ɜː d": "word list [ bə:d ]",
+        "b ɚ d": "word list [ bə:d ]"
+      },
+      "expected_stress": {
+        "b ɜː d": [
+          1
+        ],
+        "b ɚ d": [
+          1
+        ]
+      }
+    },
+    "any": {
+      "expected": [
+        "ɛ n i",
+        "ɛ n ɪ"
+      ],
+      "confusable": [
+        "æ n i",
+        "ɪ n i",
+        "eɪ n i",
+        "ɛ i",
+        "ɛ n eɪ",
+        "ə n i",
+        "n i",
+        "ɛ n",
+        "æ n ɪ",
+        "ɪ n ɪ",
+        "eɪ n ɪ",
+        "ɛ ɪ",
+        "ɛ n iː",
+        "ə n ɪ",
+        "n ɪ",
+        "æ n iː",
+        "æː n iː",
+        "æː n i",
+        "ɪ n iː",
+        "ɪː n iː",
+        "ɪː n i",
+        "eɪ n iː",
+        "ɛ iː",
+        "ɛː iː",
+        "ɛː i",
+        "ɛː n eɪ",
+        "ə n iː",
+        "n iː",
+        "ɛː n",
+        "æ n ɪː",
+        "æː n ɪ",
+        "æː n ɪː",
+        "ɪ n ɪː",
+        "ɪː n ɪ",
+        "ɪː n ɪː",
+        "eɪ n ɪː",
+        "ɛ ɪː",
+        "ɛː ɪ",
+        "ɛː ɪː",
+        "ə n ɪː",
+        "n ɪː"
+      ],
+      "expected_basis": {
+        "ɛ n i": "word list [ 'eni ]",
+        "ɛ n ɪ": "word list [ 'eni ]"
+      },
+      "expected_stress": {
+        "ɛ n i": [
+          0
+        ],
+        "ɛ n ɪ": [
+          0
+        ]
+      }
+    },
+    "some": {
+      "expected": [
+        "s ʌ m"
+      ],
+      "confusable": [
+        "ʌ m",
+        "s ʊ m",
+        "s oʊ m",
+        "s ɑː m",
+        "s æ m",
+        "s ə m",
+        "s ʌ",
+        "s ʌ n",
+        "ʃ ʌ m",
+        "s ʊː m",
+        "s ɑ m",
+        "s æː m"
+      ],
+      "expected_basis": {
+        "s ʌ m": "word list [ sʌm ]"
+      },
+      "expected_stress": {
+        "s ʌ m": [
+          1
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [
+      "any",
+      "some"
+    ],
+    "manual": {},
+    "target_sources": {
+      "bird": "word list: [ bə:d ]",
+      "any": "word list: [ 'eni ]",
+      "some": "word list: [ sʌm ]"
+    }
+  }
+}

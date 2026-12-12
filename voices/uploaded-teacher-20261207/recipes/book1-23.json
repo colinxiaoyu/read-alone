@@ -1,0 +1,112 @@
+{
+  "book": 1,
+  "lesson": 23,
+  "review_rules": 2,
+  "title": "Which glasses?",
+  "seed_base": 102300,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {
+    "on": "On, on.",
+    "shelf": "Shelf."
+  },
+  "chinese_text": {},
+  "trim_file": "voices/uploaded-teacher-20261207/trims/book1-23.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-23/raw",
+  "english_seeds": {
+    "on": 1023010120,
+    "shelf": 1023020100
+  },
+  "chinese_seeds": {
+    "on": 1023010190,
+    "shelf": 1023020290
+  },
+  "phoneme_targets": {
+    "on": {
+      "expected": [
+        "ɑː n",
+        "ɒ n",
+        "ɔ n",
+        "ɑ n"
+      ],
+      "confusable": [
+        "ʌ n",
+        "æ n",
+        "ɔː n",
+        "ɑː",
+        "ə n",
+        "n",
+        "ɑː ŋ",
+        "oʊ n",
+        "ɒ",
+        "ɒ ŋ",
+        "ɔ",
+        "ɔ ŋ",
+        "ɑ",
+        "ɑ ŋ",
+        "æː n",
+        "ɔː",
+        "ɔː ŋ"
+      ],
+      "expected_basis": {
+        "ɑː n": "word list [ ɔn ]",
+        "ɒ n": "word list [ ɔn ]",
+        "ɔ n": "word list [ ɔn ]",
+        "ɑ n": "word list [ ɔn ]"
+      },
+      "expected_stress": {
+        "ɑː n": [
+          0
+        ],
+        "ɒ n": [
+          0
+        ],
+        "ɔ n": [
+          0
+        ],
+        "ɑ n": [
+          0
+        ]
+      }
+    },
+    "shelf": {
+      "expected": [
+        "ʃ ɛ l f"
+      ],
+      "confusable": [
+        "ɛ l f",
+        "ʃ æ l f",
+        "ʃ ɪ l f",
+        "ʃ eɪ l f",
+        "ʃ ɛ f",
+        "ʃ ɛ l",
+        "ʃ ɛ l v",
+        "s ɛ l f",
+        "ɛː l f",
+        "ʃ æː l f",
+        "ʃ ɪː l f",
+        "ʃ ɛː f",
+        "ʃ ɛː l",
+        "ʃ ɛː l v",
+        "s ɛː l f"
+      ],
+      "expected_basis": {
+        "ʃ ɛ l f": "word list [ ʃelf ]"
+      },
+      "expected_stress": {
+        "ʃ ɛ l f": [
+          1
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {},
+    "target_sources": {
+      "on": "word list: [ ɔn ]",
+      "shelf": "word list: [ ʃelf ]"
+    }
+  }
+}

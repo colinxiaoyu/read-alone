@@ -1,0 +1,116 @@
+{
+  "book": 1,
+  "lesson": 40,
+  "review_rules": 2,
+  "title": "What are you going to do?",
+  "seed_base": 104000,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {},
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-40/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-40/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "show": {
+      "expected": [
+        "ʃ oʊ",
+        "ʃ əʊ"
+      ],
+      "confusable": [
+        "oʊ",
+        "ʃ uː",
+        "ʃ ʊ",
+        "ʃ ʌ",
+        "ʃ ɔː",
+        "ʃ",
+        "s oʊ",
+        "əʊ",
+        "s əʊ",
+        "ʃ u",
+        "ʃ ʉ",
+        "ʃ ʊː",
+        "ʃ ɔ"
+      ],
+      "expected_basis": {
+        "ʃ oʊ": "word list [ ʃəu ]",
+        "ʃ əʊ": "word list [ ʃəu ]"
+      },
+      "expected_stress": {
+        "ʃ oʊ": [
+          1
+        ],
+        "ʃ əʊ": [
+          1
+        ]
+      }
+    },
+    "send": {
+      "expected": [
+        "s ɛ n d"
+      ],
+      "confusable": [
+        "ɛ n d",
+        "s æ n d",
+        "s ɪ n d",
+        "s eɪ n d",
+        "s ɛ d",
+        "s ɛ n",
+        "s ɛ n t",
+        "ʃ ɛ n d",
+        "ɛː n d",
+        "s æː n d",
+        "s ɪː n d",
+        "s ɛː d",
+        "s ɛː n",
+        "s ɛː n t",
+        "ʃ ɛː n d"
+      ],
+      "expected_basis": {
+        "s ɛ n d": "word list [ send ]"
+      },
+      "expected_stress": {
+        "s ɛ n d": [
+          1
+        ]
+      }
+    },
+    "take": {
+      "expected": [
+        "t eɪ k"
+      ],
+      "confusable": [
+        "eɪ k",
+        "t iː k",
+        "t ɪ k",
+        "t ɛ k",
+        "t aɪ k",
+        "t eɪ",
+        "t eɪ ɡ",
+        "d eɪ k",
+        "t i k",
+        "t ɪː k",
+        "t ɛː k"
+      ],
+      "expected_basis": {
+        "t eɪ k": "word list [ teik ]"
+      },
+      "expected_stress": {
+        "t eɪ k": [
+          1
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {},
+    "target_sources": {
+      "show": "word list: [ ʃəu ]",
+      "send": "word list: [ send ]",
+      "take": "word list: [ teik ]"
+    }
+  }
+}

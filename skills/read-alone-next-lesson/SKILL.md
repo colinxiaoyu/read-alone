@@ -1,33 +1,39 @@
 ---
 name: read-alone-next-lesson
-description: 为 Read Alone 新概念英语第二册生成下一课单词跟读音频，复用已确认的老师音色、保存生成记录并接入现有网页。用于本项目的新增课程、参考音色音频生成或已生成课程的复现。
+description: 复用固定音色，生成新概念第一、二册单词跟读视频；只保留最终 MP4 和有效配置。
 ---
 
-# Read Alone 下一课音频
+# 课程视频生成
 
-在当前 Read Alone 项目中完成用户指定课程的音频、课程数据和网页接入。用户只说“下一课”时，取 `src/lessons.js` 已登记课程的最大课号加一；用户指定课号时使用指定值。
+项目根目录为本技能 `skills/` 的父目录。只处理用户指定课号；册号未给出时先根据上下文确认。每课一个 1920×1080、25 fps、H.264 / yuv420p、AAC 48 kHz 的 MP4。
 
-## 固定输入
+## 环境与入口
 
-- 音色与参数：`voices/lesson-57-teacher/profile.json`。
-- 中英文参考音频及准确转写：按 profile 的 `references` 读取，校验 SHA-256。
-- 音色向量：`voices/lesson-57-teacher/speaker-embeddings.npz`，对应模型与校验值在 `features.json`。
-- 词表：`words/nce_words.json` 中 `book == 2`、`lesson_seq == 目标课号` 的完整词条。
-- 第 63 课当前配方、原始合成片段、截取时间及成品：`voices/lesson-57-teacher/recipes/book2-63.json` 指向的文件；发音验收状态见配方的 `pronunciation_review`。
+- Debian：`/home/colin/read-alone`；Mac：`/Volumes/SSD/Projects/project/read-alone`，SSH `easydish-mac`。
+- Mac 声音工具：`/Volumes/SSD/Projects/.tools/read-alone-voice/`，`venv` 合成，`review-venv` 做 ASR / 音素检查，`models/` 保存 Qwen3、Whisper 和音素模型。
+- 视频工具：`/Volumes/SSD/Projects/.tools/read-alone-video/`；配置在 `record_book_video.sh`。
+- Mac 命令及 SSH 远端设置 `TMPDIR`、`TMP`、`TEMP` 为 `/Volumes/SSD/Developer/tmp/`，任务目录用 `mktemp -d` 创建。
+- 固定音色由 `voices/selection.json` 选择，直接加载 `voice-prompt.npz`。模型、运行时、缓存哈希须匹配；不重新提取音色。
 
-项目根目录是本技能目录所在的 `skills/` 目录的父目录；定位时先解析符号链接。全部生成输入已经独立保存，直接使用参考 WAV 与转写，无需原始视频。
+```bash
+npm ci
+npm run video -- --book 1 --lessons 1-5
+npm run video -- --book 2 --lessons 61-70
+```
 
-## 工作流程
+入口会复制必要文件到独立临时工作区，批量生成音频、验证、录制视频。成功后清理工作区。正式输出仅在 Mac `/Volumes/SSD/视屏/新概念第一册/第NNN课.mp4` 或 `新概念第二册/第NNN课.mp4`；不复制到 Debian。
 
-先读 [环境与文件](references/environment.md)，再按 [生成与验收](references/workflow.md) 执行。
+## 生成与修正
 
-1. 确定课号和标题，核对本课全部单词、词性、音标、中文释义，尤其同形异音词。
-2. 使用已保存的 Qwen3-TTS 1.7B Base 8-bit 模型和对应老师参考音色，在 Apple Silicon Mac 合成。保持 profile 的模型、采样参数和中英文音色。
-3. 保存本课配方与原始片段；用识别结果和实际静音边界辅助截取完整目标词。每词导出两段保持音高的英文慢读和一段中文释义。
-4. 在暂存目录完成识别、格式、SHA-256、整课顺序及留白检查，再接入网页。最终英文只包含目标词，中文包含对应词性与释义。
-5. 登记课程，保留已有课程和选课记忆，构建本机与 Mac 页面，验证真实音频加载、播放顺序和切课停止旧声音。
-6. 归档本课原始 WAV、输入文字、配方、截取时间、识别报告、成品与生成记录。向用户给出课号、试听文件和打开网页的操作。
+1. 从 `words/nce_words.json` 读取完整词表，核对词性、释义和音标；`recipes/` 保存最终有效文字、seed 和发音规则。课名缺少已核对的原文时使用 `Lesson N`。
+2. 合成与候选筛选由 `batch_lesson_audio.py` 执行。判不过的词在本任务临时目录处理：改上下文、分语言 seed 或静音截点，再用 `rework_lesson.py` / `generate_cloned_audio.py` 重做。两档英文和中文都要检查；不要以识别出拼写代替发音检查。
+3. 英文按 0.72、0.86 两档慢读，中文为 1.0，单词 WAV 为 24 kHz 单声道 PCM16。顺序：第一遍英文、中文、2.2 秒跟读、第二遍英文、2.2 秒跟读。
+4. 运行 `validate_lesson_audio.py`、`review_cloned_audio.py`、`review_phonemes.py` 核对词表、音素、中文拼音、起音、词尾、哈希和播放顺序。固定校准输入在 `calibration/`，读取时核对音频与音色缓存哈希。
+5. `record_book_video.sh` 构建跟读页面，通过 `record-lesson.mjs` 捕获实际播放，再由 `assemble-video.py` 对齐源音频。检查完整一轮、每词 3 段、课尾留白、首中末画面可读，音画误差不超过 80 ms。
+6. 最终视频通过检查后，删除任务目录中的所有音频、截图、日志和检查报告。项目只更新必要的最终配方；不保存 review、Claude 对话或审核历史。
 
-ASR 时间戳是截取建议，需结合波形停顿检查起音与词尾。每课使用自己的截取时间。遇到词前提示音、识别歧义或缺音，调整本课配方或截取位置后复核；调整输入文字时使用新的原始片段缓存目录。
+## 判定要求
 
-保留用户已确认的音色与语速。模型或参考素材不可用时，明确报告缺少的输入，继续完成可独立进行的词表与网页准备。只处理用户本次要求的课程。
+同音词只按声明的音标与来源处理；复合词需连续发音。目标音素通常须领先易混音至少 1 nat，中文带调拼音逐音节一致。保留完整首尾，不接受多读、漏读或明显非语音杂音。固定声学校准和已批准的 CTC 失效方向由脚本核验；改变这些输入时需重新验证，不能直接放宽阈值。
+
+代码检查：`npm test`、`npm run build`。Python 测试使用声音工具的检查环境；模型依赖测试设置 `PHONEME_MODEL`、`ASR_MODEL` 和 `READ_ALONE_FFMPEG`，所有测试数据与输出放临时目录。

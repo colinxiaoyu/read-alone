@@ -1,0 +1,81 @@
+{
+  "book": 1,
+  "lesson": 26,
+  "review_rules": 2,
+  "title": "Where is it?",
+  "seed_base": 102600,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {},
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-26/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-26/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "where": {
+      "expected": [
+        "w ɛɹ",
+        "w eə"
+      ],
+      "confusable": [
+        "ɛɹ",
+        "w ɪɹ",
+        "w æ",
+        "w ɛ",
+        "w",
+        "v ɛɹ",
+        "eə",
+        "v eə",
+        "w æː",
+        "w ɛː"
+      ],
+      "expected_basis": {
+        "w ɛɹ": "word list [ weə ]",
+        "w eə": "word list [ weə ]"
+      },
+      "expected_stress": {
+        "w ɛɹ": [
+          1
+        ],
+        "w eə": [
+          1
+        ]
+      }
+    },
+    "in": {
+      "expected": [
+        "ɪ n"
+      ],
+      "confusable": [
+        "iː n",
+        "eɪ n",
+        "ɛ n",
+        "ɪ",
+        "n",
+        "ɪ ŋ",
+        "i n",
+        "ɛː n",
+        "ɪː",
+        "ɪː ŋ"
+      ],
+      "expected_basis": {
+        "ɪ n": "word list [ in ]"
+      },
+      "expected_stress": {
+        "ɪ n": [
+          0
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {},
+    "target_sources": {
+      "where": "word list: [ weə ]",
+      "in": "word list: [ in ]"
+    }
+  }
+}

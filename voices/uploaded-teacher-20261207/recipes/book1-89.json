@@ -1,0 +1,806 @@
+{
+  "book": 1,
+  "lesson": 89,
+  "review_rules": 2,
+  "title": "For sale",
+  "seed_base": 108900,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {
+    "may": "情态动词，(用于请求许可)可以。",
+    "how long": "短语，多长。"
+  },
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-89/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-89/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "believe": {
+      "expected": [
+        "b ɪ l iː v",
+        "b ə l iː v"
+      ],
+      "confusable": [
+        "ɪ l iː v",
+        "b iː l iː v",
+        "b eɪ l iː v",
+        "b ɪ iː v",
+        "b ɪ l ɪ v",
+        "b ɪ l eɪ v",
+        "b ɪ l ɛ v",
+        "b ɪ l iː",
+        "b ɪ l iː f",
+        "p ɪ l iː v",
+        "ə l iː v",
+        "b ɔ l iː v",
+        "b ɔː l iː v",
+        "b ɑ l iː v",
+        "b æ l iː v",
+        "b oʊ l iː v",
+        "b ə iː v",
+        "b ə l ɪ v",
+        "b ə l eɪ v",
+        "b ə l ɛ v",
+        "b ə l iː",
+        "b ə l iː f",
+        "p ə l iː v",
+        "ɪ l i v",
+        "ɪː l iː v",
+        "ɪː l i v",
+        "b iː l i v",
+        "b i l i v",
+        "b eɪ l i v",
+        "b ɪ i v",
+        "b ɪː iː v",
+        "b ɪː i v",
+        "b ɪ l ɪː v",
+        "b ɪː l ɪ v",
+        "b ɪː l ɪː v",
+        "b ɪː l eɪ v",
+        "b ɪ l ɛː v",
+        "b ɪː l ɛ v",
+        "b ɪː l ɛː v",
+        "b ɪ l i",
+        "b ɪː l iː",
+        "b ɪː l i",
+        "b ɪ l i f",
+        "b ɪː l iː f",
+        "b ɪː l i f",
+        "p ɪ l i v",
+        "p ɪː l iː v",
+        "p ɪː l i v",
+        "ə l i v",
+        "b ɔː l i v",
+        "b ɔ l i v",
+        "b ɑː l iː v",
+        "b ɑː l i v",
+        "b ɑ l i v",
+        "b æ l i v",
+        "b æː l iː v",
+        "b æː l i v",
+        "b oʊ l i v",
+        "b ə i v",
+        "b ə l ɪː v",
+        "b ə l ɛː v",
+        "b ə l i",
+        "b ə l i f",
+        "p ə l i v"
+      ],
+      "expected_basis": {
+        "b ɪ l iː v": "word list [ bi'li:v ]",
+        "b ə l iː v": "word list [ bi'li:v ]"
+      },
+      "expected_stress": {
+        "b ɪ l iː v": [
+          3
+        ],
+        "b ə l iː v": [
+          3
+        ]
+      }
+    },
+    "may": {
+      "expected": [
+        "m eɪ"
+      ],
+      "confusable": [
+        "eɪ",
+        "m iː",
+        "m ɪ",
+        "m ɛ",
+        "m aɪ",
+        "m",
+        "n eɪ",
+        "m i",
+        "m ɪː",
+        "m ɛː"
+      ],
+      "expected_basis": {
+        "m eɪ": "word list [ mei ]"
+      },
+      "expected_stress": {
+        "m eɪ": [
+          1
+        ]
+      }
+    },
+    "how long": {
+      "expected": [
+        "h aʊ l ɑː ŋ",
+        "h aʊ l ɒ ŋ",
+        "h aʊ l ɔ ŋ",
+        "h aʊ l ɑ ŋ"
+      ],
+      "confusable": [
+        "aʊ l ɑː ŋ",
+        "h oʊ l ɑː ŋ",
+        "h ɔː l ɑː ŋ",
+        "h ɑː l ɑː ŋ",
+        "h aʊ ɑː ŋ",
+        "h aʊ l ʌ ŋ",
+        "h aʊ l æ ŋ",
+        "h aʊ l ɔː ŋ",
+        "h aʊ l ɑː",
+        "h aʊ l ɑː n",
+        "aʊ l ɒ ŋ",
+        "h oʊ l ɒ ŋ",
+        "h ɔː l ɒ ŋ",
+        "h ɑː l ɒ ŋ",
+        "h aʊ ɒ ŋ",
+        "h aʊ l oʊ ŋ",
+        "h aʊ l ɒ",
+        "h aʊ l ɒ n",
+        "aʊ l ɔ ŋ",
+        "h oʊ l ɔ ŋ",
+        "h ɔː l ɔ ŋ",
+        "h ɑː l ɔ ŋ",
+        "h aʊ ɔ ŋ",
+        "h aʊ l ɔ",
+        "h aʊ l ɔ n",
+        "aʊ l ɑ ŋ",
+        "h oʊ l ɑ ŋ",
+        "h ɔː l ɑ ŋ",
+        "h ɑː l ɑ ŋ",
+        "h aʊ ɑ ŋ",
+        "h aʊ l ɑ",
+        "h aʊ l ɑ n",
+        "h ɔ l ɑː ŋ",
+        "h ɔ l ɑ ŋ",
+        "h ɑ l ɑː ŋ",
+        "h ɑ l ɑ ŋ",
+        "h aʊ l æː ŋ",
+        "h ɔ l ɒ ŋ",
+        "h ɑ l ɒ ŋ",
+        "aʊ l ɔː ŋ",
+        "h oʊ l ɔː ŋ",
+        "h ɔː l ɔː ŋ",
+        "h ɔ l ɔː ŋ",
+        "h ɔ l ɔ ŋ",
+        "h ɑː l ɔː ŋ",
+        "h ɑ l ɔː ŋ",
+        "h ɑ l ɔ ŋ",
+        "h aʊ ɔː ŋ",
+        "h aʊ l ɔː",
+        "h aʊ l ɔː n"
+      ],
+      "expected_basis": {
+        "h aʊ l ɑː ŋ": "composed from the word-list entries of how, long [ hau lɔŋ ]",
+        "h aʊ l ɒ ŋ": "composed from the word-list entries of how, long [ hau lɔŋ ]",
+        "h aʊ l ɔ ŋ": "composed from the word-list entries of how, long [ hau lɔŋ ]",
+        "h aʊ l ɑ ŋ": "composed from the word-list entries of how, long [ hau lɔŋ ]"
+      },
+      "expected_stress": {
+        "h aʊ l ɑː ŋ": [
+          1,
+          3
+        ],
+        "h aʊ l ɒ ŋ": [
+          1,
+          3
+        ],
+        "h aʊ l ɔ ŋ": [
+          1,
+          3
+        ],
+        "h aʊ l ɑ ŋ": [
+          1,
+          3
+        ]
+      }
+    },
+    "since": {
+      "expected": [
+        "s ɪ n s"
+      ],
+      "confusable": [
+        "ɪ n s",
+        "s iː n s",
+        "s eɪ n s",
+        "s ɛ n s",
+        "s ɪ s",
+        "s ɪ n",
+        "s ɪ n z",
+        "ʃ ɪ n s",
+        "s i n s",
+        "ɪː n s",
+        "s ɛː n s",
+        "s ɪː s",
+        "s ɪː n",
+        "s ɪː n z",
+        "ʃ ɪː n s"
+      ],
+      "expected_basis": {
+        "s ɪ n s": "word list [ sins ]"
+      },
+      "expected_stress": {
+        "s ɪ n s": [
+          1
+        ]
+      }
+    },
+    "why": {
+      "expected": [
+        "w aɪ"
+      ],
+      "confusable": [
+        "aɪ",
+        "w eɪ",
+        "w ɔɪ",
+        "w ɑː",
+        "w",
+        "v aɪ",
+        "w ɑ"
+      ],
+      "expected_basis": {
+        "w aɪ": "word list [ wai ]"
+      },
+      "expected_stress": {
+        "w aɪ": [
+          1
+        ]
+      }
+    },
+    "sell": {
+      "expected": [
+        "s ɛ l"
+      ],
+      "confusable": [
+        "ɛ l",
+        "s æ l",
+        "s ɪ l",
+        "s eɪ l",
+        "s ɛ",
+        "s ɛ n",
+        "ʃ ɛ l",
+        "ɛː l",
+        "s æː l",
+        "s ɪː l",
+        "s ɛː",
+        "s ɛː n",
+        "ʃ ɛː l"
+      ],
+      "expected_basis": {
+        "s ɛ l": "word list [ sel ]"
+      },
+      "expected_stress": {
+        "s ɛ l": [
+          1
+        ]
+      }
+    },
+    "because": {
+      "expected": [
+        "b ɪ k ɑː z",
+        "b ɪ k ɒ z",
+        "b ɪ k ɔ z",
+        "b ɪ k ɑ z",
+        "b ə k ɑː z",
+        "b ə k ɒ z",
+        "b ə k ɔ z",
+        "b ə k ɑ z"
+      ],
+      "confusable": [
+        "ɪ k ɑː z",
+        "b iː k ɑː z",
+        "b eɪ k ɑː z",
+        "b ɪ ɑː z",
+        "b ɪ k ʌ z",
+        "b ɪ k æ z",
+        "b ɪ k ɔː z",
+        "b ɪ k ɑː",
+        "b ɪ k ɑː s",
+        "p ɪ k ɑː z",
+        "ɪ k ɒ z",
+        "b iː k ɒ z",
+        "b eɪ k ɒ z",
+        "b ɪ ɒ z",
+        "b ɪ k oʊ z",
+        "b ɪ k ɒ",
+        "b ɪ k ɒ s",
+        "p ɪ k ɒ z",
+        "ɪ k ɔ z",
+        "b iː k ɔ z",
+        "b eɪ k ɔ z",
+        "b ɪ ɔ z",
+        "b ɪ k ɔ",
+        "b ɪ k ɔ s",
+        "p ɪ k ɔ z",
+        "ɪ k ɑ z",
+        "b iː k ɑ z",
+        "b eɪ k ɑ z",
+        "b ɪ ɑ z",
+        "b ɪ k ɑ",
+        "b ɪ k ɑ s",
+        "p ɪ k ɑ z",
+        "ə k ɑː z",
+        "b ɔ k ɑː z",
+        "b ɔː k ɑː z",
+        "b ɑ k ɑː z",
+        "b æ k ɑː z",
+        "b oʊ k ɑː z",
+        "b ə ɑː z",
+        "b ə k ʌ z",
+        "b ə k æ z",
+        "b ə k ɔː z",
+        "b ə k ɑː",
+        "b ə k ɑː s",
+        "p ə k ɑː z",
+        "ə k ɒ z",
+        "b ɔ k ɒ z",
+        "b ɔː k ɒ z",
+        "b ɑ k ɒ z",
+        "b æ k ɒ z",
+        "b oʊ k ɒ z",
+        "b ə ɒ z",
+        "b ə k oʊ z",
+        "b ə k ɒ",
+        "b ə k ɒ s",
+        "p ə k ɒ z",
+        "ə k ɔ z",
+        "b ɔ k ɔ z",
+        "b ɔː k ɔ z",
+        "b ɑ k ɔ z",
+        "b æ k ɔ z",
+        "b oʊ k ɔ z",
+        "b ə ɔ z",
+        "b ə k ɔ",
+        "b ə k ɔ s",
+        "p ə k ɔ z",
+        "ə k ɑ z",
+        "b ɔ k ɑ z",
+        "b ɔː k ɑ z",
+        "b ɑ k ɑ z",
+        "b æ k ɑ z",
+        "b oʊ k ɑ z",
+        "b ə ɑ z",
+        "b ə k ɑ",
+        "b ə k ɑ s",
+        "p ə k ɑ z",
+        "ɪː k ɑː z",
+        "ɪː k ɑ z",
+        "b ɪː ɑː z",
+        "b ɪː ɑ z",
+        "b ɪː k ʌ z",
+        "b ɪ k æː z",
+        "b ɪː k æ z",
+        "b ɪː k æː z",
+        "b ɪː k ɑː",
+        "b ɪː k ɑ",
+        "b ɪː k ɑː s",
+        "b ɪː k ɑ s",
+        "p ɪː k ɑː z",
+        "p ɪː k ɑ z",
+        "ɪː k ɒ z",
+        "b ɪː ɒ z",
+        "b ɪː k oʊ z",
+        "b ɪː k ɒ",
+        "b ɪː k ɒ s",
+        "p ɪː k ɒ z",
+        "ɪ k ɔː z",
+        "ɪː k ɔː z",
+        "ɪː k ɔ z",
+        "b iː k ɔː z",
+        "b i k ɔː z",
+        "b eɪ k ɔː z",
+        "b ɪ ɔː z",
+        "b ɪː ɔː z",
+        "b ɪː ɔ z",
+        "b ɪ k ɔː",
+        "b ɪː k ɔː",
+        "b ɪː k ɔ",
+        "b ɪ k ɔː s",
+        "b ɪː k ɔː s",
+        "b ɪː k ɔ s",
+        "p ɪ k ɔː z",
+        "p ɪː k ɔː z",
+        "p ɪː k ɔ z",
+        "b ɑː k ɑː z",
+        "b ɑː k ɑ z",
+        "b æː k ɑː z",
+        "b æː k ɑ z",
+        "b ə k æː z",
+        "b ɑː k ɒ z",
+        "b æː k ɒ z",
+        "ə k ɔː z",
+        "b ɔː k ɔː z",
+        "b ɔ k ɔː z",
+        "b ɑː k ɔː z",
+        "b ɑː k ɔ z",
+        "b ɑ k ɔː z",
+        "b æ k ɔː z",
+        "b æː k ɔː z",
+        "b æː k ɔ z",
+        "b oʊ k ɔː z",
+        "b ə ɔː z",
+        "b ə k ɔː",
+        "b ə k ɔː s",
+        "p ə k ɔː z"
+      ],
+      "expected_basis": {
+        "b ɪ k ɑː z": "word list [ bi'kɔz ]",
+        "b ɪ k ɒ z": "word list [ bi'kɔz ]",
+        "b ɪ k ɔ z": "word list [ bi'kɔz ]",
+        "b ɪ k ɑ z": "word list [ bi'kɔz ]",
+        "b ə k ɑː z": "word list [ bi'kɔz ]",
+        "b ə k ɒ z": "word list [ bi'kɔz ]",
+        "b ə k ɔ z": "word list [ bi'kɔz ]",
+        "b ə k ɑ z": "word list [ bi'kɔz ]"
+      },
+      "expected_stress": {
+        "b ɪ k ɑː z": [
+          3
+        ],
+        "b ɪ k ɒ z": [
+          3
+        ],
+        "b ɪ k ɔ z": [
+          3
+        ],
+        "b ɪ k ɑ z": [
+          3
+        ],
+        "b ə k ɑː z": [
+          3
+        ],
+        "b ə k ɒ z": [
+          3
+        ],
+        "b ə k ɔ z": [
+          3
+        ],
+        "b ə k ɑ z": [
+          3
+        ]
+      }
+    },
+    "retire": {
+      "expected": [
+        "ɹ ɪ t aɪ ə",
+        "ɹ ɪ t aɪ ɚ",
+        "ɹ ə t aɪ ə",
+        "ɹ ə t aɪ ɚ"
+      ],
+      "confusable": [
+        "ɪ t aɪ ə",
+        "ɹ iː t aɪ ə",
+        "ɹ eɪ t aɪ ə",
+        "ɹ ɪ aɪ ə",
+        "ɹ ɪ t eɪ ə",
+        "ɹ ɪ t ɔɪ ə",
+        "ɹ ɪ t ɑː ə",
+        "ɹ ɪ t aɪ ɔ",
+        "ɹ ɪ t aɪ ɔː",
+        "ɹ ɪ t aɪ ɑ",
+        "ɹ ɪ t aɪ æ",
+        "ɹ ɪ t aɪ oʊ",
+        "ɹ ɪ t aɪ",
+        "l ɪ t aɪ ə",
+        "ɪ t aɪ ɚ",
+        "ɹ iː t aɪ ɚ",
+        "ɹ eɪ t aɪ ɚ",
+        "ɹ ɪ aɪ ɚ",
+        "ɹ ɪ t eɪ ɚ",
+        "ɹ ɪ t ɔɪ ɚ",
+        "ɹ ɪ t ɑː ɚ",
+        "ɹ ɪ t aɪ ɑː",
+        "l ɪ t aɪ ɚ",
+        "ə t aɪ ə",
+        "ɹ ɔ t aɪ ə",
+        "ɹ ɔː t aɪ ə",
+        "ɹ ɑ t aɪ ə",
+        "ɹ æ t aɪ ə",
+        "ɹ oʊ t aɪ ə",
+        "ɹ ə aɪ ə",
+        "ɹ ə t eɪ ə",
+        "ɹ ə t ɔɪ ə",
+        "ɹ ə t ɑː ə",
+        "ɹ ə t aɪ ɔ",
+        "ɹ ə t aɪ ɔː",
+        "ɹ ə t aɪ ɑ",
+        "ɹ ə t aɪ æ",
+        "ɹ ə t aɪ oʊ",
+        "ɹ ə t aɪ",
+        "l ə t aɪ ə",
+        "ə t aɪ ɚ",
+        "ɹ ɔ t aɪ ɚ",
+        "ɹ ɔː t aɪ ɚ",
+        "ɹ ɑ t aɪ ɚ",
+        "ɹ æ t aɪ ɚ",
+        "ɹ oʊ t aɪ ɚ",
+        "ɹ ə aɪ ɚ",
+        "ɹ ə t eɪ ɚ",
+        "ɹ ə t ɔɪ ɚ",
+        "ɹ ə t ɑː ɚ",
+        "ɹ ə t aɪ ɑː",
+        "l ə t aɪ ɚ",
+        "ɪː t aɪ ə",
+        "ɹ ɪː aɪ ə",
+        "ɹ ɪː t eɪ ə",
+        "ɹ ɪː t ɔɪ ə",
+        "ɹ ɪ t ɑ ə",
+        "ɹ ɪː t ɑː ə",
+        "ɹ ɪː t ɑ ə",
+        "ɹ ɪː t aɪ ɔː",
+        "ɹ ɪː t aɪ ɔ",
+        "ɹ ɪː t aɪ ɑː",
+        "ɹ ɪː t aɪ ɑ",
+        "ɹ ɪ t aɪ æː",
+        "ɹ ɪː t aɪ æ",
+        "ɹ ɪː t aɪ æː",
+        "ɹ ɪː t aɪ oʊ",
+        "ɹ ɪː t aɪ",
+        "l ɪː t aɪ ə",
+        "ɪː t aɪ ɚ",
+        "ɹ ɪː aɪ ɚ",
+        "ɹ ɪː t eɪ ɚ",
+        "ɹ ɪː t ɔɪ ɚ",
+        "ɹ ɪ t ɑ ɚ",
+        "ɹ ɪː t ɑː ɚ",
+        "ɹ ɪː t ɑ ɚ",
+        "l ɪː t aɪ ɚ",
+        "ɹ ɑː t aɪ ə",
+        "ɹ æː t aɪ ə",
+        "ɹ ə t ɑ ə",
+        "ɹ ə t aɪ æː",
+        "ɹ ɑː t aɪ ɚ",
+        "ɹ æː t aɪ ɚ",
+        "ɹ ə t ɑ ɚ"
+      ],
+      "expected_basis": {
+        "ɹ ɪ t aɪ ə": "word list [ ri'taiə ]",
+        "ɹ ɪ t aɪ ɚ": "word list [ ri'taiə ]",
+        "ɹ ə t aɪ ə": "word list [ ri'taiə ]",
+        "ɹ ə t aɪ ɚ": "word list [ ri'taiə ]"
+      },
+      "expected_stress": {
+        "ɹ ɪ t aɪ ə": [
+          3
+        ],
+        "ɹ ɪ t aɪ ɚ": [
+          3
+        ],
+        "ɹ ə t aɪ ə": [
+          3
+        ],
+        "ɹ ə t aɪ ɚ": [
+          3
+        ]
+      }
+    },
+    "cost": {
+      "expected": [
+        "k ɑː s t",
+        "k ɒ s t",
+        "k ɔ s t",
+        "k ɑ s t"
+      ],
+      "confusable": [
+        "ɑː s t",
+        "k ʌ s t",
+        "k æ s t",
+        "k ɔː s t",
+        "k ɑː t",
+        "k ɑː s",
+        "k ɑː s d",
+        "ɡ ɑː s t",
+        "ɒ s t",
+        "k oʊ s t",
+        "k ɒ t",
+        "k ɒ s",
+        "k ɒ s d",
+        "ɡ ɒ s t",
+        "ɔ s t",
+        "k ɔ t",
+        "k ɔ s",
+        "k ɔ s d",
+        "ɡ ɔ s t",
+        "ɑ s t",
+        "k ɑ t",
+        "k ɑ s",
+        "k ɑ s d",
+        "ɡ ɑ s t",
+        "k æː s t",
+        "ɔː s t",
+        "k ɔː t",
+        "k ɔː s",
+        "k ɔː s d",
+        "ɡ ɔː s t"
+      ],
+      "expected_basis": {
+        "k ɑː s t": "word list [ kɔst ]",
+        "k ɒ s t": "word list [ kɔst ]",
+        "k ɔ s t": "word list [ kɔst ]",
+        "k ɑ s t": "word list [ kɔst ]"
+      },
+      "expected_stress": {
+        "k ɑː s t": [
+          1
+        ],
+        "k ɒ s t": [
+          1
+        ],
+        "k ɔ s t": [
+          1
+        ],
+        "k ɑ s t": [
+          1
+        ]
+      }
+    },
+    "pound": {
+      "expected": [
+        "p aʊ n d"
+      ],
+      "confusable": [
+        "aʊ n d",
+        "p oʊ n d",
+        "p ɔː n d",
+        "p ɑː n d",
+        "p aʊ d",
+        "p aʊ n",
+        "p aʊ n t",
+        "b aʊ n d",
+        "p ɔ n d",
+        "p ɑ n d"
+      ],
+      "expected_basis": {
+        "p aʊ n d": "word list [ paund ]"
+      },
+      "expected_stress": {
+        "p aʊ n d": [
+          1
+        ]
+      }
+    },
+    "worth": {
+      "expected": [
+        "w ɜː θ",
+        "w ɚ θ"
+      ],
+      "confusable": [
+        "ɜː θ",
+        "w ɑː θ",
+        "w ɔː θ",
+        "w ɛ θ",
+        "w ɜː",
+        "w ɜː s",
+        "v ɜː θ",
+        "ɚ θ",
+        "w ɚ",
+        "w ɚ s",
+        "v ɚ θ",
+        "ɜ θ",
+        "w ɑ θ",
+        "w ɔ θ",
+        "w ɛː θ",
+        "w ɜ",
+        "w ɜ s",
+        "v ɜ θ"
+      ],
+      "expected_basis": {
+        "w ɜː θ": "word list [ wə:θ ]",
+        "w ɚ θ": "word list [ wə:θ ]"
+      },
+      "expected_stress": {
+        "w ɜː θ": [
+          1
+        ],
+        "w ɚ θ": [
+          1
+        ]
+      }
+    },
+    "penny": {
+      "expected": [
+        "p ɛ n i",
+        "p ɛ n ɪ"
+      ],
+      "confusable": [
+        "ɛ n i",
+        "p æ n i",
+        "p ɪ n i",
+        "p eɪ n i",
+        "p ɛ i",
+        "p ɛ n eɪ",
+        "p ɛ n",
+        "b ɛ n i",
+        "ɛ n ɪ",
+        "p æ n ɪ",
+        "p ɪ n ɪ",
+        "p eɪ n ɪ",
+        "p ɛ ɪ",
+        "p ɛ n iː",
+        "b ɛ n ɪ",
+        "ɛ n iː",
+        "ɛː n iː",
+        "ɛː n i",
+        "p æ n iː",
+        "p æː n iː",
+        "p æː n i",
+        "p ɪ n iː",
+        "p ɪː n iː",
+        "p ɪː n i",
+        "p eɪ n iː",
+        "p ɛ iː",
+        "p ɛː iː",
+        "p ɛː i",
+        "p ɛː n eɪ",
+        "p ɛː n",
+        "b ɛ n iː",
+        "b ɛː n iː",
+        "b ɛː n i",
+        "ɛ n ɪː",
+        "ɛː n ɪ",
+        "ɛː n ɪː",
+        "p æ n ɪː",
+        "p æː n ɪ",
+        "p æː n ɪː",
+        "p ɪ n ɪː",
+        "p ɪː n ɪ",
+        "p ɪː n ɪː",
+        "p eɪ n ɪː",
+        "p ɛ ɪː",
+        "p ɛː ɪ",
+        "p ɛː ɪː",
+        "b ɛ n ɪː",
+        "b ɛː n ɪ",
+        "b ɛː n ɪː"
+      ],
+      "expected_basis": {
+        "p ɛ n i": "word list [ 'peni ]",
+        "p ɛ n ɪ": "word list [ 'peni ]"
+      },
+      "expected_stress": {
+        "p ɛ n i": [
+          1
+        ],
+        "p ɛ n ɪ": [
+          1
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [
+      "may",
+      "how long"
+    ],
+    "manual": {},
+    "target_sources": {
+      "believe": "word list: [ bi'li:v ]",
+      "may": "word list: [ mei ]",
+      "how long": "composed from the word-list entries of how, long: [ hau lɔŋ ]",
+      "since": "word list: [ sins ]",
+      "why": "word list: [ wai ]",
+      "sell": "word list: [ sel ]",
+      "because": "word list: [ bi'kɔz ]",
+      "retire": "word list: [ ri'taiə ]",
+      "cost": "word list: [ kɔst ]",
+      "pound": "word list: [ paund ]",
+      "worth": "word list: [ wə:θ ]",
+      "penny": "word list: [ 'peni ]"
+    }
+  }
+}

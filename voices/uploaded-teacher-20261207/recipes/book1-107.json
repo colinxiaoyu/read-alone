@@ -1,0 +1,265 @@
+{
+  "book": 1,
+  "lesson": 107,
+  "review_rules": 2,
+  "title": "It's too small.",
+  "seed_base": 110700,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {
+    "as well": "短语，同样。"
+  },
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-107/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-107/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "madam": {
+      "expected": [
+        "m æ d ə m"
+      ],
+      "confusable": [
+        "æ d ə m",
+        "m ɛ d ə m",
+        "m ʌ d ə m",
+        "m ɑː d ə m",
+        "m ə d ə m",
+        "m æ ə m",
+        "m æ d ɔ m",
+        "m æ d ɔː m",
+        "m æ d ɑ m",
+        "m æ d æ m",
+        "m æ d oʊ m",
+        "m æ d ə",
+        "m æ d ə n",
+        "n æ d ə m",
+        "æː d ə m",
+        "m ɛː d ə m",
+        "m ɑ d ə m",
+        "m æː ə m",
+        "m æː d ɔː m",
+        "m æː d ɔ m",
+        "m æ d ɑː m",
+        "m æː d ɑː m",
+        "m æː d ɑ m",
+        "m æ d æː m",
+        "m æː d æ m",
+        "m æː d æː m",
+        "m æː d oʊ m",
+        "m æː d ə",
+        "m æː d ə n",
+        "n æː d ə m"
+      ],
+      "expected_basis": {
+        "m æ d ə m": "word list [ 'mædəm ]"
+      },
+      "expected_stress": {
+        "m æ d ə m": [
+          1
+        ]
+      }
+    },
+    "as well": {
+      "expected": [
+        "ə z w ɛ l"
+      ],
+      "confusable": [
+        "ʌ z w ɛ l",
+        "ɔ z w ɛ l",
+        "ɔː z w ɛ l",
+        "ɑ z w ɛ l",
+        "æ z w ɛ l",
+        "oʊ z w ɛ l",
+        "ə w ɛ l",
+        "ə z ɛ l",
+        "ə z w æ l",
+        "ə z w ɪ l",
+        "ə z w eɪ l",
+        "ə z w ɛ",
+        "eɪ z w ɛ l",
+        "z w ɛ l",
+        "ə z w ɛ n",
+        "ʌ z w ɛː l",
+        "ɔː z w ɛː l",
+        "ɔ z w ɛː l",
+        "ɑː z w ɛ l",
+        "ɑː z w ɛː l",
+        "ɑ z w ɛː l",
+        "æ z w ɛː l",
+        "æː z w ɛ l",
+        "æː z w ɛː l",
+        "oʊ z w ɛː l",
+        "ə w ɛː l",
+        "ə z ɛː l",
+        "ə z w æː l",
+        "ə z w ɪː l",
+        "ə z w ɛː",
+        "eɪ z w ɛː l",
+        "z w ɛː l",
+        "ə z w ɛː n"
+      ],
+      "expected_basis": {
+        "ə z w ɛ l": "IPA override words/book1_ipa_overrides.json [ əz wel ]"
+      },
+      "expected_stress": {
+        "ə z w ɛ l": [
+          0,
+          3
+        ]
+      }
+    },
+    "suit": {
+      "expected": [
+        "s uː t"
+      ],
+      "confusable": [
+        "uː t",
+        "s ʊ t",
+        "s oʊ t",
+        "s ʌ t",
+        "s iː t",
+        "s uː",
+        "s uː d",
+        "ʃ uː t",
+        "s i t",
+        "u t",
+        "ʉ t",
+        "s ʊː t",
+        "s u",
+        "s ʉ",
+        "s u d",
+        "s ʉ d",
+        "ʃ u t",
+        "ʃ ʉ t"
+      ],
+      "expected_basis": {
+        "s uː t": "IPA override words/book1_ipa_overrides.json [ suːt ]"
+      },
+      "expected_stress": {
+        "s uː t": [
+          1
+        ]
+      }
+    },
+    "pretty": {
+      "expected": [
+        "p ɹ ɪ t i",
+        "p ɹ ɪ t ɪ"
+      ],
+      "confusable": [
+        "ɹ ɪ t i",
+        "p ɪ t i",
+        "p ɹ iː t i",
+        "p ɹ eɪ t i",
+        "p ɹ ɛ t i",
+        "p ɹ ɪ i",
+        "p ɹ ɪ t eɪ",
+        "p ɹ ɪ t",
+        "b ɹ ɪ t i",
+        "ɹ ɪ t ɪ",
+        "p ɪ t ɪ",
+        "p ɹ iː t ɪ",
+        "p ɹ eɪ t ɪ",
+        "p ɹ ɛ t ɪ",
+        "p ɹ ɪ ɪ",
+        "p ɹ ɪ t iː",
+        "b ɹ ɪ t ɪ",
+        "p ɹ i t i",
+        "p ɹ i t ɪ",
+        "ɹ ɪ t iː",
+        "ɹ ɪː t iː",
+        "ɹ ɪː t i",
+        "p ɪ t iː",
+        "p ɪː t iː",
+        "p ɪː t i",
+        "p ɹ iː t iː",
+        "p ɹ i t iː",
+        "p ɹ eɪ t iː",
+        "p ɹ ɛ t iː",
+        "p ɹ ɛː t iː",
+        "p ɹ ɛː t i",
+        "p ɹ ɪ iː",
+        "p ɹ ɪː iː",
+        "p ɹ ɪː i",
+        "p ɹ ɪː t eɪ",
+        "p ɹ ɪː t",
+        "b ɹ ɪ t iː",
+        "b ɹ ɪː t iː",
+        "b ɹ ɪː t i",
+        "ɹ ɪ t ɪː",
+        "ɹ ɪː t ɪ",
+        "ɹ ɪː t ɪː",
+        "p ɪ t ɪː",
+        "p ɪː t ɪ",
+        "p ɪː t ɪː",
+        "p ɹ iː t ɪː",
+        "p ɹ i t ɪː",
+        "p ɹ eɪ t ɪː",
+        "p ɹ ɛ t ɪː",
+        "p ɹ ɛː t ɪ",
+        "p ɹ ɛː t ɪː",
+        "p ɹ ɪ ɪː",
+        "p ɹ ɪː ɪ",
+        "p ɹ ɪː ɪː",
+        "b ɹ ɪ t ɪː",
+        "b ɹ ɪː t ɪ",
+        "b ɹ ɪː t ɪː"
+      ],
+      "expected_basis": {
+        "p ɹ ɪ t i": "word list [ 'priti ]",
+        "p ɹ ɪ t ɪ": "word list [ 'priti ]"
+      },
+      "expected_stress": {
+        "p ɹ ɪ t i": [
+          2
+        ],
+        "p ɹ ɪ t ɪ": [
+          2
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [
+      "as well"
+    ],
+    "manual": {},
+    "target_sources": {
+      "madam": "word list: [ 'mædəm ]",
+      "as well": "IPA override, words/book1_ipa_overrides.json: IPA override words/book1_ipa_overrides.json: [ əz wel ]",
+      "suit": "IPA override, words/book1_ipa_overrides.json: IPA override words/book1_ipa_overrides.json: [ suːt ]",
+      "pretty": "word list: [ 'priti ]"
+    },
+    "ipa_override_sources": {
+      "as well": {
+        "ipa": "əz wel",
+        "sources": [
+          {
+            "part": "as",
+            "ipa": "æz",
+            "source": "Oxford Learner's Dictionaries (BrE) https://www.oxfordlearnersdictionaries.com/definition/english/as -> /əz/, strong form /æz/"
+          },
+          {
+            "part": "well",
+            "ipa": "wel",
+            "source": "words/nce_words.json: book 1 lesson 9 entry 'well'"
+          }
+        ],
+        "note": "按组成词音标拼接；as 取强读式 短语里的功能词按连读弱读式。"
+      },
+      "suit": {
+        "ipa": "suːt",
+        "sources": [
+          {
+            "part": "suit",
+            "ipa": "suːt",
+            "source": "Oxford Learner's Dictionaries (verb, BrE and NAmE) https://www.oxfordlearnersdictionaries.com/definition/english/suit_2 -> /suːt/"
+          }
+        ],
+        "note": "词表多列了他词或他词性读音：词表 [ su:t, sju:t ] 的 sju:t 为 OLD 未收的变体，删去"
+      }
+    }
+  }
+}

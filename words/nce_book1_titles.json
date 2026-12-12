@@ -1,0 +1,1850 @@
+{
+  "1": "Excuse me!",
+  "2": "Is this your...?",
+  "3": "Sorry, sir.",
+  "4": "Is this your...?",
+  "5": "Nice to meet you.",
+  "6": "What make is it?",
+  "7": "Are you a teacher?",
+  "8": "What's your job?",
+  "9": "How are you today?",
+  "10": "Look at...",
+  "11": "Is this your shirt?",
+  "12": "Whose is this...? This is my/your/his/her...",
+  "13": "A new dress",
+  "14": "What colour is your...?",
+  "15": "Your passports, please.",
+  "16": "Are you...",
+  "17": "How do you do?",
+  "18": "What are their jobs?",
+  "19": "Tired and thirsty",
+  "20": "Look at them!",
+  "21": "Which book?",
+  "22": "Give me/him/her/us/them a...",
+  "23": "Which glasses?",
+  "24": "Give me/him/her/us/them some...",
+  "25": "Mrs. Smith's kitchen",
+  "26": "Where is it?",
+  "27": "Mrs. Smith's living room",
+  "28": "Where are they?",
+  "29": "Come in, Amy.",
+  "30": "What must I do?",
+  "31": "Where's Sally?",
+  "32": "What's he/she/it doing?",
+  "33": "A fine day",
+  "34": "What are they doing?",
+  "35": "Our village",
+  "36": "Where...?",
+  "37": "Making a bookcase",
+  "38": "What are you going to do?",
+  "39": "Don't drop it!",
+  "40": "What are you going to do?",
+  "41": "Penny's bag",
+  "42": "Is there a...in/on that...?",
+  "43": "Hurry up!",
+  "44": "Are there any...?",
+  "45": "The boss's letter",
+  "46": "Can you...?",
+  "47": "A cup of coffee",
+  "48": "Do you like...?",
+  "49": "At the butcher's",
+  "50": "He likes...",
+  "51": "A pleasant climate",
+  "52": "What nationality are they?",
+  "53": "An interesting climate",
+  "54": "What nationality are they?",
+  "55": "The Sawyer family",
+  "56": "What do they usually do?",
+  "57": "An unusual day",
+  "58": "What's the time?",
+  "59": "Is that all?",
+  "60": "What's the time?",
+  "61": "A bad cold",
+  "62": "What's the matter with them?",
+  "63": "Thank you, doctor.",
+  "64": "Don't...!",
+  "65": "Not a baby",
+  "66": "What's the time?",
+  "67": "The weekend",
+  "68": "What's the time?",
+  "69": "The car race",
+  "70": "When were they there?",
+  "71": "He's awful!",
+  "72": "When did you...?",
+  "73": "The way to King Street",
+  "74": "What did they do?",
+  "75": "Uncomfortable shoes",
+  "76": "When did you...?",
+  "77": "Terrible toothache",
+  "78": "When did you...?",
+  "79": "Carol's shopping list",
+  "80": "I must go to the...",
+  "81": "Roast beef and potatoes",
+  "82": "I had...",
+  "83": "Going on holiday",
+  "84": "Have you had...?",
+  "85": "Paris in the spring",
+  "86": "What have you done?",
+  "87": "A car crash",
+  "88": "Have you...yet?",
+  "89": "For sale",
+  "90": "Have you...yet?",
+  "91": "Poor Ian!",
+  "92": "When will...?",
+  "93": "Our new neighbour",
+  "94": "When did you/will you go to...?",
+  "95": "Tickets, please.",
+  "96": "What's the exact time?",
+  "97": "A small blue case",
+  "98": "Whose is it?",
+  "99": "Ow!",
+  "100": "He says that...She says that...They say that...",
+  "101": "A card from Jimmy",
+  "102": "He says he...She says she...They say they...",
+  "103": "The French test",
+  "104": "Too, very, enough",
+  "105": "Full of mistakes",
+  "106": "I want you/him/her/them to...",
+  "107": "It's too small.",
+  "108": "How do they compare?",
+  "109": "A good idea",
+  "110": "How do they compare?",
+  "111": "The most expensive model",
+  "112": "How do they compare?",
+  "113": "Small change",
+  "114": "I've got none.",
+  "115": "Knock, knock!",
+  "116": "Every, no, any and some",
+  "117": "Tommy's breakfast",
+  "118": "What were you doing?",
+  "119": "A true story",
+  "120": "It had already happened.",
+  "121": "The man in a hat",
+  "122": "Who (whom), which and that",
+  "123": "A trip to Australia",
+  "124": "(Who)/(whom), (which) and (that)",
+  "125": "Tea for two",
+  "126": "Have to and do not need to",
+  "127": "A famous actress",
+  "128": "He can't be...",
+  "129": "Seventy miles an hour",
+  "130": "He can't have been...",
+  "131": "Don't be so sure!",
+  "132": "He may be...",
+  "133": "Sensational news!",
+  "134": "He said (that) he...",
+  "135": "The latest report",
+  "136": "He said (that) he...",
+  "137": "A pleasant dream",
+  "138": "If...",
+  "139": "Is that you, John?",
+  "140": "He wants to know if/why/what/when",
+  "141": "Sally's first train ride",
+  "142": "Someone invited Sally to a party.",
+  "143": "A walk through the woods",
+  "144": "He hasn't been served yet.",
+  "_meta": {
+    "book": "新概念英语第一册（1997 版），144 课",
+    "title_rule": "单数课取同源 newconceptenglish.com 课文页 course-title；同源站没有双数课页面（97-1-002 等返回 404），双数课取 we17x.com 目录。第 1–5 课沿用文件原有值。",
+    "normalization": "中文目录里的全角标点转半角并补空格、弯撇号转直撇号、省略号 … 写作 ...；只取第一段英文（中文释义之前）。同源页面原文不做其他改动。",
+    "conflict_rule": "_conflicts 列出与写入值不一致的来源（B/C/E/F 归一化后比较），未自行裁定；D（ivying）系统性丢失 ? 和 /，只作旁证，不参与比较。",
+    "sources": {
+      "A": {
+        "name": "newconceptenglish.com 课文页（同源）",
+        "url": "https://newconceptenglish.com/index.php?id=97-1-{n:03d}"
+      },
+      "B": {
+        "name": "ncego.com 第一册目录（单双课合并为一条，只给单数课名）",
+        "url": "https://www.ncego.com/books/nce1"
+      },
+      "C": {
+        "name": "we17x.com 第一册课程目录",
+        "url": "https://www.we17x.com/new1"
+      },
+      "D": {
+        "name": "m.ivying.com 第一册精讲课程目录",
+        "url": "https://m.ivying.com/class_Introduction_new/8"
+      },
+      "E": {
+        "name": "tracyclass.com 新概念英语1 目录",
+        "url": "http://www.tracyclass.com/course/daily/2.html"
+      },
+      "F": {
+        "name": "cnblogs lg369 学习笔记（仅 1–70 课）",
+        "url": "https://www.cnblogs.com/lg369/p/{18036380,18048955,18055571,18055574,18076453,18103489,18128902}"
+      }
+    },
+    "retrieved": "2026-12-10"
+  },
+  "_lesson_sources": {
+    "1": {
+      "note": "沿用文件原有值，未改动",
+      "matching_sources": [
+        {
+          "source": "A",
+          "source_url": "https://newconceptenglish.com/index.php?id=97-1-001",
+          "source_text": "Excuse me!"
+        },
+        {
+          "source": "B",
+          "source_url": "https://www.ncego.com/books/nce1",
+          "source_text": "Excuse me!"
+        },
+        {
+          "source": "C",
+          "source_url": "https://www.we17x.com/new1",
+          "source_text": "Excuse me！对不起！"
+        }
+      ],
+      "priority_source": {
+        "source": "A",
+        "source_url": "https://newconceptenglish.com/index.php?id=97-1-001",
+        "source_text": "Excuse me!"
+      }
+    },
+    "2": {
+      "note": "沿用文件原有值，未改动",
+      "matching_sources": [
+        {
+          "source": "C",
+          "source_url": "https://www.we17x.com/new1",
+          "source_text": "Is this your…？这是你的……吗？"
+        }
+      ],
+      "priority_source": {
+        "source": "C",
+        "source_url": "https://www.we17x.com/new1",
+        "source_text": "Is this your…？这是你的……吗？"
+      }
+    },
+    "3": {
+      "note": "沿用文件原有值，未改动",
+      "matching_sources": [
+        {
+          "source": "A",
+          "source_url": "https://newconceptenglish.com/index.php?id=97-1-003",
+          "source_text": "Sorry, sir."
+        },
+        {
+          "source": "B",
+          "source_url": "https://www.ncego.com/books/nce1",
+          "source_text": "Sorry, sir."
+        },
+        {
+          "source": "C",
+          "source_url": "https://www.we17x.com/new1",
+          "source_text": "Sorry，sir. 对不起，先生。"
+        },
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "source_text": "Sorry，sir.对不起，先生。"
+        }
+      ],
+      "priority_source": {
+        "source": "A",
+        "source_url": "https://newconceptenglish.com/index.php?id=97-1-003",
+        "source_text": "Sorry, sir."
+      }
+    },
+    "4": {
+      "note": "沿用文件原有值，未改动",
+      "matching_sources": [],
+      "priority_source": {
+        "source": "C",
+        "source_url": "https://www.we17x.com/new1",
+        "source_text": "Is this your…；这是你的……吗？"
+      }
+    },
+    "5": {
+      "note": "沿用文件原有值，未改动",
+      "matching_sources": [
+        {
+          "source": "B",
+          "source_url": "https://www.ncego.com/books/nce1",
+          "source_text": "Nice to meet you."
+        },
+        {
+          "source": "C",
+          "source_url": "https://www.we17x.com/new1",
+          "source_text": "Nice to meet you. 很高兴见到你。"
+        },
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "source_text": "Nice to meet you.很高兴见到你。"
+        },
+        {
+          "source": "F",
+          "source_url": "https://www.cnblogs.com/lg369/p/18036380",
+          "source_text": "Nice to meet you."
+        }
+      ],
+      "priority_source": {
+        "source": "A",
+        "source_url": "https://newconceptenglish.com/index.php?id=97-1-005",
+        "source_text": "Nice to meet you"
+      }
+    },
+    "6": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "What make is it？它是什么牌子的？"
+    },
+    "7": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-007",
+      "source_text": "Are you a teacher?"
+    },
+    "8": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "What’s your job？你是做什么工作的？"
+    },
+    "9": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-009",
+      "source_text": "How are you today?"
+    },
+    "10": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "Look at… 看……"
+    },
+    "11": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-011",
+      "source_text": "Is this your shirt?"
+    },
+    "12": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "Whose is this…？This is my/your/his/her… 这……是谁的？这是我的/你 的/他的/她的……"
+    },
+    "13": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-013",
+      "source_text": "A new dress"
+    },
+    "14": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "What colour is your…？你的……是什么颜色的？"
+    },
+    "15": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-015",
+      "source_text": "Your passports, please."
+    },
+    "16": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "Are you… 你们是……吗？"
+    },
+    "17": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-017",
+      "source_text": "How do you do"
+    },
+    "18": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "What are their jobs？他们是做什么工作的？"
+    },
+    "19": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-019",
+      "source_text": "Tired and thirsty"
+    },
+    "20": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "Look at them！看看他/它们！"
+    },
+    "21": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-021",
+      "source_text": "Which book?"
+    },
+    "22": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "Give me/him/her/us/them a… 给我/他/她/我们/他们一……"
+    },
+    "23": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-023",
+      "source_text": "Which glasses?"
+    },
+    "24": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "Give me/him/her/us/them some… 给我/他/她/我们/他们一些……"
+    },
+    "25": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-025",
+      "source_text": "Mrs. Smith's kitchen"
+    },
+    "26": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "Where is it？它在哪里？"
+    },
+    "27": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-027",
+      "source_text": "Mrs. Smith's living room"
+    },
+    "28": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "Where are they？它们在哪里无前例？"
+    },
+    "29": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-029",
+      "source_text": "Mrs. Jones's bedroom"
+    },
+    "30": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "What must l do？我应该做什么？"
+    },
+    "31": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-031",
+      "source_text": "Where's Sally?"
+    },
+    "32": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "What’s he/she/it doing？他/她/它正在做什么？"
+    },
+    "33": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-033",
+      "source_text": "A fine day"
+    },
+    "34": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "What are they doing？他们在做什么？"
+    },
+    "35": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-035",
+      "source_text": "Our village"
+    },
+    "36": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "Where…？……在哪里？"
+    },
+    "37": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-037",
+      "source_text": "Making a bookcase"
+    },
+    "38": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "What are you going to do？你准备做什么？"
+    },
+    "39": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-039",
+      "source_text": "Don't drop it!"
+    },
+    "40": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "What are you going to do？你准备做什么？"
+    },
+    "41": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-041",
+      "source_text": "Penny's bag"
+    },
+    "42": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "Is there a…in/on that…？在那个……中/上有一个……吗？"
+    },
+    "43": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-043",
+      "source_text": "Hurry up!"
+    },
+    "44": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "Are there any…? 有……吗？"
+    },
+    "45": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-045",
+      "source_text": "The boss's letter"
+    },
+    "46": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "Can you…? 你能……吗？"
+    },
+    "47": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-047",
+      "source_text": "A cup of coffee"
+    },
+    "48": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "Do you like…？你喜欢……吗？"
+    },
+    "49": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-049",
+      "source_text": "At the butcher's"
+    },
+    "50": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "He likes… 他喜欢……"
+    },
+    "51": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-051",
+      "source_text": "A pleasant climate"
+    },
+    "52": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "what nationality are they？他们是哪国人？"
+    },
+    "53": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-053",
+      "source_text": "An interesting climate"
+    },
+    "54": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "What nationality are they 他们是哪国人？"
+    },
+    "55": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-055",
+      "source_text": "The Sawyer family"
+    },
+    "56": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "What do they usually do？他们通常做什么？"
+    },
+    "57": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-057",
+      "source_text": "An unusual day"
+    },
+    "58": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "What’s the time？几点钟？"
+    },
+    "59": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-059",
+      "source_text": "Is that all?"
+    },
+    "60": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "What’s the time？几点钟？"
+    },
+    "61": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-061",
+      "source_text": "A bad cold"
+    },
+    "62": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "What’s the matter with them？他们怎么啦？"
+    },
+    "63": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-063",
+      "source_text": "Thank you, doctor."
+    },
+    "64": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "Don’t…！不要……！"
+    },
+    "65": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-065",
+      "source_text": "Not a baby"
+    },
+    "66": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "What’s the time？几点钟？"
+    },
+    "67": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-067",
+      "source_text": "The weekend"
+    },
+    "68": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "What’s the time？几点钟？"
+    },
+    "69": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-069",
+      "source_text": "The car race"
+    },
+    "70": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "When were they there？他们是什么时候在那里的？"
+    },
+    "71": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-071",
+      "source_text": "He's awful!"
+    },
+    "72": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "When did you…？ 你什么时候……？"
+    },
+    "73": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-073",
+      "source_text": "The way to King Street"
+    },
+    "74": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "What did they do？他们干了什么？"
+    },
+    "75": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-075",
+      "source_text": "Uncomfortable shoes"
+    },
+    "76": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "When did you…？你什么时候……？"
+    },
+    "77": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-077",
+      "source_text": "Terrible toothache"
+    },
+    "78": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "When did you…？你什么时候……？"
+    },
+    "79": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-079",
+      "source_text": "Carol's shopping-list"
+    },
+    "80": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "I must go to the… 我必须去……"
+    },
+    "81": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-081",
+      "source_text": "Roast beef and potatoes"
+    },
+    "82": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "I had… 我吃（喝、从事）了……"
+    },
+    "83": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-083",
+      "source_text": "Going on holiday"
+    },
+    "84": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "Have you had…? 你已经……了吗？"
+    },
+    "85": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-085",
+      "source_text": "Paris in the spring"
+    },
+    "86": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "What have you done？你已经做了什么？"
+    },
+    "87": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-087",
+      "source_text": "A car crash"
+    },
+    "88": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "Have you…yet？你已经……了吗？"
+    },
+    "89": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-089",
+      "source_text": "For sale"
+    },
+    "90": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "Have you…yet？你已经……了吗？"
+    },
+    "91": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-091",
+      "source_text": "Poor Ian"
+    },
+    "92": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "When will…？什么时候要……？"
+    },
+    "93": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-093",
+      "source_text": "Our new neighbour"
+    },
+    "94": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "When did you/will you go to…？你过去/将在什么时候去……？"
+    },
+    "95": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-095",
+      "source_text": "Tickets, please."
+    },
+    "96": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "What’s the exact time？确切的时间是几点？"
+    },
+    "97": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-097",
+      "source_text": "A small blue case"
+    },
+    "98": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "Whose is it？它是谁的？"
+    },
+    "99": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-099",
+      "source_text": "Ow!"
+    },
+    "100": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "He says that…She says that…They say that… 他/她/他们说……"
+    },
+    "101": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-101",
+      "source_text": "A card from Jimmy"
+    },
+    "102": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "He says he…She says she…They say they… 他/她/他们说他/她/他们……"
+    },
+    "103": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-103",
+      "source_text": "The French test"
+    },
+    "104": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "Too，very，enough 太、非常、足够"
+    },
+    "105": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-105",
+      "source_text": "Full of mistakes"
+    },
+    "106": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "I want you/him/her/them to… 我要你/他/她/他们……"
+    },
+    "107": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-107",
+      "source_text": "It's too small."
+    },
+    "108": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "How do they compare？比一比"
+    },
+    "109": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-109",
+      "source_text": "A good idea"
+    },
+    "110": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "How do they compare？比一比"
+    },
+    "111": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-111",
+      "source_text": "The most expensive model"
+    },
+    "112": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "How do they compare？比一比"
+    },
+    "113": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-113",
+      "source_text": "Small change"
+    },
+    "114": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "I’ve got none. 我没有。"
+    },
+    "115": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-115",
+      "source_text": "Knock, knock!"
+    },
+    "116": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "Every，no，any and some 每一、无、若干和一些"
+    },
+    "117": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-117",
+      "source_text": "Tommy's breakfast"
+    },
+    "118": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "What were you doing？你那时正在做什么？"
+    },
+    "119": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-119",
+      "source_text": "A true story"
+    },
+    "120": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "It had already happened. 事情已经发生了。"
+    },
+    "121": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-121",
+      "source_text": "The man in a hat"
+    },
+    "122": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "Who（whom），which and that 关系代词"
+    },
+    "123": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-123",
+      "source_text": "A trip to Australia"
+    },
+    "124": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "（Who）/（whom），（which）and（that）关系代词"
+    },
+    "125": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-125",
+      "source_text": "Tea for two"
+    },
+    "126": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "Have to and do not need to 不得不和不必要"
+    },
+    "127": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-127",
+      "source_text": "A famous actress"
+    },
+    "128": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "He can’t be… 他不可能……"
+    },
+    "129": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-129",
+      "source_text": "Seventy miles an hour"
+    },
+    "130": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "He can’t have been… 他那时不可能……"
+    },
+    "131": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-131",
+      "source_text": "Don't be so sure!"
+    },
+    "132": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "He may be… 他可能是……"
+    },
+    "133": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-133",
+      "source_text": "Sensational news!"
+    },
+    "134": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "He said（that）he… 他曾说他……"
+    },
+    "135": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-135",
+      "source_text": "The latest report"
+    },
+    "136": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "He said（that）he… 他（曾）说他……"
+    },
+    "137": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-137",
+      "source_text": "A pleasant dream"
+    },
+    "138": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "If… 如果……"
+    },
+    "139": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-139",
+      "source_text": "Is that you, John?"
+    },
+    "140": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "He wants to know if/why/what/when 他想知道是否/为什么/什么/什么时候"
+    },
+    "141": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-141",
+      "source_text": "Sally's first train ride"
+    },
+    "142": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "Someone invited Sally to a party. 有人邀请萨莉出席一个聚会。"
+    },
+    "143": {
+      "source": "A",
+      "source_url": "https://newconceptenglish.com/index.php?id=97-1-143",
+      "source_text": "A walk through the woods"
+    },
+    "144": {
+      "source": "C",
+      "source_url": "https://www.we17x.com/new1",
+      "source_text": "He hasn’t been served yet. 还没有人来招待他？"
+    }
+  },
+  "_conflicts": {
+    "1": {
+      "written": "Excuse me!",
+      "differing_sources": [
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "Excuseme!",
+          "source_text": "Excuseme！对不起！"
+        },
+        {
+          "source": "F",
+          "source_url": "https://www.cnblogs.com/lg369/p/18036380",
+          "normalized": "Excuse me",
+          "source_text": "Excuse me"
+        }
+      ]
+    },
+    "2": {
+      "written": "Is this your...?",
+      "differing_sources": [
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "1s this your...?",
+          "source_text": "1s this your…？这是你的……吗？"
+        },
+        {
+          "source": "F",
+          "source_url": "https://www.cnblogs.com/lg369/p/18036380",
+          "normalized": "Is this your ... ?",
+          "source_text": "Is this your ... ?"
+        }
+      ]
+    },
+    "3": {
+      "written": "Sorry, sir.",
+      "differing_sources": [
+        {
+          "source": "F",
+          "source_url": "https://www.cnblogs.com/lg369/p/18036380",
+          "normalized": "Sorry sir.",
+          "source_text": "Sorry sir."
+        }
+      ]
+    },
+    "4": {
+      "written": "Is this your...?",
+      "differing_sources": [
+        {
+          "source": "C",
+          "source_url": "https://www.we17x.com/new1",
+          "normalized": "Is this your...;",
+          "source_text": "Is this your…；这是你的……吗？"
+        },
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "Is this your...;",
+          "source_text": "Is this your…；这是你的……吗？"
+        },
+        {
+          "source": "F",
+          "source_url": "https://www.cnblogs.com/lg369/p/18036380",
+          "normalized": "Is this your ...",
+          "source_text": "Is this your ..."
+        }
+      ]
+    },
+    "5": {
+      "written": "Nice to meet you.",
+      "differing_sources": [
+        {
+          "source": "A",
+          "source_url": "https://newconceptenglish.com/index.php?id=97-1-005",
+          "normalized": "Nice to meet you",
+          "source_text": "Nice to meet you"
+        }
+      ]
+    },
+    "7": {
+      "written": "Are you a teacher?",
+      "differing_sources": [
+        {
+          "source": "F",
+          "source_url": "https://www.cnblogs.com/lg369/p/18036380",
+          "normalized": "Are you a teacher",
+          "source_text": "Are you a teacher"
+        }
+      ]
+    },
+    "10": {
+      "written": "Look at...",
+      "differing_sources": [
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "look at...",
+          "source_text": "look at…看……"
+        },
+        {
+          "source": "F",
+          "source_url": "https://www.cnblogs.com/lg369/p/18036380",
+          "normalized": "Look at ...",
+          "source_text": "Look at ..."
+        }
+      ]
+    },
+    "12": {
+      "written": "Whose is this...? This is my/your/his/her...",
+      "differing_sources": [
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "Whose is this...? This is my/your/his/her... Whose is that...? That is my/your/his/her...",
+          "source_text": "Whose is this…？This is my／your／his／her…这……是谁的？这是我的／你的／他的/她的……Whose is that…？That is my／your／his／her…那……是谁的？那是我的／你的/他的/她的……"
+        }
+      ]
+    },
+    "14": {
+      "written": "What colour is your...?",
+      "differing_sources": [
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "What color is your...?",
+          "source_text": "What color is your…？你的……是什么颜色的？"
+        },
+        {
+          "source": "F",
+          "source_url": "https://www.cnblogs.com/lg369/p/18048955",
+          "normalized": "What color's your...?",
+          "source_text": "What color's your...?"
+        }
+      ]
+    },
+    "15": {
+      "written": "Your passports, please.",
+      "differing_sources": [
+        {
+          "source": "B",
+          "source_url": "https://www.ncego.com/books/nce1",
+          "normalized": "Your passport, please.",
+          "source_text": "Your passport,please."
+        },
+        {
+          "source": "F",
+          "source_url": "https://www.cnblogs.com/lg369/p/18048955",
+          "normalized": "Your passports please.",
+          "source_text": "Your passports please."
+        }
+      ]
+    },
+    "16": {
+      "written": "Are you...",
+      "differing_sources": [
+        {
+          "source": "F",
+          "source_url": "https://www.cnblogs.com/lg369/p/18048955",
+          "normalized": "Are you ...?",
+          "source_text": "Are you ...?"
+        }
+      ]
+    },
+    "17": {
+      "written": "How do you do",
+      "differing_sources": [
+        {
+          "source": "B",
+          "source_url": "https://www.ncego.com/books/nce1",
+          "normalized": "How do you do?",
+          "source_text": "How do you do?"
+        },
+        {
+          "source": "C",
+          "source_url": "https://www.we17x.com/new1",
+          "normalized": "How do you do?",
+          "source_text": "How do you do？你好！"
+        },
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "How do you do?",
+          "source_text": "How do you do？你好！"
+        },
+        {
+          "source": "F",
+          "source_url": "https://www.cnblogs.com/lg369/p/18048955",
+          "normalized": "How do you do?",
+          "source_text": "How do you do?"
+        }
+      ]
+    },
+    "21": {
+      "written": "Which book?",
+      "differing_sources": [
+        {
+          "source": "F",
+          "source_url": "https://www.cnblogs.com/lg369/p/18055571",
+          "normalized": "Witch book?",
+          "source_text": "Witch book?"
+        }
+      ]
+    },
+    "22": {
+      "written": "Give me/him/her/us/them a...",
+      "differing_sources": [
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "Give me/him/her/us/them... Which one?",
+          "source_text": "Give me／him／her／us／them…给我／他／她／我们／他们一……Which one？哪—……？"
+        },
+        {
+          "source": "F",
+          "source_url": "https://www.cnblogs.com/lg369/p/18055571",
+          "normalized": "Give me / him / her / us / them a ... Which one?",
+          "source_text": "Give me / him / her / us / them a ...  Which one?"
+        }
+      ]
+    },
+    "23": {
+      "written": "Which glasses?",
+      "differing_sources": [
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "Which asses?",
+          "source_text": "Which asses？哪几只杯子？"
+        }
+      ]
+    },
+    "24": {
+      "written": "Give me/him/her/us/them some...",
+      "differing_sources": [
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "Give me/him/her/us/them some... Which ones?",
+          "source_text": "Give me／him／her／us／them some…给我／他／她／我们／他们一些……Which ones？哪些？"
+        },
+        {
+          "source": "F",
+          "source_url": "https://www.cnblogs.com/lg369/p/18055571",
+          "normalized": "Give me / him / her / us / them some ... Which ones?",
+          "source_text": "Give me / him / her / us / them some ...  Which ones?"
+        }
+      ]
+    },
+    "25": {
+      "written": "Mrs. Smith's kitchen",
+      "differing_sources": [
+        {
+          "source": "C",
+          "source_url": "https://www.we17x.com/new1",
+          "normalized": "Mrs.Smith's kitchen",
+          "source_text": "Mrs.Smith’s kitchen 史密斯太太的厨房"
+        },
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "Mrs.Smiths kitchen",
+          "source_text": "Mrs.Smiths kitchen史密斯太太的厨房"
+        },
+        {
+          "source": "F",
+          "source_url": "https://www.cnblogs.com/lg369/p/18055571",
+          "normalized": "Mrs. Smith's Kitchen",
+          "source_text": "Mrs. Smith's Kitchen"
+        }
+      ]
+    },
+    "27": {
+      "written": "Mrs. Smith's living room",
+      "differing_sources": [
+        {
+          "source": "B",
+          "source_url": "https://www.ncego.com/books/nce1",
+          "normalized": "Mrs.Smith's living room",
+          "source_text": "Mrs.Smith’s living room"
+        },
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "Mrs.Smith's living room",
+          "source_text": "Mrs.Smith's living room史密斯太太的客厅"
+        }
+      ]
+    },
+    "29": {
+      "written": "Mrs. Jones's bedroom",
+      "differing_sources": [
+        {
+          "source": "B",
+          "source_url": "https://www.ncego.com/books/nce1",
+          "normalized": "Come in, Amy.",
+          "source_text": "Come in, Amy."
+        },
+        {
+          "source": "C",
+          "source_url": "https://www.we17x.com/new1",
+          "normalized": "Come in, Amy.",
+          "source_text": "Come in，Amy. 进来，艾米。"
+        },
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "Come'in, Amy.",
+          "source_text": "Come'in，Amy.进来，艾米。"
+        },
+        {
+          "source": "F",
+          "source_url": "https://www.cnblogs.com/lg369/p/18055571",
+          "normalized": "Come in, Amy.",
+          "source_text": "Come in, Amy."
+        }
+      ]
+    },
+    "30": {
+      "written": "What must l do?",
+      "differing_sources": [
+        {
+          "source": "F",
+          "source_url": "https://www.cnblogs.com/lg369/p/18055571",
+          "normalized": "What must I do?",
+          "source_text": "What must I do?"
+        }
+      ]
+    },
+    "32": {
+      "written": "What's he/she/it doing?",
+      "differing_sources": [
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "What, s he/she/it doing?",
+          "source_text": "What，s he／she／it doing？他／她／它正在做什么？"
+        },
+        {
+          "source": "F",
+          "source_url": "https://www.cnblogs.com/lg369/p/18055574",
+          "normalized": "What's he / she / it / doing?",
+          "source_text": "What's he / she / it / doing?"
+        }
+      ]
+    },
+    "36": {
+      "written": "Where...?",
+      "differing_sources": [
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "Where...? ......",
+          "source_text": "Where…？……在哪里？"
+        }
+      ]
+    },
+    "37": {
+      "written": "Making a bookcase",
+      "differing_sources": [
+        {
+          "source": "F",
+          "source_url": "https://www.cnblogs.com/lg369/p/18055574",
+          "normalized": "Making a bookcase.",
+          "source_text": "Making a bookcase."
+        }
+      ]
+    },
+    "38": {
+      "written": "What are you going to do?",
+      "differing_sources": [
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "What are you going to do? What are you doing now?",
+          "source_text": "What are you going to do？你准备做什么？What are you doing now？你现在正在做什么？"
+        },
+        {
+          "source": "F",
+          "source_url": "https://www.cnblogs.com/lg369/p/18055574",
+          "normalized": "What are you going to do? What are you doing now?",
+          "source_text": "What are you going to do? What are you doing now?"
+        }
+      ]
+    },
+    "40": {
+      "written": "What are you going to do?",
+      "differing_sources": [
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "What are you going to do? I'm going to...",
+          "source_text": "What are you going to do？你准备做什么？I'm going to…我准备……"
+        },
+        {
+          "source": "F",
+          "source_url": "https://www.cnblogs.com/lg369/p/18055574",
+          "normalized": "What are you going to do? I'm going to ...",
+          "source_text": "What are you going to do?\tI'm going to ..."
+        }
+      ]
+    },
+    "42": {
+      "written": "Is there a...in/on that...?",
+      "differing_sources": [
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "Is there a...in/on that...? Is there any...in/on that...?",
+          "source_text": "Is there a…in／on that…？在那个……中／上有一个……吗？Is there any…in／on that…？在那个……中／上有……吗？"
+        },
+        {
+          "source": "F",
+          "source_url": "https://www.cnblogs.com/lg369/p/18076453",
+          "normalized": "Is there a ... in/on that...? Is there any ... in/on that...?",
+          "source_text": "Is there a ... in/on that...? Is there any ... in/on that...?"
+        }
+      ]
+    },
+    "44": {
+      "written": "Are there any...?",
+      "differing_sources": [
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "Are there any...P Is there any...P",
+          "source_text": "Are there any…P有……吗？Is there any…P有……吗？"
+        },
+        {
+          "source": "F",
+          "source_url": "https://www.cnblogs.com/lg369/p/18076453",
+          "normalized": "Are there any...? Is there any ...?",
+          "source_text": "Are there any...? Is there any ...?"
+        }
+      ]
+    },
+    "46": {
+      "written": "Can you...?",
+      "differing_sources": [
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "Can you...P P",
+          "source_text": "Can you…P你能……吗P"
+        },
+        {
+          "source": "F",
+          "source_url": "https://www.cnblogs.com/lg369/p/18076453",
+          "normalized": "Can you ... ?",
+          "source_text": "Can you ... ?"
+        }
+      ]
+    },
+    "48": {
+      "written": "Do you like...?",
+      "differing_sources": [
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "Do you like...? Do you want...?",
+          "source_text": "Do you like…？你喜欢……吗？Do you want…？你想要……吗？"
+        },
+        {
+          "source": "F",
+          "source_url": "https://www.cnblogs.com/lg369/p/18076453",
+          "normalized": "Do you like ... ? Do you want ... ?",
+          "source_text": "Do you like ... ? Do you want ... ?"
+        }
+      ]
+    },
+    "49": {
+      "written": "At the butcher's",
+      "differing_sources": [
+        {
+          "source": "F",
+          "source_url": "https://www.cnblogs.com/lg369/p/18076453",
+          "normalized": "At the butcher' s",
+          "source_text": "At the butcher' s"
+        }
+      ]
+    },
+    "50": {
+      "written": "He likes...",
+      "differing_sources": [
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "He likes... But he doesn't fake...",
+          "source_text": "He likes…他喜欢……But he doesn't fake…但是他不喜欢……"
+        },
+        {
+          "source": "F",
+          "source_url": "https://www.cnblogs.com/lg369/p/18076453",
+          "normalized": "He likes ... But he doesn't like ...",
+          "source_text": "He likes ... But he doesn't like ..."
+        }
+      ]
+    },
+    "52": {
+      "written": "what nationality are they?",
+      "differing_sources": [
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "what nationality are they? Where do they come from?",
+          "source_text": "what nationality are they？他们是哪国人？Where do they come from？他们来自哪个国家？"
+        },
+        {
+          "source": "F",
+          "source_url": "https://www.cnblogs.com/lg369/p/18103489",
+          "normalized": "What nationality are they? Where do they come from?",
+          "source_text": "What nationality are they?\tWhere do they come from?"
+        }
+      ]
+    },
+    "54": {
+      "written": "What nationality are they",
+      "differing_sources": [
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "What nationality are they Where do they come from?",
+          "source_text": "What nationality are they他们是哪国人？Where do they come from?他们来自哪个国家？"
+        },
+        {
+          "source": "F",
+          "source_url": "https://www.cnblogs.com/lg369/p/18103489",
+          "normalized": "What nationality are they? What do they come from?",
+          "source_text": "What nationality are they?  What do they come from?"
+        }
+      ]
+    },
+    "60": {
+      "written": "What's the time?",
+      "differing_sources": [
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "What's e time?",
+          "source_text": "What's山e time？几点钟？"
+        }
+      ]
+    },
+    "62": {
+      "written": "What's the matter with them?",
+      "differing_sources": [
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "What's the matter with them? What must they do?",
+          "source_text": "What's the matter with them？他们怎么啦？What must they do？他们该怎么办？"
+        },
+        {
+          "source": "F",
+          "source_url": "https://www.cnblogs.com/lg369/p/18128902",
+          "normalized": "What's the matter with them? What must they do?",
+          "source_text": "What's the matter with them? What must they do?"
+        }
+      ]
+    },
+    "64": {
+      "written": "Don't...!",
+      "differing_sources": [
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "Don't...! You mustn't...!",
+          "source_text": "Don’t…！不要……！You mustn't…！你不应该……！"
+        },
+        {
+          "source": "F",
+          "source_url": "https://www.cnblogs.com/lg369/p/18128902",
+          "normalized": "Don't ... ! You mustn't ... !",
+          "source_text": "Don't ... !\tYou mustn't ... !"
+        }
+      ]
+    },
+    "72": {
+      "written": "When did you...?",
+      "differing_sources": [
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "When did you...P Can you do this test?",
+          "source_text": "When did you…P你什么时候……？Can you do this test？你能完成以下测试吗？"
+        }
+      ]
+    },
+    "74": {
+      "written": "What did they do?",
+      "differing_sources": [
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "What did they do? P",
+          "source_text": "What did they do？他们干了什么P"
+        }
+      ]
+    },
+    "79": {
+      "written": "Carol's shopping-list",
+      "differing_sources": [
+        {
+          "source": "B",
+          "source_url": "https://www.ncego.com/books/nce1",
+          "normalized": "Carol's shopping list",
+          "source_text": "Carol’s shopping list"
+        },
+        {
+          "source": "C",
+          "source_url": "https://www.we17x.com/new1",
+          "normalized": "Carol's shopping list",
+          "source_text": "Carol’s shopping list 卡罗尔的购物单"
+        },
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "Carol's shopping list",
+          "source_text": "Carol's shopping list卡罗尔的购物单"
+        }
+      ]
+    },
+    "84": {
+      "written": "Have you had...?",
+      "differing_sources": [
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "Have you had...P",
+          "source_text": "Have you had…P你已经……了吗？"
+        }
+      ]
+    },
+    "91": {
+      "written": "Poor Ian",
+      "differing_sources": [
+        {
+          "source": "B",
+          "source_url": "https://www.ncego.com/books/nce1",
+          "normalized": "Poor Ian!",
+          "source_text": "Poor Ian!"
+        },
+        {
+          "source": "C",
+          "source_url": "https://www.we17x.com/new1",
+          "normalized": "Poor Ian!",
+          "source_text": "Poor Ian！可怜的伊恩！"
+        },
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "Poor Ian!",
+          "source_text": "Poor Ian！可怜的伊恩！"
+        }
+      ]
+    },
+    "93": {
+      "written": "Our new neighbour",
+      "differing_sources": [
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "Our new neighbor",
+          "source_text": "Our new neighbor我们的新邻居"
+        }
+      ]
+    },
+    "95": {
+      "written": "Tickets, please.",
+      "differing_sources": [
+        {
+          "source": "B",
+          "source_url": "https://www.ncego.com/books/nce1",
+          "normalized": "Tickets, please",
+          "source_text": "Tickets, please"
+        }
+      ]
+    },
+    "98": {
+      "written": "Whose is it?",
+      "differing_sources": [
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "Whose is it? Whose are they?",
+          "source_text": "Whose is it？它是谁的？Whose are they？它们是谁的？"
+        }
+      ]
+    },
+    "99": {
+      "written": "Ow!",
+      "differing_sources": [
+        {
+          "source": "C",
+          "source_url": "https://www.we17x.com/new1",
+          "normalized": "OW!",
+          "source_text": "OW！啊哟！"
+        },
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "OW!",
+          "source_text": "OW！啊哟！"
+        }
+      ]
+    },
+    "106": {
+      "written": "I want you/him/her/them to...",
+      "differing_sources": [
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "1want you/him/her/them to... Tell him/her/them to...",
+          "source_text": "1want you／him／her／them to…我要你／他／她／他们……Tell him／her／them to…告诉他／她／他们……"
+        }
+      ]
+    },
+    "107": {
+      "written": "It's too small.",
+      "differing_sources": [
+        {
+          "source": "B",
+          "source_url": "https://www.ncego.com/books/nce1",
+          "normalized": "It's too small",
+          "source_text": "It’s too small"
+        }
+      ]
+    },
+    "110": {
+      "written": "How do they compare?",
+      "differing_sources": [
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "HOW do they compare?",
+          "source_text": "HOW do they compare？比一比"
+        }
+      ]
+    },
+    "117": {
+      "written": "Tommy's breakfast",
+      "differing_sources": [
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "Tommy, s breakfast",
+          "source_text": "Tommy，s breakfast汤米的早餐"
+        }
+      ]
+    },
+    "118": {
+      "written": "What were you doing?",
+      "differing_sources": [
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "What were you doing? P",
+          "source_text": "What were you doing？你那时正在做什么P"
+        }
+      ]
+    },
+    "128": {
+      "written": "He can't be...",
+      "differing_sources": [
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "He can't be... He must be...",
+          "source_text": "He can’t be…他不可能……He must be…他肯定是……"
+        }
+      ]
+    },
+    "130": {
+      "written": "He can't have been...",
+      "differing_sources": [
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "He can't have been... He must have been...",
+          "source_text": "He can’t have been…他那时不可能……He must have been…他那时肯定是……"
+        }
+      ]
+    },
+    "132": {
+      "written": "He may be...",
+      "differing_sources": [
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "He may be... He may have been... I'm not sure",
+          "source_text": "He may be…他可能是……He may have been…他可能已经……I'm not sure我不敢肯定。"
+        }
+      ]
+    },
+    "134": {
+      "written": "He said (that) he...",
+      "differing_sources": [
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "He said (that) he... He told me (that) he...",
+          "source_text": "He said（that）he…他曾说他……He told me（that）he…他曾告诉我说他……"
+        }
+      ]
+    },
+    "136": {
+      "written": "He said (that) he...",
+      "differing_sources": [
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "He said (that) he... He told me (that) h",
+          "source_text": "He said（that）he…他（曾）说他……He told me（that）h氏，他（曾）告诉我说他……"
+        }
+      ]
+    },
+    "140": {
+      "written": "He wants to know if/why/what/when",
+      "differing_sources": [
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "He wants t。kn。w if/why/what/when",
+          "source_text": "He wants t。kn。w if／why／what／when他想知道是否／为什么／什么／什么时候"
+        }
+      ]
+    },
+    "142": {
+      "written": "Someone invited Sally to a party.",
+      "differing_sources": [
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "Someone invited Sally to a party. sally was invited to a party.",
+          "source_text": "Someone invited Sally to a party.有人邀请萨莉出席一个聚会。sally was invited to a party.萨莉应邀出席一个聚会。"
+        }
+      ]
+    },
+    "144": {
+      "written": "He hasn't been served yet.",
+      "differing_sources": [
+        {
+          "source": "E",
+          "source_url": "http://www.tracyclass.com/course/daily/2.html",
+          "normalized": "He hasn't been served yet. He will be served soon.",
+          "source_text": "He hasn't been served yet.还没有人来招待他？He will be served soon.很快会有人来招待他的。"
+        }
+      ]
+    }
+  },
+  "_missing": [],
+  "_decisions": {
+    "rule": "课名按原书：双数课只取第一句；同源页面明显出错或缺标点时，按多数来源和课文内容取值",
+    "overrides": {
+      "29": "Come in, Amy.",
+      "17": "How do you do?",
+      "91": "Poor Ian!",
+      "79": "Carol's shopping list",
+      "5": "Nice to meet you.",
+      "99": "Ow!",
+      "30": "What must I do?",
+      "52": "What nationality are they?",
+      "54": "What nationality are they?"
+    }
+  }
+}

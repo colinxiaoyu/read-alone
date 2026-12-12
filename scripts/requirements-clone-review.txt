@@ -1,2 +1,4 @@
 faster-whisper==1.2.1
 soundfile==0.14.0
+onnxruntime==1.31.1
+pypinyin==0.55.0

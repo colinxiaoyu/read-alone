@@ -1,0 +1,138 @@
+{
+  "book": 1,
+  "lesson": 36,
+  "review_rules": 2,
+  "title": "Where...?",
+  "seed_base": 103600,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {
+    "beside": "Beside.",
+    "off": "Off, off."
+  },
+  "chinese_text": {},
+  "trim_file": "voices/uploaded-teacher-20261207/trims/book1-36.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-36/raw",
+  "english_seeds": {
+    "beside": 1036010200,
+    "off": 1036020120
+  },
+  "chinese_seeds": {
+    "beside": 1036010190,
+    "off": 1036020190
+  },
+  "phoneme_targets": {
+    "beside": {
+      "expected": [
+        "b ɪ s aɪ d",
+        "b ə s aɪ d"
+      ],
+      "confusable": [
+        "ɪ s aɪ d",
+        "b iː s aɪ d",
+        "b eɪ s aɪ d",
+        "b ɪ aɪ d",
+        "b ɪ s eɪ d",
+        "b ɪ s ɔɪ d",
+        "b ɪ s ɑː d",
+        "b ɪ s aɪ",
+        "b ɪ s aɪ t",
+        "p ɪ s aɪ d",
+        "ə s aɪ d",
+        "b ɔ s aɪ d",
+        "b ɔː s aɪ d",
+        "b ɑ s aɪ d",
+        "b æ s aɪ d",
+        "b oʊ s aɪ d",
+        "b ə aɪ d",
+        "b ə s eɪ d",
+        "b ə s ɔɪ d",
+        "b ə s ɑː d",
+        "b ə s aɪ",
+        "b ə s aɪ t",
+        "p ə s aɪ d",
+        "ɪː s aɪ d",
+        "b ɪː aɪ d",
+        "b ɪː s eɪ d",
+        "b ɪː s ɔɪ d",
+        "b ɪ s ɑ d",
+        "b ɪː s ɑː d",
+        "b ɪː s ɑ d",
+        "b ɪː s aɪ",
+        "b ɪː s aɪ t",
+        "p ɪː s aɪ d",
+        "b ɑː s aɪ d",
+        "b æː s aɪ d",
+        "b ə s ɑ d"
+      ],
+      "expected_basis": {
+        "b ɪ s aɪ d": "word list [ bi'said ]",
+        "b ə s aɪ d": "word list [ bi'said ]"
+      },
+      "expected_stress": {
+        "b ɪ s aɪ d": [
+          3
+        ],
+        "b ə s aɪ d": [
+          3
+        ]
+      }
+    },
+    "off": {
+      "expected": [
+        "ɑː f",
+        "ɒ f",
+        "ɔ f",
+        "ɑ f"
+      ],
+      "confusable": [
+        "ʌ f",
+        "æ f",
+        "ɔː f",
+        "ɑː",
+        "ə f",
+        "f",
+        "ɑː v",
+        "oʊ f",
+        "ɒ",
+        "ɒ v",
+        "ɔ",
+        "ɔ v",
+        "ɑ",
+        "ɑ v",
+        "æː f",
+        "ɔː",
+        "ɔː v"
+      ],
+      "expected_basis": {
+        "ɑː f": "word list [ ɔf ]",
+        "ɒ f": "word list [ ɔf ]",
+        "ɔ f": "word list [ ɔf ]",
+        "ɑ f": "word list [ ɔf ]"
+      },
+      "expected_stress": {
+        "ɑː f": [
+          0
+        ],
+        "ɒ f": [
+          0
+        ],
+        "ɔ f": [
+          0
+        ],
+        "ɑ f": [
+          0
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {},
+    "target_sources": {
+      "beside": "word list: [ bi'said ]",
+      "off": "word list: [ ɔf ]"
+    }
+  }
+}

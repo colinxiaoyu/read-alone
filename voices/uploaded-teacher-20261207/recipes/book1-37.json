@@ -1,0 +1,377 @@
+{
+  "book": 1,
+  "lesson": 37,
+  "review_rules": 2,
+  "title": "Making a bookcase",
+  "seed_base": 103700,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {
+    "pink": "名词，形容词，粉红色。"
+  },
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-37/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-37/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "work": {
+      "expected": [
+        "w ɜː k",
+        "w ɚ k"
+      ],
+      "confusable": [
+        "ɜː k",
+        "w ɑː k",
+        "w ɔː k",
+        "w ɛ k",
+        "w ɜː",
+        "w ɜː ɡ",
+        "v ɜː k",
+        "ɚ k",
+        "w ɚ",
+        "w ɚ ɡ",
+        "v ɚ k",
+        "ɜ k",
+        "w ɑ k",
+        "w ɔ k",
+        "w ɛː k",
+        "w ɜ",
+        "w ɜ ɡ",
+        "v ɜ k"
+      ],
+      "expected_basis": {
+        "w ɜː k": "word list [ wə:k ]",
+        "w ɚ k": "word list [ wə:k ]"
+      },
+      "expected_stress": {
+        "w ɜː k": [
+          1
+        ],
+        "w ɚ k": [
+          1
+        ]
+      }
+    },
+    "hard": {
+      "expected": [
+        "h ɑː d",
+        "h ɑːɹ d"
+      ],
+      "confusable": [
+        "ɑː d",
+        "h ʌ d",
+        "h æ d",
+        "h ɔː d",
+        "h ɑː",
+        "h ɑː t",
+        "ɑːɹ d",
+        "h ɑːɹ",
+        "h ɑːɹ t",
+        "ɑ d",
+        "h æː d",
+        "h ɔ d",
+        "h ɑ",
+        "h ɑ t"
+      ],
+      "expected_basis": {
+        "h ɑː d": "word list [ 'hɑ:d ]",
+        "h ɑːɹ d": "word list [ 'hɑ:d ]"
+      },
+      "expected_stress": {
+        "h ɑː d": [
+          1
+        ],
+        "h ɑːɹ d": [
+          1
+        ]
+      }
+    },
+    "make": {
+      "expected": [
+        "m eɪ k"
+      ],
+      "confusable": [
+        "eɪ k",
+        "m iː k",
+        "m ɪ k",
+        "m ɛ k",
+        "m aɪ k",
+        "m eɪ",
+        "m eɪ ɡ",
+        "n eɪ k",
+        "m i k",
+        "m ɪː k",
+        "m ɛː k"
+      ],
+      "expected_basis": {
+        "m eɪ k": "word list [ meik ]"
+      },
+      "expected_stress": {
+        "m eɪ k": [
+          1
+        ]
+      }
+    },
+    "bookcase": {
+      "expected": [
+        "b ʊ k k eɪ s"
+      ],
+      "confusable": [
+        "ʊ k k eɪ s",
+        "b uː k k eɪ s",
+        "b oʊ k k eɪ s",
+        "b ʌ k k eɪ s",
+        "b ʊ k eɪ s",
+        "b ʊ k k iː s",
+        "b ʊ k k ɪ s",
+        "b ʊ k k ɛ s",
+        "b ʊ k k aɪ s",
+        "b ʊ k k eɪ",
+        "b ʊ k k eɪ z",
+        "p ʊ k k eɪ s",
+        "ʊː k k eɪ s",
+        "b u k k eɪ s",
+        "b ʉ k k eɪ s",
+        "b ʊː k eɪ s",
+        "b ʊ k k i s",
+        "b ʊː k k iː s",
+        "b ʊː k k i s",
+        "b ʊ k k ɪː s",
+        "b ʊː k k ɪ s",
+        "b ʊː k k ɪː s",
+        "b ʊ k k ɛː s",
+        "b ʊː k k ɛ s",
+        "b ʊː k k ɛː s",
+        "b ʊː k k aɪ s",
+        "b ʊː k k eɪ",
+        "b ʊː k k eɪ z",
+        "p ʊː k k eɪ s"
+      ],
+      "expected_basis": {
+        "b ʊ k k eɪ s": "word list [ 'buk-keis ]"
+      },
+      "expected_stress": {
+        "b ʊ k k eɪ s": [
+          1
+        ]
+      }
+    },
+    "hammer": {
+      "expected": [
+        "h æ m ə",
+        "h æ m ɚ"
+      ],
+      "confusable": [
+        "æ m ə",
+        "h ɛ m ə",
+        "h ʌ m ə",
+        "h ɑː m ə",
+        "h ə m ə",
+        "h æ ə",
+        "h æ m ɔ",
+        "h æ m ɔː",
+        "h æ m ɑ",
+        "h æ m æ",
+        "h æ m oʊ",
+        "h æ m",
+        "æ m ɚ",
+        "h ɛ m ɚ",
+        "h ʌ m ɚ",
+        "h ɑː m ɚ",
+        "h ə m ɚ",
+        "h æ ɚ",
+        "h æ m ɑː",
+        "æː m ə",
+        "h ɛː m ə",
+        "h ɑ m ə",
+        "h æː ə",
+        "h æː m ɔː",
+        "h æː m ɔ",
+        "h æː m ɑː",
+        "h æː m ɑ",
+        "h æ m æː",
+        "h æː m æ",
+        "h æː m æː",
+        "h æː m oʊ",
+        "h æː m",
+        "æː m ɚ",
+        "h ɛː m ɚ",
+        "h ɑ m ɚ",
+        "h æː ɚ"
+      ],
+      "expected_basis": {
+        "h æ m ə": "word list [ 'hæmə ]",
+        "h æ m ɚ": "word list [ 'hæmə ]"
+      },
+      "expected_stress": {
+        "h æ m ə": [
+          1
+        ],
+        "h æ m ɚ": [
+          1
+        ]
+      }
+    },
+    "paint": {
+      "expected": [
+        "p eɪ n t"
+      ],
+      "confusable": [
+        "eɪ n t",
+        "p iː n t",
+        "p ɪ n t",
+        "p ɛ n t",
+        "p aɪ n t",
+        "p eɪ t",
+        "p eɪ n",
+        "p eɪ n d",
+        "b eɪ n t",
+        "p i n t",
+        "p ɪː n t",
+        "p ɛː n t"
+      ],
+      "expected_basis": {
+        "p eɪ n t": "word list [ peint ]"
+      },
+      "expected_stress": {
+        "p eɪ n t": [
+          1
+        ]
+      }
+    },
+    "pink": {
+      "expected": [
+        "p ɪ ŋ k"
+      ],
+      "confusable": [
+        "ɪ ŋ k",
+        "p iː ŋ k",
+        "p eɪ ŋ k",
+        "p ɛ ŋ k",
+        "p ɪ k",
+        "p ɪ ŋ",
+        "p ɪ ŋ ɡ",
+        "b ɪ ŋ k",
+        "p i ŋ k",
+        "ɪː ŋ k",
+        "p ɛː ŋ k",
+        "p ɪː k",
+        "p ɪː ŋ",
+        "p ɪː ŋ ɡ",
+        "b ɪː ŋ k"
+      ],
+      "expected_basis": {
+        "p ɪ ŋ k": "word list [ piŋk ]"
+      },
+      "expected_stress": {
+        "p ɪ ŋ k": [
+          1
+        ]
+      }
+    },
+    "favourite": {
+      "expected": [
+        "f eɪ v ə ɹ ɪ t",
+        "f eɪ v ə ɹ ə t"
+      ],
+      "confusable": [
+        "eɪ v ə ɹ ɪ t",
+        "f iː v ə ɹ ɪ t",
+        "f ɪ v ə ɹ ɪ t",
+        "f ɛ v ə ɹ ɪ t",
+        "f aɪ v ə ɹ ɪ t",
+        "f eɪ ə ɹ ɪ t",
+        "f eɪ v ɔ ɹ ɪ t",
+        "f eɪ v ɔː ɹ ɪ t",
+        "f eɪ v ɑ ɹ ɪ t",
+        "f eɪ v æ ɹ ɪ t",
+        "f eɪ v oʊ ɹ ɪ t",
+        "f eɪ v ə ɪ t",
+        "f eɪ v ə ɹ iː t",
+        "f eɪ v ə ɹ eɪ t",
+        "f eɪ v ə ɹ ɪ",
+        "f eɪ v ə ɹ ɪ d",
+        "eɪ v ə ɹ ə t",
+        "f iː v ə ɹ ə t",
+        "f ɪ v ə ɹ ə t",
+        "f ɛ v ə ɹ ə t",
+        "f aɪ v ə ɹ ə t",
+        "f eɪ ə ɹ ə t",
+        "f eɪ v ɔ ɹ ə t",
+        "f eɪ v ɔː ɹ ə t",
+        "f eɪ v ɑ ɹ ə t",
+        "f eɪ v æ ɹ ə t",
+        "f eɪ v oʊ ɹ ə t",
+        "f eɪ v ə ə t",
+        "f eɪ v ə ɹ ɔ t",
+        "f eɪ v ə ɹ ɔː t",
+        "f eɪ v ə ɹ ɑ t",
+        "f eɪ v ə ɹ æ t",
+        "f eɪ v ə ɹ oʊ t",
+        "f eɪ v ə ɹ ə",
+        "f eɪ v ə ɹ ə d",
+        "eɪ v ə ɹ ɪː t",
+        "f iː v ə ɹ ɪː t",
+        "f i v ə ɹ ɪ t",
+        "f i v ə ɹ ɪː t",
+        "f ɪ v ə ɹ ɪː t",
+        "f ɪː v ə ɹ ɪ t",
+        "f ɪː v ə ɹ ɪː t",
+        "f ɛ v ə ɹ ɪː t",
+        "f ɛː v ə ɹ ɪ t",
+        "f ɛː v ə ɹ ɪː t",
+        "f aɪ v ə ɹ ɪː t",
+        "f eɪ ə ɹ ɪː t",
+        "f eɪ v ɔː ɹ ɪː t",
+        "f eɪ v ɔ ɹ ɪː t",
+        "f eɪ v ɑː ɹ ɪ t",
+        "f eɪ v ɑː ɹ ɪː t",
+        "f eɪ v ɑ ɹ ɪː t",
+        "f eɪ v æ ɹ ɪː t",
+        "f eɪ v æː ɹ ɪ t",
+        "f eɪ v æː ɹ ɪː t",
+        "f eɪ v oʊ ɹ ɪː t",
+        "f eɪ v ə ɪː t",
+        "f eɪ v ə ɹ ɪː",
+        "f eɪ v ə ɹ ɪː d",
+        "f i v ə ɹ ə t",
+        "f ɪː v ə ɹ ə t",
+        "f ɛː v ə ɹ ə t",
+        "f eɪ v ɑː ɹ ə t",
+        "f eɪ v æː ɹ ə t",
+        "f eɪ v ə ɹ ɑː t",
+        "f eɪ v ə ɹ æː t"
+      ],
+      "expected_basis": {
+        "f eɪ v ə ɹ ɪ t": "word list [ 'feivərit ]",
+        "f eɪ v ə ɹ ə t": "word list [ 'feivərit ]"
+      },
+      "expected_stress": {
+        "f eɪ v ə ɹ ɪ t": [
+          1
+        ],
+        "f eɪ v ə ɹ ə t": [
+          1
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [
+      "pink"
+    ],
+    "manual": {},
+    "target_sources": {
+      "work": "word list: [ wə:k ]",
+      "hard": "word list: [ 'hɑ:d ]",
+      "make": "word list: [ meik ]",
+      "bookcase": "word list: [ 'buk-keis ]",
+      "hammer": "word list: [ 'hæmə ]",
+      "paint": "word list: [ peint ]",
+      "pink": "word list: [ piŋk ]",
+      "favourite": "word list: [ 'feivərit ]"
+    }
+  }
+}

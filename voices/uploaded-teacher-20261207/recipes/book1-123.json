@@ -1,0 +1,522 @@
+{
+  "book": 1,
+  "lesson": 123,
+  "review_rules": 2,
+  "title": "A trip to Australia",
+  "seed_base": 112300,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {},
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-123/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-123/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "during": {
+      "expected": [
+        "d j ʊə ɹ ɪ ŋ",
+        "d j ʊə ɹ ə ŋ",
+        "d ʊə ɹ ɪ ŋ",
+        "d ʊə ɹ ə ŋ"
+      ],
+      "confusable": [
+        "j ʊə ɹ ɪ ŋ",
+        "d i ʊə ɹ ɪ ŋ",
+        "i ʊə ɹ ɪ ŋ",
+        "d j ɔː ɹ ɪ ŋ",
+        "d j uː ɹ ɪ ŋ",
+        "d j ʊə ɪ ŋ",
+        "d j ʊə ɹ iː ŋ",
+        "d j ʊə ɹ eɪ ŋ",
+        "d j ʊə ɹ ɪ",
+        "d j ʊə ɹ ɪ n",
+        "t j ʊə ɹ ɪ ŋ",
+        "j ʊə ɹ ə ŋ",
+        "d i ʊə ɹ ə ŋ",
+        "i ʊə ɹ ə ŋ",
+        "d j ɔː ɹ ə ŋ",
+        "d j uː ɹ ə ŋ",
+        "d j ʊə ə ŋ",
+        "d j ʊə ɹ ɔ ŋ",
+        "d j ʊə ɹ ɔː ŋ",
+        "d j ʊə ɹ ɑ ŋ",
+        "d j ʊə ɹ æ ŋ",
+        "d j ʊə ɹ oʊ ŋ",
+        "d j ʊə ɹ ə",
+        "d j ʊə ɹ ə n",
+        "t j ʊə ɹ ə ŋ",
+        "ʊə ɹ ɪ ŋ",
+        "d ɔː ɹ ɪ ŋ",
+        "d uː ɹ ɪ ŋ",
+        "d ʊə ɪ ŋ",
+        "d ʊə ɹ iː ŋ",
+        "d ʊə ɹ eɪ ŋ",
+        "d ʊə ɹ ɪ",
+        "d ʊə ɹ ɪ n",
+        "t ʊə ɹ ɪ ŋ",
+        "ʊə ɹ ə ŋ",
+        "d ɔː ɹ ə ŋ",
+        "d uː ɹ ə ŋ",
+        "d ʊə ə ŋ",
+        "d ʊə ɹ ɔ ŋ",
+        "d ʊə ɹ ɔː ŋ",
+        "d ʊə ɹ ɑ ŋ",
+        "d ʊə ɹ æ ŋ",
+        "d ʊə ɹ oʊ ŋ",
+        "d ʊə ɹ ə",
+        "d ʊə ɹ ə n",
+        "t ʊə ɹ ə ŋ",
+        "j ʊə ɹ ɪː ŋ",
+        "d iː ʊə ɹ ɪ ŋ",
+        "d iː ʊə ɹ ɪː ŋ",
+        "d i ʊə ɹ ɪː ŋ",
+        "iː ʊə ɹ ɪ ŋ",
+        "iː ʊə ɹ ɪː ŋ",
+        "i ʊə ɹ ɪː ŋ",
+        "d j ɔː ɹ ɪː ŋ",
+        "d j ɔ ɹ ɪ ŋ",
+        "d j ɔ ɹ ɪː ŋ",
+        "d j uː ɹ ɪː ŋ",
+        "d j u ɹ ɪ ŋ",
+        "d j u ɹ ɪː ŋ",
+        "d j ʉ ɹ ɪ ŋ",
+        "d j ʉ ɹ ɪː ŋ",
+        "d j ʊə ɪː ŋ",
+        "d j ʊə ɹ ɪː",
+        "d j ʊə ɹ ɪː n",
+        "t j ʊə ɹ ɪː ŋ",
+        "d iː ʊə ɹ ə ŋ",
+        "iː ʊə ɹ ə ŋ",
+        "d j ɔ ɹ ə ŋ",
+        "d j u ɹ ə ŋ",
+        "d j ʉ ɹ ə ŋ",
+        "d j ʊə ɹ ɑː ŋ",
+        "d j ʊə ɹ æː ŋ",
+        "ʊə ɹ ɪː ŋ",
+        "d ɔː ɹ ɪː ŋ",
+        "d ɔ ɹ ɪ ŋ",
+        "d ɔ ɹ ɪː ŋ",
+        "d uː ɹ ɪː ŋ",
+        "d u ɹ ɪ ŋ",
+        "d u ɹ ɪː ŋ",
+        "d ʉ ɹ ɪ ŋ",
+        "d ʉ ɹ ɪː ŋ",
+        "d ʊə ɪː ŋ",
+        "d ʊə ɹ ɪː",
+        "d ʊə ɹ ɪː n",
+        "t ʊə ɹ ɪː ŋ",
+        "d ɔ ɹ ə ŋ",
+        "d u ɹ ə ŋ",
+        "d ʉ ɹ ə ŋ",
+        "d ʊə ɹ ɑː ŋ",
+        "d ʊə ɹ æː ŋ"
+      ],
+      "expected_basis": {
+        "d j ʊə ɹ ɪ ŋ": "word list [ 'djuəriŋ ]",
+        "d j ʊə ɹ ə ŋ": "word list [ 'djuəriŋ ]",
+        "d ʊə ɹ ɪ ŋ": "rule: yod dropping after t d n s z l θ (accepted American reading)",
+        "d ʊə ɹ ə ŋ": "rule: yod dropping after t d n s z l θ (accepted American reading)"
+      },
+      "expected_stress": {
+        "d j ʊə ɹ ɪ ŋ": [
+          2
+        ],
+        "d j ʊə ɹ ə ŋ": [
+          2
+        ],
+        "d ʊə ɹ ɪ ŋ": [
+          1
+        ],
+        "d ʊə ɹ ə ŋ": [
+          1
+        ]
+      }
+    },
+    "trip": {
+      "expected": [
+        "t ɹ ɪ p"
+      ],
+      "confusable": [
+        "ɹ ɪ p",
+        "t ɪ p",
+        "t ɹ iː p",
+        "t ɹ eɪ p",
+        "t ɹ ɛ p",
+        "t ɹ ɪ",
+        "t ɹ ɪ b",
+        "d ɹ ɪ p",
+        "t ɹ i p",
+        "ɹ ɪː p",
+        "t ɪː p",
+        "t ɹ ɛː p",
+        "t ɹ ɪː",
+        "t ɹ ɪː b",
+        "d ɹ ɪː p"
+      ],
+      "expected_basis": {
+        "t ɹ ɪ p": "word list [ trip ]"
+      },
+      "expected_stress": {
+        "t ɹ ɪ p": [
+          2
+        ]
+      }
+    },
+    "travel": {
+      "expected": [
+        "t ɹ æ v ə l"
+      ],
+      "confusable": [
+        "ɹ æ v ə l",
+        "t æ v ə l",
+        "t ɹ ɛ v ə l",
+        "t ɹ ʌ v ə l",
+        "t ɹ ɑː v ə l",
+        "t ɹ ə v ə l",
+        "t ɹ æ ə l",
+        "t ɹ æ v ɔ l",
+        "t ɹ æ v ɔː l",
+        "t ɹ æ v ɑ l",
+        "t ɹ æ v æ l",
+        "t ɹ æ v oʊ l",
+        "t ɹ æ v ə",
+        "t ɹ æ v ə n",
+        "d ɹ æ v ə l",
+        "ɹ æː v ə l",
+        "t æː v ə l",
+        "t ɹ ɛː v ə l",
+        "t ɹ ɑ v ə l",
+        "t ɹ æː ə l",
+        "t ɹ æː v ɔː l",
+        "t ɹ æː v ɔ l",
+        "t ɹ æ v ɑː l",
+        "t ɹ æː v ɑː l",
+        "t ɹ æː v ɑ l",
+        "t ɹ æ v æː l",
+        "t ɹ æː v æ l",
+        "t ɹ æː v æː l",
+        "t ɹ æː v oʊ l",
+        "t ɹ æː v ə",
+        "t ɹ æː v ə n",
+        "d ɹ æː v ə l"
+      ],
+      "expected_basis": {
+        "t ɹ æ v ə l": "word list [ 'trævəl ]"
+      },
+      "expected_stress": {
+        "t ɹ æ v ə l": [
+          2
+        ]
+      }
+    },
+    "offer": {
+      "expected": [
+        "ɑː f ə",
+        "ɑː f ɚ",
+        "ɒ f ə",
+        "ɒ f ɚ",
+        "ɔ f ə",
+        "ɔ f ɚ",
+        "ɑ f ə",
+        "ɑ f ɚ"
+      ],
+      "confusable": [
+        "ʌ f ə",
+        "æ f ə",
+        "ɔː f ə",
+        "ɑː ə",
+        "ɑː f ɔ",
+        "ɑː f ɔː",
+        "ɑː f ɑ",
+        "ɑː f æ",
+        "ɑː f oʊ",
+        "ə f ə",
+        "f ə",
+        "ɑː f",
+        "ʌ f ɚ",
+        "æ f ɚ",
+        "ɔː f ɚ",
+        "ɑː ɚ",
+        "ɑː f ɑː",
+        "ə f ɚ",
+        "f ɚ",
+        "oʊ f ə",
+        "ɒ ə",
+        "ɒ f ɔ",
+        "ɒ f ɔː",
+        "ɒ f ɑ",
+        "ɒ f æ",
+        "ɒ f oʊ",
+        "ɒ f",
+        "oʊ f ɚ",
+        "ɒ ɚ",
+        "ɒ f ɑː",
+        "ɔ ə",
+        "ɔ f ɔ",
+        "ɔ f ɔː",
+        "ɔ f ɑ",
+        "ɔ f æ",
+        "ɔ f oʊ",
+        "ɔ f",
+        "ɔ ɚ",
+        "ɔ f ɑː",
+        "ɑ ə",
+        "ɑ f ɔ",
+        "ɑ f ɔː",
+        "ɑ f ɑ",
+        "ɑ f æ",
+        "ɑ f oʊ",
+        "ɑ f",
+        "ɑ ɚ",
+        "ɑ f ɑː",
+        "æː f ə",
+        "ɑː f æː",
+        "ɑ f æː",
+        "æː f ɚ",
+        "ɒ f æː",
+        "ɔː ə",
+        "ɔː f ɔː",
+        "ɔː f ɔ",
+        "ɔː f ɑː",
+        "ɔː f ɑ",
+        "ɔː f æ",
+        "ɔː f æː",
+        "ɔ f æː",
+        "ɔː f oʊ",
+        "ɔː f",
+        "ɔː ɚ"
+      ],
+      "expected_basis": {
+        "ɑː f ə": "word list [ 'ɔfə ]",
+        "ɑː f ɚ": "word list [ 'ɔfə ]",
+        "ɒ f ə": "word list [ 'ɔfə ]",
+        "ɒ f ɚ": "word list [ 'ɔfə ]",
+        "ɔ f ə": "word list [ 'ɔfə ]",
+        "ɔ f ɚ": "word list [ 'ɔfə ]",
+        "ɑ f ə": "word list [ 'ɔfə ]",
+        "ɑ f ɚ": "word list [ 'ɔfə ]"
+      },
+      "expected_stress": {
+        "ɑː f ə": [
+          0
+        ],
+        "ɑː f ɚ": [
+          0
+        ],
+        "ɒ f ə": [
+          0
+        ],
+        "ɒ f ɚ": [
+          0
+        ],
+        "ɔ f ə": [
+          0
+        ],
+        "ɔ f ɚ": [
+          0
+        ],
+        "ɑ f ə": [
+          0
+        ],
+        "ɑ f ɚ": [
+          0
+        ]
+      }
+    },
+    "job": {
+      "expected": [
+        "dʒ ɑː b",
+        "dʒ ɒ b",
+        "dʒ ɔ b",
+        "dʒ ɑ b"
+      ],
+      "confusable": [
+        "ɑː b",
+        "dʒ ʌ b",
+        "dʒ æ b",
+        "dʒ ɔː b",
+        "dʒ ɑː",
+        "dʒ ɑː p",
+        "ʒ ɑː b",
+        "ɒ b",
+        "dʒ oʊ b",
+        "dʒ ɒ",
+        "dʒ ɒ p",
+        "ʒ ɒ b",
+        "ɔ b",
+        "dʒ ɔ",
+        "dʒ ɔ p",
+        "ʒ ɔ b",
+        "ɑ b",
+        "dʒ ɑ",
+        "dʒ ɑ p",
+        "ʒ ɑ b",
+        "dʒ æː b",
+        "ɔː b",
+        "dʒ ɔː",
+        "dʒ ɔː p",
+        "ʒ ɔː b"
+      ],
+      "expected_basis": {
+        "dʒ ɑː b": "word list [ dʒɔb ]",
+        "dʒ ɒ b": "word list [ dʒɔb ]",
+        "dʒ ɔ b": "word list [ dʒɔb ]",
+        "dʒ ɑ b": "word list [ dʒɔb ]"
+      },
+      "expected_stress": {
+        "dʒ ɑː b": [
+          1
+        ],
+        "dʒ ɒ b": [
+          1
+        ],
+        "dʒ ɔ b": [
+          1
+        ],
+        "dʒ ɑ b": [
+          1
+        ]
+      }
+    },
+    "guess": {
+      "expected": [
+        "ɡ ɛ s"
+      ],
+      "confusable": [
+        "ɛ s",
+        "ɡ æ s",
+        "ɡ ɪ s",
+        "ɡ eɪ s",
+        "ɡ ɛ",
+        "ɡ ɛ z",
+        "k ɛ s",
+        "ɛː s",
+        "ɡ æː s",
+        "ɡ ɪː s",
+        "ɡ ɛː",
+        "ɡ ɛː z",
+        "k ɛː s"
+      ],
+      "expected_basis": {
+        "ɡ ɛ s": "word list [ ges ]"
+      },
+      "expected_stress": {
+        "ɡ ɛ s": [
+          1
+        ]
+      }
+    },
+    "grow": {
+      "expected": [
+        "ɡ ɹ oʊ",
+        "ɡ ɹ əʊ"
+      ],
+      "confusable": [
+        "ɹ oʊ",
+        "ɡ oʊ",
+        "ɡ ɹ uː",
+        "ɡ ɹ ʊ",
+        "ɡ ɹ ʌ",
+        "ɡ ɹ ɔː",
+        "ɡ ɹ",
+        "k ɹ oʊ",
+        "ɹ əʊ",
+        "ɡ əʊ",
+        "k ɹ əʊ",
+        "ɡ ɹ u",
+        "ɡ ɹ ʉ",
+        "ɡ ɹ ʊː",
+        "ɡ ɹ ɔ"
+      ],
+      "expected_basis": {
+        "ɡ ɹ oʊ": "word list [ grəu ]",
+        "ɡ ɹ əʊ": "word list [ grəu ]"
+      },
+      "expected_stress": {
+        "ɡ ɹ oʊ": [
+          2
+        ],
+        "ɡ ɹ əʊ": [
+          2
+        ]
+      }
+    },
+    "beard": {
+      "expected": [
+        "b ɪɹ d",
+        "b iə d",
+        "b ɪ ɚ d"
+      ],
+      "confusable": [
+        "ɪɹ d",
+        "b iː d",
+        "b ɛɹ d",
+        "b ɪ d",
+        "b ɪɹ",
+        "b ɪɹ t",
+        "p ɪɹ d",
+        "iə d",
+        "b iə",
+        "b iə t",
+        "p iə d",
+        "ɪ ɚ d",
+        "b eɪ ɚ d",
+        "b ɛ ɚ d",
+        "b ɪ ɑː d",
+        "b ɪ ɔː d",
+        "b ɪ ɛ d",
+        "b ɪ ɚ",
+        "b ɪ ɚ t",
+        "p ɪ ɚ d",
+        "b i d",
+        "b ɪː d",
+        "ɪː ɚ d",
+        "b ɛː ɚ d",
+        "b ɪ ɑ d",
+        "b ɪː ɑː d",
+        "b ɪː ɑ d",
+        "b ɪ ɔ d",
+        "b ɪː ɔː d",
+        "b ɪː ɔ d",
+        "b ɪ ɛː d",
+        "b ɪː ɛ d",
+        "b ɪː ɛː d",
+        "b ɪː ɚ",
+        "b ɪː ɚ t",
+        "p ɪː ɚ d"
+      ],
+      "expected_basis": {
+        "b ɪɹ d": "word list [ biəd ]",
+        "b iə d": "word list [ biəd ]",
+        "b ɪ ɚ d": "word list [ biəd ]"
+      },
+      "expected_stress": {
+        "b ɪɹ d": [
+          1
+        ],
+        "b iə d": [
+          1
+        ],
+        "b ɪ ɚ d": [
+          1
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {},
+    "target_sources": {
+      "during": "word list: [ 'djuəriŋ ]",
+      "trip": "word list: [ trip ]",
+      "travel": "word list: [ 'trævəl ]",
+      "offer": "word list: [ 'ɔfə ]",
+      "job": "word list: [ dʒɔb ]",
+      "guess": "word list: [ ges ]",
+      "grow": "word list: [ grəu ]",
+      "beard": "word list: [ biəd ]"
+    }
+  }
+}

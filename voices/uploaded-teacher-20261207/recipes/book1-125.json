@@ -1,0 +1,433 @@
+{
+  "book": 1,
+  "lesson": 125,
+  "review_rules": 2,
+  "title": "Tea for two",
+  "seed_base": 112500,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {},
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-125/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-125/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "water": {
+      "expected": [
+        "w ɔː t ə",
+        "w ɔː t ɚ"
+      ],
+      "confusable": [
+        "ɔː t ə",
+        "w oʊ t ə",
+        "w ɑː t ə",
+        "w ɔ t ə",
+        "w ɔː ə",
+        "w ɔː t ɔ",
+        "w ɔː t ɔː",
+        "w ɔː t ɑ",
+        "w ɔː t æ",
+        "w ɔː t oʊ",
+        "w ɔː t",
+        "v ɔː t ə",
+        "ɔː t ɚ",
+        "w oʊ t ɚ",
+        "w ɑː t ɚ",
+        "w ɔ t ɚ",
+        "w ɔː ɚ",
+        "w ɔː t ɑː",
+        "v ɔː t ɚ",
+        "ɔ t ə",
+        "w ɑ t ə",
+        "w ɔ ə",
+        "w ɔ t ɔː",
+        "w ɔ t ɔ",
+        "w ɔ t ɑː",
+        "w ɔ t ɑ",
+        "w ɔː t æː",
+        "w ɔ t æ",
+        "w ɔ t æː",
+        "w ɔ t oʊ",
+        "w ɔ t",
+        "v ɔ t ə",
+        "ɔ t ɚ",
+        "w ɑ t ɚ",
+        "w ɔ ɚ",
+        "v ɔ t ɚ"
+      ],
+      "expected_basis": {
+        "w ɔː t ə": "word list [ 'wɔ:tə ]",
+        "w ɔː t ɚ": "word list [ 'wɔ:tə ]"
+      },
+      "expected_stress": {
+        "w ɔː t ə": [
+          1
+        ],
+        "w ɔː t ɚ": [
+          1
+        ]
+      }
+    },
+    "terribly": {
+      "expected": [
+        "t ɛ ɹ ə b l i",
+        "t ɛ ɹ ə b l ɪ"
+      ],
+      "confusable": [
+        "ɛ ɹ ə b l i",
+        "t æ ɹ ə b l i",
+        "t ɪ ɹ ə b l i",
+        "t eɪ ɹ ə b l i",
+        "t ɛ ə b l i",
+        "t ɛ ɹ ɔ b l i",
+        "t ɛ ɹ ɔː b l i",
+        "t ɛ ɹ ɑ b l i",
+        "t ɛ ɹ æ b l i",
+        "t ɛ ɹ oʊ b l i",
+        "t ɛ ɹ ə l i",
+        "t ɛ ɹ ə b i",
+        "t ɛ ɹ ə b l eɪ",
+        "t ɛ ɹ ə b l",
+        "d ɛ ɹ ə b l i",
+        "ɛ ɹ ə b l ɪ",
+        "t æ ɹ ə b l ɪ",
+        "t ɪ ɹ ə b l ɪ",
+        "t eɪ ɹ ə b l ɪ",
+        "t ɛ ə b l ɪ",
+        "t ɛ ɹ ɔ b l ɪ",
+        "t ɛ ɹ ɔː b l ɪ",
+        "t ɛ ɹ ɑ b l ɪ",
+        "t ɛ ɹ æ b l ɪ",
+        "t ɛ ɹ oʊ b l ɪ",
+        "t ɛ ɹ ə l ɪ",
+        "t ɛ ɹ ə b ɪ",
+        "t ɛ ɹ ə b l iː",
+        "d ɛ ɹ ə b l ɪ",
+        "ɛ ɹ ə b l iː",
+        "ɛː ɹ ə b l iː",
+        "ɛː ɹ ə b l i",
+        "t æ ɹ ə b l iː",
+        "t æː ɹ ə b l iː",
+        "t æː ɹ ə b l i",
+        "t ɪ ɹ ə b l iː",
+        "t ɪː ɹ ə b l iː",
+        "t ɪː ɹ ə b l i",
+        "t eɪ ɹ ə b l iː",
+        "t ɛ ə b l iː",
+        "t ɛː ə b l iː",
+        "t ɛː ə b l i",
+        "t ɛ ɹ ɔː b l iː",
+        "t ɛ ɹ ɔ b l iː",
+        "t ɛː ɹ ɔː b l iː",
+        "t ɛː ɹ ɔː b l i",
+        "t ɛː ɹ ɔ b l iː",
+        "t ɛː ɹ ɔ b l i",
+        "t ɛ ɹ ɑː b l iː",
+        "t ɛ ɹ ɑː b l i",
+        "t ɛ ɹ ɑ b l iː",
+        "t ɛː ɹ ɑː b l iː",
+        "t ɛː ɹ ɑː b l i",
+        "t ɛː ɹ ɑ b l iː",
+        "t ɛː ɹ ɑ b l i",
+        "t ɛ ɹ æ b l iː",
+        "t ɛ ɹ æː b l iː",
+        "t ɛ ɹ æː b l i",
+        "t ɛː ɹ æ b l iː",
+        "t ɛː ɹ æ b l i",
+        "t ɛː ɹ æː b l iː",
+        "t ɛː ɹ æː b l i",
+        "t ɛ ɹ oʊ b l iː",
+        "t ɛː ɹ oʊ b l iː",
+        "t ɛː ɹ oʊ b l i",
+        "t ɛ ɹ ə l iː",
+        "t ɛː ɹ ə l iː",
+        "t ɛː ɹ ə l i",
+        "t ɛ ɹ ə b iː",
+        "t ɛː ɹ ə b iː",
+        "t ɛː ɹ ə b i",
+        "t ɛː ɹ ə b l eɪ",
+        "t ɛː ɹ ə b l",
+        "d ɛ ɹ ə b l iː",
+        "d ɛː ɹ ə b l iː",
+        "d ɛː ɹ ə b l i",
+        "ɛ ɹ ə b l ɪː",
+        "ɛː ɹ ə b l ɪ",
+        "ɛː ɹ ə b l ɪː",
+        "t æ ɹ ə b l ɪː",
+        "t æː ɹ ə b l ɪ",
+        "t æː ɹ ə b l ɪː",
+        "t ɪ ɹ ə b l ɪː",
+        "t ɪː ɹ ə b l ɪ",
+        "t ɪː ɹ ə b l ɪː",
+        "t eɪ ɹ ə b l ɪː",
+        "t ɛ ə b l ɪː",
+        "t ɛː ə b l ɪ",
+        "t ɛː ə b l ɪː",
+        "t ɛ ɹ ɔː b l ɪː",
+        "t ɛ ɹ ɔ b l ɪː",
+        "t ɛː ɹ ɔː b l ɪ",
+        "t ɛː ɹ ɔː b l ɪː",
+        "t ɛː ɹ ɔ b l ɪ",
+        "t ɛː ɹ ɔ b l ɪː",
+        "t ɛ ɹ ɑː b l ɪ",
+        "t ɛ ɹ ɑː b l ɪː",
+        "t ɛ ɹ ɑ b l ɪː",
+        "t ɛː ɹ ɑː b l ɪ",
+        "t ɛː ɹ ɑː b l ɪː",
+        "t ɛː ɹ ɑ b l ɪ",
+        "t ɛː ɹ ɑ b l ɪː",
+        "t ɛ ɹ æ b l ɪː",
+        "t ɛ ɹ æː b l ɪ",
+        "t ɛ ɹ æː b l ɪː",
+        "t ɛː ɹ æ b l ɪ",
+        "t ɛː ɹ æ b l ɪː",
+        "t ɛː ɹ æː b l ɪ",
+        "t ɛː ɹ æː b l ɪː",
+        "t ɛ ɹ oʊ b l ɪː",
+        "t ɛː ɹ oʊ b l ɪ",
+        "t ɛː ɹ oʊ b l ɪː",
+        "t ɛ ɹ ə l ɪː",
+        "t ɛː ɹ ə l ɪ",
+        "t ɛː ɹ ə l ɪː",
+        "t ɛ ɹ ə b ɪː",
+        "t ɛː ɹ ə b ɪ",
+        "t ɛː ɹ ə b ɪː",
+        "d ɛ ɹ ə b l ɪː",
+        "d ɛː ɹ ə b l ɪ",
+        "d ɛː ɹ ə b l ɪː"
+      ],
+      "expected_basis": {
+        "t ɛ ɹ ə b l i": "word list [ 'terəbli ]",
+        "t ɛ ɹ ə b l ɪ": "word list [ 'terəbli ]"
+      },
+      "expected_stress": {
+        "t ɛ ɹ ə b l i": [
+          1
+        ],
+        "t ɛ ɹ ə b l ɪ": [
+          1
+        ]
+      }
+    },
+    "dry": {
+      "expected": [
+        "d ɹ aɪ"
+      ],
+      "confusable": [
+        "ɹ aɪ",
+        "d aɪ",
+        "d ɹ eɪ",
+        "d ɹ ɔɪ",
+        "d ɹ ɑː",
+        "d ɹ",
+        "t ɹ aɪ",
+        "t ɹ",
+        "d ɹ ɑ"
+      ],
+      "expected_basis": {
+        "d ɹ aɪ": "word list [ drai ]"
+      },
+      "expected_stress": {
+        "d ɹ aɪ": [
+          2
+        ]
+      }
+    },
+    "nuisance": {
+      "expected": [
+        "n j uː s ə n s",
+        "n uː s ə n s"
+      ],
+      "confusable": [
+        "j uː s ə n s",
+        "n i uː s ə n s",
+        "i uː s ə n s",
+        "n j ʊ s ə n s",
+        "n j oʊ s ə n s",
+        "n j ʌ s ə n s",
+        "n j iː s ə n s",
+        "n j uː ə n s",
+        "n j uː s ɔ n s",
+        "n j uː s ɔː n s",
+        "n j uː s ɑ n s",
+        "n j uː s æ n s",
+        "n j uː s oʊ n s",
+        "n j uː s ə s",
+        "n j uː s ə n",
+        "n j uː s ə n z",
+        "l j uː s ə n s",
+        "uː s ə n s",
+        "n ʊ s ə n s",
+        "n oʊ s ə n s",
+        "n ʌ s ə n s",
+        "n iː s ə n s",
+        "n uː ə n s",
+        "n uː s ɔ n s",
+        "n uː s ɔː n s",
+        "n uː s ɑ n s",
+        "n uː s æ n s",
+        "n uː s oʊ n s",
+        "n uː s ə s",
+        "n uː s ə n",
+        "n uː s ə n z",
+        "l uː s ə n s",
+        "n j i s ə n s",
+        "n i s ə n s",
+        "j u s ə n s",
+        "j ʉ s ə n s",
+        "n iː uː s ə n s",
+        "n iː u s ə n s",
+        "n iː ʉ s ə n s",
+        "n i u s ə n s",
+        "n i ʉ s ə n s",
+        "iː uː s ə n s",
+        "iː u s ə n s",
+        "iː ʉ s ə n s",
+        "i u s ə n s",
+        "i ʉ s ə n s",
+        "n j ʊː s ə n s",
+        "n j u ə n s",
+        "n j ʉ ə n s",
+        "n j u s ɔː n s",
+        "n j u s ɔ n s",
+        "n j ʉ s ɔː n s",
+        "n j ʉ s ɔ n s",
+        "n j uː s ɑː n s",
+        "n j u s ɑː n s",
+        "n j u s ɑ n s",
+        "n j ʉ s ɑː n s",
+        "n j ʉ s ɑ n s",
+        "n j uː s æː n s",
+        "n j u s æ n s",
+        "n j u s æː n s",
+        "n j ʉ s æ n s",
+        "n j ʉ s æː n s",
+        "n j u s oʊ n s",
+        "n j ʉ s oʊ n s",
+        "n j u s ə s",
+        "n j ʉ s ə s",
+        "n j u s ə n",
+        "n j ʉ s ə n",
+        "n j u s ə n z",
+        "n j ʉ s ə n z",
+        "l j u s ə n s",
+        "l j ʉ s ə n s",
+        "u s ə n s",
+        "ʉ s ə n s",
+        "n ʊː s ə n s",
+        "n u ə n s",
+        "n ʉ ə n s",
+        "n u s ɔː n s",
+        "n u s ɔ n s",
+        "n ʉ s ɔː n s",
+        "n ʉ s ɔ n s",
+        "n uː s ɑː n s",
+        "n u s ɑː n s",
+        "n u s ɑ n s",
+        "n ʉ s ɑː n s",
+        "n ʉ s ɑ n s",
+        "n uː s æː n s",
+        "n u s æ n s",
+        "n u s æː n s",
+        "n ʉ s æ n s",
+        "n ʉ s æː n s",
+        "n u s oʊ n s",
+        "n ʉ s oʊ n s",
+        "n u s ə s",
+        "n ʉ s ə s",
+        "n u s ə n",
+        "n ʉ s ə n",
+        "n u s ə n z",
+        "n ʉ s ə n z",
+        "l u s ə n s",
+        "l ʉ s ə n s"
+      ],
+      "expected_basis": {
+        "n j uː s ə n s": "word list [ 'nju:səns ]",
+        "n uː s ə n s": "rule: yod dropping after t d n s z l θ (accepted American reading)"
+      },
+      "expected_stress": {
+        "n j uː s ə n s": [
+          2
+        ],
+        "n uː s ə n s": [
+          1
+        ]
+      }
+    },
+    "mean": {
+      "expected": [
+        "m iː n"
+      ],
+      "confusable": [
+        "iː n",
+        "m ɪ n",
+        "m eɪ n",
+        "m ɛ n",
+        "m iː",
+        "m iː ŋ",
+        "n iː n",
+        "i n",
+        "m ɪː n",
+        "m ɛː n",
+        "m i",
+        "m i ŋ",
+        "n i n"
+      ],
+      "expected_basis": {
+        "m iː n": "word list [ mi:n ]"
+      },
+      "expected_stress": {
+        "m iː n": [
+          1
+        ]
+      }
+    },
+    "surprise": {
+      "expected": [
+        "s ə p ɹ aɪ z"
+      ],
+      "confusable": [
+        "ə p ɹ aɪ z",
+        "s ɔ p ɹ aɪ z",
+        "s ɔː p ɹ aɪ z",
+        "s ɑ p ɹ aɪ z",
+        "s æ p ɹ aɪ z",
+        "s oʊ p ɹ aɪ z",
+        "s ə ɹ aɪ z",
+        "s ə p aɪ z",
+        "s ə p ɹ eɪ z",
+        "s ə p ɹ ɔɪ z",
+        "s ə p ɹ ɑː z",
+        "s ə p ɹ aɪ",
+        "s ə p ɹ aɪ s",
+        "ʃ ə p ɹ aɪ z",
+        "s ɑː p ɹ aɪ z",
+        "s æː p ɹ aɪ z",
+        "s ə p ɹ ɑ z"
+      ],
+      "expected_basis": {
+        "s ə p ɹ aɪ z": "word list [ sə'praiz ]"
+      },
+      "expected_stress": {
+        "s ə p ɹ aɪ z": [
+          4
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {},
+    "target_sources": {
+      "water": "word list: [ 'wɔ:tə ]",
+      "terribly": "word list: [ 'terəbli ]",
+      "dry": "word list: [ drai ]",
+      "nuisance": "word list: [ 'nju:səns ]",
+      "mean": "word list: [ mi:n ]",
+      "surprise": "word list: [ sə'praiz ]"
+    }
+  }
+}

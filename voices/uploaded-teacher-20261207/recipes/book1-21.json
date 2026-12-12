@@ -1,0 +1,122 @@
+{
+  "book": 1,
+  "lesson": 21,
+  "review_rules": 2,
+  "title": "Which book?",
+  "seed_base": 102100,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {
+    "give": "Give!",
+    "one": "The word. one.",
+    "which": "Which."
+  },
+  "chinese_text": {},
+  "trim_file": "voices/uploaded-teacher-20261207/trims/book1-21.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-21/raw",
+  "english_seeds": {
+    "give": 1021010110,
+    "one": 1021020130,
+    "which": 1021030100
+  },
+  "chinese_seeds": {
+    "give": 1021010190,
+    "one": 1021020190,
+    "which": 1021030190
+  },
+  "phoneme_targets": {
+    "give": {
+      "expected": [
+        "ɡ ɪ v"
+      ],
+      "confusable": [
+        "ɪ v",
+        "ɡ iː v",
+        "ɡ eɪ v",
+        "ɡ ɛ v",
+        "ɡ ɪ",
+        "ɡ ɪ f",
+        "k ɪ v",
+        "ɡ i v",
+        "ɪː v",
+        "ɡ ɛː v",
+        "ɡ ɪː",
+        "ɡ ɪː f",
+        "k ɪː v"
+      ],
+      "expected_basis": {
+        "ɡ ɪ v": "word list [ giv ]"
+      },
+      "expected_stress": {
+        "ɡ ɪ v": [
+          1
+        ]
+      }
+    },
+    "one": {
+      "expected": [
+        "w ʌ n"
+      ],
+      "confusable": [
+        "ʌ n",
+        "w ʊ n",
+        "w oʊ n",
+        "w ɑː n",
+        "w æ n",
+        "w ə n",
+        "w ʌ",
+        "w ʌ ŋ",
+        "v ʌ n",
+        "w ʊː n",
+        "w ɑ n",
+        "w æː n"
+      ],
+      "expected_basis": {
+        "w ʌ n": "word list [ wʌn ]"
+      },
+      "expected_stress": {
+        "w ʌ n": [
+          1
+        ]
+      }
+    },
+    "which": {
+      "expected": [
+        "w ɪ tʃ"
+      ],
+      "confusable": [
+        "ɪ tʃ",
+        "w iː tʃ",
+        "w eɪ tʃ",
+        "w ɛ tʃ",
+        "w ɪ",
+        "w ɪ ʃ",
+        "v ɪ tʃ",
+        "w i tʃ",
+        "ɪː tʃ",
+        "w ɛː tʃ",
+        "w ɪː",
+        "w ɪː ʃ",
+        "v ɪː tʃ"
+      ],
+      "expected_basis": {
+        "w ɪ tʃ": "word list [ witʃ ]"
+      },
+      "expected_stress": {
+        "w ɪ tʃ": [
+          1
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {},
+    "target_sources": {
+      "give": "word list: [ giv ]",
+      "one": "word list: [ wʌn ]",
+      "which": "word list: [ witʃ ]"
+    }
+  }
+}

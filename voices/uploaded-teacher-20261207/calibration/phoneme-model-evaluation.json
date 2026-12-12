@@ -1,0 +1,1009 @@
+{
+  "margin_nats": 1.0,
+  "models": {
+    "onnx:phoneme-6d4ca885": {
+      "files_sha256": {
+        "phonemes.onnx": "c489e989db885c2c73cce4fa4fe38c4c78e49d17983fd1873a64f252ef18da10",
+        "vocab.json": "d732ab2456c0c017930001dc9af0b41b3b93d25b2eb9740bf9d925508d7d87d0"
+      },
+      "contrasts": {
+        "u_vowels": {
+          "classes": {
+            "ʊ": {
+              "accuracy": 0.0,
+              "false_accept_rate": 0.5
+            },
+            "uː": {
+              "accuracy": 1.0,
+              "false_accept_rate": 0.0
+            },
+            "ʌ": {
+              "accuracy": 1.0,
+              "false_accept_rate": 0.0
+            }
+          },
+          "qualifies": false
+        },
+        "i_vowels": {
+          "classes": {
+            "ɪ": {
+              "accuracy": 1.0,
+              "false_accept_rate": 0.0
+            },
+            "iː": {
+              "accuracy": 1.0,
+              "false_accept_rate": 0.0
+            }
+          },
+          "qualifies": true
+        },
+        "ae_e": {
+          "classes": {
+            "æ": {
+              "accuracy": 0.9444444444444444,
+              "false_accept_rate": 0.0
+            },
+            "ɛ": {
+              "accuracy": 0.95,
+              "false_accept_rate": 0.0
+            }
+          },
+          "qualifies": false
+        },
+        "final_dark_l": {
+          "classes": {
+            "vowel_l": {
+              "accuracy": 0.2727272727272727,
+              "false_accept_rate": 0.45454545454545453
+            },
+            "open": {
+              "accuracy": 1.0,
+              "false_accept_rate": 0.0
+            }
+          },
+          "qualifies": false
+        }
+      }
+    }
+  },
+  "references_used": [
+    {
+      "word": "excuse",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/8a4ed4a0732e2b470fb0ee01b35dee82f0c164d35f3026c8f3c795e2509e641d.wav",
+      "sha256": "8a4ed4a0732e2b470fb0ee01b35dee82f0c164d35f3026c8f3c795e2509e641d",
+      "excluded_contrasts": [],
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "me",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/842e088cc9ed37e8d4b576881b3312e6ede4701f85b3c5d279efea7340413dc3.wav",
+      "sha256": "842e088cc9ed37e8d4b576881b3312e6ede4701f85b3c5d279efea7340413dc3",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "yes",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/c6c082bf9e8110c603eb62be00ab164f2a4977c2f6597cee16a774d8cca1c762.wav",
+      "sha256": "c6c082bf9e8110c603eb62be00ab164f2a4977c2f6597cee16a774d8cca1c762",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "is",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/15011bb640740cc3fad1a3ba709073971f3e2f490c3395263bf8bf195d8ac257.wav",
+      "sha256": "15011bb640740cc3fad1a3ba709073971f3e2f490c3395263bf8bf195d8ac257",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "this",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/2d4bc3fd81876c67e9889920c42af4c7fa3c4490816cbbfc2f055439fa5d1375.wav",
+      "sha256": "2d4bc3fd81876c67e9889920c42af4c7fa3c4490816cbbfc2f055439fa5d1375",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "handbag",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/9774707f347b60238590c13d2f6513bf888b689ab1ff8c197b51e781adb77fc2.wav",
+      "sha256": "9774707f347b60238590c13d2f6513bf888b689ab1ff8c197b51e781adb77fc2",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "pardon",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/527d19b634afc8f0c828e7c1e92031d1c8ee656811bfaff468d3681ba01b370f.wav",
+      "sha256": "527d19b634afc8f0c828e7c1e92031d1c8ee656811bfaff468d3681ba01b370f",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "it",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/febe77cc15338ca4dfe942661996335af81a17accb7ebe0f8c592f7d0404a7d3.wav",
+      "sha256": "febe77cc15338ca4dfe942661996335af81a17accb7ebe0f8c592f7d0404a7d3",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "pen",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/69a12d607f413953080d82980df4f273841aaf26fb587435fc961565a4654dfe.wav",
+      "sha256": "69a12d607f413953080d82980df4f273841aaf26fb587435fc961565a4654dfe",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "pencil",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/8ffcdafcff6e349331368baaa6f6d79319e3ed2622b0919a4e23d769fb8f1166.wav",
+      "sha256": "8ffcdafcff6e349331368baaa6f6d79319e3ed2622b0919a4e23d769fb8f1166",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "watch",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/df453c2da70f96c45967881030e331ff70114372311d83385ad8e20eb256fd85.wav",
+      "sha256": "df453c2da70f96c45967881030e331ff70114372311d83385ad8e20eb256fd85",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "coat",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/8dd2545907d3ac9b641e54e0ff685c04dad8d0c35c17d091ce3b807e340ed268.wav",
+      "sha256": "8dd2545907d3ac9b641e54e0ff685c04dad8d0c35c17d091ce3b807e340ed268",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "dress",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/17bedef35fcd985f6a552ff014a9231014e1bc6e7e59925e665436ec36192e5e.wav",
+      "sha256": "17bedef35fcd985f6a552ff014a9231014e1bc6e7e59925e665436ec36192e5e",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "skirt",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/be372dbc7aa39f73c31cce1887fd2c25de309e0772bba69511f9e00ee91edfd8.wav",
+      "sha256": "be372dbc7aa39f73c31cce1887fd2c25de309e0772bba69511f9e00ee91edfd8",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "shirt",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/c5d354e3222a6c2aa9dd9bd3f52ce27133e1db694faa17f4f011ab66fb1c3106.wav",
+      "sha256": "c5d354e3222a6c2aa9dd9bd3f52ce27133e1db694faa17f4f011ab66fb1c3106",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "car",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/2f6ea2f8caf32cba6dedc6508e9d06d56634b5ae55f68116969284facb41e6bb.wav",
+      "sha256": "2f6ea2f8caf32cba6dedc6508e9d06d56634b5ae55f68116969284facb41e6bb",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "house",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/835d916a8e50259da63447f423872c0f22f016e3043db9a91b6a51ba9f35a79f.wav",
+      "sha256": "835d916a8e50259da63447f423872c0f22f016e3043db9a91b6a51ba9f35a79f",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "umbrella",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/70dc737a002301841411a2ad504608102624231ab28f3c0bcd4df7ea5d3a23ec.wav",
+      "sha256": "70dc737a002301841411a2ad504608102624231ab28f3c0bcd4df7ea5d3a23ec",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "please",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/df8566c29caedeb3888c4f2a6b2885c53dea48154eaa2a01bdc160fc90d4441c.wav",
+      "sha256": "df8566c29caedeb3888c4f2a6b2885c53dea48154eaa2a01bdc160fc90d4441c",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "my",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/3eb84b34320baa5f4e8a6b1e020bb187dd3bfc0ef5cc2ec1f71f249b3219984d.wav",
+      "sha256": "3eb84b34320baa5f4e8a6b1e020bb187dd3bfc0ef5cc2ec1f71f249b3219984d",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "ticket",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/0e7361b96d0b5271d716611643990d84e56ea877de8ecd3ac5f4f9abed991a85.wav",
+      "sha256": "0e7361b96d0b5271d716611643990d84e56ea877de8ecd3ac5f4f9abed991a85",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "number",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/ab60e6ff7e11dd8e7864a5bc4d2d1b24001e4b4123a955f2337753bc1ece8a92.wav",
+      "sha256": "ab60e6ff7e11dd8e7864a5bc4d2d1b24001e4b4123a955f2337753bc1ece8a92",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "five",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/59b0f2a5b235ed25381765be4ecde328bc13a4b45e361f2ecc951c8ec143e9c0.wav",
+      "sha256": "59b0f2a5b235ed25381765be4ecde328bc13a4b45e361f2ecc951c8ec143e9c0",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "sorry",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/67c196ae2d0aceac955058d59bc50131d232eddaed47013fab2c075d81f4d0a1.wav",
+      "sha256": "67c196ae2d0aceac955058d59bc50131d232eddaed47013fab2c075d81f4d0a1",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "sir",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/2aec4aab70749a1807f935ea70083018f38916d711969fee1d3cd8ccc0c43224.wav",
+      "sha256": "2aec4aab70749a1807f935ea70083018f38916d711969fee1d3cd8ccc0c43224",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "cloakroom",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/e0eb8bf68c54c0bc9f2cb03dd088b370eb4ad9097d1e8bc4319d3efc68f23235.wav",
+      "sha256": "e0eb8bf68c54c0bc9f2cb03dd088b370eb4ad9097d1e8bc4319d3efc68f23235",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "suit",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/2852810aacaedd9eafbcae0ed21a59ab018aa765fc2b7721238af73dac7ced73.wav",
+      "sha256": "2852810aacaedd9eafbcae0ed21a59ab018aa765fc2b7721238af73dac7ced73",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "teacher",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/1c961901d7e73f1cceee62b8ad102532ac8a3ce3330cb81193146beca47bdb95.wav",
+      "sha256": "1c961901d7e73f1cceee62b8ad102532ac8a3ce3330cb81193146beca47bdb95",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "son",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/428049c50d0d0d2b362a9549d7536fecf1df7d3433d97b307a9f3c5b15bd554b.wav",
+      "sha256": "428049c50d0d0d2b362a9549d7536fecf1df7d3433d97b307a9f3c5b15bd554b",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "daughter",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/758454a4c4bfc1ee796e885b45e8b12fee670e149541fcd6a438ba15fc55791b.wav",
+      "sha256": "758454a4c4bfc1ee796e885b45e8b12fee670e149541fcd6a438ba15fc55791b",
+      "excluded_contrasts": [],
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "Mr.",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/9fb4c2be8a3efad8a7b812e2d2fe1cba5702636415f53be4fb30d1e88db4a31e.wav",
+      "sha256": "9fb4c2be8a3efad8a7b812e2d2fe1cba5702636415f53be4fb30d1e88db4a31e",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "morning",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/d054b0e9378deb94598fe9f30599e95b722d51b81e58b188c92961511bb98c33.wav",
+      "sha256": "d054b0e9378deb94598fe9f30599e95b722d51b81e58b188c92961511bb98c33",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "Miss",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/697720cd1b6c9ff94280280c40c7701e4a961c4ae3e39585116fa7e1babd9fa6.wav",
+      "sha256": "697720cd1b6c9ff94280280c40c7701e4a961c4ae3e39585116fa7e1babd9fa6",
+      "excluded_contrasts": [],
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "new",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/b0321ac9665da4ae2aadc08c534c21b17b644e80ec38738005f7c46ee78ed373.wav",
+      "sha256": "b0321ac9665da4ae2aadc08c534c21b17b644e80ec38738005f7c46ee78ed373",
+      "excluded_contrasts": [],
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "student",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/fe89aef1709e43df8fc989038d80f0f49f6b342472156ff6f8f887fa64f922f9.wav",
+      "sha256": "fe89aef1709e43df8fc989038d80f0f49f6b342472156ff6f8f887fa64f922f9",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "French",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/3f5b6734b5f97b02fa9cab241129fe86531f6a628fb6004f61f5fae1c37686f5.wav",
+      "sha256": "3f5b6734b5f97b02fa9cab241129fe86531f6a628fb6004f61f5fae1c37686f5",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "German",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/9b3d5e84c76e52b6adc2cb9e5136ce47cc80102f5444ac2f2117b956dade9010.wav",
+      "sha256": "9b3d5e84c76e52b6adc2cb9e5136ce47cc80102f5444ac2f2117b956dade9010",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "nice",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/e1b5e15788ef8077b2ab6eb12cf2f56180f36b0a72cce9f6baf5b979705b4fc9.wav",
+      "sha256": "e1b5e15788ef8077b2ab6eb12cf2f56180f36b0a72cce9f6baf5b979705b4fc9",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "meet",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/3592850d92e0e1d40bd9ecd84d0d4edb993ac3c153a914c1d6c7ceeceb17436e.wav",
+      "sha256": "3592850d92e0e1d40bd9ecd84d0d4edb993ac3c153a914c1d6c7ceeceb17436e",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "Japanese",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/8e428024dbd59c55dd6aa80efd87c7fded4d07d397fa4d472e8a0633d5b11d98.wav",
+      "sha256": "8e428024dbd59c55dd6aa80efd87c7fded4d07d397fa4d472e8a0633d5b11d98",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "Korean",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/a420616e212fc7f6c42b5107b716715e1219984de7139fe7eb4da086b81accbd.wav",
+      "sha256": "a420616e212fc7f6c42b5107b716715e1219984de7139fe7eb4da086b81accbd",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "Chinese",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/28d5165895772460b2defc093f6cee499e9253b76c61ee65fd33ed8f2cd485cd.wav",
+      "sha256": "28d5165895772460b2defc093f6cee499e9253b76c61ee65fd33ed8f2cd485cd",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "too",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/69baa927d75baca35329607b7b667e61528e007e1fbd7e9f3ed002da0be7fd5c.wav",
+      "sha256": "69baa927d75baca35329607b7b667e61528e007e1fbd7e9f3ed002da0be7fd5c",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "Hubble",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/695a1cb5e4a0373ac05767b2b1732e4b8780f3788e8942f6a9d4d031bc466ef0.wav",
+      "sha256": "695a1cb5e4a0373ac05767b2b1732e4b8780f3788e8942f6a9d4d031bc466ef0",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "telescope",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/34e9c2db41c11c241588e6481b8f75fd82254093f6b4e63cfbcf97ee611bfec7.wav",
+      "sha256": "34e9c2db41c11c241588e6481b8f75fd82254093f6b4e63cfbcf97ee611bfec7",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "launch",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/017544fe843d3e9298bd7d0bf2e3a704518a4a3fe6e4af17672d297927856e1a.wav",
+      "sha256": "017544fe843d3e9298bd7d0bf2e3a704518a4a3fe6e4af17672d297927856e1a",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "space",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/02b375a39f1ef8fa4f7648a7c383cb8e6ce55311e564ad11d90400d7101b2d6a.wav",
+      "sha256": "02b375a39f1ef8fa4f7648a7c383cb8e6ce55311e564ad11d90400d7101b2d6a",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "NASA",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/795b4aa442aa44135b6bc2f57da1000c15a5da8cfc10a9a56f4bd2de941cd44a.wav",
+      "sha256": "795b4aa442aa44135b6bc2f57da1000c15a5da8cfc10a9a56f4bd2de941cd44a",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "billion",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/3483b3056c65db50a3be50393395bcf2701b20185e3f2298c9b89e67ab81fbbd.wav",
+      "sha256": "3483b3056c65db50a3be50393395bcf2701b20185e3f2298c9b89e67ab81fbbd",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "faulty",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/3f1375e930d4cfa74efc69ce979b6f709b622981c192d2f461022e8ad6a62c89.wav",
+      "sha256": "3f1375e930d4cfa74efc69ce979b6f709b622981c192d2f461022e8ad6a62c89",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "astronaut",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/e594d2dd1431be6f33dfadabae4e534798b875b127d2b8aded67b6ca608ba70b.wav",
+      "sha256": "e594d2dd1431be6f33dfadabae4e534798b875b127d2b8aded67b6ca608ba70b",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "shuttle",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/241ca4ae8c2e9b2506f24220d3140839e40c183b3128cc379b4334cdd2f0a059.wav",
+      "sha256": "241ca4ae8c2e9b2506f24220d3140839e40c183b3128cc379b4334cdd2f0a059",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "Endeavour",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/496f771332ab35ad1d7fa918b44bdd1cc88d75e2376152c026f20bdbfc391193.wav",
+      "sha256": "496f771332ab35ad1d7fa918b44bdd1cc88d75e2376152c026f20bdbfc391193",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "grab",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/23bea264b6617915da1ad30bda7cf0ef0744460b58b29fe917d6a536d77ec73c.wav",
+      "sha256": "23bea264b6617915da1ad30bda7cf0ef0744460b58b29fe917d6a536d77ec73c",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "atmosphere",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/ef30f7ff5f692667d6d761a03f1f58a792592efd5b9c3f249fa9b8b642307167.wav",
+      "sha256": "ef30f7ff5f692667d6d761a03f1f58a792592efd5b9c3f249fa9b8b642307167",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "distant",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/9af9472d6eab7c5d06d82adfbaa2e54f570be3b8a3dca700c21b13b13dcd0b2b.wav",
+      "sha256": "9af9472d6eab7c5d06d82adfbaa2e54f570be3b8a3dca700c21b13b13dcd0b2b",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "universe",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/8da6ceb1270c3b2c3aafd99b78ca0a54b2cc9b11628a41d08539277007c4f552.wav",
+      "sha256": "8da6ceb1270c3b2c3aafd99b78ca0a54b2cc9b11628a41d08539277007c4f552",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "control",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/f9d60e9141d6abaa4d06847ca01755ed4af9666c7dee693f661e9b14782bcd15.wav",
+      "sha256": "f9d60e9141d6abaa4d06847ca01755ed4af9666c7dee693f661e9b14782bcd15",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "smoke",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/abdc53c286c061296fd9f2433e63e24ccd63c8941bb7174a860d717f2cae832c.wav",
+      "sha256": "abdc53c286c061296fd9f2433e63e24ccd63c8941bb7174a860d717f2cae832c",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "threaten",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/e481b2fada50075a65638dffa7597d40c838e4b62a2a211deb7cc30153ee5121.wav",
+      "sha256": "e481b2fada50075a65638dffa7597d40c838e4b62a2a211deb7cc30153ee5121",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "surrounding",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/cad7cc10e420ffb2cddbe681ad09b25f1008f36d36d05a8eb51a8b142892cb96.wav",
+      "sha256": "cad7cc10e420ffb2cddbe681ad09b25f1008f36d36d05a8eb51a8b142892cb96",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "destruction",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/0a35d856c50043a036000577ebccacc283625c14b3aba2824bb351a0ee4423f4.wav",
+      "sha256": "0a35d856c50043a036000577ebccacc283625c14b3aba2824bb351a0ee4423f4",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "flood",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/25839c4eb9dd46120bcb72569256b79f15219a70c37602e4f03364e1f0f01624.wav",
+      "sha256": "25839c4eb9dd46120bcb72569256b79f15219a70c37602e4f03364e1f0f01624",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "authority",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/84567d18ff630b30e63b059af69465346782e618302499545dbc55a2f8c428c9.wav",
+      "sha256": "84567d18ff630b30e63b059af69465346782e618302499545dbc55a2f8c428c9",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "grass-seed",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/4fcd10144f5ff4abe3b239fad8d9998e924d0d4a6c08ab074e32a863a4f490c1.wav",
+      "sha256": "4fcd10144f5ff4abe3b239fad8d9998e924d0d4a6c08ab074e32a863a4f490c1",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "spray",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/f0c64e8d24b4beb31ba5846c365b4b5e7ad4001ca6d5be2512e7b05f3c6183d9.wav",
+      "sha256": "f0c64e8d24b4beb31ba5846c365b4b5e7ad4001ca6d5be2512e7b05f3c6183d9",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "quantity",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/18935603be31f22adc14ab5771eb272245c0cb89d9726188bfd7dfb652d58db1.wav",
+      "sha256": "18935603be31f22adc14ab5771eb272245c0cb89d9726188bfd7dfb652d58db1",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "root",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/9ba39b32e3c7feb6c1714e11d6005abfcad66842e308902fa5858c1c0445b7a2.wav",
+      "sha256": "9ba39b32e3c7feb6c1714e11d6005abfcad66842e308902fa5858c1c0445b7a2",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "century",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/f365c97156ee4a06f3a753b85fa4cff81a34997fe264ea2b2bfb79736fb8932d.wav",
+      "sha256": "f365c97156ee4a06f3a753b85fa4cff81a34997fe264ea2b2bfb79736fb8932d",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "patch",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/8a5b28239bd84a3a51a31445fa2aca369b8ea35054c6503195b6357571272887.wav",
+      "sha256": "8a5b28239bd84a3a51a31445fa2aca369b8ea35054c6503195b6357571272887",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "blacken",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/0ddf46e2db1608049fc56c6f816326ad663779709d0dcb4a118c651ca0e9325d.wav",
+      "sha256": "0ddf46e2db1608049fc56c6f816326ad663779709d0dcb4a118c651ca0e9325d",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "circle",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/fa894b86f8b84efc93bc3858f59d7265f9b9fd0ed54cb84cb68039e555434b9c.wav",
+      "sha256": "fa894b86f8b84efc93bc3858f59d7265f9b9fd0ed54cb84cb68039e555434b9c",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "admire",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/263f991b341c94f3a1788c94472ee70857f2e713416a04d5ce7b2805c4f986d8.wav",
+      "sha256": "263f991b341c94f3a1788c94472ee70857f2e713416a04d5ce7b2805c4f986d8",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "wedding",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/be5871180a1769044519e3b9a0d35b04588430f6bfbe36a26a0cca8b0f34f2e4.wav",
+      "sha256": "be5871180a1769044519e3b9a0d35b04588430f6bfbe36a26a0cca8b0f34f2e4",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "reception",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/27fda241d9f3a9fa90644463f92cdcfaaf891e7f5925002e162aded7e6fbfb31.wav",
+      "sha256": "27fda241d9f3a9fa90644463f92cdcfaaf891e7f5925002e162aded7e6fbfb31",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "sort",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/a6c41c5b759fb62c4036151855621d874d00931bc8557e852ab985ea1d5595cb.wav",
+      "sha256": "a6c41c5b759fb62c4036151855621d874d00931bc8557e852ab985ea1d5595cb",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "tunnel",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/f73a33f362d3ef6e377ed0b88ea64159b40586cf3208d8ceb126e88bf841f492.wav",
+      "sha256": "f73a33f362d3ef6e377ed0b88ea64159b40586cf3208d8ceb126e88bf841f492",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "port",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/8e796a3406c8d156105c37d4cc4ffcd680367566d6a14738e7a97ca698163a0d.wav",
+      "sha256": "8e796a3406c8d156105c37d4cc4ffcd680367566d6a14738e7a97ca698163a0d",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "ventilate",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/696345ac0a920e4aa3ce7488a6be218a05605d2078ed77f88d1af8adc410959f.wav",
+      "sha256": "696345ac0a920e4aa3ce7488a6be218a05605d2078ed77f88d1af8adc410959f",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "chimney",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/e870bcbb498577f80afa8e407bc54f88f4a06768819447211f2c03f153624128.wav",
+      "sha256": "e870bcbb498577f80afa8e407bc54f88f4a06768819447211f2c03f153624128",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "double",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/c114000bc42b0a77690e3d1ffa2ef17c0a0dff8378ed3145a7de426f5757955d.wav",
+      "sha256": "c114000bc42b0a77690e3d1ffa2ef17c0a0dff8378ed3145a7de426f5757955d",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "ventilation",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/a12455342ab9766ba72a6ae07d0faf9e53bb2b906a7868e48ee74a526cb8ec17.wav",
+      "sha256": "a12455342ab9766ba72a6ae07d0faf9e53bb2b906a7868e48ee74a526cb8ec17",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "fear",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/df7151924b4ae59732a1ec6b69797e51851cbfa01584198659cc5cef58dc49ed.wav",
+      "sha256": "df7151924b4ae59732a1ec6b69797e51851cbfa01584198659cc5cef58dc49ed",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "invasion",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/6a37acaf8e98a9ed5c3356b6be78046b085a74b3a0a6e7623b57cf29e405c839.wav",
+      "sha256": "6a37acaf8e98a9ed5c3356b6be78046b085a74b3a0a6e7623b57cf29e405c839",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "officially",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/fea0efed7a40244ae79df3767770c5bee2dab6b56acaf43d98f5b1d55865ad2f.wav",
+      "sha256": "fea0efed7a40244ae79df3767770c5bee2dab6b56acaf43d98f5b1d55865ad2f",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "connect",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/8651d92f5583d46cace7dbc20a2bd9bbedb28506ef7580bbd10462cd68bef154.wav",
+      "sha256": "8651d92f5583d46cace7dbc20a2bd9bbedb28506ef7580bbd10462cd68bef154",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "European",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/620dcc75cf1b0b5f225440eced2f4c1e2bfeb9ebcf6ea52d1dc808ac7f7300b9.wav",
+      "sha256": "620dcc75cf1b0b5f225440eced2f4c1e2bfeb9ebcf6ea52d1dc808ac7f7300b9",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "continent",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/4cae2c890d51f743adebb1a6d5873d8e8b2f7436176388102f4ea2911c46af0f.wav",
+      "sha256": "4cae2c890d51f743adebb1a6d5873d8e8b2f7436176388102f4ea2911c46af0f",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "versus",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/94cc20073a6e538af79eb3a97f7d5f887f389490b6006e30dca5792d0586c30a.wav",
+      "sha256": "94cc20073a6e538af79eb3a97f7d5f887f389490b6006e30dca5792d0586c30a",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "Christmas",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/b97e21c4b68d24d2e6decac05056c3783e1f3175516ba48db6cc2d1656257256.wav",
+      "sha256": "b97e21c4b68d24d2e6decac05056c3783e1f3175516ba48db6cc2d1656257256",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "circus",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/0e2486154a340a6922fc63a834aa221d4afd7c5d3078bea91fa65727585fd178.wav",
+      "sha256": "0e2486154a340a6922fc63a834aa221d4afd7c5d3078bea91fa65727585fd178",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "present",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/905a5a957e4094eed6356996faa70d6f57bc8372251bef81c73179aa0c9634dd.wav",
+      "sha256": "905a5a957e4094eed6356996faa70d6f57bc8372251bef81c73179aa0c9634dd",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "accompany",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/25175559f33c44af8de66bb889e7f13f922b0efc9827bee77f483066897059a8.wav",
+      "sha256": "25175559f33c44af8de66bb889e7f13f922b0efc9827bee77f483066897059a8",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "approach",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/cf56c6824e5fcd50cbe944c2f471201262176a7600784056b2c3a90bd2984b2d.wav",
+      "sha256": "cf56c6824e5fcd50cbe944c2f471201262176a7600784056b2c3a90bd2984b2d",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "ought",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/3572f6cb608ac7a4560b8cbd72b6b22c978feb3fd528036b2a8cec4403e40298.wav",
+      "sha256": "3572f6cb608ac7a4560b8cbd72b6b22c978feb3fd528036b2a8cec4403e40298",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "weigh",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/7c39f03c5ded88d0426e7cf8ba415ab56389f6013926bfb5d4a93d777e68ba2c.wav",
+      "sha256": "7c39f03c5ded88d0426e7cf8ba415ab56389f6013926bfb5d4a93d777e68ba2c",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "fortunate",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/51cfd1a340b885d4b392d7f2cd834488eaf79c5e7f14693759443788acdcc4a4.wav",
+      "sha256": "51cfd1a340b885d4b392d7f2cd834488eaf79c5e7f14693759443788acdcc4a4",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "Lancaster",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/408334f7852cf6c2eee528e4fe5cd3dab303ea04bed8a66d25b731138fbea4ac.wav",
+      "sha256": "408334f7852cf6c2eee528e4fe5cd3dab303ea04bed8a66d25b731138fbea4ac",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "bomber",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/eca94d8a6d995a61e01448bdf96fb69d998b5b9ab5de7d261ab3b7eabf619285.wav",
+      "sha256": "eca94d8a6d995a61e01448bdf96fb69d998b5b9ab5de7d261ab3b7eabf619285",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "remote",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/31a52bdb73a2546c5b58f01be5657116ac72712d07891df1d6e0e94c4aec3863.wav",
+      "sha256": "31a52bdb73a2546c5b58f01be5657116ac72712d07891df1d6e0e94c4aec3863",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "Pacific",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/27b024fd1c973034d5cc03eab181375d9509712b174efcff8a4465c1102a8772.wav",
+      "sha256": "27b024fd1c973034d5cc03eab181375d9509712b174efcff8a4465c1102a8772",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "damage",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/375111523ce39160e8858b34f687b48f2c5c01985dd0154b73e22f3d58afb292.wav",
+      "sha256": "375111523ce39160e8858b34f687b48f2c5c01985dd0154b73e22f3d58afb292",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "wreck",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/44e08b783cc011ea00ad8c1b03a9cc0a3b7beebddbfe1cfdded898f4e627d1df.wav",
+      "sha256": "44e08b783cc011ea00ad8c1b03a9cc0a3b7beebddbfe1cfdded898f4e627d1df",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "rediscover",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/28825e01261a058b7e4ac25eae06178c92e8ca70101e74444f89fecd949d3436.wav",
+      "sha256": "28825e01261a058b7e4ac25eae06178c92e8ca70101e74444f89fecd949d3436",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "aerial",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/b80564b5cacc6d6919368cc56e6ba7b4dd07affc117b51dadb8354215aca4efc.wav",
+      "sha256": "b80564b5cacc6d6919368cc56e6ba7b4dd07affc117b51dadb8354215aca4efc",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "survey",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/fb7f9a5a75d39abafca2a0d97ff4f4234fafbcd443e18448f5a7eaf22c0f434f.wav",
+      "sha256": "fb7f9a5a75d39abafca2a0d97ff4f4234fafbcd443e18448f5a7eaf22c0f434f",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "rescue",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/fbecd2776b5a37b3d57f70fe94ed6c44f312d61d9b2dee4f87430cb10f8c4feb.wav",
+      "sha256": "fbecd2776b5a37b3d57f70fe94ed6c44f312d61d9b2dee4f87430cb10f8c4feb",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "package",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/ad84e65a4a837f78792ec605178127ad983f94ae2a5c898572b96f51383bb8d8.wav",
+      "sha256": "ad84e65a4a837f78792ec605178127ad983f94ae2a5c898572b96f51383bb8d8",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "enthusiast",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/3430f30d8f5addbb77e36a9560fe9c40d6ef3b9091695650fb2c7862c60dd8bb.wav",
+      "sha256": "3430f30d8f5addbb77e36a9560fe9c40d6ef3b9091695650fb2c7862c60dd8bb",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "restore",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/7f887d0908345142678a6595075537a9ce8316141ccadd897648997b80dccfad.wav",
+      "sha256": "7f887d0908345142678a6595075537a9ce8316141ccadd897648997b80dccfad",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "imagine",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/8e83095fde42e0052a4c063e00af2ac03df2f40f155e9fe5d05e0c3a78db185d.wav",
+      "sha256": "8e83095fde42e0052a4c063e00af2ac03df2f40f155e9fe5d05e0c3a78db185d",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "colony",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/aca4f9f2cdfcc5807bf412fb9678818be3e8c00737b6527b9f3422209d3c79cc.wav",
+      "sha256": "aca4f9f2cdfcc5807bf412fb9678818be3e8c00737b6527b9f3422209d3c79cc",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "bee",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/124230d0573aac22f040f00af8263d96c5660b475238951cdb9aaa10195aa8b3.wav",
+      "sha256": "124230d0573aac22f040f00af8263d96c5660b475238951cdb9aaa10195aa8b3",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "hive",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/24b1528db3ee241c3dee64ee5e2b82555931bb883a4481c6b85db69313b4d0d7.wav",
+      "sha256": "24b1528db3ee241c3dee64ee5e2b82555931bb883a4481c6b85db69313b4d0d7",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "preserve",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/06bbd26389ce09bf1d7623e7651bc544b02e66ed953dd997163065f20e84ba13.wav",
+      "sha256": "06bbd26389ce09bf1d7623e7651bc544b02e66ed953dd997163065f20e84ba13",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "beeswax",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/57a69eb1f1340da08cad6d5fe742380bdc9702dcbb5dd2dee9f592638033102c.wav",
+      "sha256": "57a69eb1f1340da08cad6d5fe742380bdc9702dcbb5dd2dee9f592638033102c",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "volcano",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/706acafe2ccbd65fee90bf6ca1ad89a5b58f70edf62a3dffbefeab378a3a4598.wav",
+      "sha256": "706acafe2ccbd65fee90bf6ca1ad89a5b58f70edf62a3dffbefeab378a3a4598",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "active",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/f6beb28b661b601c89e8e15fc2bbfa2c2fb3a4533c4bb3f82aed8fd459759d13.wav",
+      "sha256": "f6beb28b661b601c89e8e15fc2bbfa2c2fb3a4533c4bb3f82aed8fd459759d13",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "erupt",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/b7df081cd00ea0026e6872f92d6e7c79d2203b464a344fbb662b55501c1f2d0d.wav",
+      "sha256": "b7df081cd00ea0026e6872f92d6e7c79d2203b464a344fbb662b55501c1f2d0d",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "violently",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/a5adabec1d1af00f1060630213c40b7881b631b2f632de54ac8658f60eade671.wav",
+      "sha256": "a5adabec1d1af00f1060630213c40b7881b631b2f632de54ac8658f60eade671",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "manage",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/de4873a12966edd6f7c66a470ace96582afa1e5be9e41ed85beb409b9ab2d11d.wav",
+      "sha256": "de4873a12966edd6f7c66a470ace96582afa1e5be9e41ed85beb409b9ab2d11d",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "brilliant",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/0ebeb55a0ab882ea5d7559edf783df8fe058b0adf2085332c4493d5d1a0f53a7.wav",
+      "sha256": "0ebeb55a0ab882ea5d7559edf783df8fe058b0adf2085332c4493d5d1a0f53a7",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "liquid",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/ff375995ae6edcaa45854d4275b4c12240daff9545a8273c94f0e14f75ab3710.wav",
+      "sha256": "ff375995ae6edcaa45854d4275b4c12240daff9545a8273c94f0e14f75ab3710",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "escape",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/335a121859c24aef1454c384f9d96634aaebad4aa10957c1883bb7409c8017b2.wav",
+      "sha256": "335a121859c24aef1454c384f9d96634aaebad4aa10957c1883bb7409c8017b2",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "alive",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/25fe815febf9f425739036dad3c5932d34cb798cd3231baa418f32d61f5bb3da.wav",
+      "sha256": "25fe815febf9f425739036dad3c5932d34cb798cd3231baa418f32d61f5bb3da",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "persistent",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/3efc5f42f6a94acaf935ce422a8e92e5432153d15262b05fec5071c710162be6.wav",
+      "sha256": "3efc5f42f6a94acaf935ce422a8e92e5432153d15262b05fec5071c710162be6",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "avoid",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/84bdf8ba7511c6937a99050ccc4b0794f7d6a706b8a154485c933ca3ced02fa5.wav",
+      "sha256": "84bdf8ba7511c6937a99050ccc4b0794f7d6a706b8a154485c933ca3ced02fa5",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "insist",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/4dc3c09f97605157db29ee53ab7390c9feced79eaf3ae7fa700a7b3a8ac37622.wav",
+      "sha256": "4dc3c09f97605157db29ee53ab7390c9feced79eaf3ae7fa700a7b3a8ac37622",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "murder",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/d2a26a4087a7a1699aa40bed81b62304f08002570e7e21efd68f1b78a0c82f3c.wav",
+      "sha256": "d2a26a4087a7a1699aa40bed81b62304f08002570e7e21efd68f1b78a0c82f3c",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "instruct",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/a15d867a1305203ad1a8d8324d8ffd90fc206fb2f5372a5084dbfb70304b88a9.wav",
+      "sha256": "a15d867a1305203ad1a8d8324d8ffd90fc206fb2f5372a5084dbfb70304b88a9",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "acquire",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/afd73b39a93b6402c713ec2dcc4f5ac65324cec1ed0e26d52d19c71743f311e1.wav",
+      "sha256": "afd73b39a93b6402c713ec2dcc4f5ac65324cec1ed0e26d52d19c71743f311e1",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "confidence",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/77e7393e8d1739d73c7f715b243cc93ebfb1b9f5b84dd3b0e20be911d931cec3.wav",
+      "sha256": "77e7393e8d1739d73c7f715b243cc93ebfb1b9f5b84dd3b0e20be911d931cec3",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "examiner",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/9131861d179faa9478243caab73cfc9e249ea89785eb081cc85b6f414d08dce6.wav",
+      "sha256": "9131861d179faa9478243caab73cfc9e249ea89785eb081cc85b6f414d08dce6",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "suppose",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/cf2f35ae4cef86e2289ab445cf4cadaf42acf0e05a022409bb37eefadaccb674.wav",
+      "sha256": "cf2f35ae4cef86e2289ab445cf4cadaf42acf0e05a022409bb37eefadaccb674",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "tap",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/82274c93c0a3c6b2421f92b113ef5279c77f12e3ddca2e0c694161dbb5134fe2.wav",
+      "sha256": "82274c93c0a3c6b2421f92b113ef5279c77f12e3ddca2e0c694161dbb5134fe2",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "react",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/1078d0b8521737029d4639321bef9172d4d021df787f927e64daccc2123eae64.wav",
+      "sha256": "1078d0b8521737029d4639321bef9172d4d021df787f927e64daccc2123eae64",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "brake",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/7fbcfd69b874ee24b10d7b2d69311cb139424181849ae762b6ee0c0a59246a0c.wav",
+      "sha256": "7fbcfd69b874ee24b10d7b2d69311cb139424181849ae762b6ee0c0a59246a0c",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "pedal",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/5a57dc6c3158db0de459a0f243a51201aba5a6242be2b1444c33e54ea0b95061.wav",
+      "sha256": "5a57dc6c3158db0de459a0f243a51201aba5a6242be2b1444c33e54ea0b95061",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "mournful",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/40803ec4786f6e61fb4a5ba0ad8e42a0540e09e3b3aa2c0727b099b03a53ea29.wav",
+      "sha256": "40803ec4786f6e61fb4a5ba0ad8e42a0540e09e3b3aa2c0727b099b03a53ea29",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "bullfight",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/811c790947bcbe0b50d8c98893cd1b70710412152908f3118d1d1d8c767118c0.wav",
+      "sha256": "811c790947bcbe0b50d8c98893cd1b70710412152908f3118d1d1d8c767118c0",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "drunk",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/ff85c146bef52cc618a4a78bc871732992977fec8709717cc68d83ed365d2ea4.wav",
+      "sha256": "ff85c146bef52cc618a4a78bc871732992977fec8709717cc68d83ed365d2ea4",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "wander",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/ba7ec047c82156e62b62391846e01a11df8bbc040d14d8b3f5d0955a2ed0b796.wav",
+      "sha256": "ba7ec047c82156e62b62391846e01a11df8bbc040d14d8b3f5d0955a2ed0b796",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "ring",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/ba9c719474e1176d14ebd2b1e635492a319cb18ce557c5dfab1d37cb0d3be426.wav",
+      "sha256": "ba9c719474e1176d14ebd2b1e635492a319cb18ce557c5dfab1d37cb0d3be426",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "unaware",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/fb9b2afa8278db1a0e116b74da3f7d1b7b7c04796a905d46dd7db00916498c24.wav",
+      "sha256": "fb9b2afa8278db1a0e116b74da3f7d1b7b7c04796a905d46dd7db00916498c24",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "bull",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/fa549b0b66e51193da3eb94533f78183c959055d7f0d3ffc616df6201827bb4a.wav",
+      "sha256": "fa549b0b66e51193da3eb94533f78183c959055d7f0d3ffc616df6201827bb4a",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "matador",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/ce945e414b735360ef847fb0df61fe2d47ba215e6009c470e05df5393b6842df.wav",
+      "sha256": "ce945e414b735360ef847fb0df61fe2d47ba215e6009c470e05df5393b6842df",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "remark",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/916976f91ad11217afdfc2e0aa9eac8d967dec86aa7448db951af19eed38e6dd.wav",
+      "sha256": "916976f91ad11217afdfc2e0aa9eac8d967dec86aa7448db951af19eed38e6dd",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "apparently",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/0285892103fb314cc2d252ca06c8320515449805eaa23ba2d1e64ed40b5bc36d.wav",
+      "sha256": "0285892103fb314cc2d252ca06c8320515449805eaa23ba2d1e64ed40b5bc36d",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "sensitive",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/964f03ce92f82513f2c4aa14ebd852a5e737918837125c05afe856d3daa2f612.wav",
+      "sha256": "964f03ce92f82513f2c4aa14ebd852a5e737918837125c05afe856d3daa2f612",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "criticism",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/f9a820c5db543fe63fe4998b7059642f9223a29bd328ef87864146e6014e9a39.wav",
+      "sha256": "f9a820c5db543fe63fe4998b7059642f9223a29bd328ef87864146e6014e9a39",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "charge",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/8f08a6acea4818a260a770da5444f6c9da0fc4670b28b42d085179a7064df4a8.wav",
+      "sha256": "8f08a6acea4818a260a770da5444f6c9da0fc4670b28b42d085179a7064df4a8",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "clumsily",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/4d542b52100eaae4f6011f9ad1a5e2b68c2e9fc9379889bc042c9f5ebadd11bd.wav",
+      "sha256": "4d542b52100eaae4f6011f9ad1a5e2b68c2e9fc9379889bc042c9f5ebadd11bd",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "bow",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/3d35ca9f49d8d80dd5d21db30f84b60d6941851083113c7a14637178763364d1.wav",
+      "sha256": "3d35ca9f49d8d80dd5d21db30f84b60d6941851083113c7a14637178763364d1",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "safety",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/c63fea68f622677c24112c37c22545ea7ab6cb46f2bcc5d413ce45fc7e893b68.wav",
+      "sha256": "c63fea68f622677c24112c37c22545ea7ab6cb46f2bcc5d413ce45fc7e893b68",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    },
+    {
+      "word": "sympathetically",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/95f7d14a149add41521b8c1eb6305970ed36211c64b234ddb45ede7bb31d647e.wav",
+      "sha256": "95f7d14a149add41521b8c1eb6305970ed36211c64b234ddb45ede7bb31d647e",
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+    }
+  ],
+  "reference_origins": {
+    "published:final_checks_pass": 43,
+    "published:automatic_review": 112
+  }
+}

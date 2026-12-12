@@ -1,0 +1,951 @@
+{
+  "book": 1,
+  "lesson": 5,
+  "review_rules": 2,
+  "title": "Nice to meet you.",
+  "seed_base": 100500,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {
+    "Mr.": "Mr.",
+    "good": "Good.",
+    "morning": "The word. morning.",
+    "Miss": "Miss, Miss.",
+    "new": "New.",
+    "student": "Student, student.",
+    "French": "French, French.",
+    "German": "German, German.",
+    "nice": "Nice.",
+    "meet": "Meet!",
+    "Japanese": "Japanese, Japanese.",
+    "Korean": "Korean, Korean.",
+    "Chinese": "Chinese!",
+    "too": "Too!"
+  },
+  "chinese_text": {
+    "French": "形容词，名词，法国人。",
+    "German": "形容词，名词，德国人。",
+    "Japanese": "形容词，名词，日本人。",
+    "Korean": "形容词，名词，韩国人。",
+    "Chinese": "形容词，名词，中国人。"
+  },
+  "trim_file": "voices/uploaded-teacher-20261207/trims/book1-5.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-5/raw",
+  "english_seeds": {
+    "Mr.": 100501100,
+    "good": 100502500,
+    "morning": 100503130,
+    "Miss": 100504120,
+    "new": 1005056902,
+    "student": 1005066422,
+    "French": 100507120,
+    "German": 100508120,
+    "nice": 100509100,
+    "meet": 1005107011,
+    "Japanese": 100511120,
+    "Korean": 1005126822,
+    "Chinese": 100513110,
+    "too": 100514410
+  },
+  "chinese_seeds": {
+    "Mr.": 10317,
+    "good": 100502190,
+    "morning": 100503190,
+    "Miss": 100504190,
+    "new": 100505190,
+    "student": 100506190,
+    "French": 100507190,
+    "German": 100508190,
+    "nice": 100509190,
+    "meet": 100510190,
+    "Japanese": 100511190,
+    "Korean": 100512190,
+    "Chinese": 100513190,
+    "too": 100514190
+  },
+  "phoneme_targets": {
+    "Mr.": {
+      "expected": [
+        "m ɪ s t ə",
+        "m ɪ s t ɚ"
+      ],
+      "confusable": [
+        "m iː s t ə",
+        "m ɛ s t ə",
+        "n ɪ s t ə",
+        "ɪ s t ə",
+        "m eɪ s t ə",
+        "m ɪ t ə",
+        "m ɪ s ə",
+        "m ɪ s t ɔ",
+        "m ɪ s t ɑ",
+        "m ɪ s t æ",
+        "m ɪ s t oʊ",
+        "m ɪ s t",
+        "ɪ s t ɚ",
+        "m iː s t ɚ",
+        "m eɪ s t ɚ",
+        "m ɛ s t ɚ",
+        "m ɪ t ɚ",
+        "m ɪ s ɚ",
+        "m ɪ s t ɑː",
+        "m ɪ s t ɔː",
+        "n ɪ s t ɚ",
+        "ɪː s t ə",
+        "m i s t ə",
+        "m ɛː s t ə",
+        "m ɪː t ə",
+        "m ɪː s ə",
+        "m ɪː s t ɔː",
+        "m ɪː s t ɔ",
+        "m ɪː s t ɑː",
+        "m ɪː s t ɑ",
+        "m ɪ s t æː",
+        "m ɪː s t æ",
+        "m ɪː s t æː",
+        "m ɪː s t oʊ",
+        "m ɪː s t",
+        "n ɪː s t ə",
+        "ɪː s t ɚ",
+        "m i s t ɚ",
+        "m ɛː s t ɚ",
+        "m ɪː t ɚ",
+        "m ɪː s ɚ",
+        "n ɪː s t ɚ"
+      ],
+      "expected_basis": {
+        "m ɪ s t ə": "word list [ 'mistə ]",
+        "m ɪ s t ɚ": "word list [ 'mistə ]"
+      },
+      "expected_stress": {
+        "m ɪ s t ə": [
+          1
+        ],
+        "m ɪ s t ɚ": [
+          1
+        ]
+      }
+    },
+    "good": {
+      "expected": [
+        "ɡ ʊ d"
+      ],
+      "confusable": [
+        "ɡ uː d",
+        "ɡ ʌ d",
+        "ɡ ʊ t",
+        "k ʊ d",
+        "ɡ ʊ",
+        "ʊ d",
+        "ɡ oʊ d",
+        "ʊː d",
+        "ɡ u d",
+        "ɡ ʉ d",
+        "ɡ ʊː",
+        "ɡ ʊː t",
+        "k ʊː d"
+      ],
+      "expected_basis": {
+        "ɡ ʊ d": "word list [ gud ]"
+      },
+      "expected_stress": {
+        "ɡ ʊ d": [
+          1
+        ]
+      }
+    },
+    "morning": {
+      "expected": [
+        "m ɔː n ɪ ŋ",
+        "m ɔː n ə ŋ",
+        "m ɔːɹ n ɪ ŋ",
+        "m ɔːɹ n ə ŋ"
+      ],
+      "confusable": [
+        "m oʊ n ɪ ŋ",
+        "m ɑː n ɪ ŋ",
+        "m ɔː n ɪ n",
+        "n ɔː n ɪ ŋ",
+        "m ɔː n ɪ",
+        "ɔː n ɪ ŋ",
+        "m ɔ n ɪ ŋ",
+        "m ɔː ɪ ŋ",
+        "m ɔː n iː ŋ",
+        "m ɔː n eɪ ŋ",
+        "ɔː n ə ŋ",
+        "m oʊ n ə ŋ",
+        "m ɑː n ə ŋ",
+        "m ɔ n ə ŋ",
+        "m ɔː ə ŋ",
+        "m ɔː n ɔ ŋ",
+        "m ɔː n ɑ ŋ",
+        "m ɔː n æ ŋ",
+        "m ɔː n oʊ ŋ",
+        "m ɔː n ə",
+        "m ɔː n ə n",
+        "n ɔː n ə ŋ",
+        "ɔːɹ n ɪ ŋ",
+        "m ɔːɹ ɪ ŋ",
+        "m ɔːɹ n iː ŋ",
+        "m ɔːɹ n eɪ ŋ",
+        "m ɔːɹ n ɪ",
+        "m ɔːɹ n ɪ n",
+        "n ɔːɹ n ɪ ŋ",
+        "ɔːɹ n ə ŋ",
+        "m ɔːɹ ə ŋ",
+        "m ɔːɹ n ɔ ŋ",
+        "m ɔːɹ n ɑ ŋ",
+        "m ɔːɹ n æ ŋ",
+        "m ɔːɹ n oʊ ŋ",
+        "m ɔːɹ n ə",
+        "m ɔːɹ n ə n",
+        "n ɔːɹ n ə ŋ",
+        "m ɔː n ɔː ŋ",
+        "m ɔːɹ n ɔː ŋ",
+        "ɔː n ɪː ŋ",
+        "ɔ n ɪ ŋ",
+        "ɔ n ɪː ŋ",
+        "m oʊ n ɪː ŋ",
+        "m ɑː n ɪː ŋ",
+        "m ɑ n ɪ ŋ",
+        "m ɑ n ɪː ŋ",
+        "m ɔː ɪː ŋ",
+        "m ɔ ɪ ŋ",
+        "m ɔ ɪː ŋ",
+        "m ɔ n iː ŋ",
+        "m ɔ n i ŋ",
+        "m ɔ n eɪ ŋ",
+        "m ɔː n ɪː",
+        "m ɔ n ɪ",
+        "m ɔ n ɪː",
+        "m ɔː n ɪː n",
+        "m ɔ n ɪ n",
+        "m ɔ n ɪː n",
+        "n ɔː n ɪː ŋ",
+        "n ɔ n ɪ ŋ",
+        "n ɔ n ɪː ŋ",
+        "ɔ n ə ŋ",
+        "m ɑ n ə ŋ",
+        "m ɔ ə ŋ",
+        "m ɔ n ɔː ŋ",
+        "m ɔ n ɔ ŋ",
+        "m ɔː n ɑː ŋ",
+        "m ɔ n ɑː ŋ",
+        "m ɔ n ɑ ŋ",
+        "m ɔː n æː ŋ",
+        "m ɔ n æ ŋ",
+        "m ɔ n æː ŋ",
+        "m ɔ n oʊ ŋ",
+        "m ɔ n ə",
+        "m ɔ n ə n",
+        "n ɔ n ə ŋ",
+        "ɔːɹ n ɪː ŋ",
+        "m ɔːɹ ɪː ŋ",
+        "m ɔːɹ n ɪː",
+        "m ɔːɹ n ɪː n",
+        "n ɔːɹ n ɪː ŋ",
+        "m ɔːɹ n ɑː ŋ",
+        "m ɔːɹ n æː ŋ"
+      ],
+      "expected_basis": {
+        "m ɔː n ɪ ŋ": "word list [ 'mɔ:niŋ ]",
+        "m ɔː n ə ŋ": "word list [ 'mɔ:niŋ ]",
+        "m ɔːɹ n ɪ ŋ": "word list [ 'mɔ:niŋ ]",
+        "m ɔːɹ n ə ŋ": "word list [ 'mɔ:niŋ ]"
+      },
+      "expected_stress": {
+        "m ɔː n ɪ ŋ": [
+          1
+        ],
+        "m ɔː n ə ŋ": [
+          1
+        ],
+        "m ɔːɹ n ɪ ŋ": [
+          1
+        ],
+        "m ɔːɹ n ə ŋ": [
+          1
+        ]
+      }
+    },
+    "Miss": {
+      "expected": [
+        "m ɪ s"
+      ],
+      "confusable": [
+        "m iː s",
+        "m ɛ s",
+        "m ɪ z",
+        "n ɪ s",
+        "m ɪ",
+        "ɪ s",
+        "m eɪ s",
+        "ɪː s",
+        "m i s",
+        "m ɛː s",
+        "m ɪː",
+        "m ɪː z",
+        "n ɪː s"
+      ],
+      "expected_basis": {
+        "m ɪ s": "word list [ mis ]"
+      },
+      "expected_stress": {
+        "m ɪ s": [
+          1
+        ]
+      }
+    },
+    "new": {
+      "expected": [
+        "n j uː",
+        "n uː"
+      ],
+      "confusable": [
+        "n j ʊ",
+        "n j oʊ",
+        "l j uː",
+        "j uː",
+        "n i uː",
+        "i uː",
+        "n j ʌ",
+        "n j iː",
+        "n j",
+        "uː",
+        "n ʊ",
+        "n oʊ",
+        "n ʌ",
+        "n iː",
+        "n",
+        "l uː",
+        "n j i",
+        "n i",
+        "j u",
+        "j ʉ",
+        "n iː uː",
+        "n iː u",
+        "n iː ʉ",
+        "n i u",
+        "n i ʉ",
+        "iː uː",
+        "iː u",
+        "iː ʉ",
+        "i u",
+        "i ʉ",
+        "n j ʊː",
+        "l j u",
+        "l j ʉ",
+        "u",
+        "ʉ",
+        "n ʊː",
+        "l u",
+        "l ʉ"
+      ],
+      "expected_basis": {
+        "n j uː": "word list [ nju: ]",
+        "n uː": "rule: yod dropping after t d n s z l θ (accepted American reading)"
+      },
+      "expected_stress": {
+        "n j uː": [
+          2
+        ],
+        "n uː": [
+          1
+        ]
+      }
+    },
+    "student": {
+      "expected": [
+        "s t j uː d ə n t",
+        "s t uː d ə n t"
+      ],
+      "confusable": [
+        "s t j ʊ d ə n t",
+        "s t j oʊ d ə n t",
+        "s t j uː d ə n d",
+        "ʃ t j uː d ə n t",
+        "s t j uː d ə n",
+        "t j uː d ə n t",
+        "s j uː d ə n t",
+        "s t i uː d ə n t",
+        "s i uː d ə n t",
+        "s t j ʌ d ə n t",
+        "s t j iː d ə n t",
+        "s t j uː ə n t",
+        "s t j uː d ɔ n t",
+        "s t j uː d ɑ n t",
+        "s t j uː d æ n t",
+        "s t j uː d oʊ n t",
+        "s t j uː d ə t",
+        "t uː d ə n t",
+        "s uː d ə n t",
+        "s t ʊ d ə n t",
+        "s t oʊ d ə n t",
+        "s t ʌ d ə n t",
+        "s t iː d ə n t",
+        "s t uː ə n t",
+        "s t uː d ɔ n t",
+        "s t uː d ɑ n t",
+        "s t uː d æ n t",
+        "s t uː d oʊ n t",
+        "s t uː d ə t",
+        "s t uː d ə n",
+        "s t uː d ə n d",
+        "ʃ t uː d ə n t",
+        "s t j uː d ɔː n t",
+        "s t uː d ɔː n t",
+        "s t j i d ə n t",
+        "s t i d ə n t",
+        "t j u d ə n t",
+        "t j ʉ d ə n t",
+        "s j u d ə n t",
+        "s j ʉ d ə n t",
+        "s t iː uː d ə n t",
+        "s t iː u d ə n t",
+        "s t iː ʉ d ə n t",
+        "s t i u d ə n t",
+        "s t i ʉ d ə n t",
+        "s iː uː d ə n t",
+        "s iː u d ə n t",
+        "s iː ʉ d ə n t",
+        "s i u d ə n t",
+        "s i ʉ d ə n t",
+        "s t j ʊː d ə n t",
+        "s t j u ə n t",
+        "s t j ʉ ə n t",
+        "s t j u d ɔː n t",
+        "s t j u d ɔ n t",
+        "s t j ʉ d ɔː n t",
+        "s t j ʉ d ɔ n t",
+        "s t j uː d ɑː n t",
+        "s t j u d ɑː n t",
+        "s t j u d ɑ n t",
+        "s t j ʉ d ɑː n t",
+        "s t j ʉ d ɑ n t",
+        "s t j uː d æː n t",
+        "s t j u d æ n t",
+        "s t j u d æː n t",
+        "s t j ʉ d æ n t",
+        "s t j ʉ d æː n t",
+        "s t j u d oʊ n t",
+        "s t j ʉ d oʊ n t",
+        "s t j u d ə t",
+        "s t j ʉ d ə t",
+        "s t j u d ə n",
+        "s t j ʉ d ə n",
+        "s t j u d ə n d",
+        "s t j ʉ d ə n d",
+        "ʃ t j u d ə n t",
+        "ʃ t j ʉ d ə n t",
+        "t u d ə n t",
+        "t ʉ d ə n t",
+        "s u d ə n t",
+        "s ʉ d ə n t",
+        "s t ʊː d ə n t",
+        "s t u ə n t",
+        "s t ʉ ə n t",
+        "s t u d ɔː n t",
+        "s t u d ɔ n t",
+        "s t ʉ d ɔː n t",
+        "s t ʉ d ɔ n t",
+        "s t uː d ɑː n t",
+        "s t u d ɑː n t",
+        "s t u d ɑ n t",
+        "s t ʉ d ɑː n t",
+        "s t ʉ d ɑ n t",
+        "s t uː d æː n t",
+        "s t u d æ n t",
+        "s t u d æː n t",
+        "s t ʉ d æ n t",
+        "s t ʉ d æː n t",
+        "s t u d oʊ n t",
+        "s t ʉ d oʊ n t",
+        "s t u d ə t",
+        "s t ʉ d ə t",
+        "s t u d ə n",
+        "s t ʉ d ə n",
+        "s t u d ə n d",
+        "s t ʉ d ə n d",
+        "ʃ t u d ə n t",
+        "ʃ t ʉ d ə n t"
+      ],
+      "expected_basis": {
+        "s t j uː d ə n t": "word list [ 'stju:dənt ]",
+        "s t uː d ə n t": "rule: yod dropping after t d n s z l θ (accepted American reading)"
+      },
+      "expected_stress": {
+        "s t j uː d ə n t": [
+          3
+        ],
+        "s t uː d ə n t": [
+          2
+        ]
+      }
+    },
+    "French": {
+      "expected": [
+        "f ɹ ɛ n tʃ"
+      ],
+      "confusable": [
+        "f ɹ æ n tʃ",
+        "f ɹ ɪ n tʃ",
+        "f ɹ ɛ n ʃ",
+        "f ɹ ɛ n",
+        "ɹ ɛ n tʃ",
+        "f ɛ n tʃ",
+        "f ɹ eɪ n tʃ",
+        "f ɹ ɛ tʃ",
+        "ɹ ɛː n tʃ",
+        "f ɛː n tʃ",
+        "f ɹ æː n tʃ",
+        "f ɹ ɪː n tʃ",
+        "f ɹ ɛː tʃ",
+        "f ɹ ɛː n",
+        "f ɹ ɛː n ʃ"
+      ],
+      "expected_basis": {
+        "f ɹ ɛ n tʃ": "word list [ frentʃ ]"
+      },
+      "expected_stress": {
+        "f ɹ ɛ n tʃ": [
+          2
+        ]
+      }
+    },
+    "German": {
+      "expected": [
+        "dʒ ɜː m ə n",
+        "dʒ ɚ m ə n"
+      ],
+      "confusable": [
+        "dʒ ɑː m ə n",
+        "dʒ ɔː m ə n",
+        "dʒ ɜː m ə ŋ",
+        "ʒ ɜː m ə n",
+        "dʒ ɜː m ə",
+        "ɜː m ə n",
+        "dʒ ɛ m ə n",
+        "dʒ ɜː ə n",
+        "dʒ ɜː m ɔ n",
+        "dʒ ɜː m ɑ n",
+        "dʒ ɜː m æ n",
+        "dʒ ɜː m oʊ n",
+        "ɚ m ə n",
+        "dʒ ɚ ə n",
+        "dʒ ɚ m ɔ n",
+        "dʒ ɚ m ɑ n",
+        "dʒ ɚ m æ n",
+        "dʒ ɚ m oʊ n",
+        "dʒ ɚ m ə",
+        "dʒ ɚ m ə ŋ",
+        "ʒ ɚ m ə n",
+        "dʒ ɜː m ɔː n",
+        "dʒ ɚ m ɔː n",
+        "ɜ m ə n",
+        "dʒ ɑ m ə n",
+        "dʒ ɔ m ə n",
+        "dʒ ɛː m ə n",
+        "dʒ ɜ ə n",
+        "dʒ ɜ m ɔː n",
+        "dʒ ɜ m ɔ n",
+        "dʒ ɜː m ɑː n",
+        "dʒ ɜ m ɑː n",
+        "dʒ ɜ m ɑ n",
+        "dʒ ɜː m æː n",
+        "dʒ ɜ m æ n",
+        "dʒ ɜ m æː n",
+        "dʒ ɜ m oʊ n",
+        "dʒ ɜ m ə",
+        "dʒ ɜ m ə ŋ",
+        "ʒ ɜ m ə n",
+        "dʒ ɚ m ɑː n",
+        "dʒ ɚ m æː n"
+      ],
+      "expected_basis": {
+        "dʒ ɜː m ə n": "word list [ 'dʒə:mən ]",
+        "dʒ ɚ m ə n": "word list [ 'dʒə:mən ]"
+      },
+      "expected_stress": {
+        "dʒ ɜː m ə n": [
+          1
+        ],
+        "dʒ ɚ m ə n": [
+          1
+        ]
+      }
+    },
+    "nice": {
+      "expected": [
+        "n aɪ s"
+      ],
+      "confusable": [
+        "n eɪ s",
+        "n ɔɪ s",
+        "n aɪ z",
+        "l aɪ s",
+        "n aɪ",
+        "aɪ s",
+        "n ɑː s",
+        "n ɑ s"
+      ],
+      "expected_basis": {
+        "n aɪ s": "word list [ 'nais ]"
+      },
+      "expected_stress": {
+        "n aɪ s": [
+          1
+        ]
+      }
+    },
+    "meet": {
+      "expected": [
+        "m iː t"
+      ],
+      "confusable": [
+        "m ɪ t",
+        "m eɪ t",
+        "m iː d",
+        "n iː t",
+        "m iː",
+        "iː t",
+        "m ɛ t",
+        "i t",
+        "m ɪː t",
+        "m ɛː t",
+        "m i",
+        "m i d",
+        "n i t"
+      ],
+      "expected_basis": {
+        "m iː t": "word list [ mi:t ]"
+      },
+      "expected_stress": {
+        "m iː t": [
+          1
+        ]
+      }
+    },
+    "Japanese": {
+      "expected": [
+        "dʒ æ p ə n iː z"
+      ],
+      "confusable": [
+        "dʒ æ p ə n ɪ z",
+        "dʒ æ p ə n eɪ z",
+        "dʒ ɛ p ə n iː z",
+        "dʒ æ p ə n iː s",
+        "ʒ æ p ə n iː z",
+        "dʒ æ p ə n iː",
+        "æ p ə n iː z",
+        "dʒ ʌ p ə n iː z",
+        "dʒ ɑː p ə n iː z",
+        "dʒ ə p ə n iː z",
+        "dʒ æ ə n iː z",
+        "dʒ æ p ɔ n iː z",
+        "dʒ æ p ɑ n iː z",
+        "dʒ æ p æ n iː z",
+        "dʒ æ p oʊ n iː z",
+        "dʒ æ p ə iː z",
+        "dʒ æ p ə n ɛ z",
+        "dʒ æ p ɔː n iː z",
+        "æ p ə n i z",
+        "æː p ə n iː z",
+        "æː p ə n i z",
+        "dʒ ɛ p ə n i z",
+        "dʒ ɛː p ə n iː z",
+        "dʒ ɛː p ə n i z",
+        "dʒ ʌ p ə n i z",
+        "dʒ ɑː p ə n i z",
+        "dʒ ɑ p ə n iː z",
+        "dʒ ɑ p ə n i z",
+        "dʒ ə p ə n i z",
+        "dʒ æ ə n i z",
+        "dʒ æː ə n iː z",
+        "dʒ æː ə n i z",
+        "dʒ æ p ɔː n i z",
+        "dʒ æ p ɔ n i z",
+        "dʒ æː p ɔː n iː z",
+        "dʒ æː p ɔː n i z",
+        "dʒ æː p ɔ n iː z",
+        "dʒ æː p ɔ n i z",
+        "dʒ æ p ɑː n iː z",
+        "dʒ æ p ɑː n i z",
+        "dʒ æ p ɑ n i z",
+        "dʒ æː p ɑː n iː z",
+        "dʒ æː p ɑː n i z",
+        "dʒ æː p ɑ n iː z",
+        "dʒ æː p ɑ n i z",
+        "dʒ æ p æ n i z",
+        "dʒ æ p æː n iː z",
+        "dʒ æ p æː n i z",
+        "dʒ æː p æ n iː z",
+        "dʒ æː p æ n i z",
+        "dʒ æː p æː n iː z",
+        "dʒ æː p æː n i z",
+        "dʒ æ p oʊ n i z",
+        "dʒ æː p oʊ n iː z",
+        "dʒ æː p oʊ n i z",
+        "dʒ æ p ə i z",
+        "dʒ æː p ə iː z",
+        "dʒ æː p ə i z",
+        "dʒ æ p ə n ɪː z",
+        "dʒ æː p ə n ɪ z",
+        "dʒ æː p ə n ɪː z",
+        "dʒ æː p ə n eɪ z",
+        "dʒ æ p ə n ɛː z",
+        "dʒ æː p ə n ɛ z",
+        "dʒ æː p ə n ɛː z",
+        "dʒ æ p ə n i",
+        "dʒ æː p ə n iː",
+        "dʒ æː p ə n i",
+        "dʒ æ p ə n i s",
+        "dʒ æː p ə n iː s",
+        "dʒ æː p ə n i s",
+        "ʒ æ p ə n i z",
+        "ʒ æː p ə n iː z",
+        "ʒ æː p ə n i z"
+      ],
+      "expected_basis": {
+        "dʒ æ p ə n iː z": "word list [ ˌdʒæpə'ni:z ]"
+      },
+      "expected_stress": {
+        "dʒ æ p ə n iː z": [
+          5
+        ]
+      }
+    },
+    "Korean": {
+      "expected": [
+        "k ə ɹ iː ə n",
+        "k ə ɹ i ə n",
+        "k ə ɹ iə n"
+      ],
+      "confusable": [
+        "k ə ɹ ɪ ə n",
+        "k ə ɹ eɪ ə n",
+        "k ə ɹ iː ə ŋ",
+        "ɡ ə ɹ iː ə n",
+        "k ə ɹ iː ə",
+        "ə ɹ iː ə n",
+        "k ɔ ɹ iː ə n",
+        "k ɑ ɹ iː ə n",
+        "k æ ɹ iː ə n",
+        "k oʊ ɹ iː ə n",
+        "k ə iː ə n",
+        "k ə ɹ ɛ ə n",
+        "k ə ɹ iː ɔ n",
+        "k ə ɹ iː ɑ n",
+        "k ə ɹ iː æ n",
+        "k ə ɹ iː oʊ n",
+        "ə ɹ i ə n",
+        "k ɔ ɹ i ə n",
+        "k ɑ ɹ i ə n",
+        "k æ ɹ i ə n",
+        "k oʊ ɹ i ə n",
+        "k ə i ə n",
+        "k ə ɹ i ɔ n",
+        "k ə ɹ i ɑ n",
+        "k ə ɹ i æ n",
+        "k ə ɹ i oʊ n",
+        "k ə ɹ i ə",
+        "k ə ɹ i ə ŋ",
+        "ɡ ə ɹ i ə n",
+        "ə ɹ iə n",
+        "k ɔ ɹ iə n",
+        "k ɑ ɹ iə n",
+        "k æ ɹ iə n",
+        "k oʊ ɹ iə n",
+        "k ə iə n",
+        "k ə ɹ iː n",
+        "k ə ɹ ɛɹ n",
+        "k ə ɹ ɪ n",
+        "k ə ɹ iə",
+        "k ə ɹ iə ŋ",
+        "ɡ ə ɹ iə n",
+        "k ɔː ɹ iː ə n",
+        "k ə ɹ iː ɔː n",
+        "k ɔː ɹ i ə n",
+        "k ə ɹ i ɔː n",
+        "k ɔː ɹ iə n",
+        "k ɑː ɹ iː ə n",
+        "k ɑː ɹ i ə n",
+        "k æː ɹ iː ə n",
+        "k æː ɹ i ə n",
+        "k ə ɹ ɪː ə n",
+        "k ə ɹ ɛː ə n",
+        "k ə ɹ iː ɑː n",
+        "k ə ɹ i ɑː n",
+        "k ə ɹ iː æː n",
+        "k ə ɹ i æː n",
+        "k ɑː ɹ iə n",
+        "k æː ɹ iə n",
+        "k ə ɹ i n",
+        "k ə ɹ ɪː n"
+      ],
+      "expected_basis": {
+        "k ə ɹ iː ə n": "word list [ kə'riən ]",
+        "k ə ɹ i ə n": "word list [ kə'riən ]",
+        "k ə ɹ iə n": "word list [ kə'riən ]"
+      },
+      "expected_stress": {
+        "k ə ɹ iː ə n": [
+          3
+        ],
+        "k ə ɹ i ə n": [
+          3
+        ],
+        "k ə ɹ iə n": [
+          3
+        ]
+      }
+    },
+    "Chinese": {
+      "expected": [
+        "tʃ aɪ n iː z"
+      ],
+      "confusable": [
+        "tʃ aɪ n ɪ z",
+        "tʃ aɪ n eɪ z",
+        "tʃ eɪ n iː z",
+        "tʃ aɪ n iː s",
+        "ʃ aɪ n iː z",
+        "tʃ aɪ n iː",
+        "aɪ n iː z",
+        "tʃ ɔɪ n iː z",
+        "tʃ ɑː n iː z",
+        "tʃ aɪ iː z",
+        "tʃ aɪ n ɛ z",
+        "aɪ n i z",
+        "tʃ eɪ n i z",
+        "tʃ ɔɪ n i z",
+        "tʃ ɑː n i z",
+        "tʃ ɑ n iː z",
+        "tʃ ɑ n i z",
+        "tʃ aɪ i z",
+        "tʃ aɪ n ɪː z",
+        "tʃ aɪ n ɛː z",
+        "tʃ aɪ n i",
+        "tʃ aɪ n i s",
+        "ʃ aɪ n i z"
+      ],
+      "expected_basis": {
+        "tʃ aɪ n iː z": "word list [ ˌtʃai'ni:z ]"
+      },
+      "expected_stress": {
+        "tʃ aɪ n iː z": [
+          3
+        ]
+      }
+    },
+    "too": {
+      "expected": [
+        "t uː"
+      ],
+      "confusable": [
+        "t ə",
+        "t ʊ",
+        "t oʊ",
+        "d uː",
+        "uː",
+        "t ʌ",
+        "t iː",
+        "t",
+        "t i",
+        "u",
+        "ʉ",
+        "t ʊː",
+        "d u",
+        "d ʉ"
+      ],
+      "expected_basis": {
+        "t uː": "word list [ tu: ]"
+      },
+      "expected_stress": {
+        "t uː": [
+          1
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {
+    "too": {
+      "homophones": [
+        "two",
+        "2"
+      ],
+      "exact": true,
+      "ipa": {
+        "too": {
+          "ipa": "tu:",
+          "source": "words/nce_words.json book 1 lesson 5"
+        },
+        "two": {
+          "ipa": "tuː",
+          "source": "not in words/nce_words.json; Oxford Learner’s Dictionaries /tuː/ (British and American)"
+        }
+      }
+    },
+    "meet": {
+      "homophones": [
+        "meat"
+      ],
+      "exact": true,
+      "ipa": {
+        "meet": {
+          "ipa": "miːt",
+          "source": "Oxford Learner’s Dictionaries https://www.oxfordlearnersdictionaries.com/definition/english/meet -> BrE /miːt/, NAmE /miːt/"
+        },
+        "meat": {
+          "ipa": "miːt",
+          "source": "Oxford Learner’s Dictionaries https://www.oxfordlearnersdictionaries.com/definition/english/meat -> BrE /miːt/, NAmE /miːt/"
+        }
+      }
+    }
+  },
+  "batch": {
+    "generated_chinese_text": [
+      "French",
+      "German",
+      "Japanese",
+      "Korean",
+      "Chinese"
+    ],
+    "manual": {},
+    "target_sources": {
+      "Mr.": "word list: [ 'mistə ]",
+      "good": "word list: [ gud ]",
+      "morning": "word list: [ 'mɔ:niŋ ]",
+      "Miss": "word list: [ mis ]",
+      "new": "word list: [ nju: ]",
+      "student": "word list: [ 'stju:dənt ]",
+      "French": "word list: [ frentʃ ]",
+      "German": "word list: [ 'dʒə:mən ]",
+      "nice": "word list: [ 'nais ]",
+      "meet": "word list: [ mi:t ]",
+      "Japanese": "word list: [ ˌdʒæpə'ni:z ]",
+      "Korean": "word list: [ kə'riən ] (converter now reads ri-ən as two syllables)",
+      "Chinese": "word list: [ ˌtʃai'ni:z ]",
+      "too": "word list: [ tu: ]"
+    }
+  },
+  "candidate_contexts": {
+    "good": [
+      {
+        "text": "Good.",
+        "take": "whole"
+      },
+      {
+        "text": "Good!",
+        "take": "whole"
+      },
+      {
+        "text": "Good. Good.",
+        "take": "first"
+      },
+      {
+        "text": "Good? Good.",
+        "take": "last"
+      }
+    ]
+  }
+}

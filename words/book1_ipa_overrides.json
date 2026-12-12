@@ -1,0 +1,691 @@
+{
+  "_note": "英式 IPA，符号沿用 words/nce_words.json（ei ai əu au ə: ɔ ɪ 写作 i）；用于补全 unconvertible-words.json 的 25 条，以及替换词表多列了 OLD 未收读音的词",
+  "items": [
+    {
+      "book": 1,
+      "lesson": 1,
+      "word": "thank you",
+      "ipa": "θæŋk juː",
+      "sources": [
+        {
+          "part": "thank",
+          "ipa": "θæŋk",
+          "source": "Oxford Learner's Dictionaries (BrE) https://www.oxfordlearnersdictionaries.com/definition/english/thank -> /θæŋk/"
+        },
+        {
+          "part": "you",
+          "ipa": "juː",
+          "source": "Oxford Learner's Dictionaries (BrE) https://www.oxfordlearnersdictionaries.com/definition/english/you -> /ju/, strong form /juː/"
+        }
+      ],
+      "note": "按组成词音标拼接；you 取词典强读式 juː"
+    },
+    {
+      "book": 1,
+      "lesson": 1,
+      "word": "very much",
+      "ipa": "ˈveri mʌtʃ",
+      "sources": [
+        {
+          "part": "very",
+          "ipa": "ˈveri",
+          "source": "Oxford Learner's Dictionaries (BrE) https://www.oxfordlearnersdictionaries.com/definition/english/very -> /ˈveri/"
+        },
+        {
+          "part": "much",
+          "ipa": "mʌtʃ",
+          "source": "Oxford Learner's Dictionaries (BrE) https://www.oxfordlearnersdictionaries.com/definition/english/much -> /mʌtʃ/"
+        }
+      ],
+      "note": "按组成词音标拼接"
+    },
+    {
+      "book": 1,
+      "lesson": 6,
+      "word": "Peugeot",
+      "ipa": "ˈpəːʒəu",
+      "sources": [
+        {
+          "part": "Peugeot",
+          "ipa": "ˈpɜːʒəʊ",
+          "source": "Longman Dictionary of Contemporary English (BrE) https://www.ldoceonline.com/dictionary/peugeot -> ˈpɜːʒəʊ; 交叉印证 Wiktionary UK /ˈpɜːʒəʊ/"
+        }
+      ],
+      "note": "英式通行读法；按 nce 符号体系写成 ˈpəːʒəu"
+    },
+    {
+      "book": 1,
+      "lesson": 6,
+      "word": "Daewoo",
+      "ipa": "ˈdeiuː",
+      "sources": [
+        {
+          "part": "Daewoo",
+          "ipa": "ˈdeiuː",
+          "source": "Wikipedia https://en.wikipedia.org/wiki/Daewoo 词条首句 UK {{IPAc-en|uk|ˈ|d|eɪ|.|uː}}；US 为 ˌdeiˈwuː"
+        }
+      ],
+      "note": "Cambridge/Oxford/Longman 均无此词条（Collins、Merriam-Webster 403 拒绝访问），仅 Wikipedia 有英式读音；非学习者词典出处，请知悉；三本词典（Cambridge、Collins、Longman）无词条，采用 Wikipedia 英语 IPA"
+    },
+    {
+      "book": 1,
+      "lesson": 6,
+      "word": "Fiat",
+      "pos": "n.",
+      "ipa": "ˈfiːət",
+      "sources": [
+        {
+          "part": "Fiat",
+          "ipa": "ˈfiːət",
+          "source": "Longman Dictionary of Contemporary English (BrE, brand entry) https://www.ldoceonline.com/dictionary/fiat -> Fiat /ˈfiːət/ (an Italian company which makes cars)"
+        }
+      ],
+      "note": "词表 [ 'faiæt, -ət ] 是“法令”义 fiat 的旧读法；OLD 与 Cambridge 只收法令义（/ˈfiːæt/），Collins 拒绝访问，按 Longman 车牌词条取 ˈfiːət"
+    },
+    {
+      "book": 1,
+      "lesson": 6,
+      "word": "Toyota",
+      "pos": "n.",
+      "ipa": "tɔiˈəutə",
+      "sources": [
+        {
+          "part": "Toyota",
+          "ipa": "tɔiˈəutə",
+          "source": "Longman Dictionary of Contemporary English (BrE, brand entry) https://www.ldoceonline.com/dictionary/toyota -> /tɔɪˈəʊtə/"
+        }
+      ],
+      "note": "词表 [ 'təʊjəʊtə ] 与词典不符；OLD、Cambridge 无词条，Collins 拒绝访问，按 Longman 取 tɔɪˈəʊtə"
+    },
+    {
+      "book": 1,
+      "lesson": 6,
+      "word": "Mercedes",
+      "pos": "n.",
+      "ipa": "məːˈseidiz",
+      "sources": [
+        {
+          "part": "Mercedes",
+          "ipa": "məːˈseidiz",
+          "source": "Longman Dictionary of Contemporary English (BrE, brand entry) https://www.ldoceonline.com/dictionary/mercedes -> /mɜːˈseɪdiz/"
+        }
+      ],
+      "note": "词表 [ 'mə:sidi:z ] 与词典不符（重音与元音）；OLD、Cambridge 无词条，Collins 拒绝访问，按 Longman 取 mɜːˈseɪdiz，按 nce 符号写成 məːˈseidiz"
+    },
+    {
+      "book": 1,
+      "lesson": 7,
+      "word": "am",
+      "pos": "v.",
+      "ipa": "əm, æm",
+      "sources": [
+        {
+          "part": "am",
+          "ipa": "əm/æm",
+          "source": "Oxford Learner's Dictionaries (verb, BrE and NAmE) https://www.oxfordlearnersdictionaries.com/definition/english/am_1 -> /əm/, /æm/"
+        }
+      ],
+      "note": "词表多列了 OLD 未收的变体：词表 [ m, əm, æm ] 的 m 是缩约形式，OLD 未收，删去"
+    },
+    {
+      "book": 1,
+      "lesson": 7,
+      "word": "what",
+      "pos": "a.& pron.",
+      "ipa": "wɔt",
+      "sources": [
+        {
+          "part": "what",
+          "ipa": "wɔt",
+          "source": "Oxford Learner's Dictionaries (pronoun, determiner; BrE) https://www.oxfordlearnersdictionaries.com/definition/english/what -> /wɒt/; NAmE /wʌt/"
+        }
+      ],
+      "note": "词表多列了 OLD 未收的变体：词表 [ wɔt, wɑ:t ] 的 wɑ:t OLD 未收（BrE /wɒt/，NAmE /wʌt/），删去"
+    },
+    {
+      "book": 1,
+      "lesson": 8,
+      "word": "taxi driver",
+      "ipa": "ˈtæksi ˈdraivə",
+      "sources": [
+        {
+          "part": "taxi",
+          "ipa": "ˈtæksi",
+          "source": "words/nce_words.json: book 2 lesson 29 entry 'taxi'"
+        },
+        {
+          "part": "driver",
+          "ipa": "ˈdraivə",
+          "source": "Oxford Learner's Dictionaries (BrE) https://www.oxfordlearnersdictionaries.com/definition/english/driver -> /ˈdraɪvə(r)/"
+        }
+      ],
+      "note": "按组成词音标拼接；taxi 来自第 2 册 29 课，本册词表无此词；两词各保留词重音"
+    },
+    {
+      "book": 1,
+      "lesson": 17,
+      "word": "sales reps",
+      "ipa": "seilz reps",
+      "sources": [
+        {
+          "part": "sales",
+          "ipa": "seilz",
+          "source": "Cambridge Dictionary https://dictionary.cambridge.org/dictionary/english/sales -> seɪlz（Oxford 'sale' /seɪl/ 同一词根）"
+        },
+        {
+          "part": "reps",
+          "ipa": "reps",
+          "source": "Cambridge Dictionary https://dictionary.cambridge.org/dictionary/english/reps -> rep（词典给单数 /rep/，复数 /s/ 为按清辅音后规则加）; Oxford https://www.oxfordlearnersdictionaries.com/definition/english/rep -> /rep/"
+        }
+      ],
+      "note": "按组成词音标拼接；reps 的复数 s 为推导，词典未单列"
+    },
+    {
+      "book": 1,
+      "lesson": 24,
+      "word": "dressing table",
+      "ipa": "ˈdresiŋ ˈteibəl",
+      "sources": [
+        {
+          "part": "dressing",
+          "ipa": "ˈdresiŋ",
+          "source": "Oxford Learner's Dictionaries (BrE) https://www.oxfordlearnersdictionaries.com/definition/english/dressing -> /ˈdresɪŋ/"
+        },
+        {
+          "part": "table",
+          "ipa": "ˈteibəl",
+          "source": "words/nce_words.json: book 1 lesson 24 entry 'table'"
+        }
+      ],
+      "note": "按组成词音标拼接"
+    },
+    {
+      "book": 1,
+      "lesson": 24,
+      "word": "television",
+      "pos": "n.",
+      "ipa": "ˈteliˌviʒən",
+      "sources": [
+        {
+          "part": "television",
+          "ipa": "ˈteliˌviʒən",
+          "source": "Oxford Learner's Dictionaries (noun, BrE and NAmE) https://www.oxfordlearnersdictionaries.com/definition/english/television -> /ˈtelɪvɪʒn/"
+        }
+      ],
+      "note": "词表多列了 OLD 未收的变体：词表 [ 'teliˌviʒən, ˌteli'viʒən ] 的 ˌteli'viʒən（第三音节重读）OLD 未收，删去"
+    },
+    {
+      "book": 1,
+      "lesson": 24,
+      "word": "stereo",
+      "pos": "n.",
+      "ipa": "ˈsteriəu",
+      "sources": [
+        {
+          "part": "stereo",
+          "ipa": "ˈsteriəu",
+          "source": "Oxford Learner's Dictionaries (noun, BrE and NAmE) https://www.oxfordlearnersdictionaries.com/definition/english/stereo_2 -> /ˈsteriəʊ/"
+        }
+      ],
+      "note": "词表多列了 OLD 未收的变体：词表 [ 'steriəu, 'stiər- ] 的 'stiər- OLD 未收，删去"
+    },
+    {
+      "book": 1,
+      "lesson": 25,
+      "word": "of",
+      "pos": "prep.",
+      "ipa": "əv, ɔv",
+      "sources": [
+        {
+          "part": "of",
+          "ipa": "əv/ɔv",
+          "source": "Oxford Learner's Dictionaries (preposition) https://www.oxfordlearnersdictionaries.com/definition/english/of -> BrE /əv/, /ɒv/; NAmE /əv/, /ʌv/"
+        }
+      ],
+      "note": "词表多列了 OLD 未收的变体：词表 [ əv, ə, ɔv ] 的 ə OLD 未收，删去；ɔv 按 BrE /ɒv/"
+    },
+    {
+      "book": 1,
+      "lesson": 48,
+      "word": "Scotch whisky",
+      "ipa": "ˈskɔtʃ ˈwiski",
+      "sources": [
+        {
+          "part": "Scotch",
+          "ipa": "ˈskɔtʃ",
+          "source": "Oxford Learner's Dictionaries (BrE) https://www.oxfordlearnersdictionaries.com/definition/english/scotch -> /skɒtʃ/"
+        },
+        {
+          "part": "whisky",
+          "ipa": "ˈwiski",
+          "source": "words/nce_words.json: book 2 lesson 47 entry 'whisky'"
+        }
+      ],
+      "note": "按组成词音标拼接；whisky 来自第 2 册 47 课，Oxford whisky 亦为 /ˈwɪski/；Scotch 词典未标重音，按首词重读加 ˈ"
+    },
+    {
+      "book": 1,
+      "lesson": 52,
+      "word": "the U.S.",
+      "ipa": "ðə juː ˈes",
+      "sources": [
+        {
+          "part": "the",
+          "ipa": "ðə",
+          "source": "Oxford Learner's Dictionaries (BrE) https://www.oxfordlearnersdictionaries.com/definition/english/the -> /ðə/（辅音前；U 读 /j/ 属辅音，故不读 ði）"
+        },
+        {
+          "part": "U.S.",
+          "ipa": "juː ˈes",
+          "source": "任务指定字母读法 (U /juː/, S /es/ 重音在末字母)"
+        }
+      ],
+      "note": "按任务要求写字母读法"
+    },
+    {
+      "book": 1,
+      "lesson": 54,
+      "word": "Korea",
+      "pos": "n.",
+      "ipa": "kəˈriə",
+      "sources": [
+        {
+          "part": "Korea",
+          "ipa": "kəˈriə",
+          "source": "Oxford Learner's Dictionaries (noun, BrE and NAmE) https://www.oxfordlearnersdictionaries.com/definition/english/korea -> /kəˈriːə/"
+        }
+      ],
+      "note": "词表 [ kə'riə, kɔ(:)'riə ] 的 kɔ(:)'riə 不在 OLD，删去；/kəˈriːə/ 按 kəˈriə 书写"
+    },
+    {
+      "book": 1,
+      "lesson": 59,
+      "word": "writing paper",
+      "ipa": "ˈraitiŋ ˈpeipə",
+      "sources": [
+        {
+          "part": "writing",
+          "ipa": "ˈraitiŋ",
+          "source": "Oxford Learner's Dictionaries (BrE) https://www.oxfordlearnersdictionaries.com/definition/english/writing -> /ˈraɪtɪŋ/"
+        },
+        {
+          "part": "paper",
+          "ipa": "ˈpeipə",
+          "source": "words/nce_words.json: book 1 lesson 103 entry 'paper'"
+        }
+      ],
+      "note": "按组成词音标拼接"
+    },
+    {
+      "book": 1,
+      "lesson": 61,
+      "word": "stomach ache",
+      "ipa": "ˈstʌmək eik",
+      "sources": [
+        {
+          "part": "stomach",
+          "ipa": "ˈstʌmək",
+          "source": "words/nce_words.json: book 3 lesson 23 entry 'stomach'"
+        },
+        {
+          "part": "ache",
+          "ipa": "eik",
+          "source": "Oxford Learner's Dictionaries (BrE) https://www.oxfordlearnersdictionaries.com/definition/english/ache -> /eɪk/"
+        }
+      ],
+      "note": "按组成词音标拼接；stomach 来自第 3 册 23 课；ache 与同课 headache 'hedeik 的 -eik 一致"
+    },
+    {
+      "book": 1,
+      "lesson": 64,
+      "word": "lean out of",
+      "ipa": "liːn aut əv",
+      "sources": [
+        {
+          "part": "lean",
+          "ipa": "liːn",
+          "source": "Oxford Learner's Dictionaries (BrE) https://www.oxfordlearnersdictionaries.com/definition/english/lean -> /liːn/"
+        },
+        {
+          "part": "out",
+          "ipa": "aut",
+          "source": "Oxford Learner's Dictionaries (BrE) https://www.oxfordlearnersdictionaries.com/definition/english/out -> /aʊt/"
+        },
+        {
+          "part": "of",
+          "ipa": "ɔv",
+          "source": "words/nce_words.json: book 1 lesson 25 entry 'of'"
+        }
+      ],
+      "note": "按组成词音标拼接；of 取词表强读式 ɔv（词表另列弱读 əv, ə；Oxford 强读式 /ɒv/） 短语里的功能词按连读弱读式。"
+    },
+    {
+      "book": 1,
+      "lesson": 67,
+      "word": "absent",
+      "pos": "adj.",
+      "ipa": "ˈæbsənt",
+      "sources": [
+        {
+          "part": "absent",
+          "ipa": "ˈæbsənt",
+          "source": "Oxford Learner's Dictionaries (adjective, BrE and NAmE) https://www.oxfordlearnersdictionaries.com/definition/english/absent_1 -> /ˈæbsənt/"
+        }
+      ],
+      "note": "词表多列了他词性读音：词表 [ 'æbsənt, əb'sent ] 的 əb'sent 是动词读法（OLD absent_2 动词 /æbˈsent/），形容词只收 /ˈæbsənt/，删去"
+    },
+    {
+      "book": 1,
+      "lesson": 69,
+      "word": "year",
+      "pos": "n.",
+      "ipa": "jiə",
+      "sources": [
+        {
+          "part": "year",
+          "ipa": "jiə",
+          "source": "Oxford Learner's Dictionaries (noun) https://www.oxfordlearnersdictionaries.com/definition/english/year -> BrE /jɪə(r)/, NAmE /jɪr/"
+        }
+      ],
+      "note": "词表 [ jiə, jə: ] 的 jə: 不在 OLD，删去"
+    },
+    {
+      "book": 1,
+      "lesson": 73,
+      "word": "phrasebook",
+      "ipa": "ˈfreizbuk",
+      "sources": [
+        {
+          "part": "phrasebook",
+          "ipa": "ˈfreizbuk",
+          "source": "Oxford Learner's Dictionaries (BrE) https://www.oxfordlearnersdictionaries.com/definition/english/phrase-book -> /ˈfreɪz bʊk/（连写词条无收录）; Wiktionary 'phrasebook' /ˈfɹeɪzbʊk/; 本表 phrase freiz (1册73课)、book buk (1册2课) 一致"
+        }
+      ],
+      "note": "取连写读法"
+    },
+    {
+      "book": 1,
+      "lesson": 80,
+      "word": "stationery",
+      "pos": "n.",
+      "ipa": "ˈsteiʃənri,ˈsteiʃəneri",
+      "sources": [
+        {
+          "part": "stationery",
+          "ipa": "ˈsteiʃənri,ˈsteiʃəneri",
+          "source": "Oxford Learner's Dictionaries (noun) https://www.oxfordlearnersdictionaries.com/definition/english/stationery -> BrE /ˈsteɪʃənri/, NAmE /ˈsteɪʃəneri/"
+        }
+      ],
+      "note": "词表 [ 'steiʃənəri, -neri ] 的 'steiʃənəri 不在 OLD，改用 OLD 的 BrE、NAmE 两读；-neri 即 NAmE /ˈsteɪʃəneri/ 补全；两读之间不加空格，按单个词计"
+    },
+    {
+      "book": 1,
+      "lesson": 83,
+      "word": "suitcase",
+      "pos": "n.",
+      "ipa": "ˈsuːtkeis",
+      "sources": [
+        {
+          "part": "suitcase",
+          "ipa": "ˈsuːtkeis",
+          "source": "Oxford Learner's Dictionaries (noun, BrE and NAmE) https://www.oxfordlearnersdictionaries.com/definition/english/suitcase -> /ˈsuːtkeɪs/"
+        }
+      ],
+      "note": "词表多列了他词或他词性读音：词表 [ 'su:tkeis, 'sju:t ] 的 'sju:t 是 suit 的读音，删去；OLD 无 juː，不适用 yod 规则"
+    },
+    {
+      "book": 1,
+      "lesson": 94,
+      "word": "Stockholm",
+      "ipa": "ˈstɔkhəum",
+      "sources": [
+        {
+          "part": "Stockholm",
+          "ipa": "ˈstɔkhəum",
+          "source": "Longman https://www.ldoceonline.com/dictionary/stockholm -> ˈstɒkhəʊm; Cambridge https://dictionary.cambridge.org/dictionary/english/stockholm UK ˈstɒk.həʊm; 本表第 4 册 27 课 Stockholm 'stɔkhəum"
+        }
+      ],
+      "note": "原音标 'stɔkhoum 中的 o 换成 əu，与第 4 册 27 课一致"
+    },
+    {
+      "book": 1,
+      "lesson": 99,
+      "word": "stand up",
+      "ipa": "stænd ʌp",
+      "sources": [
+        {
+          "part": "stand",
+          "ipa": "stænd",
+          "source": "words/nce_words.json: book 1 lesson 69 entry 'stand'"
+        },
+        {
+          "part": "up",
+          "ipa": "ʌp",
+          "source": "words/nce_words.json: book 1 lesson 63 entry 'get up'"
+        }
+      ],
+      "note": "按组成词音标拼接；up 来自 get up 词条"
+    },
+    {
+      "book": 1,
+      "lesson": 105,
+      "word": "present",
+      "pos": "n.",
+      "ipa": "ˈprezənt",
+      "sources": [
+        {
+          "part": "present",
+          "ipa": "ˈprezənt",
+          "source": "Oxford Learner's Dictionaries (noun, BrE and NAmE) https://www.oxfordlearnersdictionaries.com/definition/english/present_2 -> /ˈpreznt/"
+        }
+      ],
+      "note": "词表多列了他词或他词性读音：词表 [ pri'zent, 'prezənt ] 的 pri'zent 是动词读音（OLD present_3 /prɪˈzent/），删去并放进易混集合；/ˈpreznt/ 按 ˈprezənt 书写"
+    },
+    {
+      "book": 1,
+      "lesson": 107,
+      "word": "as well",
+      "ipa": "əz wel",
+      "sources": [
+        {
+          "part": "as",
+          "ipa": "æz",
+          "source": "Oxford Learner's Dictionaries (BrE) https://www.oxfordlearnersdictionaries.com/definition/english/as -> /əz/, strong form /æz/"
+        },
+        {
+          "part": "well",
+          "ipa": "wel",
+          "source": "words/nce_words.json: book 1 lesson 9 entry 'well'"
+        }
+      ],
+      "note": "按组成词音标拼接；as 取强读式 短语里的功能词按连读弱读式。"
+    },
+    {
+      "book": 1,
+      "lesson": 107,
+      "word": "suit",
+      "pos": "v.",
+      "ipa": "suːt",
+      "sources": [
+        {
+          "part": "suit",
+          "ipa": "suːt",
+          "source": "Oxford Learner's Dictionaries (verb, BrE and NAmE) https://www.oxfordlearnersdictionaries.com/definition/english/suit_2 -> /suːt/"
+        }
+      ],
+      "note": "词表多列了他词或他词性读音：词表 [ su:t, sju:t ] 的 sju:t 为 OLD 未收的变体，删去"
+    },
+    {
+      "book": 1,
+      "lesson": 109,
+      "word": "a little",
+      "ipa": "ə ˈlitl",
+      "sources": [
+        {
+          "part": "a",
+          "ipa": "ei",
+          "source": "Oxford Learner's Dictionaries (BrE) https://www.oxfordlearnersdictionaries.com/definition/english/a -> /ə/, strong form /eɪ/"
+        },
+        {
+          "part": "little",
+          "ipa": "ˈlitl",
+          "source": "words/nce_words.json: book 1 lesson 22 entry 'little'"
+        }
+      ],
+      "note": "按组成词音标拼接；a 按任务要求取强读式 ei 短语里的功能词按连读弱读式。"
+    },
+    {
+      "book": 1,
+      "lesson": 109,
+      "word": "a few",
+      "ipa": "ə fjuː",
+      "sources": [
+        {
+          "part": "a",
+          "ipa": "ei",
+          "source": "Oxford Learner's Dictionaries (BrE) https://www.oxfordlearnersdictionaries.com/definition/english/a -> /ə/, strong form /eɪ/"
+        },
+        {
+          "part": "few",
+          "ipa": "fjuː",
+          "source": "Oxford Learner's Dictionaries (BrE) https://www.oxfordlearnersdictionaries.com/definition/english/few -> /fjuː/"
+        }
+      ],
+      "note": "按组成词音标拼接；a 取强读式 ei 短语里的功能词按连读弱读式。"
+    },
+    {
+      "book": 1,
+      "lesson": 113,
+      "word": "get off",
+      "ipa": "get ɔf",
+      "sources": [
+        {
+          "part": "get",
+          "ipa": "get",
+          "source": "words/nce_words.json: book 1 lesson 63 entry 'get up'"
+        },
+        {
+          "part": "off",
+          "ipa": "ɔf",
+          "source": "words/nce_words.json: book 1 lesson 36 entry 'off'"
+        }
+      ],
+      "note": "按组成词音标拼接；get 来自 get up 词条"
+    },
+    {
+      "book": 1,
+      "lesson": 117,
+      "word": "dining room",
+      "ipa": "ˈdainiŋ ruːm",
+      "sources": [
+        {
+          "part": "dining",
+          "ipa": "ˈdainiŋ",
+          "source": "Oxford Learner's Dictionaries (BrE) https://www.oxfordlearnersdictionaries.com/definition/english/dining -> /ˈdaɪnɪŋ/"
+        },
+        {
+          "part": "room",
+          "ipa": "ruːm",
+          "source": "words/nce_words.json: book 1 lesson 25 entry 'room'"
+        }
+      ],
+      "note": "按组成词音标拼接"
+    },
+    {
+      "book": 1,
+      "lesson": 120,
+      "word": "exercise book",
+      "ipa": "ˈeksəsaiz buk",
+      "sources": [
+        {
+          "part": "exercise",
+          "ipa": "ˈeksəsaiz",
+          "source": "Oxford Learner's Dictionaries (BrE) https://www.oxfordlearnersdictionaries.com/definition/english/exercise -> /ˈeksəsaɪz/"
+        },
+        {
+          "part": "book",
+          "ipa": "buk",
+          "source": "words/nce_words.json: book 1 lesson 2 entry 'book'"
+        }
+      ],
+      "note": "按组成词音标拼接"
+    },
+    {
+      "book": 1,
+      "lesson": 127,
+      "word": "at least",
+      "ipa": "ət liːst",
+      "sources": [
+        {
+          "part": "at",
+          "ipa": "æt",
+          "source": "Oxford Learner's Dictionaries (BrE) https://www.oxfordlearnersdictionaries.com/definition/english/at -> /ət/, strong form /æt/"
+        },
+        {
+          "part": "least",
+          "ipa": "liːst",
+          "source": "words/nce_words.json: book 1 lesson 110 entry 'least'"
+        }
+      ],
+      "note": "按组成词音标拼接；at 取强读式 短语里的功能词按连读弱读式。"
+    },
+    {
+      "book": 1,
+      "lesson": 135,
+      "word": "get married",
+      "ipa": "get ˈmærid",
+      "sources": [
+        {
+          "part": "get",
+          "ipa": "get",
+          "source": "words/nce_words.json: book 1 lesson 63 entry 'get up'"
+        },
+        {
+          "part": "married",
+          "ipa": "ˈmærid",
+          "source": "Oxford Learner's Dictionaries (BrE) https://www.oxfordlearnersdictionaries.com/definition/english/married -> /ˈmærid/"
+        }
+      ],
+      "note": "按组成词音标拼接；married Oxford 原写 /ˈmærid/"
+    },
+    {
+      "book": 1,
+      "lesson": 141,
+      "word": "get on",
+      "ipa": "get ɔn",
+      "sources": [
+        {
+          "part": "get",
+          "ipa": "get",
+          "source": "words/nce_words.json: book 1 lesson 63 entry 'get up'"
+        },
+        {
+          "part": "on",
+          "ipa": "ɔn",
+          "source": "words/nce_words.json: book 1 lesson 23 entry 'on'"
+        }
+      ],
+      "note": "按组成词音标拼接"
+    },
+    {
+      "book": 1,
+      "lesson": 143,
+      "word": "beauty spot",
+      "ipa": "ˈbjuːti spɔt",
+      "sources": [
+        {
+          "part": "beauty",
+          "ipa": "ˈbjuːti",
+          "source": "Oxford Learner's Dictionaries (BrE) https://www.oxfordlearnersdictionaries.com/definition/english/beauty -> /ˈbjuːti/"
+        },
+        {
+          "part": "spot",
+          "ipa": "spɔt",
+          "source": "words/nce_words.json: book 3 lesson 1 entry 'spot'"
+        }
+      ],
+      "note": "按组成词音标拼接；spot 来自第 3 册 1 课"
+    }
+  ],
+  "_unresolved": []
+}

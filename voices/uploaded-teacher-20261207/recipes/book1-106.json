@@ -1,0 +1,145 @@
+{
+  "book": 1,
+  "lesson": 106,
+  "review_rules": 2,
+  "title": "I want you/him/her/them to...",
+  "seed_base": 110600,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {},
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-106/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-106/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "carry": {
+      "expected": [
+        "k æ ɹ i",
+        "k æ ɹ ɪ"
+      ],
+      "confusable": [
+        "æ ɹ i",
+        "k ɛ ɹ i",
+        "k ʌ ɹ i",
+        "k ɑː ɹ i",
+        "k ə ɹ i",
+        "k æ i",
+        "k æ ɹ eɪ",
+        "k æ ɹ",
+        "ɡ æ ɹ i",
+        "æ ɹ ɪ",
+        "k ɛ ɹ ɪ",
+        "k ʌ ɹ ɪ",
+        "k ɑː ɹ ɪ",
+        "k ə ɹ ɪ",
+        "k æ ɪ",
+        "k æ ɹ iː",
+        "ɡ æ ɹ ɪ",
+        "æ ɹ iː",
+        "æː ɹ iː",
+        "æː ɹ i",
+        "k ɛ ɹ iː",
+        "k ɛː ɹ iː",
+        "k ɛː ɹ i",
+        "k ʌ ɹ iː",
+        "k ɑː ɹ iː",
+        "k ɑ ɹ iː",
+        "k ɑ ɹ i",
+        "k ə ɹ iː",
+        "k æ iː",
+        "k æː iː",
+        "k æː i",
+        "k æː ɹ eɪ",
+        "k æː ɹ",
+        "ɡ æ ɹ iː",
+        "ɡ æː ɹ iː",
+        "ɡ æː ɹ i",
+        "æ ɹ ɪː",
+        "æː ɹ ɪ",
+        "æː ɹ ɪː",
+        "k ɛ ɹ ɪː",
+        "k ɛː ɹ ɪ",
+        "k ɛː ɹ ɪː",
+        "k ʌ ɹ ɪː",
+        "k ɑː ɹ ɪː",
+        "k ɑ ɹ ɪ",
+        "k ɑ ɹ ɪː",
+        "k ə ɹ ɪː",
+        "k æ ɪː",
+        "k æː ɪ",
+        "k æː ɪː",
+        "ɡ æ ɹ ɪː",
+        "ɡ æː ɹ ɪ",
+        "ɡ æː ɹ ɪː"
+      ],
+      "expected_basis": {
+        "k æ ɹ i": "word list [ 'kæri ]",
+        "k æ ɹ ɪ": "word list [ 'kæri ]"
+      },
+      "expected_stress": {
+        "k æ ɹ i": [
+          1
+        ],
+        "k æ ɹ ɪ": [
+          1
+        ]
+      }
+    },
+    "correct": {
+      "expected": [
+        "k ə ɹ ɛ k t"
+      ],
+      "confusable": [
+        "ə ɹ ɛ k t",
+        "k ɔ ɹ ɛ k t",
+        "k ɔː ɹ ɛ k t",
+        "k ɑ ɹ ɛ k t",
+        "k æ ɹ ɛ k t",
+        "k oʊ ɹ ɛ k t",
+        "k ə ɛ k t",
+        "k ə ɹ æ k t",
+        "k ə ɹ ɪ k t",
+        "k ə ɹ eɪ k t",
+        "k ə ɹ ɛ t",
+        "k ə ɹ ɛ k",
+        "k ə ɹ ɛ k d",
+        "ɡ ə ɹ ɛ k t",
+        "ə ɹ ɛː k t",
+        "k ɔː ɹ ɛː k t",
+        "k ɔ ɹ ɛː k t",
+        "k ɑː ɹ ɛ k t",
+        "k ɑː ɹ ɛː k t",
+        "k ɑ ɹ ɛː k t",
+        "k æ ɹ ɛː k t",
+        "k æː ɹ ɛ k t",
+        "k æː ɹ ɛː k t",
+        "k oʊ ɹ ɛː k t",
+        "k ə ɛː k t",
+        "k ə ɹ æː k t",
+        "k ə ɹ ɪː k t",
+        "k ə ɹ ɛː t",
+        "k ə ɹ ɛː k",
+        "k ə ɹ ɛː k d",
+        "ɡ ə ɹ ɛː k t"
+      ],
+      "expected_basis": {
+        "k ə ɹ ɛ k t": "word list [ kə'rekt ]"
+      },
+      "expected_stress": {
+        "k ə ɹ ɛ k t": [
+          3
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {},
+    "target_sources": {
+      "carry": "word list: [ 'kæri ]",
+      "correct": "word list: [ kə'rekt ]"
+    }
+  }
+}

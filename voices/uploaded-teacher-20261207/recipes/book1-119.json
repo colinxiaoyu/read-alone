@@ -1,0 +1,402 @@
+{
+  "book": 1,
+  "lesson": 119,
+  "review_rules": 2,
+  "title": "A true story",
+  "seed_base": 111900,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {},
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-119/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-119/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "story": {
+      "expected": [
+        "s t ɔː ɹ i",
+        "s t ɔː ɹ ɪ",
+        "s t ɔːɹ ɹ i",
+        "s t ɔːɹ ɹ ɪ"
+      ],
+      "confusable": [
+        "t ɔː ɹ i",
+        "s ɔː ɹ i",
+        "s t oʊ ɹ i",
+        "s t ɑː ɹ i",
+        "s t ɔ ɹ i",
+        "s t ɔː i",
+        "s t ɔː ɹ eɪ",
+        "s t ɔː ɹ",
+        "ʃ t ɔː ɹ i",
+        "t ɔː ɹ ɪ",
+        "s ɔː ɹ ɪ",
+        "s t oʊ ɹ ɪ",
+        "s t ɑː ɹ ɪ",
+        "s t ɔ ɹ ɪ",
+        "s t ɔː ɪ",
+        "s t ɔː ɹ iː",
+        "ʃ t ɔː ɹ ɪ",
+        "t ɔːɹ ɹ i",
+        "s ɔːɹ ɹ i",
+        "s t ɔːɹ i",
+        "s t ɔːɹ ɹ eɪ",
+        "s t ɔːɹ ɹ",
+        "ʃ t ɔːɹ ɹ i",
+        "t ɔːɹ ɹ ɪ",
+        "s ɔːɹ ɹ ɪ",
+        "s t ɔːɹ ɪ",
+        "s t ɔːɹ ɹ iː",
+        "ʃ t ɔːɹ ɹ ɪ",
+        "t ɔː ɹ iː",
+        "t ɔ ɹ iː",
+        "t ɔ ɹ i",
+        "s ɔː ɹ iː",
+        "s ɔ ɹ iː",
+        "s ɔ ɹ i",
+        "s t oʊ ɹ iː",
+        "s t ɑː ɹ iː",
+        "s t ɑ ɹ iː",
+        "s t ɑ ɹ i",
+        "s t ɔː iː",
+        "s t ɔ iː",
+        "s t ɔ i",
+        "s t ɔ ɹ eɪ",
+        "s t ɔ ɹ",
+        "ʃ t ɔː ɹ iː",
+        "ʃ t ɔ ɹ iː",
+        "ʃ t ɔ ɹ i",
+        "t ɔː ɹ ɪː",
+        "t ɔ ɹ ɪ",
+        "t ɔ ɹ ɪː",
+        "s ɔː ɹ ɪː",
+        "s ɔ ɹ ɪ",
+        "s ɔ ɹ ɪː",
+        "s t oʊ ɹ ɪː",
+        "s t ɑː ɹ ɪː",
+        "s t ɑ ɹ ɪ",
+        "s t ɑ ɹ ɪː",
+        "s t ɔː ɪː",
+        "s t ɔ ɪ",
+        "s t ɔ ɪː",
+        "ʃ t ɔː ɹ ɪː",
+        "ʃ t ɔ ɹ ɪ",
+        "ʃ t ɔ ɹ ɪː",
+        "t ɔːɹ ɹ iː",
+        "s ɔːɹ ɹ iː",
+        "s t ɔːɹ iː",
+        "ʃ t ɔːɹ ɹ iː",
+        "t ɔːɹ ɹ ɪː",
+        "s ɔːɹ ɹ ɪː",
+        "s t ɔːɹ ɪː",
+        "ʃ t ɔːɹ ɹ ɪː"
+      ],
+      "expected_basis": {
+        "s t ɔː ɹ i": "word list [ 'stɔ:ri ]",
+        "s t ɔː ɹ ɪ": "word list [ 'stɔ:ri ]",
+        "s t ɔːɹ ɹ i": "word list [ 'stɔ:ri ]",
+        "s t ɔːɹ ɹ ɪ": "word list [ 'stɔ:ri ]"
+      },
+      "expected_stress": {
+        "s t ɔː ɹ i": [
+          2
+        ],
+        "s t ɔː ɹ ɪ": [
+          2
+        ],
+        "s t ɔːɹ ɹ i": [
+          2
+        ],
+        "s t ɔːɹ ɹ ɪ": [
+          2
+        ]
+      }
+    },
+    "happen": {
+      "expected": [
+        "h æ p ə n"
+      ],
+      "confusable": [
+        "æ p ə n",
+        "h ɛ p ə n",
+        "h ʌ p ə n",
+        "h ɑː p ə n",
+        "h ə p ə n",
+        "h æ ə n",
+        "h æ p ɔ n",
+        "h æ p ɔː n",
+        "h æ p ɑ n",
+        "h æ p æ n",
+        "h æ p oʊ n",
+        "h æ p ə",
+        "h æ p ə ŋ",
+        "æː p ə n",
+        "h ɛː p ə n",
+        "h ɑ p ə n",
+        "h æː ə n",
+        "h æː p ɔː n",
+        "h æː p ɔ n",
+        "h æ p ɑː n",
+        "h æː p ɑː n",
+        "h æː p ɑ n",
+        "h æ p æː n",
+        "h æː p æ n",
+        "h æː p æː n",
+        "h æː p oʊ n",
+        "h æː p ə",
+        "h æː p ə ŋ"
+      ],
+      "expected_basis": {
+        "h æ p ə n": "word list [ 'hæpən ]"
+      },
+      "expected_stress": {
+        "h æ p ə n": [
+          1
+        ]
+      }
+    },
+    "thief": {
+      "expected": [
+        "θ iː f"
+      ],
+      "confusable": [
+        "iː f",
+        "θ ɪ f",
+        "θ eɪ f",
+        "θ ɛ f",
+        "θ iː",
+        "θ iː v",
+        "s iː f",
+        "i f",
+        "θ ɪː f",
+        "θ ɛː f",
+        "θ i",
+        "θ i v",
+        "s i f"
+      ],
+      "expected_basis": {
+        "θ iː f": "word list [ θi:f ]"
+      },
+      "expected_stress": {
+        "θ iː f": [
+          1
+        ]
+      }
+    },
+    "enter": {
+      "expected": [
+        "ɛ n t ə",
+        "ɛ n t ɚ"
+      ],
+      "confusable": [
+        "æ n t ə",
+        "ɪ n t ə",
+        "eɪ n t ə",
+        "ɛ t ə",
+        "ɛ n ə",
+        "ɛ n t ɔ",
+        "ɛ n t ɔː",
+        "ɛ n t ɑ",
+        "ɛ n t æ",
+        "ɛ n t oʊ",
+        "ə n t ə",
+        "n t ə",
+        "ɛ n t",
+        "æ n t ɚ",
+        "ɪ n t ɚ",
+        "eɪ n t ɚ",
+        "ɛ t ɚ",
+        "ɛ n ɚ",
+        "ɛ n t ɑː",
+        "ə n t ɚ",
+        "n t ɚ",
+        "æː n t ə",
+        "ɪː n t ə",
+        "ɛː t ə",
+        "ɛː n ə",
+        "ɛː n t ɔː",
+        "ɛː n t ɔ",
+        "ɛː n t ɑː",
+        "ɛː n t ɑ",
+        "ɛ n t æː",
+        "ɛː n t æ",
+        "ɛː n t æː",
+        "ɛː n t oʊ",
+        "ɛː n t",
+        "æː n t ɚ",
+        "ɪː n t ɚ",
+        "ɛː t ɚ",
+        "ɛː n ɚ"
+      ],
+      "expected_basis": {
+        "ɛ n t ə": "word list [ 'entə ]",
+        "ɛ n t ɚ": "word list [ 'entə ]"
+      },
+      "expected_stress": {
+        "ɛ n t ə": [
+          0
+        ],
+        "ɛ n t ɚ": [
+          0
+        ]
+      }
+    },
+    "dark": {
+      "expected": [
+        "d ɑː k",
+        "d ɑːɹ k"
+      ],
+      "confusable": [
+        "ɑː k",
+        "d ʌ k",
+        "d æ k",
+        "d ɔː k",
+        "d ɑː",
+        "d ɑː ɡ",
+        "t ɑː k",
+        "ɑːɹ k",
+        "d ɑːɹ",
+        "d ɑːɹ ɡ",
+        "t ɑːɹ k",
+        "ɑ k",
+        "d æː k",
+        "d ɔ k",
+        "d ɑ",
+        "d ɑ ɡ",
+        "t ɑ k"
+      ],
+      "expected_basis": {
+        "d ɑː k": "word list [ dɑ:k ]",
+        "d ɑːɹ k": "word list [ dɑ:k ]"
+      },
+      "expected_stress": {
+        "d ɑː k": [
+          1
+        ],
+        "d ɑːɹ k": [
+          1
+        ]
+      }
+    },
+    "torch": {
+      "expected": [
+        "t ɔː tʃ",
+        "t ɔːɹ tʃ"
+      ],
+      "confusable": [
+        "ɔː tʃ",
+        "t oʊ tʃ",
+        "t ɑː tʃ",
+        "t ɔ tʃ",
+        "t ɔː",
+        "t ɔː ʃ",
+        "d ɔː tʃ",
+        "ɔːɹ tʃ",
+        "t ɔːɹ",
+        "t ɔːɹ ʃ",
+        "d ɔːɹ tʃ",
+        "ɔ tʃ",
+        "t ɑ tʃ",
+        "t ɔ",
+        "t ɔ ʃ",
+        "d ɔ tʃ"
+      ],
+      "expected_basis": {
+        "t ɔː tʃ": "word list [ tɔ:tʃ ]",
+        "t ɔːɹ tʃ": "word list [ tɔ:tʃ ]"
+      },
+      "expected_stress": {
+        "t ɔː tʃ": [
+          1
+        ],
+        "t ɔːɹ tʃ": [
+          1
+        ]
+      }
+    },
+    "voice": {
+      "expected": [
+        "v ɔɪ s"
+      ],
+      "confusable": [
+        "ɔɪ s",
+        "v oʊ s",
+        "v aɪ s",
+        "v ɔː s",
+        "v ɔɪ",
+        "v ɔɪ z",
+        "w ɔɪ s",
+        "v ɔ s"
+      ],
+      "expected_basis": {
+        "v ɔɪ s": "word list [ vɔis ]"
+      },
+      "expected_stress": {
+        "v ɔɪ s": [
+          1
+        ]
+      }
+    },
+    "parrot": {
+      "expected": [
+        "p æ ɹ ə t"
+      ],
+      "confusable": [
+        "æ ɹ ə t",
+        "p ɛ ɹ ə t",
+        "p ʌ ɹ ə t",
+        "p ɑː ɹ ə t",
+        "p ə ɹ ə t",
+        "p æ ə t",
+        "p æ ɹ ɔ t",
+        "p æ ɹ ɔː t",
+        "p æ ɹ ɑ t",
+        "p æ ɹ æ t",
+        "p æ ɹ oʊ t",
+        "p æ ɹ ə",
+        "p æ ɹ ə d",
+        "b æ ɹ ə t",
+        "æː ɹ ə t",
+        "p ɛː ɹ ə t",
+        "p ɑ ɹ ə t",
+        "p æː ə t",
+        "p æː ɹ ɔː t",
+        "p æː ɹ ɔ t",
+        "p æ ɹ ɑː t",
+        "p æː ɹ ɑː t",
+        "p æː ɹ ɑ t",
+        "p æ ɹ æː t",
+        "p æː ɹ æ t",
+        "p æː ɹ æː t",
+        "p æː ɹ oʊ t",
+        "p æː ɹ ə",
+        "p æː ɹ ə d",
+        "b æː ɹ ə t"
+      ],
+      "expected_basis": {
+        "p æ ɹ ə t": "word list [ 'pærət ]"
+      },
+      "expected_stress": {
+        "p æ ɹ ə t": [
+          1
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {},
+    "target_sources": {
+      "story": "word list: [ 'stɔ:ri ]",
+      "happen": "word list: [ 'hæpən ]",
+      "thief": "word list: [ θi:f ]",
+      "enter": "word list: [ 'entə ]",
+      "dark": "word list: [ dɑ:k ]",
+      "torch": "word list: [ tɔ:tʃ ]",
+      "voice": "word list: [ vɔis ]",
+      "parrot": "word list: [ 'pærət ]"
+    }
+  }
+}

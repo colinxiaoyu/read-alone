@@ -1,9 +1,0 @@
-{
-  "status": "superseded_by_current_review",
-  "current_trim": [
-    0.24,
-    1.28
-  ],
-  "current_review": "voices/lesson-57-teacher/lessons/book2-63/raw/review-final.json",
-  "current_metrics": "voices/lesson-57-teacher/lessons/book2-63/pronunciation-review/final-measurements.json"
-}

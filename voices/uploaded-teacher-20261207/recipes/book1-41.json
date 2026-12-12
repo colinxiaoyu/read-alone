@@ -1,0 +1,645 @@
+{
+  "book": 1,
+  "lesson": 41,
+  "review_rules": 2,
+  "title": "Penny's bag",
+  "seed_base": 104100,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {},
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-41/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-41/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "cheese": {
+      "expected": [
+        "tʃ iː z"
+      ],
+      "confusable": [
+        "iː z",
+        "tʃ ɪ z",
+        "tʃ eɪ z",
+        "tʃ ɛ z",
+        "tʃ iː",
+        "tʃ iː s",
+        "ʃ iː z",
+        "i z",
+        "tʃ ɪː z",
+        "tʃ ɛː z",
+        "tʃ i",
+        "tʃ i s",
+        "ʃ i z"
+      ],
+      "expected_basis": {
+        "tʃ iː z": "word list [ tʃi:z ]"
+      },
+      "expected_stress": {
+        "tʃ iː z": [
+          1
+        ]
+      }
+    },
+    "bread": {
+      "expected": [
+        "b ɹ ɛ d"
+      ],
+      "confusable": [
+        "ɹ ɛ d",
+        "b ɛ d",
+        "b ɹ æ d",
+        "b ɹ ɪ d",
+        "b ɹ eɪ d",
+        "b ɹ ɛ",
+        "b ɹ ɛ t",
+        "p ɹ ɛ d",
+        "ɹ ɛː d",
+        "b ɛː d",
+        "b ɹ æː d",
+        "b ɹ ɪː d",
+        "b ɹ ɛː",
+        "b ɹ ɛː t",
+        "p ɹ ɛː d"
+      ],
+      "expected_basis": {
+        "b ɹ ɛ d": "word list [ bred ]"
+      },
+      "expected_stress": {
+        "b ɹ ɛ d": [
+          2
+        ]
+      }
+    },
+    "soap": {
+      "expected": [
+        "s oʊ p",
+        "s əʊ p"
+      ],
+      "confusable": [
+        "oʊ p",
+        "s uː p",
+        "s ʊ p",
+        "s ʌ p",
+        "s ɔː p",
+        "s oʊ",
+        "s oʊ b",
+        "ʃ oʊ p",
+        "əʊ p",
+        "s əʊ",
+        "s əʊ b",
+        "ʃ əʊ p",
+        "s u p",
+        "s ʉ p",
+        "s ʊː p",
+        "s ɔ p"
+      ],
+      "expected_basis": {
+        "s oʊ p": "word list [ səup ]",
+        "s əʊ p": "word list [ səup ]"
+      },
+      "expected_stress": {
+        "s oʊ p": [
+          1
+        ],
+        "s əʊ p": [
+          1
+        ]
+      }
+    },
+    "chocolate": {
+      "expected": [
+        "tʃ ɑː k l ɪ t",
+        "tʃ ɑː k l ə t",
+        "tʃ ɒ k l ɪ t",
+        "tʃ ɒ k l ə t",
+        "tʃ ɔ k l ɪ t",
+        "tʃ ɔ k l ə t",
+        "tʃ ɑ k l ɪ t",
+        "tʃ ɑ k l ə t"
+      ],
+      "confusable": [
+        "ɑː k l ɪ t",
+        "tʃ ʌ k l ɪ t",
+        "tʃ æ k l ɪ t",
+        "tʃ ɔː k l ɪ t",
+        "tʃ ɑː l ɪ t",
+        "tʃ ɑː k ɪ t",
+        "tʃ ɑː k l iː t",
+        "tʃ ɑː k l eɪ t",
+        "tʃ ɑː k l ɪ",
+        "tʃ ɑː k l ɪ d",
+        "ʃ ɑː k l ɪ t",
+        "ɑː k l ə t",
+        "tʃ ʌ k l ə t",
+        "tʃ æ k l ə t",
+        "tʃ ɔː k l ə t",
+        "tʃ ɑː l ə t",
+        "tʃ ɑː k ə t",
+        "tʃ ɑː k l ɔ t",
+        "tʃ ɑː k l ɔː t",
+        "tʃ ɑː k l ɑ t",
+        "tʃ ɑː k l æ t",
+        "tʃ ɑː k l oʊ t",
+        "tʃ ɑː k l ə",
+        "tʃ ɑː k l ə d",
+        "ʃ ɑː k l ə t",
+        "ɒ k l ɪ t",
+        "tʃ oʊ k l ɪ t",
+        "tʃ ɒ l ɪ t",
+        "tʃ ɒ k ɪ t",
+        "tʃ ɒ k l iː t",
+        "tʃ ɒ k l eɪ t",
+        "tʃ ɒ k l ɪ",
+        "tʃ ɒ k l ɪ d",
+        "ʃ ɒ k l ɪ t",
+        "ɒ k l ə t",
+        "tʃ oʊ k l ə t",
+        "tʃ ɒ l ə t",
+        "tʃ ɒ k ə t",
+        "tʃ ɒ k l ɔ t",
+        "tʃ ɒ k l ɔː t",
+        "tʃ ɒ k l ɑ t",
+        "tʃ ɒ k l æ t",
+        "tʃ ɒ k l oʊ t",
+        "tʃ ɒ k l ə",
+        "tʃ ɒ k l ə d",
+        "ʃ ɒ k l ə t",
+        "ɔ k l ɪ t",
+        "tʃ ɔ l ɪ t",
+        "tʃ ɔ k ɪ t",
+        "tʃ ɔ k l iː t",
+        "tʃ ɔ k l eɪ t",
+        "tʃ ɔ k l ɪ",
+        "tʃ ɔ k l ɪ d",
+        "ʃ ɔ k l ɪ t",
+        "ɔ k l ə t",
+        "tʃ ɔ l ə t",
+        "tʃ ɔ k ə t",
+        "tʃ ɔ k l ɔ t",
+        "tʃ ɔ k l ɔː t",
+        "tʃ ɔ k l ɑ t",
+        "tʃ ɔ k l æ t",
+        "tʃ ɔ k l oʊ t",
+        "tʃ ɔ k l ə",
+        "tʃ ɔ k l ə d",
+        "ʃ ɔ k l ə t",
+        "ɑ k l ɪ t",
+        "tʃ ɑ l ɪ t",
+        "tʃ ɑ k ɪ t",
+        "tʃ ɑ k l iː t",
+        "tʃ ɑ k l eɪ t",
+        "tʃ ɑ k l ɪ",
+        "tʃ ɑ k l ɪ d",
+        "ʃ ɑ k l ɪ t",
+        "ɑ k l ə t",
+        "tʃ ɑ l ə t",
+        "tʃ ɑ k ə t",
+        "tʃ ɑ k l ɔ t",
+        "tʃ ɑ k l ɔː t",
+        "tʃ ɑ k l ɑ t",
+        "tʃ ɑ k l æ t",
+        "tʃ ɑ k l oʊ t",
+        "tʃ ɑ k l ə",
+        "tʃ ɑ k l ə d",
+        "ʃ ɑ k l ə t",
+        "ɑː k l ɪː t",
+        "ɑ k l ɪː t",
+        "tʃ ʌ k l ɪː t",
+        "tʃ æ k l ɪː t",
+        "tʃ æː k l ɪ t",
+        "tʃ æː k l ɪː t",
+        "tʃ ɑː l ɪː t",
+        "tʃ ɑ l ɪː t",
+        "tʃ ɑː k ɪː t",
+        "tʃ ɑ k ɪː t",
+        "tʃ ɑː k l ɪː",
+        "tʃ ɑ k l ɪː",
+        "tʃ ɑː k l ɪː d",
+        "tʃ ɑ k l ɪː d",
+        "ʃ ɑː k l ɪː t",
+        "ʃ ɑ k l ɪː t",
+        "tʃ æː k l ə t",
+        "tʃ ɑː k l ɑː t",
+        "tʃ ɑ k l ɑː t",
+        "tʃ ɑː k l æː t",
+        "tʃ ɑ k l æː t",
+        "ɒ k l ɪː t",
+        "tʃ oʊ k l ɪː t",
+        "tʃ ɒ l ɪː t",
+        "tʃ ɒ k ɪː t",
+        "tʃ ɒ k l ɪː",
+        "tʃ ɒ k l ɪː d",
+        "ʃ ɒ k l ɪː t",
+        "tʃ ɒ k l ɑː t",
+        "tʃ ɒ k l æː t",
+        "ɔː k l ɪ t",
+        "ɔː k l ɪː t",
+        "ɔ k l ɪː t",
+        "tʃ ɔː l ɪ t",
+        "tʃ ɔː l ɪː t",
+        "tʃ ɔ l ɪː t",
+        "tʃ ɔː k ɪ t",
+        "tʃ ɔː k ɪː t",
+        "tʃ ɔ k ɪː t",
+        "tʃ ɔː k l iː t",
+        "tʃ ɔː k l i t",
+        "tʃ ɔː k l eɪ t",
+        "tʃ ɔː k l ɪ",
+        "tʃ ɔː k l ɪː",
+        "tʃ ɔ k l ɪː",
+        "tʃ ɔː k l ɪ d",
+        "tʃ ɔː k l ɪː d",
+        "tʃ ɔ k l ɪː d",
+        "ʃ ɔː k l ɪ t",
+        "ʃ ɔː k l ɪː t",
+        "ʃ ɔ k l ɪː t",
+        "ɔː k l ə t",
+        "tʃ ɔː l ə t",
+        "tʃ ɔː k ə t",
+        "tʃ ɔː k l ɔː t",
+        "tʃ ɔː k l ɔ t",
+        "tʃ ɔː k l ɑː t",
+        "tʃ ɔː k l ɑ t",
+        "tʃ ɔ k l ɑː t",
+        "tʃ ɔː k l æ t",
+        "tʃ ɔː k l æː t",
+        "tʃ ɔ k l æː t",
+        "tʃ ɔː k l oʊ t",
+        "tʃ ɔː k l ə",
+        "tʃ ɔː k l ə d",
+        "ʃ ɔː k l ə t"
+      ],
+      "expected_basis": {
+        "tʃ ɑː k l ɪ t": "word list [ 'tʃɔklit ]",
+        "tʃ ɑː k l ə t": "word list [ 'tʃɔklit ]",
+        "tʃ ɒ k l ɪ t": "word list [ 'tʃɔklit ]",
+        "tʃ ɒ k l ə t": "word list [ 'tʃɔklit ]",
+        "tʃ ɔ k l ɪ t": "word list [ 'tʃɔklit ]",
+        "tʃ ɔ k l ə t": "word list [ 'tʃɔklit ]",
+        "tʃ ɑ k l ɪ t": "word list [ 'tʃɔklit ]",
+        "tʃ ɑ k l ə t": "word list [ 'tʃɔklit ]"
+      },
+      "expected_stress": {
+        "tʃ ɑː k l ɪ t": [
+          1
+        ],
+        "tʃ ɑː k l ə t": [
+          1
+        ],
+        "tʃ ɒ k l ɪ t": [
+          1
+        ],
+        "tʃ ɒ k l ə t": [
+          1
+        ],
+        "tʃ ɔ k l ɪ t": [
+          1
+        ],
+        "tʃ ɔ k l ə t": [
+          1
+        ],
+        "tʃ ɑ k l ɪ t": [
+          1
+        ],
+        "tʃ ɑ k l ə t": [
+          1
+        ]
+      }
+    },
+    "sugar": {
+      "expected": [
+        "ʃ ʊ ɡ ə",
+        "ʃ ʊ ɡ ɚ"
+      ],
+      "confusable": [
+        "ʊ ɡ ə",
+        "ʃ uː ɡ ə",
+        "ʃ oʊ ɡ ə",
+        "ʃ ʌ ɡ ə",
+        "ʃ ʊ ə",
+        "ʃ ʊ ɡ ɔ",
+        "ʃ ʊ ɡ ɔː",
+        "ʃ ʊ ɡ ɑ",
+        "ʃ ʊ ɡ æ",
+        "ʃ ʊ ɡ oʊ",
+        "ʃ ʊ ɡ",
+        "s ʊ ɡ ə",
+        "ʊ ɡ ɚ",
+        "ʃ uː ɡ ɚ",
+        "ʃ oʊ ɡ ɚ",
+        "ʃ ʌ ɡ ɚ",
+        "ʃ ʊ ɚ",
+        "ʃ ʊ ɡ ɑː",
+        "s ʊ ɡ ɚ",
+        "ʊː ɡ ə",
+        "ʃ u ɡ ə",
+        "ʃ ʉ ɡ ə",
+        "ʃ ʊː ə",
+        "ʃ ʊː ɡ ɔː",
+        "ʃ ʊː ɡ ɔ",
+        "ʃ ʊː ɡ ɑː",
+        "ʃ ʊː ɡ ɑ",
+        "ʃ ʊ ɡ æː",
+        "ʃ ʊː ɡ æ",
+        "ʃ ʊː ɡ æː",
+        "ʃ ʊː ɡ oʊ",
+        "ʃ ʊː ɡ",
+        "s ʊː ɡ ə",
+        "ʊː ɡ ɚ",
+        "ʃ u ɡ ɚ",
+        "ʃ ʉ ɡ ɚ",
+        "ʃ ʊː ɚ",
+        "s ʊː ɡ ɚ"
+      ],
+      "expected_basis": {
+        "ʃ ʊ ɡ ə": "word list [ 'ʃugə ]",
+        "ʃ ʊ ɡ ɚ": "word list [ 'ʃugə ]"
+      },
+      "expected_stress": {
+        "ʃ ʊ ɡ ə": [
+          1
+        ],
+        "ʃ ʊ ɡ ɚ": [
+          1
+        ]
+      }
+    },
+    "coffee": {
+      "expected": [
+        "k ɑː f i",
+        "k ɑː f ɪ",
+        "k ɒ f i",
+        "k ɒ f ɪ",
+        "k ɔ f i",
+        "k ɔ f ɪ",
+        "k ɑ f i",
+        "k ɑ f ɪ"
+      ],
+      "confusable": [
+        "ɑː f i",
+        "k ʌ f i",
+        "k æ f i",
+        "k ɔː f i",
+        "k ɑː i",
+        "k ɑː f eɪ",
+        "k ɑː f",
+        "ɡ ɑː f i",
+        "ɑː f ɪ",
+        "k ʌ f ɪ",
+        "k æ f ɪ",
+        "k ɔː f ɪ",
+        "k ɑː ɪ",
+        "k ɑː f iː",
+        "ɡ ɑː f ɪ",
+        "ɒ f i",
+        "k oʊ f i",
+        "k ɒ i",
+        "k ɒ f eɪ",
+        "k ɒ f",
+        "ɡ ɒ f i",
+        "ɒ f ɪ",
+        "k oʊ f ɪ",
+        "k ɒ ɪ",
+        "k ɒ f iː",
+        "ɡ ɒ f ɪ",
+        "ɔ f i",
+        "k ɔ i",
+        "k ɔ f eɪ",
+        "k ɔ f",
+        "ɡ ɔ f i",
+        "ɔ f ɪ",
+        "k ɔ ɪ",
+        "k ɔ f iː",
+        "ɡ ɔ f ɪ",
+        "ɑ f i",
+        "k ɑ i",
+        "k ɑ f eɪ",
+        "k ɑ f",
+        "ɡ ɑ f i",
+        "ɑ f ɪ",
+        "k ɑ ɪ",
+        "k ɑ f iː",
+        "ɡ ɑ f ɪ",
+        "ɑː f iː",
+        "ɑ f iː",
+        "k ʌ f iː",
+        "k æ f iː",
+        "k æː f iː",
+        "k æː f i",
+        "k ɑː iː",
+        "k ɑ iː",
+        "ɡ ɑː f iː",
+        "ɡ ɑ f iː",
+        "ɑː f ɪː",
+        "ɑ f ɪː",
+        "k ʌ f ɪː",
+        "k æ f ɪː",
+        "k æː f ɪ",
+        "k æː f ɪː",
+        "k ɑː ɪː",
+        "k ɑ ɪː",
+        "ɡ ɑː f ɪː",
+        "ɡ ɑ f ɪː",
+        "ɒ f iː",
+        "k oʊ f iː",
+        "k ɒ iː",
+        "ɡ ɒ f iː",
+        "ɒ f ɪː",
+        "k oʊ f ɪː",
+        "k ɒ ɪː",
+        "ɡ ɒ f ɪː",
+        "ɔː f iː",
+        "ɔː f i",
+        "ɔ f iː",
+        "k ɔː iː",
+        "k ɔː i",
+        "k ɔ iː",
+        "k ɔː f eɪ",
+        "k ɔː f",
+        "ɡ ɔː f iː",
+        "ɡ ɔː f i",
+        "ɡ ɔ f iː",
+        "ɔː f ɪ",
+        "ɔː f ɪː",
+        "ɔ f ɪː",
+        "k ɔː ɪ",
+        "k ɔː ɪː",
+        "k ɔ ɪː",
+        "ɡ ɔː f ɪ",
+        "ɡ ɔː f ɪː",
+        "ɡ ɔ f ɪː"
+      ],
+      "expected_basis": {
+        "k ɑː f i": "word list [ 'kɔfi ]",
+        "k ɑː f ɪ": "word list [ 'kɔfi ]",
+        "k ɒ f i": "word list [ 'kɔfi ]",
+        "k ɒ f ɪ": "word list [ 'kɔfi ]",
+        "k ɔ f i": "word list [ 'kɔfi ]",
+        "k ɔ f ɪ": "word list [ 'kɔfi ]",
+        "k ɑ f i": "word list [ 'kɔfi ]",
+        "k ɑ f ɪ": "word list [ 'kɔfi ]"
+      },
+      "expected_stress": {
+        "k ɑː f i": [
+          1
+        ],
+        "k ɑː f ɪ": [
+          1
+        ],
+        "k ɒ f i": [
+          1
+        ],
+        "k ɒ f ɪ": [
+          1
+        ],
+        "k ɔ f i": [
+          1
+        ],
+        "k ɔ f ɪ": [
+          1
+        ],
+        "k ɑ f i": [
+          1
+        ],
+        "k ɑ f ɪ": [
+          1
+        ]
+      }
+    },
+    "tea": {
+      "expected": [
+        "t iː"
+      ],
+      "confusable": [
+        "iː",
+        "t ɪ",
+        "t eɪ",
+        "t ɛ",
+        "t",
+        "d iː",
+        "i",
+        "t ɪː",
+        "t ɛː",
+        "d i"
+      ],
+      "expected_basis": {
+        "t iː": "word list [ ti: ]"
+      },
+      "expected_stress": {
+        "t iː": [
+          1
+        ]
+      }
+    },
+    "tobacco": {
+      "expected": [
+        "t ə b æ k oʊ",
+        "t ə b æ k əʊ"
+      ],
+      "confusable": [
+        "ə b æ k oʊ",
+        "t ɔ b æ k oʊ",
+        "t ɔː b æ k oʊ",
+        "t ɑ b æ k oʊ",
+        "t æ b æ k oʊ",
+        "t oʊ b æ k oʊ",
+        "t ə æ k oʊ",
+        "t ə b ɛ k oʊ",
+        "t ə b ʌ k oʊ",
+        "t ə b ɑː k oʊ",
+        "t ə b ə k oʊ",
+        "t ə b æ oʊ",
+        "t ə b æ k uː",
+        "t ə b æ k ʊ",
+        "t ə b æ k ʌ",
+        "t ə b æ k ɔː",
+        "t ə b æ k",
+        "d ə b æ k oʊ",
+        "ə b æ k əʊ",
+        "t ɔ b æ k əʊ",
+        "t ɔː b æ k əʊ",
+        "t ɑ b æ k əʊ",
+        "t æ b æ k əʊ",
+        "t oʊ b æ k əʊ",
+        "t ə æ k əʊ",
+        "t ə b ɛ k əʊ",
+        "t ə b ʌ k əʊ",
+        "t ə b ɑː k əʊ",
+        "t ə b ə k əʊ",
+        "t ə b æ əʊ",
+        "d ə b æ k əʊ",
+        "ə b æː k oʊ",
+        "t ɔː b æː k oʊ",
+        "t ɔ b æː k oʊ",
+        "t ɑː b æ k oʊ",
+        "t ɑː b æː k oʊ",
+        "t ɑ b æː k oʊ",
+        "t æ b æː k oʊ",
+        "t æː b æ k oʊ",
+        "t æː b æː k oʊ",
+        "t oʊ b æː k oʊ",
+        "t ə æː k oʊ",
+        "t ə b ɛː k oʊ",
+        "t ə b ɑ k oʊ",
+        "t ə b æː oʊ",
+        "t ə b æ k u",
+        "t ə b æ k ʉ",
+        "t ə b æː k uː",
+        "t ə b æː k u",
+        "t ə b æː k ʉ",
+        "t ə b æ k ʊː",
+        "t ə b æː k ʊ",
+        "t ə b æː k ʊː",
+        "t ə b æː k ʌ",
+        "t ə b æ k ɔ",
+        "t ə b æː k ɔː",
+        "t ə b æː k ɔ",
+        "t ə b æː k",
+        "d ə b æː k oʊ",
+        "ə b æː k əʊ",
+        "t ɔː b æː k əʊ",
+        "t ɔ b æː k əʊ",
+        "t ɑː b æ k əʊ",
+        "t ɑː b æː k əʊ",
+        "t ɑ b æː k əʊ",
+        "t æ b æː k əʊ",
+        "t æː b æ k əʊ",
+        "t æː b æː k əʊ",
+        "t oʊ b æː k əʊ",
+        "t ə æː k əʊ",
+        "t ə b ɛː k əʊ",
+        "t ə b ɑ k əʊ",
+        "t ə b æː əʊ",
+        "d ə b æː k əʊ"
+      ],
+      "expected_basis": {
+        "t ə b æ k oʊ": "word list [ tə'bækəu ]",
+        "t ə b æ k əʊ": "word list [ tə'bækəu ]"
+      },
+      "expected_stress": {
+        "t ə b æ k oʊ": [
+          3
+        ],
+        "t ə b æ k əʊ": [
+          3
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {},
+    "target_sources": {
+      "cheese": "word list: [ tʃi:z ]",
+      "bread": "word list: [ bred ]",
+      "soap": "word list: [ səup ]",
+      "chocolate": "word list: [ 'tʃɔklit ]",
+      "sugar": "word list: [ 'ʃugə ]",
+      "coffee": "word list: [ 'kɔfi ]",
+      "tea": "word list: [ ti: ]",
+      "tobacco": "word list: [ tə'bækəu ]"
+    }
+  }
+}

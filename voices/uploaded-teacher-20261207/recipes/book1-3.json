@@ -1,0 +1,859 @@
+{
+  "book": 1,
+  "lesson": 3,
+  "review_rules": 2,
+  "title": "Sorry, sir.",
+  "seed_base": 10300,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {
+    "umbrella": "Umbrella.",
+    "please": "Please.",
+    "here": "Here, here.",
+    "my": "My.",
+    "ticket": "Ticket.",
+    "number": "Number.",
+    "five": "Five.",
+    "sorry": "Sorry.",
+    "sir": "The word. sir.",
+    "cloakroom": "Cloakroom."
+  },
+  "chinese_text": {
+    "my": "限定词，我的。"
+  },
+  "trim_file": "voices/uploaded-teacher-20261207/trims/book1-3.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-3/raw",
+  "english_seeds": {
+    "umbrella": 10300,
+    "please": 10302,
+    "here": 1003036220,
+    "my": 20306,
+    "ticket": 20308,
+    "number": 30310,
+    "five": 30312,
+    "sorry": 10314,
+    "sir": 20316,
+    "cloakroom": 40318
+  },
+  "chinese_seeds": {
+    "umbrella": 20301
+  },
+  "phoneme_targets": {
+    "umbrella": {
+      "expected": [
+        "ʌ m b ɹ ɛ l ə",
+        "ʌ m b ɹ ɛ l ɐ"
+      ],
+      "confusable": [
+        "ɑː m b ɹ ɛ l ə",
+        "ʌ m b ɹ æ l ə",
+        "ʌ m b ɹ ɛ l",
+        "ʊ m b ɹ ɛ l ə",
+        "oʊ m b ɹ ɛ l ə",
+        "æ m b ɹ ɛ l ə",
+        "ʌ b ɹ ɛ l ə",
+        "ʌ m ɹ ɛ l ə",
+        "ʌ m b ɛ l ə",
+        "ʌ m b ɹ ɪ l ə",
+        "ʌ m b ɹ eɪ l ə",
+        "ʌ m b ɹ ɛ ə",
+        "ʌ m b ɹ ɛ l ɔ",
+        "ʌ m b ɹ ɛ l ɑ",
+        "ʌ m b ɹ ɛ l æ",
+        "ʌ m b ɹ ɛ l oʊ",
+        "m b ɹ ɛ l ə",
+        "ʊ m b ɹ ɛ l ɐ",
+        "oʊ m b ɹ ɛ l ɐ",
+        "ɑː m b ɹ ɛ l ɐ",
+        "æ m b ɹ ɛ l ɐ",
+        "ʌ b ɹ ɛ l ɐ",
+        "ʌ m ɹ ɛ l ɐ",
+        "ʌ m b ɛ l ɐ",
+        "ʌ m b ɹ æ l ɐ",
+        "ʌ m b ɹ ɪ l ɐ",
+        "ʌ m b ɹ eɪ l ɐ",
+        "ʌ m b ɹ ɛ ɐ",
+        "m b ɹ ɛ l ɐ",
+        "ʌ m b ɹ ɛ l ɔː",
+        "ʊ m b ɹ ɛː l ə",
+        "ʊː m b ɹ ɛ l ə",
+        "ʊː m b ɹ ɛː l ə",
+        "oʊ m b ɹ ɛː l ə",
+        "ɑː m b ɹ ɛː l ə",
+        "ɑ m b ɹ ɛ l ə",
+        "ɑ m b ɹ ɛː l ə",
+        "æ m b ɹ ɛː l ə",
+        "æː m b ɹ ɛ l ə",
+        "æː m b ɹ ɛː l ə",
+        "ʌ b ɹ ɛː l ə",
+        "ʌ m ɹ ɛː l ə",
+        "ʌ m b ɛː l ə",
+        "ʌ m b ɹ æː l ə",
+        "ʌ m b ɹ ɪː l ə",
+        "ʌ m b ɹ ɛː ə",
+        "ʌ m b ɹ ɛː l ɔː",
+        "ʌ m b ɹ ɛː l ɔ",
+        "ʌ m b ɹ ɛ l ɑː",
+        "ʌ m b ɹ ɛː l ɑː",
+        "ʌ m b ɹ ɛː l ɑ",
+        "ʌ m b ɹ ɛ l æː",
+        "ʌ m b ɹ ɛː l æ",
+        "ʌ m b ɹ ɛː l æː",
+        "ʌ m b ɹ ɛː l oʊ",
+        "m b ɹ ɛː l ə",
+        "ʌ m b ɹ ɛː l",
+        "ʊ m b ɹ ɛː l ɐ",
+        "ʊː m b ɹ ɛ l ɐ",
+        "ʊː m b ɹ ɛː l ɐ",
+        "oʊ m b ɹ ɛː l ɐ",
+        "ɑː m b ɹ ɛː l ɐ",
+        "ɑ m b ɹ ɛ l ɐ",
+        "ɑ m b ɹ ɛː l ɐ",
+        "æ m b ɹ ɛː l ɐ",
+        "æː m b ɹ ɛ l ɐ",
+        "æː m b ɹ ɛː l ɐ",
+        "ʌ b ɹ ɛː l ɐ",
+        "ʌ m ɹ ɛː l ɐ",
+        "ʌ m b ɛː l ɐ",
+        "ʌ m b ɹ æː l ɐ",
+        "ʌ m b ɹ ɪː l ɐ",
+        "ʌ m b ɹ ɛː ɐ",
+        "m b ɹ ɛː l ɐ"
+      ],
+      "expected_basis": {
+        "ʌ m b ɹ ɛ l ə": "word list [ ʌm'brelə ]",
+        "ʌ m b ɹ ɛ l ɐ": "word list [ ʌm'brelə ]"
+      },
+      "expected_stress": {
+        "ʌ m b ɹ ɛ l ə": [
+          4
+        ],
+        "ʌ m b ɹ ɛ l ɐ": [
+          4
+        ]
+      }
+    },
+    "please": {
+      "expected": [
+        "p l iː z"
+      ],
+      "confusable": [
+        "p l iː s",
+        "b l iː z",
+        "l iː z",
+        "p iː z",
+        "p l ɪ z",
+        "p l eɪ z",
+        "p l ɛ z",
+        "p l iː",
+        "l i z",
+        "p i z",
+        "p l ɪː z",
+        "p l ɛː z",
+        "p l i",
+        "p l i s",
+        "b l i z"
+      ],
+      "expected_basis": {
+        "p l iː z": "word list [ pli:z ]"
+      },
+      "expected_stress": {
+        "p l iː z": [
+          2
+        ]
+      }
+    },
+    "here": {
+      "expected": [
+        "h ɪɹ",
+        "h iə",
+        "h ɪ ɚ"
+      ],
+      "confusable": [
+        "h iː",
+        "h ɛɹ",
+        "h eə",
+        "ɪɹ",
+        "h ɪ",
+        "h",
+        "iə",
+        "ɪ ɚ",
+        "h eɪ ɚ",
+        "h ɛ ɚ",
+        "h ɪ ɑː",
+        "h ɪ ɔː",
+        "h ɪ ɛ",
+        "h i",
+        "h ɪː",
+        "ɪː ɚ",
+        "h ɛː ɚ",
+        "h ɪ ɑ",
+        "h ɪː ɑː",
+        "h ɪː ɑ",
+        "h ɪ ɔ",
+        "h ɪː ɔː",
+        "h ɪː ɔ",
+        "h ɪ ɛː",
+        "h ɪː ɛ",
+        "h ɪː ɛː"
+      ],
+      "mandarin_equivalents": {
+        "iː": "i5",
+        "h": "x"
+      },
+      "expected_basis": {
+        "h ɪɹ": "word list [ hiə ]",
+        "h iə": "word list [ hiə ]",
+        "h ɪ ɚ": "word list [ hiə ]"
+      },
+      "expected_stress": {
+        "h ɪɹ": [
+          1
+        ],
+        "h iə": [
+          1
+        ],
+        "h ɪ ɚ": [
+          1
+        ]
+      }
+    },
+    "my": {
+      "expected": [
+        "m aɪ"
+      ],
+      "confusable": [
+        "m eɪ",
+        "m ɔɪ",
+        "m iː",
+        "aɪ",
+        "m ɑː",
+        "m",
+        "n aɪ",
+        "m ɑ"
+      ],
+      "expected_basis": {
+        "m aɪ": "word list [ mai ]"
+      },
+      "expected_stress": {
+        "m aɪ": [
+          1
+        ]
+      }
+    },
+    "ticket": {
+      "expected": [
+        "t ɪ k ɪ t",
+        "t ɪ k ə t"
+      ],
+      "confusable": [
+        "t eɪ k ɪ t",
+        "t ɪ k ɪ d",
+        "t ɪ ɡ ɪ t",
+        "ɪ k ɪ t",
+        "t iː k ɪ t",
+        "t ɛ k ɪ t",
+        "t ɪ ɪ t",
+        "t ɪ k iː t",
+        "t ɪ k eɪ t",
+        "t ɪ k ɪ",
+        "d ɪ k ɪ t",
+        "ɪ k ə t",
+        "t iː k ə t",
+        "t eɪ k ə t",
+        "t ɛ k ə t",
+        "t ɪ ə t",
+        "t ɪ k ɔ t",
+        "t ɪ k ɑ t",
+        "t ɪ k æ t",
+        "t ɪ k oʊ t",
+        "t ɪ k ə",
+        "t ɪ k ə d",
+        "d ɪ k ə t",
+        "t ɪ k ɔː t",
+        "ɪ k ɪː t",
+        "ɪː k ɪ t",
+        "ɪː k ɪː t",
+        "t iː k ɪː t",
+        "t i k ɪ t",
+        "t i k ɪː t",
+        "t eɪ k ɪː t",
+        "t ɛ k ɪː t",
+        "t ɛː k ɪ t",
+        "t ɛː k ɪː t",
+        "t ɪ ɪː t",
+        "t ɪː ɪ t",
+        "t ɪː ɪː t",
+        "t ɪː k iː t",
+        "t ɪː k i t",
+        "t ɪː k eɪ t",
+        "t ɪ k ɪː",
+        "t ɪː k ɪ",
+        "t ɪː k ɪː",
+        "t ɪ k ɪː d",
+        "t ɪː k ɪ d",
+        "t ɪː k ɪː d",
+        "d ɪ k ɪː t",
+        "d ɪː k ɪ t",
+        "d ɪː k ɪː t",
+        "ɪː k ə t",
+        "t i k ə t",
+        "t ɛː k ə t",
+        "t ɪː ə t",
+        "t ɪː k ɔː t",
+        "t ɪː k ɔ t",
+        "t ɪ k ɑː t",
+        "t ɪː k ɑː t",
+        "t ɪː k ɑ t",
+        "t ɪ k æː t",
+        "t ɪː k æ t",
+        "t ɪː k æː t",
+        "t ɪː k oʊ t",
+        "t ɪː k ə",
+        "t ɪː k ə d",
+        "d ɪː k ə t"
+      ],
+      "expected_basis": {
+        "t ɪ k ɪ t": "word list [ 'tikit ]",
+        "t ɪ k ə t": "word list [ 'tikit ]"
+      },
+      "expected_stress": {
+        "t ɪ k ɪ t": [
+          1
+        ],
+        "t ɪ k ə t": [
+          1
+        ]
+      }
+    },
+    "number": {
+      "expected": [
+        "n ʌ m b ə",
+        "n ʌ m b ɚ"
+      ],
+      "confusable": [
+        "n ɑː m b ə",
+        "l ʌ m b ə",
+        "n ʌ m ə",
+        "ʌ m b ə",
+        "n ʊ m b ə",
+        "n oʊ m b ə",
+        "n æ m b ə",
+        "n ə m b ə",
+        "n ʌ b ə",
+        "n ʌ m b ɔ",
+        "n ʌ m b ɑ",
+        "n ʌ m b æ",
+        "n ʌ m b oʊ",
+        "n ʌ m b",
+        "ʌ m b ɚ",
+        "n ʊ m b ɚ",
+        "n oʊ m b ɚ",
+        "n ɑː m b ɚ",
+        "n æ m b ɚ",
+        "n ə m b ɚ",
+        "n ʌ b ɚ",
+        "n ʌ m ɚ",
+        "n ʌ m b ɑː",
+        "n ʌ m b ɔː",
+        "l ʌ m b ɚ",
+        "n ʊː m b ə",
+        "n ɑ m b ə",
+        "n æː m b ə",
+        "n ʌ m b æː",
+        "n ʊː m b ɚ",
+        "n ɑ m b ɚ",
+        "n æː m b ɚ"
+      ],
+      "expected_basis": {
+        "n ʌ m b ə": "word list [ 'nʌmbə ]",
+        "n ʌ m b ɚ": "word list [ 'nʌmbə ]"
+      },
+      "expected_stress": {
+        "n ʌ m b ə": [
+          1
+        ],
+        "n ʌ m b ɚ": [
+          1
+        ]
+      }
+    },
+    "five": {
+      "expected": [
+        "f aɪ v"
+      ],
+      "confusable": [
+        "f aɪ f",
+        "f aɪ",
+        "h aɪ v",
+        "aɪ v",
+        "f eɪ v",
+        "f ɔɪ v",
+        "f ɑː v",
+        "f ɑ v"
+      ],
+      "expected_basis": {
+        "f aɪ v": "word list [ faiv ]"
+      },
+      "expected_stress": {
+        "f aɪ v": [
+          1
+        ]
+      }
+    },
+    "sorry": {
+      "expected": [
+        "s ɑː ɹ i",
+        "s ɑː ɹ ɪ",
+        "s ɒ ɹ i",
+        "s ɒ ɹ ɪ",
+        "s ɔ ɹ i",
+        "s ɔ ɹ ɪ",
+        "s ɑ ɹ i",
+        "s ɑ ɹ ɪ"
+      ],
+      "confusable": [
+        "s ʌ ɹ i",
+        "ʃ ɑː ɹ i",
+        "s oʊ ɹ i",
+        "ɑː ɹ i",
+        "s æ ɹ i",
+        "s ɔː ɹ i",
+        "s ɑː i",
+        "s ɑː ɹ eɪ",
+        "s ɑː ɹ",
+        "ɑː ɹ ɪ",
+        "s ʌ ɹ ɪ",
+        "s æ ɹ ɪ",
+        "s ɔː ɹ ɪ",
+        "s ɑː ɪ",
+        "s ɑː ɹ iː",
+        "ʃ ɑː ɹ ɪ",
+        "ɒ ɹ i",
+        "s ɒ i",
+        "s ɒ ɹ eɪ",
+        "s ɒ ɹ",
+        "ʃ ɒ ɹ i",
+        "ɒ ɹ ɪ",
+        "s oʊ ɹ ɪ",
+        "s ɒ ɪ",
+        "s ɒ ɹ iː",
+        "ʃ ɒ ɹ ɪ",
+        "ɔ ɹ i",
+        "s ɔ i",
+        "s ɔ ɹ eɪ",
+        "s ɔ ɹ",
+        "ʃ ɔ ɹ i",
+        "ɔ ɹ ɪ",
+        "s ɔ ɪ",
+        "s ɔ ɹ iː",
+        "ʃ ɔ ɹ ɪ",
+        "ɑ ɹ i",
+        "s ɑ i",
+        "s ɑ ɹ eɪ",
+        "s ɑ ɹ",
+        "ʃ ɑ ɹ i",
+        "ɑ ɹ ɪ",
+        "s ɑ ɪ",
+        "s ɑ ɹ iː",
+        "ʃ ɑ ɹ ɪ",
+        "ɑː ɹ iː",
+        "ɑ ɹ iː",
+        "s ʌ ɹ iː",
+        "s æ ɹ iː",
+        "s æː ɹ iː",
+        "s æː ɹ i",
+        "s ɑː iː",
+        "s ɑ iː",
+        "ʃ ɑː ɹ iː",
+        "ʃ ɑ ɹ iː",
+        "ɑː ɹ ɪː",
+        "ɑ ɹ ɪː",
+        "s ʌ ɹ ɪː",
+        "s æ ɹ ɪː",
+        "s æː ɹ ɪ",
+        "s æː ɹ ɪː",
+        "s ɑː ɪː",
+        "s ɑ ɪː",
+        "ʃ ɑː ɹ ɪː",
+        "ʃ ɑ ɹ ɪː",
+        "ɒ ɹ iː",
+        "s oʊ ɹ iː",
+        "s ɒ iː",
+        "ʃ ɒ ɹ iː",
+        "ɒ ɹ ɪː",
+        "s oʊ ɹ ɪː",
+        "s ɒ ɪː",
+        "ʃ ɒ ɹ ɪː",
+        "ɔː ɹ iː",
+        "ɔː ɹ i",
+        "ɔ ɹ iː",
+        "s ɔː iː",
+        "s ɔː i",
+        "s ɔ iː",
+        "s ɔː ɹ eɪ",
+        "s ɔː ɹ",
+        "ʃ ɔː ɹ iː",
+        "ʃ ɔː ɹ i",
+        "ʃ ɔ ɹ iː",
+        "ɔː ɹ ɪ",
+        "ɔː ɹ ɪː",
+        "ɔ ɹ ɪː",
+        "s ɔː ɪ",
+        "s ɔː ɪː",
+        "s ɔ ɪː",
+        "ʃ ɔː ɹ ɪ",
+        "ʃ ɔː ɹ ɪː",
+        "ʃ ɔ ɹ ɪː"
+      ],
+      "expected_basis": {
+        "s ɑː ɹ i": "word list [ 'sɔri ]",
+        "s ɑː ɹ ɪ": "word list [ 'sɔri ]",
+        "s ɒ ɹ i": "word list [ 'sɔri ]",
+        "s ɒ ɹ ɪ": "word list [ 'sɔri ]",
+        "s ɔ ɹ i": "word list [ 'sɔri ]",
+        "s ɔ ɹ ɪ": "word list [ 'sɔri ]",
+        "s ɑ ɹ i": "word list [ 'sɔri ]",
+        "s ɑ ɹ ɪ": "word list [ 'sɔri ]"
+      },
+      "expected_stress": {
+        "s ɑː ɹ i": [
+          1
+        ],
+        "s ɑː ɹ ɪ": [
+          1
+        ],
+        "s ɒ ɹ i": [
+          1
+        ],
+        "s ɒ ɹ ɪ": [
+          1
+        ],
+        "s ɔ ɹ i": [
+          1
+        ],
+        "s ɔ ɹ ɪ": [
+          1
+        ],
+        "s ɑ ɹ i": [
+          1
+        ],
+        "s ɑ ɹ ɪ": [
+          1
+        ]
+      }
+    },
+    "sir": {
+      "expected": [
+        "s ɜː",
+        "s ɚ"
+      ],
+      "confusable": [
+        "s ɑː",
+        "ʃ ɜː",
+        "s iː",
+        "ɜː",
+        "s ɔː",
+        "s ɛ",
+        "s",
+        "ɚ",
+        "ʃ ɚ",
+        "ɜ",
+        "s ɑ",
+        "s ɔ",
+        "s ɛː",
+        "ʃ ɜ"
+      ],
+      "expected_basis": {
+        "s ɜː": "word list [ sə: ]",
+        "s ɚ": "word list [ sə: ]"
+      },
+      "expected_stress": {
+        "s ɜː": [
+          1
+        ],
+        "s ɚ": [
+          1
+        ]
+      }
+    },
+    "cloakroom": {
+      "expected": [
+        "k l oʊ k ɹ uː m",
+        "k l əʊ k ɹ uː m",
+        "k l oʊ k ɹ ʊ m"
+      ],
+      "confusable": [
+        "k oʊ k ɹ uː m",
+        "k l ɔː k ɹ uː m",
+        "k l oʊ ɡ ɹ uː m",
+        "l oʊ k ɹ uː m",
+        "k l uː k ɹ uː m",
+        "k l ʊ k ɹ uː m",
+        "k l ʌ k ɹ uː m",
+        "k l oʊ ɹ uː m",
+        "k l oʊ k uː m",
+        "k l oʊ k ɹ oʊ m",
+        "k l oʊ k ɹ ʌ m",
+        "k l oʊ k ɹ iː m",
+        "k l oʊ k ɹ uː",
+        "k l oʊ k ɹ uː n",
+        "ɡ l oʊ k ɹ uː m",
+        "l əʊ k ɹ uː m",
+        "k əʊ k ɹ uː m",
+        "k l əʊ ɹ uː m",
+        "k l əʊ k uː m",
+        "k l əʊ k ɹ ʊ m",
+        "k l əʊ k ɹ oʊ m",
+        "k l əʊ k ɹ ʌ m",
+        "k l əʊ k ɹ iː m",
+        "k l əʊ k ɹ uː",
+        "k l əʊ k ɹ uː n",
+        "ɡ l əʊ k ɹ uː m",
+        "l oʊ k ɹ ʊ m",
+        "k oʊ k ɹ ʊ m",
+        "k l uː k ɹ ʊ m",
+        "k l ʊ k ɹ ʊ m",
+        "k l ʌ k ɹ ʊ m",
+        "k l ɔː k ɹ ʊ m",
+        "k l oʊ ɹ ʊ m",
+        "k l oʊ k ʊ m",
+        "k l oʊ k ɹ ʊ",
+        "k l oʊ k ɹ ʊ n",
+        "ɡ l oʊ k ɹ ʊ m",
+        "l oʊ k ɹ u m",
+        "l oʊ k ɹ ʉ m",
+        "k oʊ k ɹ u m",
+        "k oʊ k ɹ ʉ m",
+        "k l uː k ɹ u m",
+        "k l uː k ɹ ʉ m",
+        "k l u k ɹ uː m",
+        "k l u k ɹ u m",
+        "k l u k ɹ ʉ m",
+        "k l ʉ k ɹ uː m",
+        "k l ʉ k ɹ u m",
+        "k l ʉ k ɹ ʉ m",
+        "k l ʊ k ɹ u m",
+        "k l ʊ k ɹ ʉ m",
+        "k l ʊː k ɹ uː m",
+        "k l ʊː k ɹ u m",
+        "k l ʊː k ɹ ʉ m",
+        "k l ʌ k ɹ u m",
+        "k l ʌ k ɹ ʉ m",
+        "k l ɔː k ɹ u m",
+        "k l ɔː k ɹ ʉ m",
+        "k l ɔ k ɹ uː m",
+        "k l ɔ k ɹ u m",
+        "k l ɔ k ɹ ʉ m",
+        "k l oʊ ɹ u m",
+        "k l oʊ ɹ ʉ m",
+        "k l oʊ k u m",
+        "k l oʊ k ʉ m",
+        "k l oʊ k ɹ i m",
+        "k l oʊ k ɹ u",
+        "k l oʊ k ɹ ʉ",
+        "k l oʊ k ɹ u n",
+        "k l oʊ k ɹ ʉ n",
+        "ɡ l oʊ k ɹ u m",
+        "ɡ l oʊ k ɹ ʉ m",
+        "l əʊ k ɹ u m",
+        "l əʊ k ɹ ʉ m",
+        "k əʊ k ɹ u m",
+        "k əʊ k ɹ ʉ m",
+        "k l əʊ ɹ u m",
+        "k l əʊ ɹ ʉ m",
+        "k l əʊ k u m",
+        "k l əʊ k ʉ m",
+        "k l əʊ k ɹ ʊː m",
+        "k l əʊ k ɹ i m",
+        "k l əʊ k ɹ u",
+        "k l əʊ k ɹ ʉ",
+        "k l əʊ k ɹ u n",
+        "k l əʊ k ɹ ʉ n",
+        "ɡ l əʊ k ɹ u m",
+        "ɡ l əʊ k ɹ ʉ m",
+        "l oʊ k ɹ ʊː m",
+        "k oʊ k ɹ ʊː m",
+        "k l uː k ɹ ʊː m",
+        "k l u k ɹ ʊ m",
+        "k l u k ɹ ʊː m",
+        "k l ʉ k ɹ ʊ m",
+        "k l ʉ k ɹ ʊː m",
+        "k l ʊ k ɹ ʊː m",
+        "k l ʊː k ɹ ʊ m",
+        "k l ʊː k ɹ ʊː m",
+        "k l ʌ k ɹ ʊː m",
+        "k l ɔː k ɹ ʊː m",
+        "k l ɔ k ɹ ʊ m",
+        "k l ɔ k ɹ ʊː m",
+        "k l oʊ ɹ ʊː m",
+        "k l oʊ k ʊː m",
+        "k l oʊ k ɹ ʊː",
+        "k l oʊ k ɹ ʊː n",
+        "ɡ l oʊ k ɹ ʊː m"
+      ],
+      "expected_basis": {
+        "k l oʊ k ɹ uː m": "word list [ 'kləukru:m ]",
+        "k l əʊ k ɹ uː m": "word list [ 'kləukru:m ]",
+        "k l oʊ k ɹ ʊ m": "Oxford Learner's Dictionaries BrE /ˈkləʊkruːm, ˈkləʊkrʊm/ https://www.oxfordlearnersdictionaries.com/definition/english/cloakroom"
+      },
+      "expected_stress": {
+        "k l oʊ k ɹ uː m": [
+          2
+        ],
+        "k l əʊ k ɹ uː m": [
+          2
+        ],
+        "k l oʊ k ɹ ʊ m": [
+          2
+        ]
+      }
+    }
+  },
+  "vowel_rules": {
+    "here": {
+      "kind": "rhotic_ending",
+      "sequence": "x i5 ɚ",
+      "vowel": "i5",
+      "reference": {
+        "clips": [
+          {
+            "file": "voices/uploaded-teacher-20261207/calibration/audio/842e088cc9ed37e8d4b576881b3312e6ede4701f85b3c5d279efea7340413dc3.wav",
+            "sha256": "842e088cc9ed37e8d4b576881b3312e6ede4701f85b3c5d279efea7340413dc3",
+            "sequence": "m iː",
+            "vowel": "iː",
+            "to_clip_end": true,
+            "rhotic": false,
+            "front_vowel": true,
+            "f2_drop_hz": 84.3,
+            "f3_drop_hz": 166.6,
+            "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+          },
+          {
+            "file": "voices/uploaded-teacher-20261207/calibration/audio/ed46c9ac688b2cf4ab14161ed874bf548ba8cb88ff0740eeab5d5cd83326a38b.wav",
+            "sha256": "ed46c9ac688b2cf4ab14161ed874bf548ba8cb88ff0740eeab5d5cd83326a38b",
+            "sequence": "m iː",
+            "vowel": "iː",
+            "to_clip_end": true,
+            "rhotic": false,
+            "front_vowel": true,
+            "f2_drop_hz": 91.4,
+            "f3_drop_hz": 183.1,
+            "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+          },
+          {
+            "file": "voices/uploaded-teacher-20261207/calibration/audio/d8845c99a172c758933aaf3d31b0ae3a099d09cfa09c1dfd65c219e24bd45426.wav",
+            "sha256": "d8845c99a172c758933aaf3d31b0ae3a099d09cfa09c1dfd65c219e24bd45426",
+            "sequence": "j ɔːɹ",
+            "vowel": "ɔːɹ",
+            "to_clip_end": true,
+            "rhotic": true,
+            "front_vowel": false,
+            "f2_drop_hz": -661.3,
+            "f3_drop_hz": 726.4,
+            "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+          },
+          {
+            "file": "voices/uploaded-teacher-20261207/calibration/audio/34c226b8f927f7ca4ddc8ef57a10ae1db18d88d972118f453fc458bf8e25ca30.wav",
+            "sha256": "34c226b8f927f7ca4ddc8ef57a10ae1db18d88d972118f453fc458bf8e25ca30",
+            "sequence": "j ɔːɹ",
+            "vowel": "ɔːɹ",
+            "to_clip_end": true,
+            "rhotic": true,
+            "front_vowel": false,
+            "f2_drop_hz": -659.6,
+            "f3_drop_hz": 747.5,
+            "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+          },
+          {
+            "file": "voices/uploaded-teacher-20261207/calibration/audio/2f6ea2f8caf32cba6dedc6508e9d06d56634b5ae55f68116969284facb41e6bb.wav",
+            "sha256": "2f6ea2f8caf32cba6dedc6508e9d06d56634b5ae55f68116969284facb41e6bb",
+            "sequence": "k ɑːɹ",
+            "vowel": "ɑːɹ",
+            "to_clip_end": true,
+            "rhotic": true,
+            "front_vowel": false,
+            "f2_drop_hz": -444.0,
+            "f3_drop_hz": 924.6,
+            "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+          },
+          {
+            "file": "voices/uploaded-teacher-20261207/calibration/audio/35734a4bed32d891d2a02632a1f4eabe9f3e9e3cac6d27b8708e5ee99219cabc.wav",
+            "sha256": "35734a4bed32d891d2a02632a1f4eabe9f3e9e3cac6d27b8708e5ee99219cabc",
+            "sequence": "k ɑːɹ",
+            "vowel": "ɑːɹ",
+            "to_clip_end": true,
+            "rhotic": true,
+            "front_vowel": false,
+            "f2_drop_hz": -443.6,
+            "f3_drop_hz": 925.3,
+            "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+          },
+          {
+            "file": "voices/uploaded-teacher-20261207/calibration/audio/df8566c29caedeb3888c4f2a6b2885c53dea48154eaa2a01bdc160fc90d4441c.wav",
+            "sha256": "df8566c29caedeb3888c4f2a6b2885c53dea48154eaa2a01bdc160fc90d4441c",
+            "sequence": "p l iː z",
+            "vowel": "iː",
+            "to_clip_end": false,
+            "rhotic": false,
+            "front_vowel": true,
+            "f2_drop_hz": 638.4,
+            "f3_drop_hz": 65.6,
+            "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+          },
+          {
+            "file": "voices/uploaded-teacher-20261207/calibration/audio/22faabd2f1db5d1fe7325957f5212eec9b9eeffdeca0ccc4662becf9317e1841.wav",
+            "sha256": "22faabd2f1db5d1fe7325957f5212eec9b9eeffdeca0ccc4662becf9317e1841",
+            "sequence": "p l iː z",
+            "vowel": "iː",
+            "to_clip_end": false,
+            "rhotic": false,
+            "front_vowel": true,
+            "f2_drop_hz": 594.4,
+            "f3_drop_hz": 26.8,
+            "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+          },
+          {
+            "file": "voices/uploaded-teacher-20261207/calibration/audio/ef30f7ff5f692667d6d761a03f1f58a792592efd5b9c3f249fa9b8b642307167.wav",
+            "sha256": "ef30f7ff5f692667d6d761a03f1f58a792592efd5b9c3f249fa9b8b642307167",
+            "sequence": "æ t m ə s f ɪɹ",
+            "vowel": "ɪɹ",
+            "to_clip_end": true,
+            "rhotic": true,
+            "front_vowel": true,
+            "f2_drop_hz": 684.6,
+            "f3_drop_hz": 675.2,
+            "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+          },
+          {
+            "file": "voices/uploaded-teacher-20261207/calibration/audio/b7b89cbbb4ceeb46cd64d74dd9bc269fe2a10dd66ff878c63f2f48ebfd0f06e5.wav",
+            "sha256": "b7b89cbbb4ceeb46cd64d74dd9bc269fe2a10dd66ff878c63f2f48ebfd0f06e5",
+            "sequence": "æ t m ə s f ɪɹ",
+            "vowel": "ɪɹ",
+            "to_clip_end": true,
+            "rhotic": true,
+            "front_vowel": true,
+            "f2_drop_hz": 673.8,
+            "f3_drop_hz": 697.3,
+            "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+          },
+          {
+            "file": "voices/uploaded-teacher-20261207/calibration/audio/adc366e51fe8d7ded3c5a94b62acbd792f1610379bdf73c2d24bc34eb8ada556.wav",
+            "sha256": "adc366e51fe8d7ded3c5a94b62acbd792f1610379bdf73c2d24bc34eb8ada556",
+            "sequence": "f ɪɹ",
+            "vowel": "ɪɹ",
+            "to_clip_end": true,
+            "rhotic": true,
+            "front_vowel": true,
+            "f2_drop_hz": 1014.6,
+            "f3_drop_hz": 1209.5,
+            "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+          }
+        ]
+      },
+      "min_f3_drop_hz": 400,
+      "min_f2_drop_hz": 400,
+      "measure": "from the vowel's CTC onset to the clip end (please: to the z onset); drop = first-third median minus last-third median of voiced frames; F3 must lie between F2 + 300 Hz and 4000 Hz. End-of-glide F3 reads 2089 Hz for your and 2394 / 2400 Hz for here",
+      "thresholds": "min_f3_drop_hz 400 lies between the largest plain /iː/ F3 drop (211 Hz, me) and the smallest rhotic drop (675 Hz, atmosphere). min_f2_drop_hz 400 is about the midpoint of the plain /iː/ drop of me (114 Hz) and the smallest front rhotic drop (674 Hz, atmosphere); please (654 Hz) is not used for F2 because its span ends at the z transition. F3 must separate every reference; F2 is checked only on front rhotic references. bee and fear normal are not references: their onset F3 is above 4000 Hz and cannot be read"
+    }
+  }
+}

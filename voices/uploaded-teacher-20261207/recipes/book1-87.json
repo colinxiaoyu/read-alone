@@ -1,0 +1,417 @@
+{
+  "book": 1,
+  "lesson": 87,
+  "review_rules": 2,
+  "title": "A car crash",
+  "seed_base": 108700,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {},
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-87/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-87/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "attendant": {
+      "expected": [
+        "ə t ɛ n d ə n t"
+      ],
+      "confusable": [
+        "ɔ t ɛ n d ə n t",
+        "ɔː t ɛ n d ə n t",
+        "ɑ t ɛ n d ə n t",
+        "æ t ɛ n d ə n t",
+        "oʊ t ɛ n d ə n t",
+        "ə ɛ n d ə n t",
+        "ə t æ n d ə n t",
+        "ə t ɪ n d ə n t",
+        "ə t eɪ n d ə n t",
+        "ə t ɛ d ə n t",
+        "ə t ɛ n ə n t",
+        "ə t ɛ n d ɔ n t",
+        "ə t ɛ n d ɔː n t",
+        "ə t ɛ n d ɑ n t",
+        "ə t ɛ n d æ n t",
+        "ə t ɛ n d oʊ n t",
+        "ə t ɛ n d ə t",
+        "ə t ɛ n d ə n",
+        "eɪ t ɛ n d ə n t",
+        "t ɛ n d ə n t",
+        "ə t ɛ n d ə n d",
+        "ɔː t ɛː n d ə n t",
+        "ɔ t ɛː n d ə n t",
+        "ɑː t ɛ n d ə n t",
+        "ɑː t ɛː n d ə n t",
+        "ɑ t ɛː n d ə n t",
+        "æ t ɛː n d ə n t",
+        "æː t ɛ n d ə n t",
+        "æː t ɛː n d ə n t",
+        "oʊ t ɛː n d ə n t",
+        "ə ɛː n d ə n t",
+        "ə t æː n d ə n t",
+        "ə t ɪː n d ə n t",
+        "ə t ɛː d ə n t",
+        "ə t ɛː n ə n t",
+        "ə t ɛː n d ɔː n t",
+        "ə t ɛː n d ɔ n t",
+        "ə t ɛ n d ɑː n t",
+        "ə t ɛː n d ɑː n t",
+        "ə t ɛː n d ɑ n t",
+        "ə t ɛ n d æː n t",
+        "ə t ɛː n d æ n t",
+        "ə t ɛː n d æː n t",
+        "ə t ɛː n d oʊ n t",
+        "ə t ɛː n d ə t",
+        "ə t ɛː n d ə n",
+        "eɪ t ɛː n d ə n t",
+        "t ɛː n d ə n t",
+        "ə t ɛː n d ə n d"
+      ],
+      "expected_basis": {
+        "ə t ɛ n d ə n t": "word list [ ə'tendənt ]"
+      },
+      "expected_stress": {
+        "ə t ɛ n d ə n t": [
+          2
+        ]
+      }
+    },
+    "bring": {
+      "expected": [
+        "b ɹ ɪ ŋ"
+      ],
+      "confusable": [
+        "ɹ ɪ ŋ",
+        "b ɪ ŋ",
+        "b ɹ iː ŋ",
+        "b ɹ eɪ ŋ",
+        "b ɹ ɛ ŋ",
+        "b ɹ ɪ",
+        "b ɹ ɪ n",
+        "p ɹ ɪ ŋ",
+        "b ɹ i ŋ",
+        "ɹ ɪː ŋ",
+        "b ɪː ŋ",
+        "b ɹ ɛː ŋ",
+        "b ɹ ɪː",
+        "b ɹ ɪː n",
+        "p ɹ ɪː ŋ"
+      ],
+      "expected_basis": {
+        "b ɹ ɪ ŋ": "word list [ briŋ ]"
+      },
+      "expected_stress": {
+        "b ɹ ɪ ŋ": [
+          2
+        ]
+      }
+    },
+    "garage": {
+      "expected": [
+        "ɡ æ ɹ ɑː ʒ",
+        "ɡ æ ɹ ɑːɹ ʒ"
+      ],
+      "confusable": [
+        "æ ɹ ɑː ʒ",
+        "ɡ ɛ ɹ ɑː ʒ",
+        "ɡ ʌ ɹ ɑː ʒ",
+        "ɡ ɑː ɹ ɑː ʒ",
+        "ɡ ə ɹ ɑː ʒ",
+        "ɡ æ ɑː ʒ",
+        "ɡ æ ɹ ʌ ʒ",
+        "ɡ æ ɹ æ ʒ",
+        "ɡ æ ɹ ɔː ʒ",
+        "ɡ æ ɹ ɑː",
+        "ɡ æ ɹ ɑː ʃ",
+        "k æ ɹ ɑː ʒ",
+        "æ ɹ ɑːɹ ʒ",
+        "ɡ ɛ ɹ ɑːɹ ʒ",
+        "ɡ ʌ ɹ ɑːɹ ʒ",
+        "ɡ ɑː ɹ ɑːɹ ʒ",
+        "ɡ ə ɹ ɑːɹ ʒ",
+        "ɡ æ ɑːɹ ʒ",
+        "ɡ æ ɹ ɑːɹ",
+        "ɡ æ ɹ ɑːɹ ʃ",
+        "k æ ɹ ɑːɹ ʒ",
+        "æ ɹ ɑ ʒ",
+        "æː ɹ ɑː ʒ",
+        "æː ɹ ɑ ʒ",
+        "ɡ ɛ ɹ ɑ ʒ",
+        "ɡ ɛː ɹ ɑː ʒ",
+        "ɡ ɛː ɹ ɑ ʒ",
+        "ɡ ʌ ɹ ɑ ʒ",
+        "ɡ ɑː ɹ ɑ ʒ",
+        "ɡ ɑ ɹ ɑː ʒ",
+        "ɡ ɑ ɹ ɑ ʒ",
+        "ɡ ə ɹ ɑ ʒ",
+        "ɡ æ ɑ ʒ",
+        "ɡ æː ɑː ʒ",
+        "ɡ æː ɑ ʒ",
+        "ɡ æː ɹ ʌ ʒ",
+        "ɡ æ ɹ æː ʒ",
+        "ɡ æː ɹ æ ʒ",
+        "ɡ æː ɹ æː ʒ",
+        "ɡ æ ɹ ɔ ʒ",
+        "ɡ æː ɹ ɔː ʒ",
+        "ɡ æː ɹ ɔ ʒ",
+        "ɡ æ ɹ ɑ",
+        "ɡ æː ɹ ɑː",
+        "ɡ æː ɹ ɑ",
+        "ɡ æ ɹ ɑ ʃ",
+        "ɡ æː ɹ ɑː ʃ",
+        "ɡ æː ɹ ɑ ʃ",
+        "k æ ɹ ɑ ʒ",
+        "k æː ɹ ɑː ʒ",
+        "k æː ɹ ɑ ʒ",
+        "æː ɹ ɑːɹ ʒ",
+        "ɡ ɛː ɹ ɑːɹ ʒ",
+        "ɡ ɑ ɹ ɑːɹ ʒ",
+        "ɡ æː ɑːɹ ʒ",
+        "ɡ æː ɹ ɑːɹ",
+        "ɡ æː ɹ ɑːɹ ʃ",
+        "k æː ɹ ɑːɹ ʒ"
+      ],
+      "expected_basis": {
+        "ɡ æ ɹ ɑː ʒ": "word list [ 'gærɑ:ʒ ]",
+        "ɡ æ ɹ ɑːɹ ʒ": "word list [ 'gærɑ:ʒ ]"
+      },
+      "expected_stress": {
+        "ɡ æ ɹ ɑː ʒ": [
+          1
+        ],
+        "ɡ æ ɹ ɑːɹ ʒ": [
+          1
+        ]
+      }
+    },
+    "crash": {
+      "expected": [
+        "k ɹ æ ʃ"
+      ],
+      "confusable": [
+        "ɹ æ ʃ",
+        "k æ ʃ",
+        "k ɹ ɛ ʃ",
+        "k ɹ ʌ ʃ",
+        "k ɹ ɑː ʃ",
+        "k ɹ ə ʃ",
+        "k ɹ æ",
+        "ɡ ɹ æ ʃ",
+        "ɹ æː ʃ",
+        "k æː ʃ",
+        "k ɹ ɛː ʃ",
+        "k ɹ ɑ ʃ",
+        "k ɹ æː",
+        "ɡ ɹ æː ʃ"
+      ],
+      "expected_basis": {
+        "k ɹ æ ʃ": "word list [ kræʃ ]"
+      },
+      "expected_stress": {
+        "k ɹ æ ʃ": [
+          2
+        ]
+      }
+    },
+    "lamp-post": {
+      "expected": [
+        "l æ m p p oʊ s t",
+        "l æ m p p əʊ s t"
+      ],
+      "confusable": [
+        "æ m p p oʊ s t",
+        "l ɛ m p p oʊ s t",
+        "l ʌ m p p oʊ s t",
+        "l ɑː m p p oʊ s t",
+        "l ə m p p oʊ s t",
+        "l æ p p oʊ s t",
+        "l æ m p oʊ s t",
+        "l æ m p p uː s t",
+        "l æ m p p ʊ s t",
+        "l æ m p p ʌ s t",
+        "l æ m p p ɔː s t",
+        "l æ m p p oʊ t",
+        "l æ m p p oʊ s",
+        "l æ m p p oʊ s d",
+        "n æ m p p oʊ s t",
+        "æ m p p əʊ s t",
+        "l ɛ m p p əʊ s t",
+        "l ʌ m p p əʊ s t",
+        "l ɑː m p p əʊ s t",
+        "l ə m p p əʊ s t",
+        "l æ p p əʊ s t",
+        "l æ m p əʊ s t",
+        "l æ m p p əʊ t",
+        "l æ m p p əʊ s",
+        "l æ m p p əʊ s d",
+        "n æ m p p əʊ s t",
+        "æː m p p oʊ s t",
+        "l ɛː m p p oʊ s t",
+        "l ɑ m p p oʊ s t",
+        "l æː p p oʊ s t",
+        "l æː m p oʊ s t",
+        "l æ m p p u s t",
+        "l æ m p p ʉ s t",
+        "l æː m p p uː s t",
+        "l æː m p p u s t",
+        "l æː m p p ʉ s t",
+        "l æ m p p ʊː s t",
+        "l æː m p p ʊ s t",
+        "l æː m p p ʊː s t",
+        "l æː m p p ʌ s t",
+        "l æ m p p ɔ s t",
+        "l æː m p p ɔː s t",
+        "l æː m p p ɔ s t",
+        "l æː m p p oʊ t",
+        "l æː m p p oʊ s",
+        "l æː m p p oʊ s d",
+        "n æː m p p oʊ s t",
+        "æː m p p əʊ s t",
+        "l ɛː m p p əʊ s t",
+        "l ɑ m p p əʊ s t",
+        "l æː p p əʊ s t",
+        "l æː m p əʊ s t",
+        "l æː m p p əʊ t",
+        "l æː m p p əʊ s",
+        "l æː m p p əʊ s d",
+        "n æː m p p əʊ s t"
+      ],
+      "expected_basis": {
+        "l æ m p p oʊ s t": "word list [ læmp pəust ]",
+        "l æ m p p əʊ s t": "word list [ læmp pəust ]"
+      },
+      "expected_stress": {
+        "l æ m p p oʊ s t": [
+          1,
+          5
+        ],
+        "l æ m p p əʊ s t": [
+          1,
+          5
+        ]
+      }
+    },
+    "repair": {
+      "expected": [
+        "ɹ ɪ p ɛɹ",
+        "ɹ ɪ p eə",
+        "ɹ ə p ɛɹ",
+        "ɹ ə p eə"
+      ],
+      "confusable": [
+        "ɪ p ɛɹ",
+        "ɹ iː p ɛɹ",
+        "ɹ eɪ p ɛɹ",
+        "ɹ ɪ ɛɹ",
+        "ɹ ɪ p ɪɹ",
+        "ɹ ɪ p æ",
+        "ɹ ɪ p ɛ",
+        "ɹ ɪ p",
+        "l ɪ p ɛɹ",
+        "ɪ p eə",
+        "ɹ iː p eə",
+        "ɹ eɪ p eə",
+        "ɹ ɪ eə",
+        "l ɪ p eə",
+        "ə p ɛɹ",
+        "ɹ ɔ p ɛɹ",
+        "ɹ ɔː p ɛɹ",
+        "ɹ ɑ p ɛɹ",
+        "ɹ æ p ɛɹ",
+        "ɹ oʊ p ɛɹ",
+        "ɹ ə ɛɹ",
+        "ɹ ə p ɪɹ",
+        "ɹ ə p æ",
+        "ɹ ə p ɛ",
+        "ɹ ə p",
+        "l ə p ɛɹ",
+        "ə p eə",
+        "ɹ ɔ p eə",
+        "ɹ ɔː p eə",
+        "ɹ ɑ p eə",
+        "ɹ æ p eə",
+        "ɹ oʊ p eə",
+        "ɹ ə eə",
+        "l ə p eə",
+        "ɪː p ɛɹ",
+        "ɹ ɪː ɛɹ",
+        "ɹ ɪː p ɪɹ",
+        "ɹ ɪ p æː",
+        "ɹ ɪː p æ",
+        "ɹ ɪː p æː",
+        "ɹ ɪ p ɛː",
+        "ɹ ɪː p ɛ",
+        "ɹ ɪː p ɛː",
+        "ɹ ɪː p",
+        "l ɪː p ɛɹ",
+        "ɪː p eə",
+        "ɹ ɪː eə",
+        "l ɪː p eə",
+        "ɹ ɑː p ɛɹ",
+        "ɹ æː p ɛɹ",
+        "ɹ ə p æː",
+        "ɹ ə p ɛː",
+        "ɹ ɑː p eə",
+        "ɹ æː p eə"
+      ],
+      "expected_basis": {
+        "ɹ ɪ p ɛɹ": "word list [ ri'peə ]",
+        "ɹ ɪ p eə": "word list [ ri'peə ]",
+        "ɹ ə p ɛɹ": "word list [ ri'peə ]",
+        "ɹ ə p eə": "word list [ ri'peə ]"
+      },
+      "expected_stress": {
+        "ɹ ɪ p ɛɹ": [
+          3
+        ],
+        "ɹ ɪ p eə": [
+          3
+        ],
+        "ɹ ə p ɛɹ": [
+          3
+        ],
+        "ɹ ə p eə": [
+          3
+        ]
+      }
+    },
+    "try": {
+      "expected": [
+        "t ɹ aɪ"
+      ],
+      "confusable": [
+        "ɹ aɪ",
+        "t aɪ",
+        "t ɹ eɪ",
+        "t ɹ ɔɪ",
+        "t ɹ ɑː",
+        "t ɹ",
+        "d ɹ aɪ",
+        "t ɹ ɑ"
+      ],
+      "expected_basis": {
+        "t ɹ aɪ": "word list [ trai ]"
+      },
+      "expected_stress": {
+        "t ɹ aɪ": [
+          2
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {},
+    "target_sources": {
+      "attendant": "word list: [ ə'tendənt ]",
+      "bring": "word list: [ briŋ ]",
+      "garage": "word list: [ 'gærɑ:ʒ ]",
+      "crash": "word list: [ kræʃ ]",
+      "lamp-post": "word list: [ læmp pəust ]",
+      "repair": "word list: [ ri'peə ]",
+      "try": "word list: [ trai ]"
+    }
+  }
+}

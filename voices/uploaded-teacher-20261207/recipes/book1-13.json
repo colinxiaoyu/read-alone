@@ -1,0 +1,354 @@
+{
+  "book": 1,
+  "lesson": 13,
+  "review_rules": 2,
+  "title": "A new dress",
+  "seed_base": 101300,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {},
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-13/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-13/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "colour": {
+      "expected": [
+        "k ʌ l ə",
+        "k ʌ l ɚ"
+      ],
+      "confusable": [
+        "ʌ l ə",
+        "k ʊ l ə",
+        "k oʊ l ə",
+        "k ɑː l ə",
+        "k æ l ə",
+        "k ə l ə",
+        "k ʌ ə",
+        "k ʌ l ɔ",
+        "k ʌ l ɔː",
+        "k ʌ l ɑ",
+        "k ʌ l æ",
+        "k ʌ l oʊ",
+        "k ʌ l",
+        "ɡ ʌ l ə",
+        "ʌ l ɚ",
+        "k ʊ l ɚ",
+        "k oʊ l ɚ",
+        "k ɑː l ɚ",
+        "k æ l ɚ",
+        "k ə l ɚ",
+        "k ʌ ɚ",
+        "k ʌ l ɑː",
+        "ɡ ʌ l ɚ",
+        "k ʊː l ə",
+        "k ɑ l ə",
+        "k æː l ə",
+        "k ʌ l æː",
+        "k ʊː l ɚ",
+        "k ɑ l ɚ",
+        "k æː l ɚ"
+      ],
+      "expected_basis": {
+        "k ʌ l ə": "word list [ 'kʌlə ]",
+        "k ʌ l ɚ": "word list [ 'kʌlə ]"
+      },
+      "expected_stress": {
+        "k ʌ l ə": [
+          1
+        ],
+        "k ʌ l ɚ": [
+          1
+        ]
+      }
+    },
+    "green": {
+      "expected": [
+        "ɡ ɹ iː n"
+      ],
+      "confusable": [
+        "ɹ iː n",
+        "ɡ iː n",
+        "ɡ ɹ ɪ n",
+        "ɡ ɹ eɪ n",
+        "ɡ ɹ ɛ n",
+        "ɡ ɹ iː",
+        "ɡ ɹ iː ŋ",
+        "k ɹ iː n",
+        "ɹ i n",
+        "ɡ i n",
+        "ɡ ɹ ɪː n",
+        "ɡ ɹ ɛː n",
+        "ɡ ɹ i",
+        "ɡ ɹ i ŋ",
+        "k ɹ i n"
+      ],
+      "expected_basis": {
+        "ɡ ɹ iː n": "word list [ gri:n ]"
+      },
+      "expected_stress": {
+        "ɡ ɹ iː n": [
+          2
+        ]
+      }
+    },
+    "come": {
+      "expected": [
+        "k ʌ m"
+      ],
+      "confusable": [
+        "ʌ m",
+        "k ʊ m",
+        "k oʊ m",
+        "k ɑː m",
+        "k æ m",
+        "k ə m",
+        "k ʌ",
+        "k ʌ n",
+        "ɡ ʌ m",
+        "k ʊː m",
+        "k ɑ m",
+        "k æː m"
+      ],
+      "expected_basis": {
+        "k ʌ m": "word list [ kʌm ]"
+      },
+      "expected_stress": {
+        "k ʌ m": [
+          1
+        ]
+      }
+    },
+    "upstairs": {
+      "expected": [
+        "ʌ p s t ɛɹ z",
+        "ʌ p s t eə z"
+      ],
+      "confusable": [
+        "ʊ p s t ɛɹ z",
+        "oʊ p s t ɛɹ z",
+        "ɑː p s t ɛɹ z",
+        "æ p s t ɛɹ z",
+        "ʌ s t ɛɹ z",
+        "ʌ p t ɛɹ z",
+        "ʌ p s ɛɹ z",
+        "ʌ p s t ɪɹ z",
+        "ʌ p s t æ z",
+        "ʌ p s t ɛ z",
+        "ʌ p s t ɛɹ",
+        "p s t ɛɹ z",
+        "ʌ p s t ɛɹ s",
+        "ʊ p s t eə z",
+        "oʊ p s t eə z",
+        "ɑː p s t eə z",
+        "æ p s t eə z",
+        "ʌ s t eə z",
+        "ʌ p t eə z",
+        "ʌ p s eə z",
+        "ʌ p s t eə",
+        "p s t eə z",
+        "ʌ p s t eə s",
+        "ʊː p s t ɛɹ z",
+        "ɑ p s t ɛɹ z",
+        "æː p s t ɛɹ z",
+        "ʌ p s t æː z",
+        "ʌ p s t ɛː z",
+        "ʊː p s t eə z",
+        "ɑ p s t eə z",
+        "æː p s t eə z"
+      ],
+      "expected_basis": {
+        "ʌ p s t ɛɹ z": "word list [ ˌʌp'steəz ]",
+        "ʌ p s t eə z": "word list [ ˌʌp'steəz ]"
+      },
+      "expected_stress": {
+        "ʌ p s t ɛɹ z": [
+          4
+        ],
+        "ʌ p s t eə z": [
+          4
+        ]
+      }
+    },
+    "smart": {
+      "expected": [
+        "s m ɑː t",
+        "s m ɑːɹ t"
+      ],
+      "confusable": [
+        "m ɑː t",
+        "s ɑː t",
+        "s m ʌ t",
+        "s m æ t",
+        "s m ɔː t",
+        "s m ɑː",
+        "s m ɑː d",
+        "ʃ m ɑː t",
+        "m ɑːɹ t",
+        "s ɑːɹ t",
+        "s m ɑːɹ",
+        "s m ɑːɹ d",
+        "ʃ m ɑːɹ t",
+        "m ɑ t",
+        "s ɑ t",
+        "s m æː t",
+        "s m ɔ t",
+        "s m ɑ",
+        "s m ɑ d",
+        "ʃ m ɑ t"
+      ],
+      "expected_basis": {
+        "s m ɑː t": "word list [ smɑ:t ]",
+        "s m ɑːɹ t": "word list [ smɑ:t ]"
+      },
+      "expected_stress": {
+        "s m ɑː t": [
+          2
+        ],
+        "s m ɑːɹ t": [
+          2
+        ]
+      }
+    },
+    "hat": {
+      "expected": [
+        "h æ t"
+      ],
+      "confusable": [
+        "æ t",
+        "h ɛ t",
+        "h ʌ t",
+        "h ɑː t",
+        "h ə t",
+        "h æ",
+        "h æ d",
+        "æː t",
+        "h ɛː t",
+        "h ɑ t",
+        "h æː",
+        "h æː d"
+      ],
+      "expected_basis": {
+        "h æ t": "word list [ hæt ]"
+      },
+      "expected_stress": {
+        "h æ t": [
+          1
+        ]
+      }
+    },
+    "same": {
+      "expected": [
+        "s eɪ m"
+      ],
+      "confusable": [
+        "eɪ m",
+        "s iː m",
+        "s ɪ m",
+        "s ɛ m",
+        "s aɪ m",
+        "s eɪ",
+        "s eɪ n",
+        "ʃ eɪ m",
+        "s i m",
+        "s ɪː m",
+        "s ɛː m"
+      ],
+      "expected_basis": {
+        "s eɪ m": "word list [ seim ]"
+      },
+      "expected_stress": {
+        "s eɪ m": [
+          1
+        ]
+      }
+    },
+    "lovely": {
+      "expected": [
+        "l ʌ v l i",
+        "l ʌ v l ɪ"
+      ],
+      "confusable": [
+        "ʌ v l i",
+        "l ʊ v l i",
+        "l oʊ v l i",
+        "l ɑː v l i",
+        "l æ v l i",
+        "l ə v l i",
+        "l ʌ l i",
+        "l ʌ v i",
+        "l ʌ v l eɪ",
+        "l ʌ v l",
+        "n ʌ v l i",
+        "ʌ v l ɪ",
+        "l ʊ v l ɪ",
+        "l oʊ v l ɪ",
+        "l ɑː v l ɪ",
+        "l æ v l ɪ",
+        "l ə v l ɪ",
+        "l ʌ l ɪ",
+        "l ʌ v ɪ",
+        "l ʌ v l iː",
+        "n ʌ v l ɪ",
+        "ʌ v l iː",
+        "l ʊ v l iː",
+        "l ʊː v l iː",
+        "l ʊː v l i",
+        "l oʊ v l iː",
+        "l ɑː v l iː",
+        "l ɑ v l iː",
+        "l ɑ v l i",
+        "l æ v l iː",
+        "l æː v l iː",
+        "l æː v l i",
+        "l ə v l iː",
+        "l ʌ l iː",
+        "l ʌ v iː",
+        "n ʌ v l iː",
+        "ʌ v l ɪː",
+        "l ʊ v l ɪː",
+        "l ʊː v l ɪ",
+        "l ʊː v l ɪː",
+        "l oʊ v l ɪː",
+        "l ɑː v l ɪː",
+        "l ɑ v l ɪ",
+        "l ɑ v l ɪː",
+        "l æ v l ɪː",
+        "l æː v l ɪ",
+        "l æː v l ɪː",
+        "l ə v l ɪː",
+        "l ʌ l ɪː",
+        "l ʌ v ɪː",
+        "n ʌ v l ɪː"
+      ],
+      "expected_basis": {
+        "l ʌ v l i": "word list [ 'lʌvli ]",
+        "l ʌ v l ɪ": "word list [ 'lʌvli ]"
+      },
+      "expected_stress": {
+        "l ʌ v l i": [
+          1
+        ],
+        "l ʌ v l ɪ": [
+          1
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {},
+    "target_sources": {
+      "colour": "word list: [ 'kʌlə ]",
+      "green": "word list: [ gri:n ]",
+      "come": "word list: [ kʌm ]",
+      "upstairs": "word list: [ ˌʌp'steəz ]",
+      "smart": "word list: [ smɑ:t ]",
+      "hat": "word list: [ hæt ]",
+      "same": "word list: [ seim ]",
+      "lovely": "word list: [ 'lʌvli ]"
+    }
+  }
+}

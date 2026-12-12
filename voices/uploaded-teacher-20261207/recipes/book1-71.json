@@ -1,0 +1,507 @@
+{
+  "book": 1,
+  "lesson": 71,
+  "review_rules": 2,
+  "title": "He's awful!",
+  "seed_base": 107100,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {
+    "telephone": "动词，名词，打电话。",
+    "phone": "名词，电话。"
+  },
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-71/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-71/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "awful": {
+      "expected": [
+        "ɔː f ʊ l"
+      ],
+      "confusable": [
+        "oʊ f ʊ l",
+        "ɑː f ʊ l",
+        "ɔ f ʊ l",
+        "ɔː ʊ l",
+        "ɔː f uː l",
+        "ɔː f oʊ l",
+        "ɔː f ʌ l",
+        "ɔː f ʊ",
+        "ə f ʊ l",
+        "f ʊ l",
+        "ɔː f ʊ n",
+        "oʊ f ʊː l",
+        "ɑː f ʊː l",
+        "ɑ f ʊ l",
+        "ɑ f ʊː l",
+        "ɔː ʊː l",
+        "ɔ ʊ l",
+        "ɔ ʊː l",
+        "ɔː f u l",
+        "ɔː f ʉ l",
+        "ɔ f uː l",
+        "ɔ f u l",
+        "ɔ f ʉ l",
+        "ɔ f oʊ l",
+        "ɔ f ʌ l",
+        "ɔː f ʊː",
+        "ɔ f ʊ",
+        "ɔ f ʊː",
+        "ə f ʊː l",
+        "f ʊː l",
+        "ɔː f ʊː n",
+        "ɔ f ʊ n",
+        "ɔ f ʊː n"
+      ],
+      "expected_basis": {
+        "ɔː f ʊ l": "word list [ 'ɔ:ful ]"
+      },
+      "expected_stress": {
+        "ɔː f ʊ l": [
+          0
+        ]
+      }
+    },
+    "telephone": {
+      "expected": [
+        "t ɛ l ɪ f oʊ n",
+        "t ɛ l ɪ f əʊ n",
+        "t ɛ l ə f oʊ n",
+        "t ɛ l ə f əʊ n"
+      ],
+      "confusable": [
+        "ɛ l ɪ f oʊ n",
+        "t æ l ɪ f oʊ n",
+        "t ɪ l ɪ f oʊ n",
+        "t eɪ l ɪ f oʊ n",
+        "t ɛ ɪ f oʊ n",
+        "t ɛ l iː f oʊ n",
+        "t ɛ l eɪ f oʊ n",
+        "t ɛ l ɪ oʊ n",
+        "t ɛ l ɪ f uː n",
+        "t ɛ l ɪ f ʊ n",
+        "t ɛ l ɪ f ʌ n",
+        "t ɛ l ɪ f ɔː n",
+        "t ɛ l ɪ f oʊ",
+        "t ɛ l ɪ f oʊ ŋ",
+        "d ɛ l ɪ f oʊ n",
+        "ɛ l ɪ f əʊ n",
+        "t æ l ɪ f əʊ n",
+        "t ɪ l ɪ f əʊ n",
+        "t eɪ l ɪ f əʊ n",
+        "t ɛ ɪ f əʊ n",
+        "t ɛ l iː f əʊ n",
+        "t ɛ l eɪ f əʊ n",
+        "t ɛ l ɪ əʊ n",
+        "t ɛ l ɪ f əʊ",
+        "t ɛ l ɪ f əʊ ŋ",
+        "d ɛ l ɪ f əʊ n",
+        "ɛ l ə f oʊ n",
+        "t æ l ə f oʊ n",
+        "t ɪ l ə f oʊ n",
+        "t eɪ l ə f oʊ n",
+        "t ɛ ə f oʊ n",
+        "t ɛ l ɔ f oʊ n",
+        "t ɛ l ɔː f oʊ n",
+        "t ɛ l ɑ f oʊ n",
+        "t ɛ l æ f oʊ n",
+        "t ɛ l oʊ f oʊ n",
+        "t ɛ l ə oʊ n",
+        "t ɛ l ə f uː n",
+        "t ɛ l ə f ʊ n",
+        "t ɛ l ə f ʌ n",
+        "t ɛ l ə f ɔː n",
+        "t ɛ l ə f oʊ",
+        "t ɛ l ə f oʊ ŋ",
+        "d ɛ l ə f oʊ n",
+        "ɛ l ə f əʊ n",
+        "t æ l ə f əʊ n",
+        "t ɪ l ə f əʊ n",
+        "t eɪ l ə f əʊ n",
+        "t ɛ ə f əʊ n",
+        "t ɛ l ɔ f əʊ n",
+        "t ɛ l ɔː f əʊ n",
+        "t ɛ l ɑ f əʊ n",
+        "t ɛ l æ f əʊ n",
+        "t ɛ l oʊ f əʊ n",
+        "t ɛ l ə əʊ n",
+        "t ɛ l ə f əʊ",
+        "t ɛ l ə f əʊ ŋ",
+        "d ɛ l ə f əʊ n",
+        "ɛ l ɪː f oʊ n",
+        "ɛː l ɪ f oʊ n",
+        "ɛː l ɪː f oʊ n",
+        "t æ l ɪː f oʊ n",
+        "t æː l ɪ f oʊ n",
+        "t æː l ɪː f oʊ n",
+        "t ɪ l ɪː f oʊ n",
+        "t ɪː l ɪ f oʊ n",
+        "t ɪː l ɪː f oʊ n",
+        "t eɪ l ɪː f oʊ n",
+        "t ɛ ɪː f oʊ n",
+        "t ɛː ɪ f oʊ n",
+        "t ɛː ɪː f oʊ n",
+        "t ɛː l iː f oʊ n",
+        "t ɛː l i f oʊ n",
+        "t ɛː l eɪ f oʊ n",
+        "t ɛ l ɪː oʊ n",
+        "t ɛː l ɪ oʊ n",
+        "t ɛː l ɪː oʊ n",
+        "t ɛ l ɪ f u n",
+        "t ɛ l ɪ f ʉ n",
+        "t ɛ l ɪː f uː n",
+        "t ɛ l ɪː f u n",
+        "t ɛ l ɪː f ʉ n",
+        "t ɛː l ɪ f uː n",
+        "t ɛː l ɪ f u n",
+        "t ɛː l ɪ f ʉ n",
+        "t ɛː l ɪː f uː n",
+        "t ɛː l ɪː f u n",
+        "t ɛː l ɪː f ʉ n",
+        "t ɛ l ɪ f ʊː n",
+        "t ɛ l ɪː f ʊ n",
+        "t ɛ l ɪː f ʊː n",
+        "t ɛː l ɪ f ʊ n",
+        "t ɛː l ɪ f ʊː n",
+        "t ɛː l ɪː f ʊ n",
+        "t ɛː l ɪː f ʊː n",
+        "t ɛ l ɪː f ʌ n",
+        "t ɛː l ɪ f ʌ n",
+        "t ɛː l ɪː f ʌ n",
+        "t ɛ l ɪ f ɔ n",
+        "t ɛ l ɪː f ɔː n",
+        "t ɛ l ɪː f ɔ n",
+        "t ɛː l ɪ f ɔː n",
+        "t ɛː l ɪ f ɔ n",
+        "t ɛː l ɪː f ɔː n",
+        "t ɛː l ɪː f ɔ n",
+        "t ɛ l ɪː f oʊ",
+        "t ɛː l ɪ f oʊ",
+        "t ɛː l ɪː f oʊ",
+        "t ɛ l ɪː f oʊ ŋ",
+        "t ɛː l ɪ f oʊ ŋ",
+        "t ɛː l ɪː f oʊ ŋ",
+        "d ɛ l ɪː f oʊ n",
+        "d ɛː l ɪ f oʊ n",
+        "d ɛː l ɪː f oʊ n",
+        "ɛ l ɪː f əʊ n",
+        "ɛː l ɪ f əʊ n",
+        "ɛː l ɪː f əʊ n",
+        "t æ l ɪː f əʊ n",
+        "t æː l ɪ f əʊ n",
+        "t æː l ɪː f əʊ n",
+        "t ɪ l ɪː f əʊ n",
+        "t ɪː l ɪ f əʊ n",
+        "t ɪː l ɪː f əʊ n",
+        "t eɪ l ɪː f əʊ n",
+        "t ɛ ɪː f əʊ n",
+        "t ɛː ɪ f əʊ n",
+        "t ɛː ɪː f əʊ n",
+        "t ɛː l iː f əʊ n",
+        "t ɛː l i f əʊ n",
+        "t ɛː l eɪ f əʊ n",
+        "t ɛ l ɪː əʊ n",
+        "t ɛː l ɪ əʊ n",
+        "t ɛː l ɪː əʊ n",
+        "t ɛ l ɪː f əʊ",
+        "t ɛː l ɪ f əʊ",
+        "t ɛː l ɪː f əʊ",
+        "t ɛ l ɪː f əʊ ŋ",
+        "t ɛː l ɪ f əʊ ŋ",
+        "t ɛː l ɪː f əʊ ŋ",
+        "d ɛ l ɪː f əʊ n",
+        "d ɛː l ɪ f əʊ n",
+        "d ɛː l ɪː f əʊ n",
+        "ɛː l ə f oʊ n",
+        "t æː l ə f oʊ n",
+        "t ɪː l ə f oʊ n",
+        "t ɛː ə f oʊ n",
+        "t ɛː l ɔː f oʊ n",
+        "t ɛː l ɔ f oʊ n",
+        "t ɛ l ɑː f oʊ n",
+        "t ɛː l ɑː f oʊ n",
+        "t ɛː l ɑ f oʊ n",
+        "t ɛ l æː f oʊ n",
+        "t ɛː l æ f oʊ n",
+        "t ɛː l æː f oʊ n",
+        "t ɛː l oʊ f oʊ n",
+        "t ɛː l ə oʊ n",
+        "t ɛ l ə f u n",
+        "t ɛ l ə f ʉ n",
+        "t ɛː l ə f uː n",
+        "t ɛː l ə f u n",
+        "t ɛː l ə f ʉ n",
+        "t ɛ l ə f ʊː n",
+        "t ɛː l ə f ʊ n",
+        "t ɛː l ə f ʊː n",
+        "t ɛː l ə f ʌ n",
+        "t ɛ l ə f ɔ n",
+        "t ɛː l ə f ɔː n",
+        "t ɛː l ə f ɔ n",
+        "t ɛː l ə f oʊ",
+        "t ɛː l ə f oʊ ŋ",
+        "d ɛː l ə f oʊ n",
+        "ɛː l ə f əʊ n",
+        "t æː l ə f əʊ n",
+        "t ɪː l ə f əʊ n",
+        "t ɛː ə f əʊ n",
+        "t ɛː l ɔː f əʊ n",
+        "t ɛː l ɔ f əʊ n",
+        "t ɛ l ɑː f əʊ n",
+        "t ɛː l ɑː f əʊ n",
+        "t ɛː l ɑ f əʊ n",
+        "t ɛ l æː f əʊ n",
+        "t ɛː l æ f əʊ n",
+        "t ɛː l æː f əʊ n",
+        "t ɛː l oʊ f əʊ n",
+        "t ɛː l ə əʊ n",
+        "t ɛː l ə f əʊ",
+        "t ɛː l ə f əʊ ŋ",
+        "d ɛː l ə f əʊ n"
+      ],
+      "expected_basis": {
+        "t ɛ l ɪ f oʊ n": "word list [ 'telifəun ]",
+        "t ɛ l ɪ f əʊ n": "word list [ 'telifəun ]",
+        "t ɛ l ə f oʊ n": "word list [ 'telifəun ]",
+        "t ɛ l ə f əʊ n": "word list [ 'telifəun ]"
+      },
+      "expected_stress": {
+        "t ɛ l ɪ f oʊ n": [
+          1
+        ],
+        "t ɛ l ɪ f əʊ n": [
+          1
+        ],
+        "t ɛ l ə f oʊ n": [
+          1
+        ],
+        "t ɛ l ə f əʊ n": [
+          1
+        ]
+      }
+    },
+    "time": {
+      "expected": [
+        "t aɪ m"
+      ],
+      "confusable": [
+        "aɪ m",
+        "t eɪ m",
+        "t ɔɪ m",
+        "t ɑː m",
+        "t aɪ",
+        "t aɪ n",
+        "d aɪ m",
+        "t ɑ m"
+      ],
+      "expected_basis": {
+        "t aɪ m": "word list [ taim ]"
+      },
+      "expected_stress": {
+        "t aɪ m": [
+          1
+        ]
+      }
+    },
+    "answer": {
+      "expected": [
+        "ɑː n s ə",
+        "ɑː n s ɚ"
+      ],
+      "confusable": [
+        "ʌ n s ə",
+        "æ n s ə",
+        "ɔː n s ə",
+        "ɑː s ə",
+        "ɑː n ə",
+        "ɑː n s ɔ",
+        "ɑː n s ɔː",
+        "ɑː n s ɑ",
+        "ɑː n s æ",
+        "ɑː n s oʊ",
+        "ə n s ə",
+        "n s ə",
+        "ɑː n s",
+        "ʌ n s ɚ",
+        "æ n s ɚ",
+        "ɔː n s ɚ",
+        "ɑː s ɚ",
+        "ɑː n ɚ",
+        "ɑː n s ɑː",
+        "ə n s ɚ",
+        "n s ɚ",
+        "æː n s ə",
+        "ɔ n s ə",
+        "ɑ s ə",
+        "ɑ n ə",
+        "ɑ n s ɔː",
+        "ɑ n s ɔ",
+        "ɑ n s ɑː",
+        "ɑ n s ɑ",
+        "ɑː n s æː",
+        "ɑ n s æ",
+        "ɑ n s æː",
+        "ɑ n s oʊ",
+        "ɑ n s",
+        "æː n s ɚ",
+        "ɔ n s ɚ",
+        "ɑ s ɚ",
+        "ɑ n ɚ"
+      ],
+      "expected_basis": {
+        "ɑː n s ə": "word list [ 'ɑ:nsə ]",
+        "ɑː n s ɚ": "word list [ 'ɑ:nsə ]"
+      },
+      "expected_stress": {
+        "ɑː n s ə": [
+          0
+        ],
+        "ɑː n s ɚ": [
+          0
+        ]
+      }
+    },
+    "last": {
+      "expected": [
+        "l ɑː s t"
+      ],
+      "confusable": [
+        "ɑː s t",
+        "l ʌ s t",
+        "l æ s t",
+        "l ɔː s t",
+        "l ɑː t",
+        "l ɑː s",
+        "l ɑː s d",
+        "n ɑː s t",
+        "ɑ s t",
+        "l æː s t",
+        "l ɔ s t",
+        "l ɑ t",
+        "l ɑ s",
+        "l ɑ s d",
+        "n ɑ s t"
+      ],
+      "expected_basis": {
+        "l ɑː s t": "word list [ lɑ:st ]"
+      },
+      "expected_stress": {
+        "l ɑː s t": [
+          1
+        ]
+      }
+    },
+    "phone": {
+      "expected": [
+        "f oʊ n",
+        "f əʊ n"
+      ],
+      "confusable": [
+        "oʊ n",
+        "f uː n",
+        "f ʊ n",
+        "f ʌ n",
+        "f ɔː n",
+        "f oʊ",
+        "f oʊ ŋ",
+        "əʊ n",
+        "f əʊ",
+        "f əʊ ŋ",
+        "f u n",
+        "f ʉ n",
+        "f ʊː n",
+        "f ɔ n"
+      ],
+      "expected_basis": {
+        "f oʊ n": "word list [ fəun ]",
+        "f əʊ n": "word list [ fəun ]"
+      },
+      "expected_stress": {
+        "f oʊ n": [
+          1
+        ],
+        "f əʊ n": [
+          1
+        ]
+      }
+    },
+    "again": {
+      "expected": [
+        "ə ɡ eɪ n"
+      ],
+      "confusable": [
+        "ɔ ɡ eɪ n",
+        "ɔː ɡ eɪ n",
+        "ɑ ɡ eɪ n",
+        "æ ɡ eɪ n",
+        "oʊ ɡ eɪ n",
+        "ə eɪ n",
+        "ə ɡ iː n",
+        "ə ɡ ɪ n",
+        "ə ɡ ɛ n",
+        "ə ɡ aɪ n",
+        "ə ɡ eɪ",
+        "eɪ ɡ eɪ n",
+        "ɡ eɪ n",
+        "ə ɡ eɪ ŋ",
+        "ɑː ɡ eɪ n",
+        "æː ɡ eɪ n",
+        "ə ɡ i n",
+        "ə ɡ ɪː n",
+        "ə ɡ ɛː n"
+      ],
+      "expected_basis": {
+        "ə ɡ eɪ n": "word list [ ə'gein ]"
+      },
+      "expected_stress": {
+        "ə ɡ eɪ n": [
+          2
+        ]
+      }
+    },
+    "say": {
+      "expected": [
+        "s eɪ"
+      ],
+      "confusable": [
+        "eɪ",
+        "s iː",
+        "s ɪ",
+        "s ɛ",
+        "s aɪ",
+        "s",
+        "ʃ eɪ",
+        "s i",
+        "s ɪː",
+        "s ɛː"
+      ],
+      "expected_basis": {
+        "s eɪ": "word list [ sei ]"
+      },
+      "expected_stress": {
+        "s eɪ": [
+          1
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [
+      "telephone"
+    ],
+    "manual": {},
+    "target_sources": {
+      "awful": "word list: [ 'ɔ:ful ]",
+      "telephone": "word list: [ 'telifəun ]",
+      "time": "word list: [ taim ]",
+      "answer": "word list: [ 'ɑ:nsə ]",
+      "last": "word list: [ lɑ:st ]",
+      "phone": "word list: [ fəun ]",
+      "again": "word list: [ ə'gein ]",
+      "say": "word list: [ sei ]"
+    }
+  }
+}

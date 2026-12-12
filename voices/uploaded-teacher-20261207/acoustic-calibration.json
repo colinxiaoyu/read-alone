@@ -1,0 +1,2410 @@
+{
+  "voice": "uploaded-teacher-20261207",
+  "min_words_per_class": 6,
+  "min_leave_one_word_out_accuracy": 0.95,
+  "distance": "Euclidean distance after dividing each feature by its pooled within-class standard deviation; vowel duration is log(duration / mean duration of all contrast tokens in the same following-consonant context)",
+  "tokens": [
+    {
+      "word": "excuse",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/8a4ed4a0732e2b470fb0ee01b35dee82f0c164d35f3026c8f3c795e2509e641d.wav",
+      "sha256": "8a4ed4a0732e2b470fb0ee01b35dee82f0c164d35f3026c8f3c795e2509e641d",
+      "speed": 0.86,
+      "sequence": "ɪ k s k j uː z",
+      "stressed": 5,
+      "phone": "uː",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 438.1666608730836,
+        "f2_hz": 1591.2101788094278,
+        "duration_ms": 301.00000000000006
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "me",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/842e088cc9ed37e8d4b576881b3312e6ede4701f85b3c5d279efea7340413dc3.wav",
+      "sha256": "842e088cc9ed37e8d4b576881b3312e6ede4701f85b3c5d279efea7340413dc3",
+      "speed": 0.86,
+      "sequence": "m iː",
+      "stressed": 1,
+      "phone": "iː",
+      "context": "final",
+      "vowel": {
+        "f1_hz": 482.3466988127497,
+        "f2_hz": 3249.8442745870047,
+        "duration_ms": 378.4
+      },
+      "final_class": "open",
+      "final_l": {
+        "f2_drop_hz": 84.31824151034789,
+        "low_f2_ms": 17.2,
+        "tail_ms": 283.8
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "yes",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/c6c082bf9e8110c603eb62be00ab164f2a4977c2f6597cee16a774d8cca1c762.wav",
+      "sha256": "c6c082bf9e8110c603eb62be00ab164f2a4977c2f6597cee16a774d8cca1c762",
+      "speed": 0.86,
+      "sequence": "j ɛ s",
+      "stressed": 1,
+      "phone": "ɛ",
+      "context": "voiceless",
+      "vowel": {
+        "f1_hz": 921.5048540672683,
+        "f2_hz": 2252.0001806362698,
+        "duration_ms": 146.2
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "is",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/15011bb640740cc3fad1a3ba709073971f3e2f490c3395263bf8bf195d8ac257.wav",
+      "sha256": "15011bb640740cc3fad1a3ba709073971f3e2f490c3395263bf8bf195d8ac257",
+      "speed": 0.86,
+      "sequence": "ɪ z",
+      "stressed": 0,
+      "phone": "ɪ",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 567.7925531099653,
+        "f2_hz": 2265.004172531552,
+        "duration_ms": 249.4
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "this",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/2d4bc3fd81876c67e9889920c42af4c7fa3c4490816cbbfc2f055439fa5d1375.wav",
+      "sha256": "2d4bc3fd81876c67e9889920c42af4c7fa3c4490816cbbfc2f055439fa5d1375",
+      "speed": 0.86,
+      "sequence": "ð ɪ s",
+      "stressed": 1,
+      "phone": "ɪ",
+      "context": "voiceless",
+      "vowel": {
+        "f1_hz": 504.9509630903096,
+        "f2_hz": 2356.539538606784,
+        "duration_ms": 163.4
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "handbag",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/9774707f347b60238590c13d2f6513bf888b689ab1ff8c197b51e781adb77fc2.wav",
+      "sha256": "9774707f347b60238590c13d2f6513bf888b689ab1ff8c197b51e781adb77fc2",
+      "speed": 0.86,
+      "sequence": "h æ n d b æ ɡ",
+      "stressed": 1,
+      "phone": "æ",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 875.196215610107,
+        "f2_hz": 2432.654737090598,
+        "duration_ms": 215.0
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "it",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/febe77cc15338ca4dfe942661996335af81a17accb7ebe0f8c592f7d0404a7d3.wav",
+      "sha256": "febe77cc15338ca4dfe942661996335af81a17accb7ebe0f8c592f7d0404a7d3",
+      "speed": 0.86,
+      "sequence": "ɪ t",
+      "stressed": 0,
+      "phone": "ɪ",
+      "context": "voiceless",
+      "vowel": {
+        "f1_hz": 586.7110330756141,
+        "f2_hz": 2584.223454297704,
+        "duration_ms": 154.8
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "pen",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/69a12d607f413953080d82980df4f273841aaf26fb587435fc961565a4654dfe.wav",
+      "sha256": "69a12d607f413953080d82980df4f273841aaf26fb587435fc961565a4654dfe",
+      "speed": 0.86,
+      "sequence": "p ɛ n",
+      "stressed": 1,
+      "phone": "ɛ",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 869.4440004899365,
+        "f2_hz": 2248.1218304561253,
+        "duration_ms": 215.0
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "pencil",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/8ffcdafcff6e349331368baaa6f6d79319e3ed2622b0919a4e23d769fb8f1166.wav",
+      "sha256": "8ffcdafcff6e349331368baaa6f6d79319e3ed2622b0919a4e23d769fb8f1166",
+      "speed": 0.86,
+      "sequence": "p ɛ n s əl",
+      "stressed": 1,
+      "phone": "ɛ",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 903.8725642495613,
+        "f2_hz": 2282.48663407687,
+        "duration_ms": 120.39999999999999
+      },
+      "final_class": "vowel_l",
+      "final_l": {
+        "f2_drop_hz": 266.1388814918282,
+        "low_f2_ms": 86.0,
+        "tail_ms": 77.4
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "book",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/bcaaf1151063acb953608b5c934eb0a804751e7814fb5760cdec8dedbf3f1f2c.wav",
+      "sha256": "bcaaf1151063acb953608b5c934eb0a804751e7814fb5760cdec8dedbf3f1f2c",
+      "speed": 0.86,
+      "sequence": "b ʊ k",
+      "stressed": 1,
+      "phone": "ʊ",
+      "context": "voiceless",
+      "vowel": {
+        "f1_hz": 573.5990619261416,
+        "f2_hz": 1143.7319879185848,
+        "duration_ms": 111.8
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "dress",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/17bedef35fcd985f6a552ff014a9231014e1bc6e7e59925e665436ec36192e5e.wav",
+      "sha256": "17bedef35fcd985f6a552ff014a9231014e1bc6e7e59925e665436ec36192e5e",
+      "speed": 0.86,
+      "sequence": "d ɹ ɛ s",
+      "stressed": 2,
+      "phone": "ɛ",
+      "context": "voiceless",
+      "vowel": {
+        "f1_hz": 1022.952082966465,
+        "f2_hz": 2170.3298511158473,
+        "duration_ms": 111.8
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "umbrella",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/70dc737a002301841411a2ad504608102624231ab28f3c0bcd4df7ea5d3a23ec.wav",
+      "sha256": "70dc737a002301841411a2ad504608102624231ab28f3c0bcd4df7ea5d3a23ec",
+      "speed": 0.86,
+      "sequence": "ʌ m b ɹ ɛ l ə",
+      "stressed": 4,
+      "phone": "ɛ",
+      "context": "pre_liquid",
+      "vowel": {
+        "f1_hz": 795.7983099780689,
+        "f2_hz": 1702.6946645546782,
+        "duration_ms": 215.0
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "please",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/df8566c29caedeb3888c4f2a6b2885c53dea48154eaa2a01bdc160fc90d4441c.wav",
+      "sha256": "df8566c29caedeb3888c4f2a6b2885c53dea48154eaa2a01bdc160fc90d4441c",
+      "speed": 0.86,
+      "sequence": "p l iː z",
+      "stressed": 2,
+      "phone": "iː",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 419.01213537235935,
+        "f2_hz": 3300.56722067872,
+        "duration_ms": 258.0
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "ticket",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/0e7361b96d0b5271d716611643990d84e56ea877de8ecd3ac5f4f9abed991a85.wav",
+      "sha256": "0e7361b96d0b5271d716611643990d84e56ea877de8ecd3ac5f4f9abed991a85",
+      "speed": 0.86,
+      "sequence": "t ɪ k ɪ t",
+      "stressed": 1,
+      "phone": "ɪ",
+      "context": "voiceless",
+      "vowel": {
+        "f1_hz": 564.0956781616737,
+        "f2_hz": 2914.034161508834,
+        "duration_ms": 129.0
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "number",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/ab60e6ff7e11dd8e7864a5bc4d2d1b24001e4b4123a955f2337753bc1ece8a92.wav",
+      "sha256": "ab60e6ff7e11dd8e7864a5bc4d2d1b24001e4b4123a955f2337753bc1ece8a92",
+      "speed": 0.86,
+      "sequence": "n ʌ m b ə",
+      "stressed": 1,
+      "phone": "ʌ",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 848.8628026317135,
+        "f2_hz": 1843.8666357910033,
+        "duration_ms": 129.0
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "suit",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/2852810aacaedd9eafbcae0ed21a59ab018aa765fc2b7721238af73dac7ced73.wav",
+      "sha256": "2852810aacaedd9eafbcae0ed21a59ab018aa765fc2b7721238af73dac7ced73",
+      "speed": 0.86,
+      "sequence": "s uː t",
+      "stressed": 1,
+      "phone": "uː",
+      "context": "voiceless",
+      "vowel": {
+        "f1_hz": 424.3329010155663,
+        "f2_hz": 2148.9348899047072,
+        "duration_ms": 120.39999999999999
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "school",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/af066452b4e95ddb5856ad307a7b46b538468e4d6058b7dec69ae5018c1670b0.wav",
+      "sha256": "af066452b4e95ddb5856ad307a7b46b538468e4d6058b7dec69ae5018c1670b0",
+      "speed": 0.86,
+      "sequence": "s k uː l",
+      "stressed": 2,
+      "phone": "uː",
+      "context": "pre_liquid",
+      "vowel": {
+        "f1_hz": 423.04577986943065,
+        "f2_hz": 941.2409334190535,
+        "duration_ms": 326.8
+      },
+      "final_class": "vowel_l",
+      "final_l": {
+        "f2_drop_hz": -134.51275240485325,
+        "low_f2_ms": 0.0,
+        "tail_ms": 94.6
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "teacher",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/1c961901d7e73f1cceee62b8ad102532ac8a3ce3330cb81193146beca47bdb95.wav",
+      "sha256": "1c961901d7e73f1cceee62b8ad102532ac8a3ce3330cb81193146beca47bdb95",
+      "speed": 0.86,
+      "sequence": "t iː tʃ ə",
+      "stressed": 1,
+      "phone": "iː",
+      "context": "voiceless",
+      "vowel": {
+        "f1_hz": 440.0723187782786,
+        "f2_hz": 3308.9240579362868,
+        "duration_ms": 137.6
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "son",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/428049c50d0d0d2b362a9549d7536fecf1df7d3433d97b307a9f3c5b15bd554b.wav",
+      "sha256": "428049c50d0d0d2b362a9549d7536fecf1df7d3433d97b307a9f3c5b15bd554b",
+      "speed": 0.86,
+      "sequence": "s ʌ n",
+      "stressed": 1,
+      "phone": "ʌ",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 977.0657029276817,
+        "f2_hz": 1622.674678827658,
+        "duration_ms": 258.0
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "Mr.",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/9fb4c2be8a3efad8a7b812e2d2fe1cba5702636415f53be4fb30d1e88db4a31e.wav",
+      "sha256": "9fb4c2be8a3efad8a7b812e2d2fe1cba5702636415f53be4fb30d1e88db4a31e",
+      "speed": 0.86,
+      "sequence": "m ɪ s t ə",
+      "stressed": 1,
+      "phone": "ɪ",
+      "context": "voiceless",
+      "vowel": {
+        "f1_hz": 431.1973170405687,
+        "f2_hz": 2382.9036907521695,
+        "duration_ms": 111.8
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "good",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/ee922f24e3c1e9ea5cf9f2ae56b93203ee6eb9ff50517f157515d33a7463fb5c.wav",
+      "sha256": "ee922f24e3c1e9ea5cf9f2ae56b93203ee6eb9ff50517f157515d33a7463fb5c",
+      "speed": 0.86,
+      "sequence": "ɡ ʊ d",
+      "stressed": 1,
+      "phone": "ʊ",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 578.3622594959339,
+        "f2_hz": 1914.1732067668895,
+        "duration_ms": 249.4
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "Miss",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/697720cd1b6c9ff94280280c40c7701e4a961c4ae3e39585116fa7e1babd9fa6.wav",
+      "sha256": "697720cd1b6c9ff94280280c40c7701e4a961c4ae3e39585116fa7e1babd9fa6",
+      "speed": 0.86,
+      "sequence": "m ɪ s",
+      "stressed": 1,
+      "phone": "ɪ",
+      "context": "voiceless",
+      "vowel": {
+        "f1_hz": 477.2911813069778,
+        "f2_hz": 2613.7838458567307,
+        "duration_ms": 111.8
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "new",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/b0321ac9665da4ae2aadc08c534c21b17b644e80ec38738005f7c46ee78ed373.wav",
+      "sha256": "b0321ac9665da4ae2aadc08c534c21b17b644e80ec38738005f7c46ee78ed373",
+      "speed": 0.86,
+      "sequence": "n j uː",
+      "stressed": 2,
+      "phone": "uː",
+      "context": "final",
+      "vowel": {
+        "f1_hz": 457.4854901061637,
+        "f2_hz": 1400.1230588378608,
+        "duration_ms": 301.00000000000006
+      },
+      "final_class": "open",
+      "final_l": {
+        "f2_drop_hz": 1166.7668010013624,
+        "low_f2_ms": 206.4,
+        "tail_ms": 154.8
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "student",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/fe89aef1709e43df8fc989038d80f0f49f6b342472156ff6f8f887fa64f922f9.wav",
+      "sha256": "fe89aef1709e43df8fc989038d80f0f49f6b342472156ff6f8f887fa64f922f9",
+      "speed": 0.86,
+      "sequence": "s t j uː d ə n t",
+      "stressed": 3,
+      "phone": "uː",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 509.29678123183294,
+        "f2_hz": 3350.372109079324,
+        "duration_ms": 180.6
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "French",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/3f5b6734b5f97b02fa9cab241129fe86531f6a628fb6004f61f5fae1c37686f5.wav",
+      "sha256": "3f5b6734b5f97b02fa9cab241129fe86531f6a628fb6004f61f5fae1c37686f5",
+      "speed": 0.86,
+      "sequence": "f ɹ ɛ n tʃ",
+      "stressed": 2,
+      "phone": "ɛ",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 924.323188868233,
+        "f2_hz": 2269.216749144346,
+        "duration_ms": 197.79999999999998
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "meet",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/3592850d92e0e1d40bd9ecd84d0d4edb993ac3c153a914c1d6c7ceeceb17436e.wav",
+      "sha256": "3592850d92e0e1d40bd9ecd84d0d4edb993ac3c153a914c1d6c7ceeceb17436e",
+      "speed": 0.86,
+      "sequence": "m iː t",
+      "stressed": 1,
+      "phone": "iː",
+      "context": "voiceless",
+      "vowel": {
+        "f1_hz": 393.49800995738207,
+        "f2_hz": 3429.209559320899,
+        "duration_ms": 154.8
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "Japanese",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/8e428024dbd59c55dd6aa80efd87c7fded4d07d397fa4d472e8a0633d5b11d98.wav",
+      "sha256": "8e428024dbd59c55dd6aa80efd87c7fded4d07d397fa4d472e8a0633d5b11d98",
+      "speed": 0.86,
+      "sequence": "dʒ æ p ə n iː z",
+      "stressed": 5,
+      "phone": "iː",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 430.93366882032444,
+        "f2_hz": 3448.634321735391,
+        "duration_ms": 172.0
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "Korean",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/a420616e212fc7f6c42b5107b716715e1219984de7139fe7eb4da086b81accbd.wav",
+      "sha256": "a420616e212fc7f6c42b5107b716715e1219984de7139fe7eb4da086b81accbd",
+      "speed": 0.86,
+      "sequence": "k ə ɹ iː ə n",
+      "stressed": 3,
+      "phone": "iː",
+      "context": "other",
+      "vowel": {
+        "f1_hz": 363.64946229190804,
+        "f2_hz": 3060.3658219224926,
+        "duration_ms": 240.79999999999998
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "Chinese",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/28d5165895772460b2defc093f6cee499e9253b76c61ee65fd33ed8f2cd485cd.wav",
+      "sha256": "28d5165895772460b2defc093f6cee499e9253b76c61ee65fd33ed8f2cd485cd",
+      "speed": 0.86,
+      "sequence": "tʃ aɪ n iː z",
+      "stressed": 3,
+      "phone": "iː",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 485.29675795814535,
+        "f2_hz": 3328.582146564414,
+        "duration_ms": 240.79999999999998
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "too",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/69baa927d75baca35329607b7b667e61528e007e1fbd7e9f3ed002da0be7fd5c.wav",
+      "sha256": "69baa927d75baca35329607b7b667e61528e007e1fbd7e9f3ed002da0be7fd5c",
+      "speed": 0.86,
+      "sequence": "t uː",
+      "stressed": 1,
+      "phone": "uː",
+      "context": "final",
+      "vowel": {
+        "f1_hz": 400.6931292688912,
+        "f2_hz": 1806.714462714971,
+        "duration_ms": 223.6
+      },
+      "final_class": "open",
+      "final_l": {
+        "f2_drop_hz": -1286.043819220556,
+        "low_f2_ms": 77.4,
+        "tail_ms": 172.0
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "Hubble",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/695a1cb5e4a0373ac05767b2b1732e4b8780f3788e8942f6a9d4d031bc466ef0.wav",
+      "sha256": "695a1cb5e4a0373ac05767b2b1732e4b8780f3788e8942f6a9d4d031bc466ef0",
+      "speed": 0.86,
+      "sequence": "h ʌ b əl",
+      "stressed": 1,
+      "phone": "ʌ",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 690.3265603413892,
+        "f2_hz": 1400.341222257953,
+        "duration_ms": 154.8
+      },
+      "final_class": "vowel_l",
+      "final_l": {
+        "f2_drop_hz": 98.23729129276751,
+        "low_f2_ms": 0.0,
+        "tail_ms": 146.2
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "telescope",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/34e9c2db41c11c241588e6481b8f75fd82254093f6b4e63cfbcf97ee611bfec7.wav",
+      "sha256": "34e9c2db41c11c241588e6481b8f75fd82254093f6b4e63cfbcf97ee611bfec7",
+      "speed": 0.86,
+      "sequence": "t ɛ l ɪ s k oʊ p",
+      "stressed": 1,
+      "phone": "ɛ",
+      "context": "pre_liquid",
+      "vowel": {
+        "f1_hz": 859.5946853248365,
+        "f2_hz": 1742.122287676702,
+        "duration_ms": 137.6
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "NASA",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/795b4aa442aa44135b6bc2f57da1000c15a5da8cfc10a9a56f4bd2de941cd44a.wav",
+      "sha256": "795b4aa442aa44135b6bc2f57da1000c15a5da8cfc10a9a56f4bd2de941cd44a",
+      "speed": 0.86,
+      "sequence": "n æ s ə",
+      "stressed": 1,
+      "phone": "æ",
+      "context": "voiceless",
+      "vowel": {
+        "f1_hz": 951.8911513147178,
+        "f2_hz": 2162.018121459467,
+        "duration_ms": 137.6
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "billion",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/3483b3056c65db50a3be50393395bcf2701b20185e3f2298c9b89e67ab81fbbd.wav",
+      "sha256": "3483b3056c65db50a3be50393395bcf2701b20185e3f2298c9b89e67ab81fbbd",
+      "speed": 0.86,
+      "sequence": "b ɪ l j ə n",
+      "stressed": 1,
+      "phone": "ɪ",
+      "context": "pre_liquid",
+      "vowel": {
+        "f1_hz": 504.43245951152903,
+        "f2_hz": 1999.3370952288278,
+        "duration_ms": 206.4
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "astronaut",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/e594d2dd1431be6f33dfadabae4e534798b875b127d2b8aded67b6ca608ba70b.wav",
+      "sha256": "e594d2dd1431be6f33dfadabae4e534798b875b127d2b8aded67b6ca608ba70b",
+      "speed": 0.86,
+      "sequence": "æ s t ɹ ə n ɔː t",
+      "stressed": 0,
+      "phone": "æ",
+      "context": "voiceless",
+      "vowel": {
+        "f1_hz": 989.4360170134529,
+        "f2_hz": 2194.587331969435,
+        "duration_ms": 120.39999999999999
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "shuttle",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/241ca4ae8c2e9b2506f24220d3140839e40c183b3128cc379b4334cdd2f0a059.wav",
+      "sha256": "241ca4ae8c2e9b2506f24220d3140839e40c183b3128cc379b4334cdd2f0a059",
+      "speed": 0.86,
+      "sequence": "ʃ ʌ t əl",
+      "stressed": 1,
+      "phone": "ʌ",
+      "context": "voiceless",
+      "vowel": {
+        "f1_hz": 899.8831632009226,
+        "f2_hz": 1645.5899582662532,
+        "duration_ms": 146.2
+      },
+      "final_class": "vowel_l",
+      "final_l": {
+        "f2_drop_hz": 223.17622271068092,
+        "low_f2_ms": 68.8,
+        "tail_ms": 60.199999999999996
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "Endeavour",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/496f771332ab35ad1d7fa918b44bdd1cc88d75e2376152c026f20bdbfc391193.wav",
+      "sha256": "496f771332ab35ad1d7fa918b44bdd1cc88d75e2376152c026f20bdbfc391193",
+      "speed": 0.86,
+      "sequence": "ɪ n d ɛ v ə",
+      "stressed": 3,
+      "phone": "ɛ",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 787.1984448208282,
+        "f2_hz": 2146.6124231914573,
+        "duration_ms": 137.6
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "grab",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/23bea264b6617915da1ad30bda7cf0ef0744460b58b29fe917d6a536d77ec73c.wav",
+      "sha256": "23bea264b6617915da1ad30bda7cf0ef0744460b58b29fe917d6a536d77ec73c",
+      "speed": 0.86,
+      "sequence": "ɡ ɹ æ b",
+      "stressed": 2,
+      "phone": "æ",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 1139.1628020439919,
+        "f2_hz": 2029.8540880194655,
+        "duration_ms": 318.2
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "atmosphere",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/ef30f7ff5f692667d6d761a03f1f58a792592efd5b9c3f249fa9b8b642307167.wav",
+      "sha256": "ef30f7ff5f692667d6d761a03f1f58a792592efd5b9c3f249fa9b8b642307167",
+      "speed": 0.86,
+      "sequence": "æ t m ə s f ɪɹ",
+      "stressed": 0,
+      "phone": "æ",
+      "context": "voiceless",
+      "vowel": {
+        "f1_hz": 1087.691934529556,
+        "f2_hz": 2130.806285986767,
+        "duration_ms": 94.6
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "distant",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/9af9472d6eab7c5d06d82adfbaa2e54f570be3b8a3dca700c21b13b13dcd0b2b.wav",
+      "sha256": "9af9472d6eab7c5d06d82adfbaa2e54f570be3b8a3dca700c21b13b13dcd0b2b",
+      "speed": 0.86,
+      "sequence": "d ɪ s t ə n t",
+      "stressed": 1,
+      "phone": "ɪ",
+      "context": "voiceless",
+      "vowel": {
+        "f1_hz": 419.6340259296083,
+        "f2_hz": 2496.7001096101176,
+        "duration_ms": 94.6
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "universe",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/8da6ceb1270c3b2c3aafd99b78ca0a54b2cc9b11628a41d08539277007c4f552.wav",
+      "sha256": "8da6ceb1270c3b2c3aafd99b78ca0a54b2cc9b11628a41d08539277007c4f552",
+      "speed": 0.86,
+      "sequence": "j uː n ɪ v ɜː s",
+      "stressed": 1,
+      "phone": "uː",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 435.4797507532886,
+        "f2_hz": 1903.2790370337075,
+        "duration_ms": 163.4
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "control",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/f9d60e9141d6abaa4d06847ca01755ed4af9666c7dee693f661e9b14782bcd15.wav",
+      "sha256": "f9d60e9141d6abaa4d06847ca01755ed4af9666c7dee693f661e9b14782bcd15",
+      "speed": 0.86,
+      "sequence": "k ə n t ɹ oʊ l",
+      "stressed": 5,
+      "phone": "oʊ",
+      "context": "pre_liquid",
+      "vowel": {
+        "f1_hz": 606.3724755653751,
+        "f2_hz": 1026.0612341243107,
+        "duration_ms": 180.6
+      },
+      "final_class": "vowel_l",
+      "final_l": {
+        "f2_drop_hz": 194.1717062767881,
+        "low_f2_ms": 17.2,
+        "tail_ms": 189.2
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "threaten",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/e481b2fada50075a65638dffa7597d40c838e4b62a2a211deb7cc30153ee5121.wav",
+      "sha256": "e481b2fada50075a65638dffa7597d40c838e4b62a2a211deb7cc30153ee5121",
+      "speed": 0.86,
+      "sequence": "θ ɹ ɛ t n",
+      "stressed": 2,
+      "phone": "ɛ",
+      "context": "voiceless",
+      "vowel": {
+        "f1_hz": 890.1957121436728,
+        "f2_hz": 2160.8156245882865,
+        "duration_ms": 189.2
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "destruction",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/0a35d856c50043a036000577ebccacc283625c14b3aba2824bb351a0ee4423f4.wav",
+      "sha256": "0a35d856c50043a036000577ebccacc283625c14b3aba2824bb351a0ee4423f4",
+      "speed": 0.86,
+      "sequence": "d ɪ s t ɹ ʌ k ʃ ə n",
+      "stressed": 5,
+      "phone": "ʌ",
+      "context": "voiceless",
+      "vowel": {
+        "f1_hz": 804.4961346357044,
+        "f2_hz": 1455.7004133778155,
+        "duration_ms": 94.6
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "flood",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/25839c4eb9dd46120bcb72569256b79f15219a70c37602e4f03364e1f0f01624.wav",
+      "sha256": "25839c4eb9dd46120bcb72569256b79f15219a70c37602e4f03364e1f0f01624",
+      "speed": 0.86,
+      "sequence": "f l ʌ d",
+      "stressed": 2,
+      "phone": "ʌ",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 838.9318317169287,
+        "f2_hz": 1763.0817013916121,
+        "duration_ms": 172.0
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "root",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/9ba39b32e3c7feb6c1714e11d6005abfcad66842e308902fa5858c1c0445b7a2.wav",
+      "sha256": "9ba39b32e3c7feb6c1714e11d6005abfcad66842e308902fa5858c1c0445b7a2",
+      "speed": 0.86,
+      "sequence": "ɹ uː t",
+      "stressed": 1,
+      "phone": "uː",
+      "context": "voiceless",
+      "vowel": {
+        "f1_hz": 394.6868562140396,
+        "f2_hz": 1209.3751144399948,
+        "duration_ms": 172.0
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "century",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/f365c97156ee4a06f3a753b85fa4cff81a34997fe264ea2b2bfb79736fb8932d.wav",
+      "sha256": "f365c97156ee4a06f3a753b85fa4cff81a34997fe264ea2b2bfb79736fb8932d",
+      "speed": 0.86,
+      "sequence": "s ɛ n tʃ ə ɹ i",
+      "stressed": 1,
+      "phone": "ɛ",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 761.301860180895,
+        "f2_hz": 2349.3038789318075,
+        "duration_ms": 154.8
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "patch",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/8a5b28239bd84a3a51a31445fa2aca369b8ea35054c6503195b6357571272887.wav",
+      "sha256": "8a5b28239bd84a3a51a31445fa2aca369b8ea35054c6503195b6357571272887",
+      "speed": 0.86,
+      "sequence": "p æ tʃ",
+      "stressed": 1,
+      "phone": "æ",
+      "context": "voiceless",
+      "vowel": {
+        "f1_hz": 1175.1852393639042,
+        "f2_hz": 2072.0683847811874,
+        "duration_ms": 189.2
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "blacken",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/0ddf46e2db1608049fc56c6f816326ad663779709d0dcb4a118c651ca0e9325d.wav",
+      "sha256": "0ddf46e2db1608049fc56c6f816326ad663779709d0dcb4a118c651ca0e9325d",
+      "speed": 0.86,
+      "sequence": "b l æ k ə n",
+      "stressed": 2,
+      "phone": "æ",
+      "context": "voiceless",
+      "vowel": {
+        "f1_hz": 1168.0152486218954,
+        "f2_hz": 2090.8277442385775,
+        "duration_ms": 129.0
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "circle",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/fa894b86f8b84efc93bc3858f59d7265f9b9fd0ed54cb84cb68039e555434b9c.wav",
+      "sha256": "fa894b86f8b84efc93bc3858f59d7265f9b9fd0ed54cb84cb68039e555434b9c",
+      "speed": 0.86,
+      "sequence": "s ɜː k ə l",
+      "stressed": 1,
+      "phone": "ɜː",
+      "context": "voiceless",
+      "vowel": {
+        "f1_hz": 597.4284118542816,
+        "f2_hz": 1738.5955819992237,
+        "duration_ms": 197.79999999999998
+      },
+      "final_class": "vowel_l",
+      "final_l": {
+        "f2_drop_hz": 97.989853716894,
+        "low_f2_ms": 0.0,
+        "tail_ms": 103.2
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "wedding",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/be5871180a1769044519e3b9a0d35b04588430f6bfbe36a26a0cca8b0f34f2e4.wav",
+      "sha256": "be5871180a1769044519e3b9a0d35b04588430f6bfbe36a26a0cca8b0f34f2e4",
+      "speed": 0.86,
+      "sequence": "w ɛ d ɪ ŋ",
+      "stressed": 1,
+      "phone": "ɛ",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 766.4752536344668,
+        "f2_hz": 2341.52696777457,
+        "duration_ms": 146.2
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "reception",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/27fda241d9f3a9fa90644463f92cdcfaaf891e7f5925002e162aded7e6fbfb31.wav",
+      "sha256": "27fda241d9f3a9fa90644463f92cdcfaaf891e7f5925002e162aded7e6fbfb31",
+      "speed": 0.86,
+      "sequence": "ɹ ɪ s ɛ p ʃ ə n",
+      "stressed": 3,
+      "phone": "ɛ",
+      "context": "voiceless",
+      "vowel": {
+        "f1_hz": 925.0727200158092,
+        "f2_hz": 2139.6896251538283,
+        "duration_ms": 146.2
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "tunnel",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/f73a33f362d3ef6e377ed0b88ea64159b40586cf3208d8ceb126e88bf841f492.wav",
+      "sha256": "f73a33f362d3ef6e377ed0b88ea64159b40586cf3208d8ceb126e88bf841f492",
+      "speed": 0.86,
+      "sequence": "t ʌ n əl",
+      "stressed": 1,
+      "phone": "ʌ",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 850.7840420282008,
+        "f2_hz": 1968.7524350784295,
+        "duration_ms": 163.4
+      },
+      "final_class": "vowel_l",
+      "final_l": {
+        "f2_drop_hz": 51.52072011872497,
+        "low_f2_ms": 0.0,
+        "tail_ms": 68.8
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "ventilate",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/696345ac0a920e4aa3ce7488a6be218a05605d2078ed77f88d1af8adc410959f.wav",
+      "sha256": "696345ac0a920e4aa3ce7488a6be218a05605d2078ed77f88d1af8adc410959f",
+      "speed": 0.86,
+      "sequence": "v ɛ n t ɪ l eɪ t",
+      "stressed": 1,
+      "phone": "ɛ",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 694.1242283516204,
+        "f2_hz": 2158.7044001677777,
+        "duration_ms": 129.0
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "chimney",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/e870bcbb498577f80afa8e407bc54f88f4a06768819447211f2c03f153624128.wav",
+      "sha256": "e870bcbb498577f80afa8e407bc54f88f4a06768819447211f2c03f153624128",
+      "speed": 0.86,
+      "sequence": "tʃ ɪ m n i",
+      "stressed": 1,
+      "phone": "ɪ",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 436.1555708258214,
+        "f2_hz": 2413.1484667587993,
+        "duration_ms": 129.0
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "double",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/c114000bc42b0a77690e3d1ffa2ef17c0a0dff8378ed3145a7de426f5757955d.wav",
+      "sha256": "c114000bc42b0a77690e3d1ffa2ef17c0a0dff8378ed3145a7de426f5757955d",
+      "speed": 0.86,
+      "sequence": "d ʌ b ə l",
+      "stressed": 1,
+      "phone": "ʌ",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 754.6514917588522,
+        "f2_hz": 1449.926010945674,
+        "duration_ms": 172.0
+      },
+      "final_class": "vowel_l",
+      "final_l": {
+        "f2_drop_hz": 42.84713156933094,
+        "low_f2_ms": 0.0,
+        "tail_ms": 103.2
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "officially",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/fea0efed7a40244ae79df3767770c5bee2dab6b56acaf43d98f5b1d55865ad2f.wav",
+      "sha256": "fea0efed7a40244ae79df3767770c5bee2dab6b56acaf43d98f5b1d55865ad2f",
+      "speed": 0.86,
+      "sequence": "ə f ɪ ʃ ə l i",
+      "stressed": 2,
+      "phone": "ɪ",
+      "context": "voiceless",
+      "vowel": {
+        "f1_hz": 571.7367790521266,
+        "f2_hz": 2261.7357274383703,
+        "duration_ms": 94.6
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "connect",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/8651d92f5583d46cace7dbc20a2bd9bbedb28506ef7580bbd10462cd68bef154.wav",
+      "sha256": "8651d92f5583d46cace7dbc20a2bd9bbedb28506ef7580bbd10462cd68bef154",
+      "speed": 0.86,
+      "sequence": "k ə n ɛ k t",
+      "stressed": 3,
+      "phone": "ɛ",
+      "context": "voiceless",
+      "vowel": {
+        "f1_hz": 951.1220897563102,
+        "f2_hz": 2238.8351457037033,
+        "duration_ms": 94.6
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "European",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/620dcc75cf1b0b5f225440eced2f4c1e2bfeb9ebcf6ea52d1dc808ac7f7300b9.wav",
+      "sha256": "620dcc75cf1b0b5f225440eced2f4c1e2bfeb9ebcf6ea52d1dc808ac7f7300b9",
+      "speed": 0.86,
+      "sequence": "j ʊə ɹ ə p iː ə n",
+      "stressed": 5,
+      "phone": "iː",
+      "context": "other",
+      "vowel": {
+        "f1_hz": 402.7157621093439,
+        "f2_hz": 3158.265917448052,
+        "duration_ms": 189.2
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "Christmas",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/b97e21c4b68d24d2e6decac05056c3783e1f3175516ba48db6cc2d1656257256.wav",
+      "sha256": "b97e21c4b68d24d2e6decac05056c3783e1f3175516ba48db6cc2d1656257256",
+      "speed": 0.86,
+      "sequence": "k ɹ ɪ s m ə s",
+      "stressed": 2,
+      "phone": "ɪ",
+      "context": "voiceless",
+      "vowel": {
+        "f1_hz": 483.0824397906085,
+        "f2_hz": 2217.179655041809,
+        "duration_ms": 86.0
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "present",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/905a5a957e4094eed6356996faa70d6f57bc8372251bef81c73179aa0c9634dd.wav",
+      "sha256": "905a5a957e4094eed6356996faa70d6f57bc8372251bef81c73179aa0c9634dd",
+      "speed": 0.86,
+      "sequence": "p ɹ ɛ z ə n t",
+      "stressed": 2,
+      "phone": "ɛ",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 696.0867584338332,
+        "f2_hz": 2175.264026905088,
+        "duration_ms": 146.2
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "accompany",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/25175559f33c44af8de66bb889e7f13f922b0efc9827bee77f483066897059a8.wav",
+      "sha256": "25175559f33c44af8de66bb889e7f13f922b0efc9827bee77f483066897059a8",
+      "speed": 0.86,
+      "sequence": "ə k ʌ m p ə n i",
+      "stressed": 2,
+      "phone": "ʌ",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 975.8976389002945,
+        "f2_hz": 1450.1289031165168,
+        "duration_ms": 111.8
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "Lancaster",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/408334f7852cf6c2eee528e4fe5cd3dab303ea04bed8a66d25b731138fbea4ac.wav",
+      "sha256": "408334f7852cf6c2eee528e4fe5cd3dab303ea04bed8a66d25b731138fbea4ac",
+      "speed": 0.86,
+      "sequence": "l æ ŋ k ə s t ə",
+      "stressed": 1,
+      "phone": "æ",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 585.7539286983434,
+        "f2_hz": 2274.3504171051695,
+        "duration_ms": 137.6
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "Pacific",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/27b024fd1c973034d5cc03eab181375d9509712b174efcff8a4465c1102a8772.wav",
+      "sha256": "27b024fd1c973034d5cc03eab181375d9509712b174efcff8a4465c1102a8772",
+      "speed": 0.86,
+      "sequence": "p ə s ɪ f ɪ k",
+      "stressed": 3,
+      "phone": "ɪ",
+      "context": "voiceless",
+      "vowel": {
+        "f1_hz": 528.8683390673492,
+        "f2_hz": 2226.735945281522,
+        "duration_ms": 172.0
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "damage",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/375111523ce39160e8858b34f687b48f2c5c01985dd0154b73e22f3d58afb292.wav",
+      "sha256": "375111523ce39160e8858b34f687b48f2c5c01985dd0154b73e22f3d58afb292",
+      "speed": 0.86,
+      "sequence": "d æ m ɪ dʒ",
+      "stressed": 1,
+      "phone": "æ",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 913.4458382576704,
+        "f2_hz": 2290.9636413392213,
+        "duration_ms": 206.4
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "rediscover",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/28825e01261a058b7e4ac25eae06178c92e8ca70101e74444f89fecd949d3436.wav",
+      "sha256": "28825e01261a058b7e4ac25eae06178c92e8ca70101e74444f89fecd949d3436",
+      "speed": 0.86,
+      "sequence": "ɹ iː d ɪ s k ʌ v ə",
+      "stressed": 6,
+      "phone": "ʌ",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 753.1561540877266,
+        "f2_hz": 1562.1643767301134,
+        "duration_ms": 120.39999999999999
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "aerial",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/b80564b5cacc6d6919368cc56e6ba7b4dd07affc117b51dadb8354215aca4efc.wav",
+      "sha256": "b80564b5cacc6d6919368cc56e6ba7b4dd07affc117b51dadb8354215aca4efc",
+      "speed": 0.86,
+      "sequence": "eə ɹ iː ə l",
+      "stressed": 0,
+      "phone": "eə",
+      "context": "pre_liquid",
+      "vowel": {
+        "f1_hz": 634.721882144302,
+        "f2_hz": 2143.577767655659,
+        "duration_ms": 172.0
+      },
+      "final_class": "vowel_l",
+      "final_l": {
+        "f2_drop_hz": 362.60006527371695,
+        "low_f2_ms": 86.0,
+        "tail_ms": 103.2
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "rescue",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/fbecd2776b5a37b3d57f70fe94ed6c44f312d61d9b2dee4f87430cb10f8c4feb.wav",
+      "sha256": "fbecd2776b5a37b3d57f70fe94ed6c44f312d61d9b2dee4f87430cb10f8c4feb",
+      "speed": 0.86,
+      "sequence": "ɹ ɛ s k j uː",
+      "stressed": 1,
+      "phone": "ɛ",
+      "context": "voiceless",
+      "vowel": {
+        "f1_hz": 891.9178643078658,
+        "f2_hz": 2138.9356076021245,
+        "duration_ms": 111.8
+      },
+      "final_class": "open",
+      "final_l": {
+        "f2_drop_hz": 1180.9082153265151,
+        "low_f2_ms": 111.8,
+        "tail_ms": 154.8
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "package",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/ad84e65a4a837f78792ec605178127ad983f94ae2a5c898572b96f51383bb8d8.wav",
+      "sha256": "ad84e65a4a837f78792ec605178127ad983f94ae2a5c898572b96f51383bb8d8",
+      "speed": 0.86,
+      "sequence": "p æ k ɪ dʒ",
+      "stressed": 1,
+      "phone": "æ",
+      "context": "voiceless",
+      "vowel": {
+        "f1_hz": 1110.391262185221,
+        "f2_hz": 2130.342617980737,
+        "duration_ms": 120.39999999999999
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "enthusiast",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/3430f30d8f5addbb77e36a9560fe9c40d6ef3b9091695650fb2c7862c60dd8bb.wav",
+      "sha256": "3430f30d8f5addbb77e36a9560fe9c40d6ef3b9091695650fb2c7862c60dd8bb",
+      "speed": 0.86,
+      "sequence": "ɪ n θ j uː z ɪ æ s t",
+      "stressed": 4,
+      "phone": "uː",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 431.4237102172448,
+        "f2_hz": 2042.1878678581347,
+        "duration_ms": 180.6
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "imagine",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/8e83095fde42e0052a4c063e00af2ac03df2f40f155e9fe5d05e0c3a78db185d.wav",
+      "sha256": "8e83095fde42e0052a4c063e00af2ac03df2f40f155e9fe5d05e0c3a78db185d",
+      "speed": 0.86,
+      "sequence": "ɪ m æ dʒ ɪ n",
+      "stressed": 2,
+      "phone": "æ",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 908.3323546134975,
+        "f2_hz": 2317.7962889157925,
+        "duration_ms": 189.2
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "bee",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/124230d0573aac22f040f00af8263d96c5660b475238951cdb9aaa10195aa8b3.wav",
+      "sha256": "124230d0573aac22f040f00af8263d96c5660b475238951cdb9aaa10195aa8b3",
+      "speed": 0.86,
+      "sequence": "b iː",
+      "stressed": 1,
+      "phone": "iː",
+      "context": "final",
+      "vowel": {
+        "f1_hz": 340.93464529858005,
+        "f2_hz": 3282.951699997486,
+        "duration_ms": 378.4
+      },
+      "final_class": "open",
+      "final_l": {
+        "f2_drop_hz": 12.723914446858089,
+        "low_f2_ms": 8.6,
+        "tail_ms": 215.0
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "beeswax",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/57a69eb1f1340da08cad6d5fe742380bdc9702dcbb5dd2dee9f592638033102c.wav",
+      "sha256": "57a69eb1f1340da08cad6d5fe742380bdc9702dcbb5dd2dee9f592638033102c",
+      "speed": 0.86,
+      "sequence": "b iː z w æ k s",
+      "stressed": 1,
+      "phone": "iː",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 337.23802921031967,
+        "f2_hz": 1701.114588846145,
+        "duration_ms": 180.6
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "active",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/f6beb28b661b601c89e8e15fc2bbfa2c2fb3a4533c4bb3f82aed8fd459759d13.wav",
+      "sha256": "f6beb28b661b601c89e8e15fc2bbfa2c2fb3a4533c4bb3f82aed8fd459759d13",
+      "speed": 0.86,
+      "sequence": "æ k t ɪ v",
+      "stressed": 0,
+      "phone": "æ",
+      "context": "voiceless",
+      "vowel": {
+        "f1_hz": 1154.8559377675626,
+        "f2_hz": 2323.6552752375333,
+        "duration_ms": 120.39999999999999
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "erupt",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/b7df081cd00ea0026e6872f92d6e7c79d2203b464a344fbb662b55501c1f2d0d.wav",
+      "sha256": "b7df081cd00ea0026e6872f92d6e7c79d2203b464a344fbb662b55501c1f2d0d",
+      "speed": 0.86,
+      "sequence": "ɪ ɹ ʌ p t",
+      "stressed": 2,
+      "phone": "ʌ",
+      "context": "voiceless",
+      "vowel": {
+        "f1_hz": 954.9455608111595,
+        "f2_hz": 1553.5801906701931,
+        "duration_ms": 94.6
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "manage",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/de4873a12966edd6f7c66a470ace96582afa1e5be9e41ed85beb409b9ab2d11d.wav",
+      "sha256": "de4873a12966edd6f7c66a470ace96582afa1e5be9e41ed85beb409b9ab2d11d",
+      "speed": 0.86,
+      "sequence": "m æ n ɪ dʒ",
+      "stressed": 1,
+      "phone": "æ",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 933.3202382769338,
+        "f2_hz": 2255.715349600879,
+        "duration_ms": 197.79999999999998
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "brilliant",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/0ebeb55a0ab882ea5d7559edf783df8fe058b0adf2085332c4493d5d1a0f53a7.wav",
+      "sha256": "0ebeb55a0ab882ea5d7559edf783df8fe058b0adf2085332c4493d5d1a0f53a7",
+      "speed": 0.86,
+      "sequence": "b ɹ ɪ l iː ə n t",
+      "stressed": 2,
+      "phone": "ɪ",
+      "context": "pre_liquid",
+      "vowel": {
+        "f1_hz": 564.2356610513284,
+        "f2_hz": 1980.5125174773177,
+        "duration_ms": 189.2
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "liquid",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/ff375995ae6edcaa45854d4275b4c12240daff9545a8273c94f0e14f75ab3710.wav",
+      "sha256": "ff375995ae6edcaa45854d4275b4c12240daff9545a8273c94f0e14f75ab3710",
+      "speed": 0.86,
+      "sequence": "l ɪ k w ɪ d",
+      "stressed": 1,
+      "phone": "ɪ",
+      "context": "voiceless",
+      "vowel": {
+        "f1_hz": 485.2568190328532,
+        "f2_hz": 2084.4345471268953,
+        "duration_ms": 120.39999999999999
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "persistent",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/3efc5f42f6a94acaf935ce422a8e92e5432153d15262b05fec5071c710162be6.wav",
+      "sha256": "3efc5f42f6a94acaf935ce422a8e92e5432153d15262b05fec5071c710162be6",
+      "speed": 0.86,
+      "sequence": "p ə s ɪ s t ə n t",
+      "stressed": 3,
+      "phone": "ɪ",
+      "context": "voiceless",
+      "vowel": {
+        "f1_hz": 531.3540294854876,
+        "f2_hz": 2159.6939544639977,
+        "duration_ms": 103.2
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "insist",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/4dc3c09f97605157db29ee53ab7390c9feced79eaf3ae7fa700a7b3a8ac37622.wav",
+      "sha256": "4dc3c09f97605157db29ee53ab7390c9feced79eaf3ae7fa700a7b3a8ac37622",
+      "speed": 0.86,
+      "sequence": "ɪ n s ɪ s t",
+      "stressed": 3,
+      "phone": "ɪ",
+      "context": "voiceless",
+      "vowel": {
+        "f1_hz": 549.9465881876513,
+        "f2_hz": 2332.2243729988763,
+        "duration_ms": 163.4
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "examiner",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/9131861d179faa9478243caab73cfc9e249ea89785eb081cc85b6f414d08dce6.wav",
+      "sha256": "9131861d179faa9478243caab73cfc9e249ea89785eb081cc85b6f414d08dce6",
+      "speed": 0.86,
+      "sequence": "ɪ ɡ z æ m ɪ n ə",
+      "stressed": 3,
+      "phone": "æ",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 825.3962218047662,
+        "f2_hz": 2215.8418051881886,
+        "duration_ms": 197.79999999999998
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "tap",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/82274c93c0a3c6b2421f92b113ef5279c77f12e3ddca2e0c694161dbb5134fe2.wav",
+      "sha256": "82274c93c0a3c6b2421f92b113ef5279c77f12e3ddca2e0c694161dbb5134fe2",
+      "speed": 0.86,
+      "sequence": "t æ p",
+      "stressed": 1,
+      "phone": "æ",
+      "context": "voiceless",
+      "vowel": {
+        "f1_hz": 1198.982263775888,
+        "f2_hz": 2051.0429292129115,
+        "duration_ms": 86.0
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "react",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/1078d0b8521737029d4639321bef9172d4d021df787f927e64daccc2123eae64.wav",
+      "sha256": "1078d0b8521737029d4639321bef9172d4d021df787f927e64daccc2123eae64",
+      "speed": 0.86,
+      "sequence": "ɹ ɪ æ k t",
+      "stressed": 2,
+      "phone": "æ",
+      "context": "voiceless",
+      "vowel": {
+        "f1_hz": 1085.2854562861523,
+        "f2_hz": 2140.3351095466987,
+        "duration_ms": 215.0
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "pedal",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/5a57dc6c3158db0de459a0f243a51201aba5a6242be2b1444c33e54ea0b95061.wav",
+      "sha256": "5a57dc6c3158db0de459a0f243a51201aba5a6242be2b1444c33e54ea0b95061",
+      "speed": 0.86,
+      "sequence": "p ɛ d ə l",
+      "stressed": 1,
+      "phone": "ɛ",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 984.6389185622866,
+        "f2_hz": 2246.2654512434383,
+        "duration_ms": 120.39999999999999
+      },
+      "final_class": "vowel_l",
+      "final_l": {
+        "f2_drop_hz": 156.44844215733565,
+        "low_f2_ms": 0.0,
+        "tail_ms": 86.0
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "mournful",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/40803ec4786f6e61fb4a5ba0ad8e42a0540e09e3b3aa2c0727b099b03a53ea29.wav",
+      "sha256": "40803ec4786f6e61fb4a5ba0ad8e42a0540e09e3b3aa2c0727b099b03a53ea29",
+      "speed": 0.86,
+      "sequence": "m ɔː n f ʊ l",
+      "stressed": 1,
+      "phone": "ɔː",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 646.4461867211578,
+        "f2_hz": 1340.5514727077752,
+        "duration_ms": 180.6
+      },
+      "final_class": "vowel_l",
+      "final_l": {
+        "f2_drop_hz": 23.508712017099583,
+        "low_f2_ms": 0.0,
+        "tail_ms": 86.0
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "bullfight",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/811c790947bcbe0b50d8c98893cd1b70710412152908f3118d1d1d8c767118c0.wav",
+      "sha256": "811c790947bcbe0b50d8c98893cd1b70710412152908f3118d1d1d8c767118c0",
+      "speed": 0.86,
+      "sequence": "b ʊ l f aɪ t",
+      "stressed": 1,
+      "phone": "ʊ",
+      "context": "pre_liquid",
+      "vowel": {
+        "f1_hz": 481.3715116024201,
+        "f2_hz": 1070.3803407060727,
+        "duration_ms": 129.0
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "drunk",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/ff85c146bef52cc618a4a78bc871732992977fec8709717cc68d83ed365d2ea4.wav",
+      "sha256": "ff85c146bef52cc618a4a78bc871732992977fec8709717cc68d83ed365d2ea4",
+      "speed": 0.86,
+      "sequence": "d ɹ ʌ ŋ k",
+      "stressed": 2,
+      "phone": "ʌ",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 1280.8468261913863,
+        "f2_hz": 3564.647995050258,
+        "duration_ms": 146.2
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "ring",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/ba9c719474e1176d14ebd2b1e635492a319cb18ce557c5dfab1d37cb0d3be426.wav",
+      "sha256": "ba9c719474e1176d14ebd2b1e635492a319cb18ce557c5dfab1d37cb0d3be426",
+      "speed": 0.86,
+      "sequence": "ɹ ɪ ŋ",
+      "stressed": 1,
+      "phone": "ɪ",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 548.3247253518729,
+        "f2_hz": 3300.853536528264,
+        "duration_ms": 172.0
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "bull",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/fa549b0b66e51193da3eb94533f78183c959055d7f0d3ffc616df6201827bb4a.wav",
+      "sha256": "fa549b0b66e51193da3eb94533f78183c959055d7f0d3ffc616df6201827bb4a",
+      "speed": 0.86,
+      "sequence": "b ʊ l",
+      "stressed": 1,
+      "phone": "ʊ",
+      "context": "pre_liquid",
+      "vowel": {
+        "f1_hz": 494.2004333957021,
+        "f2_hz": 1001.0560981399364,
+        "duration_ms": 223.6
+      },
+      "final_class": "vowel_l",
+      "final_l": {
+        "f2_drop_hz": -233.0386482308694,
+        "low_f2_ms": 0.0,
+        "tail_ms": 25.8
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "matador",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/ce945e414b735360ef847fb0df61fe2d47ba215e6009c470e05df5393b6842df.wav",
+      "sha256": "ce945e414b735360ef847fb0df61fe2d47ba215e6009c470e05df5393b6842df",
+      "speed": 0.86,
+      "sequence": "m æ t ə d ɔː",
+      "stressed": 1,
+      "phone": "æ",
+      "context": "voiceless",
+      "vowel": {
+        "f1_hz": 952.4874408349431,
+        "f2_hz": 2148.91480966316,
+        "duration_ms": 163.4
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "apparently",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/0285892103fb314cc2d252ca06c8320515449805eaa23ba2d1e64ed40b5bc36d.wav",
+      "sha256": "0285892103fb314cc2d252ca06c8320515449805eaa23ba2d1e64ed40b5bc36d",
+      "speed": 0.86,
+      "sequence": "ə p æ ɹ ə n t l i",
+      "stressed": 2,
+      "phone": "æ",
+      "context": "pre_liquid",
+      "vowel": {
+        "f1_hz": 832.9325806827339,
+        "f2_hz": 2050.816746700467,
+        "duration_ms": 120.39999999999999
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "sensitive",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/964f03ce92f82513f2c4aa14ebd852a5e737918837125c05afe856d3daa2f612.wav",
+      "sha256": "964f03ce92f82513f2c4aa14ebd852a5e737918837125c05afe856d3daa2f612",
+      "speed": 0.86,
+      "sequence": "s ɛ n s ɪ t ɪ v",
+      "stressed": 1,
+      "phone": "ɛ",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 615.904430120753,
+        "f2_hz": 2237.330897160443,
+        "duration_ms": 154.8
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "criticism",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/f9a820c5db543fe63fe4998b7059642f9223a29bd328ef87864146e6014e9a39.wav",
+      "sha256": "f9a820c5db543fe63fe4998b7059642f9223a29bd328ef87864146e6014e9a39",
+      "speed": 0.86,
+      "sequence": "k ɹ ɪ t ɪ s ɪ z ə m",
+      "stressed": 2,
+      "phone": "ɪ",
+      "context": "voiceless",
+      "vowel": {
+        "f1_hz": 541.9525462796105,
+        "f2_hz": 2239.9503783679515,
+        "duration_ms": 103.2
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "clumsily",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/4d542b52100eaae4f6011f9ad1a5e2b68c2e9fc9379889bc042c9f5ebadd11bd.wav",
+      "sha256": "4d542b52100eaae4f6011f9ad1a5e2b68c2e9fc9379889bc042c9f5ebadd11bd",
+      "speed": 0.86,
+      "sequence": "k l ʌ m z ɪ l i",
+      "stressed": 2,
+      "phone": "ʌ",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 761.7672424508753,
+        "f2_hz": 1333.899002529598,
+        "duration_ms": 86.0
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "sympathetically",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/95f7d14a149add41521b8c1eb6305970ed36211c64b234ddb45ede7bb31d647e.wav",
+      "sha256": "95f7d14a149add41521b8c1eb6305970ed36211c64b234ddb45ede7bb31d647e",
+      "speed": 0.86,
+      "sequence": "s ɪ m p ə θ ɛ t ɪ k ə l i",
+      "stressed": 6,
+      "phone": "ɛ",
+      "context": "voiceless",
+      "vowel": {
+        "f1_hz": 777.2981977641487,
+        "f2_hz": 2227.3016028779293,
+        "duration_ms": 129.0
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "mood",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/836c80ab33e40546078e0494f8fabc9b1e73eda89d4d917e2dc2fa45ab359fb8.wav",
+      "sha256": "836c80ab33e40546078e0494f8fabc9b1e73eda89d4d917e2dc2fa45ab359fb8",
+      "speed": 0.86,
+      "sequence": "m uː d",
+      "stressed": 1,
+      "phone": "uː",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 398.43298118207707,
+        "f2_hz": 1123.955043895769,
+        "duration_ms": 309.6
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "blue",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/c1ef8a278923236ccc65447de23853e7ac04d94a9f1ace9bd2fc1ddbe1436b33.wav",
+      "sha256": "c1ef8a278923236ccc65447de23853e7ac04d94a9f1ace9bd2fc1ddbe1436b33",
+      "speed": 0.86,
+      "sequence": "b l uː",
+      "stressed": 2,
+      "phone": "uː",
+      "context": "final",
+      "vowel": {
+        "f1_hz": 404.7846214249119,
+        "f2_hz": 1088.772498432075,
+        "duration_ms": 369.8
+      },
+      "final_class": "open",
+      "final_l": {
+        "f2_drop_hz": 554.8427471953747,
+        "low_f2_ms": 189.2,
+        "tail_ms": 232.2
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "soon",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/63eb285415dfb9c6748147293c813f41881eb33a0098c0fbaf91499488ca0bb4.wav",
+      "sha256": "63eb285415dfb9c6748147293c813f41881eb33a0098c0fbaf91499488ca0bb4",
+      "speed": 0.86,
+      "sequence": "s uː n",
+      "stressed": 1,
+      "phone": "uː",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 520.0723275271779,
+        "f2_hz": 1678.1165828814405,
+        "duration_ms": 292.4
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "feet",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/72bd4c63be3de95a2835ef4a51432c5241ce72d0ab96eb0cb8d473b3318c176a.wav",
+      "sha256": "72bd4c63be3de95a2835ef4a51432c5241ce72d0ab96eb0cb8d473b3318c176a",
+      "speed": 0.86,
+      "sequence": "f iː t",
+      "stressed": 1,
+      "phone": "iː",
+      "context": "voiceless",
+      "vowel": {
+        "f1_hz": 361.345858209588,
+        "f2_hz": 3322.3019500291434,
+        "duration_ms": 189.2
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "need",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/0c30ff99705f717e0df408fbc55a6178937c4b425d7e723cacf35584c909496a.wav",
+      "sha256": "0c30ff99705f717e0df408fbc55a6178937c4b425d7e723cacf35584c909496a",
+      "speed": 0.86,
+      "sequence": "n iː d",
+      "stressed": 1,
+      "phone": "iː",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 379.3998594969714,
+        "f2_hz": 3281.389450098724,
+        "duration_ms": 240.79999999999998
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "room",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/4e3539615f3c6ce2b67d22b8ec7552e830d28f89d972d39cfe2a5def8b08407f.wav",
+      "sha256": "4e3539615f3c6ce2b67d22b8ec7552e830d28f89d972d39cfe2a5def8b08407f",
+      "speed": 0.86,
+      "sequence": "ɹ uː m",
+      "stressed": 1,
+      "phone": "uː",
+      "context": "voiced",
+      "vowel": {
+        "f1_hz": 427.0719662646564,
+        "f2_hz": 1053.2127497035328,
+        "duration_ms": 180.6
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "cook",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/1b9f9ef3e75b6e07b77ec268661ada1059a6bb51db56a47f1559e18e7700dd49.wav",
+      "sha256": "1b9f9ef3e75b6e07b77ec268661ada1059a6bb51db56a47f1559e18e7700dd49",
+      "speed": 0.86,
+      "sequence": "k ʊ k",
+      "stressed": 1,
+      "phone": "ʊ",
+      "context": "voiceless",
+      "vowel": {
+        "f1_hz": 539.2104449760986,
+        "f2_hz": 1513.365606419723,
+        "duration_ms": 129.0
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "hook",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/9de7de5ed4ecec2df3f599e2fb56c47ec9c0166301f824c4a3c30ee70f728d99.wav",
+      "sha256": "9de7de5ed4ecec2df3f599e2fb56c47ec9c0166301f824c4a3c30ee70f728d99",
+      "speed": 0.86,
+      "sequence": "h ʊ k",
+      "stressed": 1,
+      "phone": "ʊ",
+      "context": "voiceless",
+      "vowel": {
+        "f1_hz": 481.4434332246004,
+        "f2_hz": 1255.0838630555304,
+        "duration_ms": 120.39999999999999
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "pool",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/1dc4b92351aac7e7bcbe90709144109138eabf1e22de35d53116b98aeda7d7aa.wav",
+      "sha256": "1dc4b92351aac7e7bcbe90709144109138eabf1e22de35d53116b98aeda7d7aa",
+      "speed": 0.86,
+      "sequence": "p uː l",
+      "stressed": 1,
+      "phone": "uː",
+      "context": "pre_liquid",
+      "vowel": {
+        "f1_hz": 432.10775884249756,
+        "f2_hz": 849.1131928565319,
+        "duration_ms": 292.4
+      },
+      "final_class": "vowel_l",
+      "final_l": {
+        "f2_drop_hz": -162.8150563881744,
+        "low_f2_ms": 0.0,
+        "tail_ms": 180.6
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    },
+    {
+      "word": "tool",
+      "file": "voices/uploaded-teacher-20261207/calibration/audio/c5fdc58a7243bb27858f80f5d28672b91c53348ab38c40fa89a48ddb1cba8f33.wav",
+      "sha256": "c5fdc58a7243bb27858f80f5d28672b91c53348ab38c40fa89a48ddb1cba8f33",
+      "speed": 0.86,
+      "sequence": "t uː l",
+      "stressed": 1,
+      "phone": "uː",
+      "context": "pre_liquid",
+      "vowel": {
+        "f1_hz": 471.25448747932626,
+        "f2_hz": 940.5081713096224,
+        "duration_ms": 283.8
+      },
+      "final_class": "vowel_l",
+      "final_l": {
+        "f2_drop_hz": -127.34964724061683,
+        "low_f2_ms": 0.0,
+        "tail_ms": 197.79999999999998
+      },
+      "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json",
+      "lesson_review": "fixed_reference",
+      "origin": "fixed_reference"
+    }
+  ],
+  "unmeasured": [
+    {
+      "word": "wreck",
+      "file": "public/audio/book2/lesson-66/06-wreck-teacher-normal.wav",
+      "error": "Too few voiced frames in the middle of phone 1 of \"ɹ ɛ k\""
+    },
+    {
+      "word": "instruct",
+      "file": "public/audio/book2/lesson-69/02-instruct-teacher-normal.wav",
+      "error": "Too few voiced frames in the middle of phone 5 of \"ɪ n s t ɹ ʌ k t\""
+    }
+  ],
+  "contrasts": [
+    {
+      "name": "u_vowels",
+      "kind": "vowel",
+      "classes": [
+        "ʊ",
+        "uː",
+        "ʌ"
+      ],
+      "features": [
+        "f1_hz",
+        "f2_hz",
+        "log_duration_ratio"
+      ],
+      "margin": 1.0,
+      "enabled": false,
+      "leave_one_word_out": {
+        "ʊ": {
+          "words": [
+            "book",
+            "cook",
+            "good",
+            "hook"
+          ],
+          "clips": 0,
+          "correct": 0,
+          "origins": {
+            "published": 2,
+            "calibration_synth": 2
+          },
+          "word_count": 4,
+          "accuracy": null
+        },
+        "uː": {
+          "words": [
+            "blue",
+            "enthusiast",
+            "excuse",
+            "mood",
+            "new",
+            "room",
+            "root",
+            "soon",
+            "student",
+            "suit",
+            "too",
+            "universe"
+          ],
+          "clips": 0,
+          "correct": 0,
+          "origins": {
+            "published": 8,
+            "calibration_synth": 4
+          },
+          "word_count": 12,
+          "accuracy": null
+        },
+        "ʌ": {
+          "words": [
+            "Hubble",
+            "accompany",
+            "clumsily",
+            "destruction",
+            "double",
+            "drunk",
+            "erupt",
+            "flood",
+            "number",
+            "rediscover",
+            "shuttle",
+            "son",
+            "tunnel"
+          ],
+          "clips": 0,
+          "correct": 0,
+          "origins": {
+            "published": 13
+          },
+          "word_count": 13,
+          "accuracy": null
+        }
+      },
+      "ctc": {
+        "status": "ctc_invalid",
+        "invalid_targets": [
+          "ʊ"
+        ],
+        "gate_a_targets": [
+          "ʊ"
+        ],
+        "evaluation": "voices/uploaded-teacher-20261207/calibration/phoneme-model-evaluation.json",
+        "model": "onnx:phoneme-6d4ca885",
+        "margin_nats": 1.0,
+        "accuracy": {
+          "ʊ": 0.0,
+          "uː": 1.0,
+          "ʌ": 1.0
+        },
+        "false_accept_rate": {
+          "ʊ": 0.5,
+          "uː": 0.0,
+          "ʌ": 0.0
+        },
+        "reference_origins": {
+          "published:final_checks_pass": 43,
+          "published:automatic_review": 112
+        },
+        "gate_a": true
+      }
+    },
+    {
+      "name": "i_vowels",
+      "kind": "vowel",
+      "classes": [
+        "ɪ",
+        "iː"
+      ],
+      "features": [
+        "f1_hz",
+        "f2_hz",
+        "log_duration_ratio"
+      ],
+      "margin": 1.0,
+      "enabled": false,
+      "leave_one_word_out": {
+        "ɪ": {
+          "words": [
+            "Christmas",
+            "Miss",
+            "Mr.",
+            "Pacific",
+            "chimney",
+            "criticism",
+            "distant",
+            "insist",
+            "is",
+            "it",
+            "liquid",
+            "officially",
+            "persistent",
+            "ring",
+            "this",
+            "ticket"
+          ],
+          "clips": 16,
+          "correct": 16,
+          "origins": {
+            "published": 16
+          },
+          "word_count": 16,
+          "accuracy": 1.0
+        },
+        "iː": {
+          "words": [
+            "Chinese",
+            "Japanese",
+            "bee",
+            "beeswax",
+            "feet",
+            "me",
+            "meet",
+            "need",
+            "please",
+            "teacher"
+          ],
+          "clips": 10,
+          "correct": 9,
+          "origins": {
+            "published": 8,
+            "calibration_synth": 2
+          },
+          "word_count": 10,
+          "accuracy": 0.9
+        }
+      },
+      "ctc": {
+        "status": "ctc_valid",
+        "invalid_targets": [],
+        "gate_a_targets": [],
+        "evaluation": "voices/uploaded-teacher-20261207/calibration/phoneme-model-evaluation.json",
+        "model": "onnx:phoneme-6d4ca885",
+        "margin_nats": 1.0,
+        "accuracy": {
+          "ɪ": 1.0,
+          "iː": 1.0
+        },
+        "false_accept_rate": {
+          "ɪ": 0.0,
+          "iː": 0.0
+        },
+        "reference_origins": {
+          "published:final_checks_pass": 43,
+          "published:automatic_review": 112
+        },
+        "gate_a": false
+      }
+    },
+    {
+      "name": "ae_e",
+      "kind": "vowel",
+      "classes": [
+        "æ",
+        "ɛ"
+      ],
+      "features": [
+        "f1_hz",
+        "f2_hz",
+        "log_duration_ratio"
+      ],
+      "margin": 1.0,
+      "enabled": false,
+      "leave_one_word_out": {
+        "æ": {
+          "words": [
+            "Lancaster",
+            "NASA",
+            "active",
+            "astronaut",
+            "atmosphere",
+            "blacken",
+            "damage",
+            "examiner",
+            "grab",
+            "handbag",
+            "imagine",
+            "manage",
+            "matador",
+            "package",
+            "patch",
+            "react",
+            "tap"
+          ],
+          "clips": 17,
+          "correct": 12,
+          "origins": {
+            "published": 17
+          },
+          "word_count": 17,
+          "accuracy": 0.7058823529411765
+        },
+        "ɛ": {
+          "words": [
+            "Endeavour",
+            "French",
+            "century",
+            "connect",
+            "dress",
+            "pedal",
+            "pen",
+            "pencil",
+            "present",
+            "reception",
+            "rescue",
+            "sensitive",
+            "sympathetically",
+            "threaten",
+            "ventilate",
+            "wedding",
+            "yes"
+          ],
+          "clips": 17,
+          "correct": 11,
+          "origins": {
+            "published": 17
+          },
+          "word_count": 17,
+          "accuracy": 0.6470588235294118
+        }
+      },
+      "ctc": {
+        "status": "ctc_invalid",
+        "invalid_targets": [
+          "æ"
+        ],
+        "gate_a_targets": [],
+        "evaluation": "voices/uploaded-teacher-20261207/calibration/phoneme-model-evaluation.json",
+        "model": "onnx:phoneme-6d4ca885",
+        "margin_nats": 1.0,
+        "accuracy": {
+          "æ": 0.9444444444444444,
+          "ɛ": 0.95
+        },
+        "false_accept_rate": {
+          "æ": 0.0,
+          "ɛ": 0.0
+        },
+        "reference_origins": {
+          "published:final_checks_pass": 43,
+          "published:automatic_review": 112
+        },
+        "gate_a": false
+      }
+    },
+    {
+      "name": "final_dark_l",
+      "kind": "final_l",
+      "classes": [
+        "vowel_l",
+        "open"
+      ],
+      "features": [
+        "f2_drop_hz",
+        "low_f2_ms",
+        "tail_ms"
+      ],
+      "margin": 1.0,
+      "enabled": false,
+      "leave_one_word_out": {
+        "vowel_l": {
+          "words": [
+            "Hubble",
+            "aerial",
+            "bull",
+            "circle",
+            "control",
+            "double",
+            "mournful",
+            "pedal",
+            "pencil",
+            "pool",
+            "school",
+            "shuttle",
+            "tool",
+            "tunnel"
+          ],
+          "clips": 14,
+          "correct": 12,
+          "origins": {
+            "published": 12,
+            "calibration_synth": 2
+          },
+          "word_count": 14,
+          "accuracy": 0.8571428571428571
+        },
+        "open": {
+          "words": [
+            "bee",
+            "blue",
+            "me",
+            "new",
+            "rescue",
+            "too"
+          ],
+          "clips": 6,
+          "correct": 4,
+          "origins": {
+            "published": 5,
+            "calibration_synth": 1
+          },
+          "word_count": 6,
+          "accuracy": 0.6666666666666666
+        }
+      },
+      "ctc": {
+        "status": "ctc_invalid",
+        "invalid_targets": [
+          "vowel_l"
+        ],
+        "gate_a_targets": [
+          "vowel_l"
+        ],
+        "evaluation": "voices/uploaded-teacher-20261207/calibration/phoneme-model-evaluation.json",
+        "model": "onnx:phoneme-6d4ca885",
+        "margin_nats": 1.0,
+        "accuracy": {
+          "vowel_l": 0.2727272727272727,
+          "open": 1.0
+        },
+        "false_accept_rate": {
+          "vowel_l": 0.45454545454545453,
+          "open": 0.0
+        },
+        "reference_origins": {
+          "published:final_checks_pass": 43,
+          "published:automatic_review": 112
+        },
+        "gate_a": true
+      }
+    }
+  ]
+}

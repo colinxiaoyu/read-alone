@@ -1,0 +1,92 @@
+{
+  "voice_id": "uploaded-teacher-20261207",
+  "model": {
+    "id": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+    "original": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+    "runtime": "mlx-audio==0.6.3",
+    "weights_sha256": {
+      "model.safetensors": "b965c581ccf6aa852a4124feeb7a8a111542ee7b213139368b4cc7ba7fd4728b",
+      "speech_tokenizer/model.safetensors": "836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258"
+    }
+  },
+  "references": {
+    "en": {
+      "file": "audio/reference/uploaded-teacher-20261207/en-reference.wav",
+      "text": "Last Christmas, the circus owner, Jimmy Gates, decided to take some presents to a children's hospital.",
+      "sha256": "3f81c0cd52453609410444cdc18727cb205f8bfd24d8f2cca99798148db11261"
+    },
+    "zh": {
+      "file": "audio/reference/uploaded-teacher-20261207/zh-reference.wav",
+      "text": "先帝创业未半而中道崩殂，今天下三分，益州疲弊，此诚危急存亡之秋也。",
+      "sha256": "0ee9fd12f09fbcb50c9a9a0f9bd8d9b0512a639ce287431bb712c9c7ee3d349a"
+    }
+  },
+  "format_version": 1,
+  "file": "voices/uploaded-teacher-20261207/voice-prompt.npz",
+  "sha256": "22078882fabbd4f90834124ee15aeaaef386b767f209012b2446eb71727fb30a",
+  "mlx_audio_version": "0.6.3",
+  "adapter_source_sha256": "cf264ff51fa16c232cca5ded3ce052af6f4f1137d1371b86ba9f4e2a1a526f0a",
+  "arrays": {
+    "en_audio": {
+      "shape": [
+        193200
+      ],
+      "dtype": "float32"
+    },
+    "en_speaker": {
+      "shape": [
+        1,
+        2048
+      ],
+      "dtype": "float32"
+    },
+    "en_codes": {
+      "shape": [
+        1,
+        16,
+        101
+      ],
+      "dtype": "uint32"
+    },
+    "en_text_ids": {
+      "shape": [
+        1,
+        21
+      ],
+      "dtype": "int32"
+    },
+    "zh_audio": {
+      "shape": [
+        272880
+      ],
+      "dtype": "float32"
+    },
+    "zh_speaker": {
+      "shape": [
+        1,
+        2048
+      ],
+      "dtype": "float32"
+    },
+    "zh_codes": {
+      "shape": [
+        1,
+        16,
+        143
+      ],
+      "dtype": "uint32"
+    },
+    "zh_text_ids": {
+      "shape": [
+        1,
+        30
+      ],
+      "dtype": "int32"
+    }
+  },
+  "verification": {
+    "cached_inputs_identical": true,
+    "reference_encoding_disabled": true,
+    "speaker_vectors_loaded_from_cache": true
+  }
+}

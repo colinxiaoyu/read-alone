@@ -1,0 +1,238 @@
+{
+  "book": 1,
+  "lesson": 14,
+  "review_rules": 2,
+  "title": "What colour is your...?",
+  "seed_base": 101400,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {
+    "case": "Case.",
+    "carpet": "Carpet.",
+    "dog": "Dog."
+  },
+  "chinese_text": {},
+  "trim_file": "voices/uploaded-teacher-20261207/trims/book1-14.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-14/raw",
+  "english_seeds": {
+    "case": 1014010100,
+    "carpet": 1014020100,
+    "dog": 1014030100
+  },
+  "chinese_seeds": {
+    "case": 1014010190,
+    "carpet": 1014020190,
+    "dog": 1014030190
+  },
+  "phoneme_targets": {
+    "case": {
+      "expected": [
+        "k eɪ s"
+      ],
+      "confusable": [
+        "eɪ s",
+        "k iː s",
+        "k ɪ s",
+        "k ɛ s",
+        "k aɪ s",
+        "k eɪ",
+        "k eɪ z",
+        "ɡ eɪ s",
+        "k i s",
+        "k ɪː s",
+        "k ɛː s"
+      ],
+      "expected_basis": {
+        "k eɪ s": "word list [ keis ]"
+      },
+      "expected_stress": {
+        "k eɪ s": [
+          1
+        ]
+      }
+    },
+    "carpet": {
+      "expected": [
+        "k ɑː p ɪ t",
+        "k ɑː p ə t",
+        "k ɑːɹ p ɪ t",
+        "k ɑːɹ p ə t"
+      ],
+      "confusable": [
+        "ɑː p ɪ t",
+        "k ʌ p ɪ t",
+        "k æ p ɪ t",
+        "k ɔː p ɪ t",
+        "k ɑː ɪ t",
+        "k ɑː p iː t",
+        "k ɑː p eɪ t",
+        "k ɑː p ɪ",
+        "k ɑː p ɪ d",
+        "ɡ ɑː p ɪ t",
+        "ɑː p ə t",
+        "k ʌ p ə t",
+        "k æ p ə t",
+        "k ɔː p ə t",
+        "k ɑː ə t",
+        "k ɑː p ɔ t",
+        "k ɑː p ɔː t",
+        "k ɑː p ɑ t",
+        "k ɑː p æ t",
+        "k ɑː p oʊ t",
+        "k ɑː p ə",
+        "k ɑː p ə d",
+        "ɡ ɑː p ə t",
+        "ɑːɹ p ɪ t",
+        "k ɑːɹ ɪ t",
+        "k ɑːɹ p iː t",
+        "k ɑːɹ p eɪ t",
+        "k ɑːɹ p ɪ",
+        "k ɑːɹ p ɪ d",
+        "ɡ ɑːɹ p ɪ t",
+        "ɑːɹ p ə t",
+        "k ɑːɹ ə t",
+        "k ɑːɹ p ɔ t",
+        "k ɑːɹ p ɔː t",
+        "k ɑːɹ p ɑ t",
+        "k ɑːɹ p æ t",
+        "k ɑːɹ p oʊ t",
+        "k ɑːɹ p ə",
+        "k ɑːɹ p ə d",
+        "ɡ ɑːɹ p ə t",
+        "ɑː p ɪː t",
+        "ɑ p ɪ t",
+        "ɑ p ɪː t",
+        "k ʌ p ɪː t",
+        "k æ p ɪː t",
+        "k æː p ɪ t",
+        "k æː p ɪː t",
+        "k ɔː p ɪː t",
+        "k ɔ p ɪ t",
+        "k ɔ p ɪː t",
+        "k ɑː ɪː t",
+        "k ɑ ɪ t",
+        "k ɑ ɪː t",
+        "k ɑ p iː t",
+        "k ɑ p i t",
+        "k ɑ p eɪ t",
+        "k ɑː p ɪː",
+        "k ɑ p ɪ",
+        "k ɑ p ɪː",
+        "k ɑː p ɪː d",
+        "k ɑ p ɪ d",
+        "k ɑ p ɪː d",
+        "ɡ ɑː p ɪː t",
+        "ɡ ɑ p ɪ t",
+        "ɡ ɑ p ɪː t",
+        "ɑ p ə t",
+        "k æː p ə t",
+        "k ɔ p ə t",
+        "k ɑ ə t",
+        "k ɑ p ɔː t",
+        "k ɑ p ɔ t",
+        "k ɑː p ɑː t",
+        "k ɑ p ɑː t",
+        "k ɑ p ɑ t",
+        "k ɑː p æː t",
+        "k ɑ p æ t",
+        "k ɑ p æː t",
+        "k ɑ p oʊ t",
+        "k ɑ p ə",
+        "k ɑ p ə d",
+        "ɡ ɑ p ə t",
+        "ɑːɹ p ɪː t",
+        "k ɑːɹ ɪː t",
+        "k ɑːɹ p ɪː",
+        "k ɑːɹ p ɪː d",
+        "ɡ ɑːɹ p ɪː t",
+        "k ɑːɹ p ɑː t",
+        "k ɑːɹ p æː t"
+      ],
+      "expected_basis": {
+        "k ɑː p ɪ t": "word list [ 'kɑ:pit ]",
+        "k ɑː p ə t": "word list [ 'kɑ:pit ]",
+        "k ɑːɹ p ɪ t": "word list [ 'kɑ:pit ]",
+        "k ɑːɹ p ə t": "word list [ 'kɑ:pit ]"
+      },
+      "expected_stress": {
+        "k ɑː p ɪ t": [
+          1
+        ],
+        "k ɑː p ə t": [
+          1
+        ],
+        "k ɑːɹ p ɪ t": [
+          1
+        ],
+        "k ɑːɹ p ə t": [
+          1
+        ]
+      }
+    },
+    "dog": {
+      "expected": [
+        "d ɑː ɡ",
+        "d ɒ ɡ",
+        "d ɔ ɡ",
+        "d ɑ ɡ"
+      ],
+      "confusable": [
+        "ɑː ɡ",
+        "d ʌ ɡ",
+        "d æ ɡ",
+        "d ɔː ɡ",
+        "d ɑː",
+        "d ɑː k",
+        "t ɑː ɡ",
+        "ɒ ɡ",
+        "d oʊ ɡ",
+        "d ɒ",
+        "d ɒ k",
+        "t ɒ ɡ",
+        "ɔ ɡ",
+        "d ɔ",
+        "d ɔ k",
+        "t ɔ ɡ",
+        "ɑ ɡ",
+        "d ɑ",
+        "d ɑ k",
+        "t ɑ ɡ",
+        "d æː ɡ",
+        "ɔː ɡ",
+        "d ɔː",
+        "d ɔː k",
+        "t ɔː ɡ"
+      ],
+      "expected_basis": {
+        "d ɑː ɡ": "word list [ dɔg ]",
+        "d ɒ ɡ": "word list [ dɔg ]",
+        "d ɔ ɡ": "word list [ dɔg ]",
+        "d ɑ ɡ": "word list [ dɔg ]"
+      },
+      "expected_stress": {
+        "d ɑː ɡ": [
+          1
+        ],
+        "d ɒ ɡ": [
+          1
+        ],
+        "d ɔ ɡ": [
+          1
+        ],
+        "d ɑ ɡ": [
+          1
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {},
+    "target_sources": {
+      "case": "word list: [ keis ]",
+      "carpet": "word list: [ 'kɑ:pit ]",
+      "dog": "word list: [ dɔg ]"
+    }
+  }
+}

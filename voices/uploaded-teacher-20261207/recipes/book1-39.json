@@ -1,0 +1,326 @@
+{
+  "book": 1,
+  "lesson": 39,
+  "review_rules": 2,
+  "title": "Don't drop it!",
+  "seed_base": 103900,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {},
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-39/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-39/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "front": {
+      "expected": [
+        "f ɹ ʌ n t"
+      ],
+      "confusable": [
+        "ɹ ʌ n t",
+        "f ʌ n t",
+        "f ɹ ʊ n t",
+        "f ɹ oʊ n t",
+        "f ɹ ɑː n t",
+        "f ɹ æ n t",
+        "f ɹ ə n t",
+        "f ɹ ʌ t",
+        "f ɹ ʌ n",
+        "f ɹ ʌ n d",
+        "f ɹ ʊː n t",
+        "f ɹ ɑ n t",
+        "f ɹ æː n t"
+      ],
+      "expected_basis": {
+        "f ɹ ʌ n t": "word list [ frʌnt ]"
+      },
+      "expected_stress": {
+        "f ɹ ʌ n t": [
+          2
+        ]
+      }
+    },
+    "in front of": {
+      "expected": [
+        "ɪ n f ɹ ʌ n t ə v"
+      ],
+      "confusable": [
+        "iː n f ɹ ʌ n t ə v",
+        "eɪ n f ɹ ʌ n t ə v",
+        "ɛ n f ɹ ʌ n t ə v",
+        "ɪ f ɹ ʌ n t ə v",
+        "ɪ n ɹ ʌ n t ə v",
+        "ɪ n f ʌ n t ə v",
+        "ɪ n f ɹ ʊ n t ə v",
+        "ɪ n f ɹ oʊ n t ə v",
+        "ɪ n f ɹ ɑː n t ə v",
+        "ɪ n f ɹ æ n t ə v",
+        "ɪ n f ɹ ə n t ə v",
+        "ɪ n f ɹ ʌ t ə v",
+        "ɪ n f ɹ ʌ n ə v",
+        "ɪ n f ɹ ʌ n t ʌ v",
+        "ɪ n f ɹ ʌ n t ɔ v",
+        "ɪ n f ɹ ʌ n t ɔː v",
+        "ɪ n f ɹ ʌ n t ɑ v",
+        "ɪ n f ɹ ʌ n t æ v",
+        "ɪ n f ɹ ʌ n t oʊ v",
+        "ɪ n f ɹ ʌ n t ə",
+        "n f ɹ ʌ n t ə v",
+        "ɪ n f ɹ ʌ n t ə f",
+        "i n f ɹ ʌ n t ə v",
+        "ɛː n f ɹ ʌ n t ə v",
+        "ɪː f ɹ ʌ n t ə v",
+        "ɪː n ɹ ʌ n t ə v",
+        "ɪː n f ʌ n t ə v",
+        "ɪ n f ɹ ʊː n t ə v",
+        "ɪː n f ɹ ʊ n t ə v",
+        "ɪː n f ɹ ʊː n t ə v",
+        "ɪː n f ɹ oʊ n t ə v",
+        "ɪ n f ɹ ɑ n t ə v",
+        "ɪː n f ɹ ɑː n t ə v",
+        "ɪː n f ɹ ɑ n t ə v",
+        "ɪ n f ɹ æː n t ə v",
+        "ɪː n f ɹ æ n t ə v",
+        "ɪː n f ɹ æː n t ə v",
+        "ɪː n f ɹ ə n t ə v",
+        "ɪː n f ɹ ʌ t ə v",
+        "ɪː n f ɹ ʌ n ə v",
+        "ɪː n f ɹ ʌ n t ʌ v",
+        "ɪː n f ɹ ʌ n t ɔː v",
+        "ɪː n f ɹ ʌ n t ɔ v",
+        "ɪ n f ɹ ʌ n t ɑː v",
+        "ɪː n f ɹ ʌ n t ɑː v",
+        "ɪː n f ɹ ʌ n t ɑ v",
+        "ɪ n f ɹ ʌ n t æː v",
+        "ɪː n f ɹ ʌ n t æ v",
+        "ɪː n f ɹ ʌ n t æː v",
+        "ɪː n f ɹ ʌ n t oʊ v",
+        "ɪː n f ɹ ʌ n t ə",
+        "ɪː n f ɹ ʌ n t ə f"
+      ],
+      "expected_basis": {
+        "ɪ n f ɹ ʌ n t ə v": "composed from the word-list entries of in, front, of [ in frʌnt əv ]"
+      },
+      "expected_stress": {
+        "ɪ n f ɹ ʌ n t ə v": [
+          0,
+          4,
+          7
+        ]
+      }
+    },
+    "careful": {
+      "expected": [
+        "k eə f ʊ l"
+      ],
+      "confusable": [
+        "eə f ʊ l",
+        "k ɪɹ f ʊ l",
+        "k æ f ʊ l",
+        "k ɛ f ʊ l",
+        "k eə ʊ l",
+        "k eə f uː l",
+        "k eə f oʊ l",
+        "k eə f ʌ l",
+        "k eə f ʊ",
+        "k eə f ʊ n",
+        "ɡ eə f ʊ l",
+        "eə f ʊː l",
+        "k ɪɹ f ʊː l",
+        "k æ f ʊː l",
+        "k æː f ʊ l",
+        "k æː f ʊː l",
+        "k ɛ f ʊː l",
+        "k ɛː f ʊ l",
+        "k ɛː f ʊː l",
+        "k eə ʊː l",
+        "k eə f u l",
+        "k eə f ʉ l",
+        "k eə f ʊː",
+        "k eə f ʊː n",
+        "ɡ eə f ʊː l"
+      ],
+      "expected_basis": {
+        "k eə f ʊ l": "word list [ 'keəful ]"
+      },
+      "expected_stress": {
+        "k eə f ʊ l": [
+          1
+        ]
+      }
+    },
+    "vase": {
+      "expected": [
+        "v ɑː z",
+        "v eɪ s",
+        "v eɪ z"
+      ],
+      "confusable": [
+        "ɑː z",
+        "v ʌ z",
+        "v æ z",
+        "v ɔː z",
+        "v ɑː",
+        "v ɑː s",
+        "w ɑː z",
+        "eɪ s",
+        "v iː s",
+        "v ɪ s",
+        "v ɛ s",
+        "v aɪ s",
+        "v eɪ",
+        "w eɪ s",
+        "eɪ z",
+        "v iː z",
+        "v ɪ z",
+        "v ɛ z",
+        "v aɪ z",
+        "w eɪ z",
+        "ɑ z",
+        "v æː z",
+        "v ɔ z",
+        "v ɑ",
+        "v ɑ s",
+        "w ɑ z",
+        "v i s",
+        "v ɪː s",
+        "v ɛː s",
+        "v i z",
+        "v ɪː z",
+        "v ɛː z"
+      ],
+      "expected_basis": {
+        "v ɑː z": "word list [ vɑ:z, veis, veiz ]",
+        "v eɪ s": "word list [ vɑ:z, veis, veiz ]",
+        "v eɪ z": "word list [ vɑ:z, veis, veiz ]"
+      },
+      "expected_stress": {
+        "v ɑː z": [
+          1
+        ],
+        "v eɪ s": [
+          1
+        ],
+        "v eɪ z": [
+          1
+        ]
+      }
+    },
+    "drop": {
+      "expected": [
+        "d ɹ ɑː p",
+        "d ɹ ɒ p",
+        "d ɹ ɔ p",
+        "d ɹ ɑ p"
+      ],
+      "confusable": [
+        "ɹ ɑː p",
+        "d ɑː p",
+        "d ɹ ʌ p",
+        "d ɹ æ p",
+        "d ɹ ɔː p",
+        "d ɹ ɑː",
+        "d ɹ ɑː b",
+        "t ɹ ɑː p",
+        "ɹ ɒ p",
+        "d ɒ p",
+        "d ɹ oʊ p",
+        "d ɹ ɒ",
+        "d ɹ ɒ b",
+        "t ɹ ɒ p",
+        "ɹ ɔ p",
+        "d ɔ p",
+        "d ɹ ɔ",
+        "d ɹ ɔ b",
+        "t ɹ ɔ p",
+        "ɹ ɑ p",
+        "d ɑ p",
+        "d ɹ ɑ",
+        "d ɹ ɑ b",
+        "t ɹ ɑ p",
+        "d ɹ æː p",
+        "ɹ ɔː p",
+        "d ɔː p",
+        "d ɹ ɔː",
+        "d ɹ ɔː b",
+        "t ɹ ɔː p"
+      ],
+      "expected_basis": {
+        "d ɹ ɑː p": "word list [ drɔp ]",
+        "d ɹ ɒ p": "word list [ drɔp ]",
+        "d ɹ ɔ p": "word list [ drɔp ]",
+        "d ɹ ɑ p": "word list [ drɔp ]"
+      },
+      "expected_stress": {
+        "d ɹ ɑː p": [
+          2
+        ],
+        "d ɹ ɒ p": [
+          2
+        ],
+        "d ɹ ɔ p": [
+          2
+        ],
+        "d ɹ ɑ p": [
+          2
+        ]
+      }
+    },
+    "flower": {
+      "expected": [
+        "f l aʊ ə",
+        "f l aʊ ɚ"
+      ],
+      "confusable": [
+        "l aʊ ə",
+        "f aʊ ə",
+        "f l oʊ ə",
+        "f l ɔː ə",
+        "f l ɑː ə",
+        "f l aʊ ɔ",
+        "f l aʊ ɔː",
+        "f l aʊ ɑ",
+        "f l aʊ æ",
+        "f l aʊ oʊ",
+        "f l aʊ",
+        "l aʊ ɚ",
+        "f aʊ ɚ",
+        "f l oʊ ɚ",
+        "f l ɔː ɚ",
+        "f l ɑː ɚ",
+        "f l aʊ ɑː",
+        "f l ɔ ə",
+        "f l ɑ ə",
+        "f l aʊ æː",
+        "f l ɔ ɚ",
+        "f l ɑ ɚ"
+      ],
+      "expected_basis": {
+        "f l aʊ ə": "word list [ 'flauə ]",
+        "f l aʊ ɚ": "word list [ 'flauə ]"
+      },
+      "expected_stress": {
+        "f l aʊ ə": [
+          2
+        ],
+        "f l aʊ ɚ": [
+          2
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {},
+    "target_sources": {
+      "front": "word list: [ frʌnt ]",
+      "in front of": "composed from the word-list entries of in, front, of: [ in frʌnt əv ]",
+      "careful": "word list: [ 'keəful ]",
+      "vase": "word list: [ vɑ:z, veis, veiz ]",
+      "drop": "word list: [ drɔp ]",
+      "flower": "word list: [ 'flauə ]"
+    }
+  }
+}

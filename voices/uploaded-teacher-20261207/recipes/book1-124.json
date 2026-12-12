@@ -1,0 +1,55 @@
+{
+  "book": 1,
+  "lesson": 124,
+  "review_rules": 2,
+  "title": "(Who)/(whom), (which) and (that)",
+  "seed_base": 112400,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {},
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-124/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-124/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "kitten": {
+      "expected": [
+        "k ɪ t n"
+      ],
+      "confusable": [
+        "ɪ t n",
+        "k iː t n",
+        "k eɪ t n",
+        "k ɛ t n",
+        "k ɪ n",
+        "k ɪ t",
+        "k ɪ t ŋ",
+        "ɡ ɪ t n",
+        "k i t n",
+        "ɪː t n",
+        "k ɛː t n",
+        "k ɪː n",
+        "k ɪː t",
+        "k ɪː t ŋ",
+        "ɡ ɪː t n"
+      ],
+      "expected_basis": {
+        "k ɪ t n": "word list [ 'kitn ]"
+      },
+      "expected_stress": {
+        "k ɪ t n": [
+          1
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {},
+    "target_sources": {
+      "kitten": "word list: [ 'kitn ]"
+    }
+  }
+}

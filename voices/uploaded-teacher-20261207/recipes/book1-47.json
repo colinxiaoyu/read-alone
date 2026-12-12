@@ -1,0 +1,109 @@
+{
+  "book": 1,
+  "lesson": 47,
+  "review_rules": 2,
+  "title": "A cup of coffee",
+  "seed_base": 104700,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {},
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-47/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-47/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "like": {
+      "expected": [
+        "l aɪ k"
+      ],
+      "confusable": [
+        "aɪ k",
+        "l eɪ k",
+        "l ɔɪ k",
+        "l ɑː k",
+        "l aɪ",
+        "l aɪ ɡ",
+        "n aɪ k",
+        "l ɑ k"
+      ],
+      "expected_basis": {
+        "l aɪ k": "word list [ laik ]"
+      },
+      "expected_stress": {
+        "l aɪ k": [
+          1
+        ]
+      }
+    },
+    "want": {
+      "expected": [
+        "w ɑː n t",
+        "w ɒ n t",
+        "w ɔ n t",
+        "w ɑ n t"
+      ],
+      "confusable": [
+        "ɑː n t",
+        "w ʌ n t",
+        "w æ n t",
+        "w ɔː n t",
+        "w ɑː t",
+        "w ɑː n",
+        "w ɑː n d",
+        "v ɑː n t",
+        "ɒ n t",
+        "w oʊ n t",
+        "w ɒ t",
+        "w ɒ n",
+        "w ɒ n d",
+        "v ɒ n t",
+        "ɔ n t",
+        "w ɔ t",
+        "w ɔ n",
+        "w ɔ n d",
+        "v ɔ n t",
+        "ɑ n t",
+        "w ɑ t",
+        "w ɑ n",
+        "w ɑ n d",
+        "v ɑ n t",
+        "w æː n t",
+        "ɔː n t",
+        "w ɔː t",
+        "w ɔː n",
+        "w ɔː n d",
+        "v ɔː n t"
+      ],
+      "expected_basis": {
+        "w ɑː n t": "word list [ wɔnt, wɑ:nt ]",
+        "w ɒ n t": "word list [ wɔnt, wɑ:nt ]",
+        "w ɔ n t": "word list [ wɔnt, wɑ:nt ]",
+        "w ɑ n t": "word list [ wɔnt, wɑ:nt ]"
+      },
+      "expected_stress": {
+        "w ɑː n t": [
+          1
+        ],
+        "w ɒ n t": [
+          1
+        ],
+        "w ɔ n t": [
+          1
+        ],
+        "w ɑ n t": [
+          1
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {},
+    "target_sources": {
+      "like": "word list: [ laik ]",
+      "want": "word list: [ wɔnt, wɑ:nt ]"
+    }
+  }
+}

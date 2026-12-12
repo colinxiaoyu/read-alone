@@ -1,0 +1,518 @@
+{
+  "book": 1,
+  "lesson": 117,
+  "review_rules": 2,
+  "title": "Tommy's breakfast",
+  "seed_base": 111700,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {},
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-117/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-117/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "dining room": {
+      "expected": [
+        "d aɪ n ɪ ŋ ɹ uː m",
+        "d aɪ n ə ŋ ɹ uː m"
+      ],
+      "confusable": [
+        "aɪ n ɪ ŋ ɹ uː m",
+        "d eɪ n ɪ ŋ ɹ uː m",
+        "d ɔɪ n ɪ ŋ ɹ uː m",
+        "d ɑː n ɪ ŋ ɹ uː m",
+        "d aɪ ɪ ŋ ɹ uː m",
+        "d aɪ n iː ŋ ɹ uː m",
+        "d aɪ n eɪ ŋ ɹ uː m",
+        "d aɪ n ɪ ɹ uː m",
+        "d aɪ n ɪ ŋ uː m",
+        "d aɪ n ɪ ŋ ɹ ʊ m",
+        "d aɪ n ɪ ŋ ɹ oʊ m",
+        "d aɪ n ɪ ŋ ɹ ʌ m",
+        "d aɪ n ɪ ŋ ɹ iː m",
+        "d aɪ n ɪ ŋ ɹ uː",
+        "d aɪ n ɪ ŋ ɹ uː n",
+        "t aɪ n ɪ ŋ ɹ uː m",
+        "aɪ n ə ŋ ɹ uː m",
+        "d eɪ n ə ŋ ɹ uː m",
+        "d ɔɪ n ə ŋ ɹ uː m",
+        "d ɑː n ə ŋ ɹ uː m",
+        "d aɪ ə ŋ ɹ uː m",
+        "d aɪ n ɔ ŋ ɹ uː m",
+        "d aɪ n ɔː ŋ ɹ uː m",
+        "d aɪ n ɑ ŋ ɹ uː m",
+        "d aɪ n æ ŋ ɹ uː m",
+        "d aɪ n oʊ ŋ ɹ uː m",
+        "d aɪ n ə ɹ uː m",
+        "d aɪ n ə ŋ uː m",
+        "d aɪ n ə ŋ ɹ ʊ m",
+        "d aɪ n ə ŋ ɹ oʊ m",
+        "d aɪ n ə ŋ ɹ ʌ m",
+        "d aɪ n ə ŋ ɹ iː m",
+        "d aɪ n ə ŋ ɹ uː",
+        "d aɪ n ə ŋ ɹ uː n",
+        "t aɪ n ə ŋ ɹ uː m",
+        "d aɪ n ɪ ŋ ɹ i m",
+        "d aɪ n ə ŋ ɹ i m",
+        "t aɪ n ɪ ŋ ɹ i m",
+        "t aɪ n ɪ ŋ ɹ iː m",
+        "t aɪ n ə ŋ ɹ i m",
+        "t aɪ n ə ŋ ɹ iː m",
+        "aɪ n ɪ ŋ ɹ u m",
+        "aɪ n ɪ ŋ ɹ ʉ m",
+        "aɪ n ɪː ŋ ɹ uː m",
+        "aɪ n ɪː ŋ ɹ u m",
+        "aɪ n ɪː ŋ ɹ ʉ m",
+        "d eɪ n ɪ ŋ ɹ u m",
+        "d eɪ n ɪ ŋ ɹ ʉ m",
+        "d eɪ n ɪː ŋ ɹ uː m",
+        "d eɪ n ɪː ŋ ɹ u m",
+        "d eɪ n ɪː ŋ ɹ ʉ m",
+        "d ɔɪ n ɪ ŋ ɹ u m",
+        "d ɔɪ n ɪ ŋ ɹ ʉ m",
+        "d ɔɪ n ɪː ŋ ɹ uː m",
+        "d ɔɪ n ɪː ŋ ɹ u m",
+        "d ɔɪ n ɪː ŋ ɹ ʉ m",
+        "d ɑː n ɪ ŋ ɹ u m",
+        "d ɑː n ɪ ŋ ɹ ʉ m",
+        "d ɑː n ɪː ŋ ɹ uː m",
+        "d ɑː n ɪː ŋ ɹ u m",
+        "d ɑː n ɪː ŋ ɹ ʉ m",
+        "d ɑ n ɪ ŋ ɹ uː m",
+        "d ɑ n ɪ ŋ ɹ u m",
+        "d ɑ n ɪ ŋ ɹ ʉ m",
+        "d ɑ n ɪː ŋ ɹ uː m",
+        "d ɑ n ɪː ŋ ɹ u m",
+        "d ɑ n ɪː ŋ ɹ ʉ m",
+        "d aɪ ɪ ŋ ɹ u m",
+        "d aɪ ɪ ŋ ɹ ʉ m",
+        "d aɪ ɪː ŋ ɹ uː m",
+        "d aɪ ɪː ŋ ɹ u m",
+        "d aɪ ɪː ŋ ɹ ʉ m",
+        "d aɪ n iː ŋ ɹ u m",
+        "d aɪ n iː ŋ ɹ ʉ m",
+        "d aɪ n i ŋ ɹ u m",
+        "d aɪ n i ŋ ɹ ʉ m",
+        "d aɪ n eɪ ŋ ɹ u m",
+        "d aɪ n eɪ ŋ ɹ ʉ m",
+        "d aɪ n ɪ ɹ u m",
+        "d aɪ n ɪ ɹ ʉ m",
+        "d aɪ n ɪː ɹ uː m",
+        "d aɪ n ɪː ɹ u m",
+        "d aɪ n ɪː ɹ ʉ m",
+        "d aɪ n ɪ ŋ u m",
+        "d aɪ n ɪ ŋ ʉ m",
+        "d aɪ n ɪː ŋ uː m",
+        "d aɪ n ɪː ŋ u m",
+        "d aɪ n ɪː ŋ ʉ m",
+        "d aɪ n ɪ ŋ ɹ ʊː m",
+        "d aɪ n ɪː ŋ ɹ ʊ m",
+        "d aɪ n ɪː ŋ ɹ ʊː m",
+        "d aɪ n ɪː ŋ ɹ oʊ m",
+        "d aɪ n ɪː ŋ ɹ ʌ m",
+        "d aɪ n ɪː ŋ ɹ iː m",
+        "d aɪ n ɪː ŋ ɹ i m",
+        "d aɪ n ɪ ŋ ɹ u",
+        "d aɪ n ɪ ŋ ɹ ʉ",
+        "d aɪ n ɪː ŋ ɹ uː",
+        "d aɪ n ɪː ŋ ɹ u",
+        "d aɪ n ɪː ŋ ɹ ʉ",
+        "d aɪ n ɪ ŋ ɹ u n",
+        "d aɪ n ɪ ŋ ɹ ʉ n",
+        "d aɪ n ɪː ŋ ɹ uː n",
+        "d aɪ n ɪː ŋ ɹ u n",
+        "d aɪ n ɪː ŋ ɹ ʉ n",
+        "t aɪ n ɪ ŋ ɹ u m",
+        "t aɪ n ɪ ŋ ɹ ʉ m",
+        "t aɪ n ɪː ŋ ɹ uː m",
+        "t aɪ n ɪː ŋ ɹ u m",
+        "t aɪ n ɪː ŋ ɹ ʉ m",
+        "aɪ n ə ŋ ɹ u m",
+        "aɪ n ə ŋ ɹ ʉ m",
+        "d eɪ n ə ŋ ɹ u m",
+        "d eɪ n ə ŋ ɹ ʉ m",
+        "d ɔɪ n ə ŋ ɹ u m",
+        "d ɔɪ n ə ŋ ɹ ʉ m",
+        "d ɑː n ə ŋ ɹ u m",
+        "d ɑː n ə ŋ ɹ ʉ m",
+        "d ɑ n ə ŋ ɹ uː m",
+        "d ɑ n ə ŋ ɹ u m",
+        "d ɑ n ə ŋ ɹ ʉ m",
+        "d aɪ ə ŋ ɹ u m",
+        "d aɪ ə ŋ ɹ ʉ m",
+        "d aɪ n ɔː ŋ ɹ u m",
+        "d aɪ n ɔː ŋ ɹ ʉ m",
+        "d aɪ n ɔ ŋ ɹ u m",
+        "d aɪ n ɔ ŋ ɹ ʉ m",
+        "d aɪ n ɑː ŋ ɹ uː m",
+        "d aɪ n ɑː ŋ ɹ u m",
+        "d aɪ n ɑː ŋ ɹ ʉ m",
+        "d aɪ n ɑ ŋ ɹ u m",
+        "d aɪ n ɑ ŋ ɹ ʉ m",
+        "d aɪ n æ ŋ ɹ u m",
+        "d aɪ n æ ŋ ɹ ʉ m",
+        "d aɪ n æː ŋ ɹ uː m",
+        "d aɪ n æː ŋ ɹ u m",
+        "d aɪ n æː ŋ ɹ ʉ m",
+        "d aɪ n oʊ ŋ ɹ u m",
+        "d aɪ n oʊ ŋ ɹ ʉ m",
+        "d aɪ n ə ɹ u m",
+        "d aɪ n ə ɹ ʉ m",
+        "d aɪ n ə ŋ u m",
+        "d aɪ n ə ŋ ʉ m",
+        "d aɪ n ə ŋ ɹ ʊː m",
+        "d aɪ n ə ŋ ɹ u",
+        "d aɪ n ə ŋ ɹ ʉ",
+        "d aɪ n ə ŋ ɹ u n",
+        "d aɪ n ə ŋ ɹ ʉ n",
+        "t aɪ n ə ŋ ɹ u m",
+        "t aɪ n ə ŋ ɹ ʉ m",
+        "t aɪ n ɪː ŋ ɹ iː m",
+        "t aɪ n ɪː ŋ ɹ i m"
+      ],
+      "expected_basis": {
+        "d aɪ n ɪ ŋ ɹ uː m": "IPA override words/book1_ipa_overrides.json [ ˈdainiŋ ruːm ]",
+        "d aɪ n ə ŋ ɹ uː m": "IPA override words/book1_ipa_overrides.json [ ˈdainiŋ ruːm ]"
+      },
+      "expected_stress": {
+        "d aɪ n ɪ ŋ ɹ uː m": [
+          1,
+          6
+        ],
+        "d aɪ n ə ŋ ɹ uː m": [
+          1,
+          6
+        ]
+      }
+    },
+    "coin": {
+      "expected": [
+        "k ɔɪ n"
+      ],
+      "confusable": [
+        "ɔɪ n",
+        "k oʊ n",
+        "k aɪ n",
+        "k ɔː n",
+        "k ɔɪ",
+        "k ɔɪ ŋ",
+        "ɡ ɔɪ n",
+        "k ɔ n"
+      ],
+      "expected_basis": {
+        "k ɔɪ n": "word list [ kɔin ]"
+      },
+      "expected_stress": {
+        "k ɔɪ n": [
+          1
+        ]
+      }
+    },
+    "mouth": {
+      "expected": [
+        "m aʊ θ"
+      ],
+      "confusable": [
+        "aʊ θ",
+        "m oʊ θ",
+        "m ɔː θ",
+        "m ɑː θ",
+        "m aʊ",
+        "m aʊ s",
+        "n aʊ θ",
+        "m ɔ θ",
+        "m ɑ θ"
+      ],
+      "expected_basis": {
+        "m aʊ θ": "word list [ mauθ ]"
+      },
+      "expected_stress": {
+        "m aʊ θ": [
+          1
+        ]
+      }
+    },
+    "swallow": {
+      "expected": [
+        "s w ɑː l oʊ",
+        "s w ɑː l əʊ",
+        "s w ɒ l oʊ",
+        "s w ɒ l əʊ",
+        "s w ɔ l oʊ",
+        "s w ɔ l əʊ",
+        "s w ɑ l oʊ",
+        "s w ɑ l əʊ"
+      ],
+      "confusable": [
+        "w ɑː l oʊ",
+        "s ɑː l oʊ",
+        "s w ʌ l oʊ",
+        "s w æ l oʊ",
+        "s w ɔː l oʊ",
+        "s w ɑː oʊ",
+        "s w ɑː l uː",
+        "s w ɑː l ʊ",
+        "s w ɑː l ʌ",
+        "s w ɑː l ɔː",
+        "s w ɑː l",
+        "ʃ w ɑː l oʊ",
+        "w ɑː l əʊ",
+        "s ɑː l əʊ",
+        "s w ʌ l əʊ",
+        "s w æ l əʊ",
+        "s w ɔː l əʊ",
+        "s w ɑː əʊ",
+        "ʃ w ɑː l əʊ",
+        "w ɒ l oʊ",
+        "s ɒ l oʊ",
+        "s w oʊ l oʊ",
+        "s w ɒ oʊ",
+        "s w ɒ l uː",
+        "s w ɒ l ʊ",
+        "s w ɒ l ʌ",
+        "s w ɒ l ɔː",
+        "s w ɒ l",
+        "ʃ w ɒ l oʊ",
+        "w ɒ l əʊ",
+        "s ɒ l əʊ",
+        "s w oʊ l əʊ",
+        "s w ɒ əʊ",
+        "ʃ w ɒ l əʊ",
+        "w ɔ l oʊ",
+        "s ɔ l oʊ",
+        "s w ɔ oʊ",
+        "s w ɔ l uː",
+        "s w ɔ l ʊ",
+        "s w ɔ l ʌ",
+        "s w ɔ l ɔː",
+        "s w ɔ l",
+        "ʃ w ɔ l oʊ",
+        "w ɔ l əʊ",
+        "s ɔ l əʊ",
+        "s w ɔ əʊ",
+        "ʃ w ɔ l əʊ",
+        "w ɑ l oʊ",
+        "s ɑ l oʊ",
+        "s w ɑ oʊ",
+        "s w ɑ l uː",
+        "s w ɑ l ʊ",
+        "s w ɑ l ʌ",
+        "s w ɑ l ɔː",
+        "s w ɑ l",
+        "ʃ w ɑ l oʊ",
+        "w ɑ l əʊ",
+        "s ɑ l əʊ",
+        "s w ɑ əʊ",
+        "ʃ w ɑ l əʊ",
+        "s w æː l oʊ",
+        "s w ɑː l u",
+        "s w ɑː l ʉ",
+        "s w ɑ l u",
+        "s w ɑ l ʉ",
+        "s w ɑː l ʊː",
+        "s w ɑ l ʊː",
+        "s w ɑː l ɔ",
+        "s w ɑ l ɔ",
+        "s w æː l əʊ",
+        "s w ɒ l u",
+        "s w ɒ l ʉ",
+        "s w ɒ l ʊː",
+        "s w ɒ l ɔ",
+        "w ɔː l oʊ",
+        "s ɔː l oʊ",
+        "s w ɔː oʊ",
+        "s w ɔː l uː",
+        "s w ɔː l u",
+        "s w ɔː l ʉ",
+        "s w ɔ l u",
+        "s w ɔ l ʉ",
+        "s w ɔː l ʊ",
+        "s w ɔː l ʊː",
+        "s w ɔ l ʊː",
+        "s w ɔː l ʌ",
+        "s w ɔː l ɔː",
+        "s w ɔː l ɔ",
+        "s w ɔ l ɔ",
+        "s w ɔː l",
+        "ʃ w ɔː l oʊ",
+        "w ɔː l əʊ",
+        "s ɔː l əʊ",
+        "s w ɔː əʊ",
+        "ʃ w ɔː l əʊ"
+      ],
+      "expected_basis": {
+        "s w ɑː l oʊ": "word list [ swɔləu ]",
+        "s w ɑː l əʊ": "word list [ swɔləu ]",
+        "s w ɒ l oʊ": "word list [ swɔləu ]",
+        "s w ɒ l əʊ": "word list [ swɔləu ]",
+        "s w ɔ l oʊ": "word list [ swɔləu ]",
+        "s w ɔ l əʊ": "word list [ swɔləu ]",
+        "s w ɑ l oʊ": "word list [ swɔləu ]",
+        "s w ɑ l əʊ": "word list [ swɔləu ]"
+      },
+      "expected_stress": {
+        "s w ɑː l oʊ": [
+          2
+        ],
+        "s w ɑː l əʊ": [
+          2
+        ],
+        "s w ɒ l oʊ": [
+          2
+        ],
+        "s w ɒ l əʊ": [
+          2
+        ],
+        "s w ɔ l oʊ": [
+          2
+        ],
+        "s w ɔ l əʊ": [
+          2
+        ],
+        "s w ɑ l oʊ": [
+          2
+        ],
+        "s w ɑ l əʊ": [
+          2
+        ]
+      }
+    },
+    "later": {
+      "expected": [
+        "l eɪ t ə",
+        "l eɪ t ɚ"
+      ],
+      "confusable": [
+        "eɪ t ə",
+        "l iː t ə",
+        "l ɪ t ə",
+        "l ɛ t ə",
+        "l aɪ t ə",
+        "l eɪ ə",
+        "l eɪ t ɔ",
+        "l eɪ t ɔː",
+        "l eɪ t ɑ",
+        "l eɪ t æ",
+        "l eɪ t oʊ",
+        "l eɪ t",
+        "n eɪ t ə",
+        "eɪ t ɚ",
+        "l iː t ɚ",
+        "l ɪ t ɚ",
+        "l ɛ t ɚ",
+        "l aɪ t ɚ",
+        "l eɪ ɚ",
+        "l eɪ t ɑː",
+        "n eɪ t ɚ",
+        "l i t ə",
+        "l ɪː t ə",
+        "l ɛː t ə",
+        "l eɪ t æː",
+        "l i t ɚ",
+        "l ɪː t ɚ",
+        "l ɛː t ɚ"
+      ],
+      "expected_basis": {
+        "l eɪ t ə": "word list [ 'leitə ]",
+        "l eɪ t ɚ": "word list [ 'leitə ]"
+      },
+      "expected_stress": {
+        "l eɪ t ə": [
+          1
+        ],
+        "l eɪ t ɚ": [
+          1
+        ]
+      }
+    },
+    "toilet": {
+      "expected": [
+        "t ɔɪ l ɪ t",
+        "t ɔɪ l ə t"
+      ],
+      "confusable": [
+        "ɔɪ l ɪ t",
+        "t oʊ l ɪ t",
+        "t aɪ l ɪ t",
+        "t ɔː l ɪ t",
+        "t ɔɪ ɪ t",
+        "t ɔɪ l iː t",
+        "t ɔɪ l eɪ t",
+        "t ɔɪ l ɪ",
+        "t ɔɪ l ɪ d",
+        "d ɔɪ l ɪ t",
+        "ɔɪ l ə t",
+        "t oʊ l ə t",
+        "t aɪ l ə t",
+        "t ɔː l ə t",
+        "t ɔɪ ə t",
+        "t ɔɪ l ɔ t",
+        "t ɔɪ l ɔː t",
+        "t ɔɪ l ɑ t",
+        "t ɔɪ l æ t",
+        "t ɔɪ l oʊ t",
+        "t ɔɪ l ə",
+        "t ɔɪ l ə d",
+        "d ɔɪ l ə t",
+        "ɔɪ l ɪː t",
+        "t oʊ l ɪː t",
+        "t aɪ l ɪː t",
+        "t ɔː l ɪː t",
+        "t ɔ l ɪ t",
+        "t ɔ l ɪː t",
+        "t ɔɪ ɪː t",
+        "t ɔɪ l ɪː",
+        "t ɔɪ l ɪː d",
+        "d ɔɪ l ɪː t",
+        "t ɔ l ə t",
+        "t ɔɪ l ɑː t",
+        "t ɔɪ l æː t"
+      ],
+      "expected_basis": {
+        "t ɔɪ l ɪ t": "word list [ 'tɔilit ]",
+        "t ɔɪ l ə t": "word list [ 'tɔilit ]"
+      },
+      "expected_stress": {
+        "t ɔɪ l ɪ t": [
+          1
+        ],
+        "t ɔɪ l ə t": [
+          1
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {},
+    "target_sources": {
+      "dining room": "IPA override, words/book1_ipa_overrides.json: IPA override words/book1_ipa_overrides.json: [ ˈdainiŋ ruːm ]",
+      "coin": "word list: [ kɔin ]",
+      "mouth": "word list: [ mauθ ]",
+      "swallow": "word list: [ swɔləu ]",
+      "later": "word list: [ 'leitə ]",
+      "toilet": "word list: [ 'tɔilit ]"
+    },
+    "ipa_override_sources": {
+      "dining room": {
+        "ipa": "ˈdainiŋ ruːm",
+        "sources": [
+          {
+            "part": "dining",
+            "ipa": "ˈdainiŋ",
+            "source": "Oxford Learner's Dictionaries (BrE) https://www.oxfordlearnersdictionaries.com/definition/english/dining -> /ˈdaɪnɪŋ/"
+          },
+          {
+            "part": "room",
+            "ipa": "ruːm",
+            "source": "words/nce_words.json: book 1 lesson 25 entry 'room'"
+          }
+        ],
+        "note": "按组成词音标拼接"
+      }
+    }
+  }
+}

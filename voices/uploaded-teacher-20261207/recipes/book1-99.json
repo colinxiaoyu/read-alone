@@ -1,0 +1,442 @@
+{
+  "book": 1,
+  "lesson": 99,
+  "review_rules": 2,
+  "title": "Ow!",
+  "seed_base": 109900,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {
+    "stand up": "短语，起立，站起来。",
+    "at once": "短语，立即。",
+    "X-ray": "名词，爱克斯光透视。"
+  },
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-99/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-99/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "ow": {
+      "expected": [
+        "aʊ"
+      ],
+      "confusable": [
+        "oʊ",
+        "ɔː",
+        "ɑː",
+        "ə",
+        "ɔ",
+        "ɑ"
+      ],
+      "expected_basis": {
+        "aʊ": "word list [ au ]"
+      },
+      "expected_stress": {
+        "aʊ": [
+          0
+        ]
+      }
+    },
+    "slip": {
+      "expected": [
+        "s l ɪ p"
+      ],
+      "confusable": [
+        "l ɪ p",
+        "s ɪ p",
+        "s l iː p",
+        "s l eɪ p",
+        "s l ɛ p",
+        "s l ɪ",
+        "s l ɪ b",
+        "ʃ l ɪ p",
+        "s l i p",
+        "l ɪː p",
+        "s ɪː p",
+        "s l ɛː p",
+        "s l ɪː",
+        "s l ɪː b",
+        "ʃ l ɪː p"
+      ],
+      "expected_basis": {
+        "s l ɪ p": "word list [ slip ]"
+      },
+      "expected_stress": {
+        "s l ɪ p": [
+          2
+        ]
+      }
+    },
+    "fall": {
+      "expected": [
+        "f ɔː l"
+      ],
+      "confusable": [
+        "ɔː l",
+        "f oʊ l",
+        "f ɑː l",
+        "f ɔ l",
+        "f ɔː",
+        "f ɔː n",
+        "ɔ l",
+        "f ɑ l",
+        "f ɔ",
+        "f ɔ n"
+      ],
+      "expected_basis": {
+        "f ɔː l": "word list [ fɔ:l ]"
+      },
+      "expected_stress": {
+        "f ɔː l": [
+          1
+        ]
+      }
+    },
+    "downstairs": {
+      "expected": [
+        "d aʊ n s t ɛɹ z",
+        "d aʊ n s t eə z"
+      ],
+      "confusable": [
+        "aʊ n s t ɛɹ z",
+        "d oʊ n s t ɛɹ z",
+        "d ɔː n s t ɛɹ z",
+        "d ɑː n s t ɛɹ z",
+        "d aʊ s t ɛɹ z",
+        "d aʊ n t ɛɹ z",
+        "d aʊ n s ɛɹ z",
+        "d aʊ n s t ɪɹ z",
+        "d aʊ n s t æ z",
+        "d aʊ n s t ɛ z",
+        "d aʊ n s t ɛɹ",
+        "d aʊ n s t ɛɹ s",
+        "t aʊ n s t ɛɹ z",
+        "aʊ n s t eə z",
+        "d oʊ n s t eə z",
+        "d ɔː n s t eə z",
+        "d ɑː n s t eə z",
+        "d aʊ s t eə z",
+        "d aʊ n t eə z",
+        "d aʊ n s eə z",
+        "d aʊ n s t eə",
+        "d aʊ n s t eə s",
+        "t aʊ n s t eə z",
+        "d ɔ n s t ɛɹ z",
+        "d ɑ n s t ɛɹ z",
+        "d aʊ n s t æː z",
+        "d aʊ n s t ɛː z",
+        "d ɔ n s t eə z",
+        "d ɑ n s t eə z"
+      ],
+      "expected_basis": {
+        "d aʊ n s t ɛɹ z": "word list [ ˌdaun'steəz ]",
+        "d aʊ n s t eə z": "word list [ ˌdaun'steəz ]"
+      },
+      "expected_stress": {
+        "d aʊ n s t ɛɹ z": [
+          5
+        ],
+        "d aʊ n s t eə z": [
+          5
+        ]
+      }
+    },
+    "hurt": {
+      "expected": [
+        "h ɜː t",
+        "h ɚ t"
+      ],
+      "confusable": [
+        "ɜː t",
+        "h ɑː t",
+        "h ɔː t",
+        "h ɛ t",
+        "h ɜː",
+        "h ɜː d",
+        "ɚ t",
+        "h ɚ",
+        "h ɚ d",
+        "ɜ t",
+        "h ɑ t",
+        "h ɔ t",
+        "h ɛː t",
+        "h ɜ",
+        "h ɜ d"
+      ],
+      "expected_basis": {
+        "h ɜː t": "word list [ hə:t ]",
+        "h ɚ t": "word list [ hə:t ]"
+      },
+      "expected_stress": {
+        "h ɜː t": [
+          1
+        ],
+        "h ɚ t": [
+          1
+        ]
+      }
+    },
+    "back": {
+      "expected": [
+        "b æ k"
+      ],
+      "confusable": [
+        "æ k",
+        "b ɛ k",
+        "b ʌ k",
+        "b ɑː k",
+        "b ə k",
+        "b æ",
+        "b æ ɡ",
+        "p æ k",
+        "æː k",
+        "b ɛː k",
+        "b ɑ k",
+        "b æː",
+        "b æː ɡ",
+        "p æː k"
+      ],
+      "expected_basis": {
+        "b æ k": "word list [ bæk ]"
+      },
+      "expected_stress": {
+        "b æ k": [
+          1
+        ]
+      }
+    },
+    "stand up": {
+      "expected": [
+        "s t æ n d ʌ p"
+      ],
+      "confusable": [
+        "t æ n d ʌ p",
+        "s æ n d ʌ p",
+        "s t ɛ n d ʌ p",
+        "s t ʌ n d ʌ p",
+        "s t ɑː n d ʌ p",
+        "s t ə n d ʌ p",
+        "s t æ d ʌ p",
+        "s t æ n ʌ p",
+        "s t æ n d ʊ p",
+        "s t æ n d oʊ p",
+        "s t æ n d ɑː p",
+        "s t æ n d æ p",
+        "s t æ n d ə p",
+        "s t æ n d ʌ",
+        "s t æ n d ʌ b",
+        "ʃ t æ n d ʌ p",
+        "t æː n d ʌ p",
+        "s æː n d ʌ p",
+        "s t ɛː n d ʌ p",
+        "s t ɑ n d ʌ p",
+        "s t æː d ʌ p",
+        "s t æː n ʌ p",
+        "s t æ n d ʊː p",
+        "s t æː n d ʊ p",
+        "s t æː n d ʊː p",
+        "s t æː n d oʊ p",
+        "s t æ n d ɑ p",
+        "s t æː n d ɑː p",
+        "s t æː n d ɑ p",
+        "s t æ n d æː p",
+        "s t æː n d æ p",
+        "s t æː n d æː p",
+        "s t æː n d ə p",
+        "s t æː n d ʌ",
+        "s t æː n d ʌ b",
+        "ʃ t æː n d ʌ p"
+      ],
+      "expected_basis": {
+        "s t æ n d ʌ p": "IPA override words/book1_ipa_overrides.json [ stænd ʌp ]"
+      },
+      "expected_stress": {
+        "s t æ n d ʌ p": [
+          2,
+          5
+        ]
+      }
+    },
+    "help": {
+      "expected": [
+        "h ɛ l p"
+      ],
+      "confusable": [
+        "ɛ l p",
+        "h æ l p",
+        "h ɪ l p",
+        "h eɪ l p",
+        "h ɛ p",
+        "h ɛ l",
+        "h ɛ l b",
+        "ɛː l p",
+        "h æː l p",
+        "h ɪː l p",
+        "h ɛː p",
+        "h ɛː l",
+        "h ɛː l b"
+      ],
+      "expected_basis": {
+        "h ɛ l p": "word list [ help ]"
+      },
+      "expected_stress": {
+        "h ɛ l p": [
+          1
+        ]
+      }
+    },
+    "at once": {
+      "expected": [
+        "ə t w ʌ n s"
+      ],
+      "confusable": [
+        "ʌ t w ʌ n s",
+        "ɔ t w ʌ n s",
+        "ɔː t w ʌ n s",
+        "ɑ t w ʌ n s",
+        "æ t w ʌ n s",
+        "oʊ t w ʌ n s",
+        "ə w ʌ n s",
+        "ə t ʌ n s",
+        "ə t w ʊ n s",
+        "ə t w oʊ n s",
+        "ə t w ɑː n s",
+        "ə t w æ n s",
+        "ə t w ə n s",
+        "ə t w ʌ s",
+        "ə t w ʌ n",
+        "eɪ t w ʌ n s",
+        "t w ʌ n s",
+        "ə t w ʌ n z",
+        "ɑː t w ʌ n s",
+        "æː t w ʌ n s",
+        "ə t w ʊː n s",
+        "ə t w ɑ n s",
+        "ə t w æː n s"
+      ],
+      "expected_basis": {
+        "ə t w ʌ n s": "word list [ ət 'wʌns ]"
+      },
+      "expected_stress": {
+        "ə t w ʌ n s": [
+          0,
+          3
+        ]
+      }
+    },
+    "sure": {
+      "expected": [
+        "ʃ ʊɹ",
+        "ʃ ʊə"
+      ],
+      "confusable": [
+        "ʊɹ",
+        "ʃ ɔː",
+        "ʃ uː",
+        "ʃ",
+        "s ʊɹ",
+        "ʊə",
+        "s ʊə",
+        "ʃ ɔ",
+        "ʃ u",
+        "ʃ ʉ"
+      ],
+      "expected_basis": {
+        "ʃ ʊɹ": "word list [ ʃuə ]",
+        "ʃ ʊə": "word list [ ʃuə ]"
+      },
+      "expected_stress": {
+        "ʃ ʊɹ": [
+          1
+        ],
+        "ʃ ʊə": [
+          1
+        ]
+      }
+    },
+    "X-ray": {
+      "expected": [
+        "ɛ k s ɹ eɪ"
+      ],
+      "confusable": [
+        "æ k s ɹ eɪ",
+        "ɪ k s ɹ eɪ",
+        "eɪ k s ɹ eɪ",
+        "ɛ s ɹ eɪ",
+        "ɛ k ɹ eɪ",
+        "ɛ k s eɪ",
+        "ɛ k s ɹ iː",
+        "ɛ k s ɹ ɪ",
+        "ɛ k s ɹ ɛ",
+        "ɛ k s ɹ aɪ",
+        "ə k s ɹ eɪ",
+        "k s ɹ eɪ",
+        "ɛ k s ɹ",
+        "æː k s ɹ eɪ",
+        "ɪː k s ɹ eɪ",
+        "ɛː s ɹ eɪ",
+        "ɛː k ɹ eɪ",
+        "ɛː k s eɪ",
+        "ɛ k s ɹ i",
+        "ɛː k s ɹ iː",
+        "ɛː k s ɹ i",
+        "ɛ k s ɹ ɪː",
+        "ɛː k s ɹ ɪ",
+        "ɛː k s ɹ ɪː",
+        "ɛ k s ɹ ɛː",
+        "ɛː k s ɹ ɛ",
+        "ɛː k s ɹ ɛː",
+        "ɛː k s ɹ aɪ",
+        "ɛː k s ɹ"
+      ],
+      "expected_basis": {
+        "ɛ k s ɹ eɪ": "word list [ 'eksrei ]"
+      },
+      "expected_stress": {
+        "ɛ k s ɹ eɪ": [
+          0
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [
+      "stand up",
+      "at once"
+    ],
+    "manual": {},
+    "target_sources": {
+      "ow": "word list: [ au ]",
+      "slip": "word list: [ slip ]",
+      "fall": "word list: [ fɔ:l ]",
+      "downstairs": "word list: [ ˌdaun'steəz ]",
+      "hurt": "word list: [ hə:t ]",
+      "back": "word list: [ bæk ]",
+      "stand up": "IPA override, words/book1_ipa_overrides.json: IPA override words/book1_ipa_overrides.json: [ stænd ʌp ]",
+      "help": "word list: [ help ]",
+      "at once": "word list: [ ət 'wʌns ]",
+      "sure": "word list: [ ʃuə ]",
+      "X-ray": "word list: [ 'eksrei ]"
+    },
+    "ipa_override_sources": {
+      "stand up": {
+        "ipa": "stænd ʌp",
+        "sources": [
+          {
+            "part": "stand",
+            "ipa": "stænd",
+            "source": "words/nce_words.json: book 1 lesson 69 entry 'stand'"
+          },
+          {
+            "part": "up",
+            "ipa": "ʌp",
+            "source": "words/nce_words.json: book 1 lesson 63 entry 'get up'"
+          }
+        ],
+        "note": "按组成词音标拼接；up 来自 get up 词条"
+      }
+    }
+  }
+}

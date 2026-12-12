@@ -1,0 +1,413 @@
+{
+  "book": 1,
+  "lesson": 45,
+  "review_rules": 2,
+  "title": "The boss's letter",
+  "seed_base": 104500,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {
+    "can": "情态动词，能够。"
+  },
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-45/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-45/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "can": {
+      "expected": [
+        "k æ n"
+      ],
+      "confusable": [
+        "æ n",
+        "k ɛ n",
+        "k ʌ n",
+        "k ɑː n",
+        "k ə n",
+        "k æ",
+        "k æ ŋ",
+        "ɡ æ n",
+        "æː n",
+        "k ɛː n",
+        "k ɑ n",
+        "k æː",
+        "k æː ŋ",
+        "ɡ æː n"
+      ],
+      "expected_basis": {
+        "k æ n": "word list [ kæn ]"
+      },
+      "expected_stress": {
+        "k æ n": [
+          1
+        ]
+      }
+    },
+    "boss": {
+      "expected": [
+        "b ɑː s",
+        "b ɒ s",
+        "b ɔ s",
+        "b ɑ s"
+      ],
+      "confusable": [
+        "ɑː s",
+        "b ʌ s",
+        "b æ s",
+        "b ɔː s",
+        "b ɑː",
+        "b ɑː z",
+        "p ɑː s",
+        "ɒ s",
+        "b oʊ s",
+        "b ɒ",
+        "b ɒ z",
+        "p ɒ s",
+        "ɔ s",
+        "b ɔ",
+        "b ɔ z",
+        "p ɔ s",
+        "ɑ s",
+        "b ɑ",
+        "b ɑ z",
+        "p ɑ s",
+        "b æː s",
+        "ɔː s",
+        "b ɔː",
+        "b ɔː z",
+        "p ɔː s"
+      ],
+      "expected_basis": {
+        "b ɑː s": "word list [ bɔs ]",
+        "b ɒ s": "word list [ bɔs ]",
+        "b ɔ s": "word list [ bɔs ]",
+        "b ɑ s": "word list [ bɔs ]"
+      },
+      "expected_stress": {
+        "b ɑː s": [
+          1
+        ],
+        "b ɒ s": [
+          1
+        ],
+        "b ɔ s": [
+          1
+        ],
+        "b ɑ s": [
+          1
+        ]
+      }
+    },
+    "minute": {
+      "expected": [
+        "m ɪ n ɪ t",
+        "m ɪ n ə t"
+      ],
+      "confusable": [
+        "ɪ n ɪ t",
+        "m iː n ɪ t",
+        "m eɪ n ɪ t",
+        "m ɛ n ɪ t",
+        "m ɪ ɪ t",
+        "m ɪ n iː t",
+        "m ɪ n eɪ t",
+        "m ɪ n ɪ",
+        "m ɪ n ɪ d",
+        "n ɪ n ɪ t",
+        "ɪ n ə t",
+        "m iː n ə t",
+        "m eɪ n ə t",
+        "m ɛ n ə t",
+        "m ɪ ə t",
+        "m ɪ n ɔ t",
+        "m ɪ n ɔː t",
+        "m ɪ n ɑ t",
+        "m ɪ n æ t",
+        "m ɪ n oʊ t",
+        "m ɪ n ə",
+        "m ɪ n ə d",
+        "n ɪ n ə t",
+        "m i n ɪ t",
+        "m i n ə t",
+        "ɪ n ɪː t",
+        "ɪː n ɪ t",
+        "ɪː n ɪː t",
+        "m iː n ɪː t",
+        "m i n ɪː t",
+        "m eɪ n ɪː t",
+        "m ɛ n ɪː t",
+        "m ɛː n ɪ t",
+        "m ɛː n ɪː t",
+        "m ɪ ɪː t",
+        "m ɪː ɪ t",
+        "m ɪː ɪː t",
+        "m ɪː n iː t",
+        "m ɪː n i t",
+        "m ɪː n eɪ t",
+        "m ɪ n ɪː",
+        "m ɪː n ɪ",
+        "m ɪː n ɪː",
+        "m ɪ n ɪː d",
+        "m ɪː n ɪ d",
+        "m ɪː n ɪː d",
+        "n ɪ n ɪː t",
+        "n ɪː n ɪ t",
+        "n ɪː n ɪː t",
+        "ɪː n ə t",
+        "m ɛː n ə t",
+        "m ɪː ə t",
+        "m ɪː n ɔː t",
+        "m ɪː n ɔ t",
+        "m ɪ n ɑː t",
+        "m ɪː n ɑː t",
+        "m ɪː n ɑ t",
+        "m ɪ n æː t",
+        "m ɪː n æ t",
+        "m ɪː n æː t",
+        "m ɪː n oʊ t",
+        "m ɪː n ə",
+        "m ɪː n ə d",
+        "n ɪː n ə t"
+      ],
+      "expected_basis": {
+        "m ɪ n ɪ t": "word list [ 'minit ]",
+        "m ɪ n ə t": "word list [ 'minit ]"
+      },
+      "expected_stress": {
+        "m ɪ n ɪ t": [
+          1
+        ],
+        "m ɪ n ə t": [
+          1
+        ]
+      }
+    },
+    "ask": {
+      "expected": [
+        "ɑː s k"
+      ],
+      "confusable": [
+        "ʌ s k",
+        "æ s k",
+        "ɔː s k",
+        "ɑː k",
+        "ɑː s",
+        "ə s k",
+        "s k",
+        "ɑː s ɡ",
+        "æː s k",
+        "ɔ s k",
+        "ɑ k",
+        "ɑ s",
+        "ɑ s ɡ"
+      ],
+      "expected_basis": {
+        "ɑː s k": "word list [ ɑ:sk ]"
+      },
+      "expected_stress": {
+        "ɑː s k": [
+          0
+        ]
+      }
+    },
+    "handwriting": {
+      "expected": [
+        "h æ n d ɹ aɪ t ɪ ŋ",
+        "h æ n d ɹ aɪ t ə ŋ"
+      ],
+      "confusable": [
+        "æ n d ɹ aɪ t ɪ ŋ",
+        "h ɛ n d ɹ aɪ t ɪ ŋ",
+        "h ʌ n d ɹ aɪ t ɪ ŋ",
+        "h ɑː n d ɹ aɪ t ɪ ŋ",
+        "h ə n d ɹ aɪ t ɪ ŋ",
+        "h æ d ɹ aɪ t ɪ ŋ",
+        "h æ n ɹ aɪ t ɪ ŋ",
+        "h æ n d aɪ t ɪ ŋ",
+        "h æ n d ɹ eɪ t ɪ ŋ",
+        "h æ n d ɹ ɔɪ t ɪ ŋ",
+        "h æ n d ɹ ɑː t ɪ ŋ",
+        "h æ n d ɹ aɪ ɪ ŋ",
+        "h æ n d ɹ aɪ t iː ŋ",
+        "h æ n d ɹ aɪ t eɪ ŋ",
+        "h æ n d ɹ aɪ t ɪ",
+        "h æ n d ɹ aɪ t ɪ n",
+        "æ n d ɹ aɪ t ə ŋ",
+        "h ɛ n d ɹ aɪ t ə ŋ",
+        "h ʌ n d ɹ aɪ t ə ŋ",
+        "h ɑː n d ɹ aɪ t ə ŋ",
+        "h ə n d ɹ aɪ t ə ŋ",
+        "h æ d ɹ aɪ t ə ŋ",
+        "h æ n ɹ aɪ t ə ŋ",
+        "h æ n d aɪ t ə ŋ",
+        "h æ n d ɹ eɪ t ə ŋ",
+        "h æ n d ɹ ɔɪ t ə ŋ",
+        "h æ n d ɹ ɑː t ə ŋ",
+        "h æ n d ɹ aɪ ə ŋ",
+        "h æ n d ɹ aɪ t ɔ ŋ",
+        "h æ n d ɹ aɪ t ɔː ŋ",
+        "h æ n d ɹ aɪ t ɑ ŋ",
+        "h æ n d ɹ aɪ t æ ŋ",
+        "h æ n d ɹ aɪ t oʊ ŋ",
+        "h æ n d ɹ aɪ t ə",
+        "h æ n d ɹ aɪ t ə n",
+        "æ n d ɹ aɪ t ɪː ŋ",
+        "æː n d ɹ aɪ t ɪ ŋ",
+        "æː n d ɹ aɪ t ɪː ŋ",
+        "h ɛ n d ɹ aɪ t ɪː ŋ",
+        "h ɛː n d ɹ aɪ t ɪ ŋ",
+        "h ɛː n d ɹ aɪ t ɪː ŋ",
+        "h ʌ n d ɹ aɪ t ɪː ŋ",
+        "h ɑː n d ɹ aɪ t ɪː ŋ",
+        "h ɑ n d ɹ aɪ t ɪ ŋ",
+        "h ɑ n d ɹ aɪ t ɪː ŋ",
+        "h ə n d ɹ aɪ t ɪː ŋ",
+        "h æ d ɹ aɪ t ɪː ŋ",
+        "h æː d ɹ aɪ t ɪ ŋ",
+        "h æː d ɹ aɪ t ɪː ŋ",
+        "h æ n ɹ aɪ t ɪː ŋ",
+        "h æː n ɹ aɪ t ɪ ŋ",
+        "h æː n ɹ aɪ t ɪː ŋ",
+        "h æ n d aɪ t ɪː ŋ",
+        "h æː n d aɪ t ɪ ŋ",
+        "h æː n d aɪ t ɪː ŋ",
+        "h æ n d ɹ eɪ t ɪː ŋ",
+        "h æː n d ɹ eɪ t ɪ ŋ",
+        "h æː n d ɹ eɪ t ɪː ŋ",
+        "h æ n d ɹ ɔɪ t ɪː ŋ",
+        "h æː n d ɹ ɔɪ t ɪ ŋ",
+        "h æː n d ɹ ɔɪ t ɪː ŋ",
+        "h æ n d ɹ ɑː t ɪː ŋ",
+        "h æ n d ɹ ɑ t ɪ ŋ",
+        "h æ n d ɹ ɑ t ɪː ŋ",
+        "h æː n d ɹ ɑː t ɪ ŋ",
+        "h æː n d ɹ ɑː t ɪː ŋ",
+        "h æː n d ɹ ɑ t ɪ ŋ",
+        "h æː n d ɹ ɑ t ɪː ŋ",
+        "h æ n d ɹ aɪ ɪː ŋ",
+        "h æː n d ɹ aɪ ɪ ŋ",
+        "h æː n d ɹ aɪ ɪː ŋ",
+        "h æː n d ɹ aɪ t iː ŋ",
+        "h æː n d ɹ aɪ t i ŋ",
+        "h æː n d ɹ aɪ t eɪ ŋ",
+        "h æ n d ɹ aɪ t ɪː",
+        "h æː n d ɹ aɪ t ɪ",
+        "h æː n d ɹ aɪ t ɪː",
+        "h æ n d ɹ aɪ t ɪː n",
+        "h æː n d ɹ aɪ t ɪ n",
+        "h æː n d ɹ aɪ t ɪː n",
+        "æː n d ɹ aɪ t ə ŋ",
+        "h ɛː n d ɹ aɪ t ə ŋ",
+        "h ɑ n d ɹ aɪ t ə ŋ",
+        "h æː d ɹ aɪ t ə ŋ",
+        "h æː n ɹ aɪ t ə ŋ",
+        "h æː n d aɪ t ə ŋ",
+        "h æː n d ɹ eɪ t ə ŋ",
+        "h æː n d ɹ ɔɪ t ə ŋ",
+        "h æ n d ɹ ɑ t ə ŋ",
+        "h æː n d ɹ ɑː t ə ŋ",
+        "h æː n d ɹ ɑ t ə ŋ",
+        "h æː n d ɹ aɪ ə ŋ",
+        "h æː n d ɹ aɪ t ɔː ŋ",
+        "h æː n d ɹ aɪ t ɔ ŋ",
+        "h æ n d ɹ aɪ t ɑː ŋ",
+        "h æː n d ɹ aɪ t ɑː ŋ",
+        "h æː n d ɹ aɪ t ɑ ŋ",
+        "h æ n d ɹ aɪ t æː ŋ",
+        "h æː n d ɹ aɪ t æ ŋ",
+        "h æː n d ɹ aɪ t æː ŋ",
+        "h æː n d ɹ aɪ t oʊ ŋ",
+        "h æː n d ɹ aɪ t ə",
+        "h æː n d ɹ aɪ t ə n"
+      ],
+      "expected_basis": {
+        "h æ n d ɹ aɪ t ɪ ŋ": "word list [ 'hændˌraitiŋ ]",
+        "h æ n d ɹ aɪ t ə ŋ": "word list [ 'hændˌraitiŋ ]"
+      },
+      "expected_stress": {
+        "h æ n d ɹ aɪ t ɪ ŋ": [
+          1
+        ],
+        "h æ n d ɹ aɪ t ə ŋ": [
+          1
+        ]
+      }
+    },
+    "terrible": {
+      "expected": [
+        "t ɛ ɹ ə b ə l"
+      ],
+      "confusable": [
+        "ɛ ɹ ə b ə l",
+        "t æ ɹ ə b ə l",
+        "t ɪ ɹ ə b ə l",
+        "t eɪ ɹ ə b ə l",
+        "t ɛ ə b ə l",
+        "t ɛ ɹ ɔ b ə l",
+        "t ɛ ɹ ɔː b ə l",
+        "t ɛ ɹ ɑ b ə l",
+        "t ɛ ɹ æ b ə l",
+        "t ɛ ɹ oʊ b ə l",
+        "t ɛ ɹ ə ə l",
+        "t ɛ ɹ ə b ɔ l",
+        "t ɛ ɹ ə b ɔː l",
+        "t ɛ ɹ ə b ɑ l",
+        "t ɛ ɹ ə b æ l",
+        "t ɛ ɹ ə b oʊ l",
+        "t ɛ ɹ ə b ə",
+        "t ɛ ɹ ə b ə n",
+        "d ɛ ɹ ə b ə l",
+        "ɛː ɹ ə b ə l",
+        "t æː ɹ ə b ə l",
+        "t ɪː ɹ ə b ə l",
+        "t ɛː ə b ə l",
+        "t ɛː ɹ ɔː b ə l",
+        "t ɛː ɹ ɔ b ə l",
+        "t ɛ ɹ ɑː b ə l",
+        "t ɛː ɹ ɑː b ə l",
+        "t ɛː ɹ ɑ b ə l",
+        "t ɛ ɹ æː b ə l",
+        "t ɛː ɹ æ b ə l",
+        "t ɛː ɹ æː b ə l",
+        "t ɛː ɹ oʊ b ə l",
+        "t ɛː ɹ ə ə l",
+        "t ɛː ɹ ə b ɔː l",
+        "t ɛː ɹ ə b ɔ l",
+        "t ɛ ɹ ə b ɑː l",
+        "t ɛː ɹ ə b ɑː l",
+        "t ɛː ɹ ə b ɑ l",
+        "t ɛ ɹ ə b æː l",
+        "t ɛː ɹ ə b æ l",
+        "t ɛː ɹ ə b æː l",
+        "t ɛː ɹ ə b oʊ l",
+        "t ɛː ɹ ə b ə",
+        "t ɛː ɹ ə b ə n",
+        "d ɛː ɹ ə b ə l"
+      ],
+      "expected_basis": {
+        "t ɛ ɹ ə b ə l": "word list [ 'terəbəl ]"
+      },
+      "expected_stress": {
+        "t ɛ ɹ ə b ə l": [
+          1
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [
+      "can"
+    ],
+    "manual": {},
+    "target_sources": {
+      "can": "word list: [ kæn ]",
+      "boss": "word list: [ bɔs ]",
+      "minute": "word list: [ 'minit ]",
+      "ask": "word list: [ ɑ:sk ]",
+      "handwriting": "word list: [ 'hændˌraitiŋ ]",
+      "terrible": "word list: [ 'terəbəl ]"
+    }
+  }
+}

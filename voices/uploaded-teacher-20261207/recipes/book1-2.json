@@ -1,0 +1,537 @@
+{
+  "book": 1,
+  "lesson": 2,
+  "review_rules": 2,
+  "title": "Is this your...?",
+  "seed_base": 10200,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {
+    "pen": "The word. pen.",
+    "pencil": "The word. pencil.",
+    "book": "Book.",
+    "watch": "Watch.",
+    "coat": "Coat.",
+    "dress": "Dress.",
+    "skirt": "Skirt.",
+    "shirt": "Shirt.",
+    "car": "Car!",
+    "house": "House."
+  },
+  "trim_file": "voices/uploaded-teacher-20261207/trims/book1-2.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-2/raw",
+  "english_seeds": {
+    "pen": 20200,
+    "pencil": 30202,
+    "book": 20204,
+    "watch": 141206,
+    "coat": 10208,
+    "dress": 10210,
+    "skirt": 30212,
+    "shirt": 10214,
+    "car": 51216,
+    "house": 10218
+  },
+  "phoneme_targets": {
+    "pen": {
+      "expected": [
+        "p ɛ n"
+      ],
+      "confusable": [
+        "p ɪ n",
+        "p æ n",
+        "b ɛ n",
+        "ɛ n",
+        "p eɪ n",
+        "p ɛ",
+        "p ɛ ŋ",
+        "ɛː n",
+        "p æː n",
+        "p ɪː n",
+        "p ɛː",
+        "p ɛː ŋ",
+        "b ɛː n"
+      ],
+      "expected_basis": {
+        "p ɛ n": "word list [ pen ]"
+      },
+      "expected_stress": {
+        "p ɛ n": [
+          1
+        ]
+      }
+    },
+    "pencil": {
+      "expected": [
+        "p ɛ n s əl",
+        "p ɛ n s ɪ l",
+        "p ɛ n s l"
+      ],
+      "confusable": [
+        "p ɪ n s əl",
+        "b ɛ n s əl",
+        "p ɛ n s ə",
+        "ɛ n s əl",
+        "p æ n s əl",
+        "p eɪ n s əl",
+        "p ɛ s əl",
+        "p ɛ n əl",
+        "p ɛ n s ʊ",
+        "p ɛ n s oʊ",
+        "p ɛ n s",
+        "ɛ n s ɪ l",
+        "p æ n s ɪ l",
+        "p ɪ n s ɪ l",
+        "p eɪ n s ɪ l",
+        "p ɛ s ɪ l",
+        "p ɛ n ɪ l",
+        "p ɛ n s iː l",
+        "p ɛ n s eɪ l",
+        "p ɛ n s ɪ",
+        "p ɛ n s ɪ n",
+        "b ɛ n s ɪ l",
+        "ɛ n s l",
+        "p æ n s l",
+        "p ɪ n s l",
+        "p eɪ n s l",
+        "p ɛ s l",
+        "p ɛ n l",
+        "p ɛ n s n",
+        "b ɛ n s l",
+        "ɛː n s əl",
+        "p æː n s əl",
+        "p ɪː n s əl",
+        "p ɛː s əl",
+        "p ɛː n əl",
+        "p ɛ n s ʊː",
+        "p ɛː n s ʊ",
+        "p ɛː n s ʊː",
+        "p ɛː n s oʊ",
+        "p ɛː n s",
+        "b ɛː n s əl",
+        "ɛ n s ɪː l",
+        "ɛː n s ɪ l",
+        "ɛː n s ɪː l",
+        "p æ n s ɪː l",
+        "p æː n s ɪ l",
+        "p æː n s ɪː l",
+        "p ɪ n s ɪː l",
+        "p ɪː n s ɪ l",
+        "p ɪː n s ɪː l",
+        "p eɪ n s ɪː l",
+        "p ɛ s ɪː l",
+        "p ɛː s ɪ l",
+        "p ɛː s ɪː l",
+        "p ɛ n ɪː l",
+        "p ɛː n ɪ l",
+        "p ɛː n ɪː l",
+        "p ɛː n s iː l",
+        "p ɛː n s i l",
+        "p ɛː n s eɪ l",
+        "p ɛ n s ɪː",
+        "p ɛː n s ɪ",
+        "p ɛː n s ɪː",
+        "p ɛ n s ɪː n",
+        "p ɛː n s ɪ n",
+        "p ɛː n s ɪː n",
+        "b ɛ n s ɪː l",
+        "b ɛː n s ɪ l",
+        "b ɛː n s ɪː l",
+        "ɛː n s l",
+        "p æː n s l",
+        "p ɪː n s l",
+        "p ɛː s l",
+        "p ɛː n l",
+        "p ɛː n s n",
+        "b ɛː n s l"
+      ],
+      "expected_basis": {
+        "p ɛ n s əl": "word list [ 'pensl ]",
+        "p ɛ n s ɪ l": "word list [ 'pensl ]",
+        "p ɛ n s l": "word list [ 'pensl ]"
+      },
+      "expected_stress": {
+        "p ɛ n s əl": [
+          1
+        ],
+        "p ɛ n s ɪ l": [
+          1
+        ],
+        "p ɛ n s l": [
+          1
+        ]
+      }
+    },
+    "book": {
+      "expected": [
+        "b ʊ k"
+      ],
+      "confusable": [
+        "b uː k",
+        "b ʌ k",
+        "b ʊ ɡ",
+        "ʊ k",
+        "b oʊ k",
+        "b ʊ",
+        "p ʊ k",
+        "ʊː k",
+        "b u k",
+        "b ʉ k",
+        "b ʊː",
+        "b ʊː ɡ",
+        "p ʊː k"
+      ],
+      "expected_basis": {
+        "b ʊ k": "word list [ buk ]"
+      },
+      "expected_stress": {
+        "b ʊ k": [
+          1
+        ]
+      }
+    },
+    "watch": {
+      "expected": [
+        "w ɑː tʃ",
+        "w ɒ tʃ",
+        "w ɔ tʃ",
+        "w ɑ tʃ"
+      ],
+      "confusable": [
+        "w ʌ tʃ",
+        "w ɔ ʃ",
+        "w æ tʃ",
+        "ɑː tʃ",
+        "w ɔː tʃ",
+        "w ɑː",
+        "w ɑː ʃ",
+        "v ɑː tʃ",
+        "ɒ tʃ",
+        "w oʊ tʃ",
+        "w ɒ",
+        "w ɒ ʃ",
+        "v ɒ tʃ",
+        "ɔ tʃ",
+        "w ɔ",
+        "v ɔ tʃ",
+        "ɑ tʃ",
+        "w ɑ",
+        "w ɑ ʃ",
+        "v ɑ tʃ",
+        "w æː tʃ",
+        "ɔː tʃ",
+        "w ɔː",
+        "w ɔː ʃ",
+        "v ɔː tʃ"
+      ],
+      "expected_basis": {
+        "w ɑː tʃ": "word list [ wɔtʃ ]",
+        "w ɒ tʃ": "word list [ wɔtʃ ]",
+        "w ɔ tʃ": "word list [ wɔtʃ ]",
+        "w ɑ tʃ": "word list [ wɔtʃ ]"
+      },
+      "expected_stress": {
+        "w ɑː tʃ": [
+          1
+        ],
+        "w ɒ tʃ": [
+          1
+        ],
+        "w ɔ tʃ": [
+          1
+        ],
+        "w ɑ tʃ": [
+          1
+        ]
+      }
+    },
+    "coat": {
+      "expected": [
+        "k oʊ t",
+        "k əʊ t"
+      ],
+      "confusable": [
+        "k ɔː t",
+        "k ʌ t",
+        "k oʊ d",
+        "oʊ t",
+        "k uː t",
+        "k ʊ t",
+        "k oʊ",
+        "ɡ oʊ t",
+        "əʊ t",
+        "k əʊ",
+        "k əʊ d",
+        "ɡ əʊ t",
+        "k u t",
+        "k ʉ t",
+        "k ʊː t",
+        "k ɔ t"
+      ],
+      "expected_basis": {
+        "k oʊ t": "word list [ kəut ]",
+        "k əʊ t": "word list [ kəut ]"
+      },
+      "expected_stress": {
+        "k oʊ t": [
+          1
+        ],
+        "k əʊ t": [
+          1
+        ]
+      }
+    },
+    "dress": {
+      "expected": [
+        "d ɹ ɛ s"
+      ],
+      "confusable": [
+        "d ɹ æ s",
+        "t ɹ ɛ s",
+        "d ɹ ɛ ʃ",
+        "ɹ ɛ s",
+        "d ɛ s",
+        "d ɹ ɪ s",
+        "d ɹ eɪ s",
+        "d ɹ ɛ",
+        "d ɹ ɛ z",
+        "ɹ ɛː s",
+        "d ɛː s",
+        "d ɹ æː s",
+        "d ɹ ɪː s",
+        "d ɹ ɛː",
+        "d ɹ ɛː z",
+        "t ɹ ɛː s"
+      ],
+      "expected_basis": {
+        "d ɹ ɛ s": "word list [ dres ]"
+      },
+      "expected_stress": {
+        "d ɹ ɛ s": [
+          2
+        ]
+      }
+    },
+    "skirt": {
+      "expected": [
+        "s k ɜː t",
+        "s k ɚ t"
+      ],
+      "confusable": [
+        "s k ɑː t",
+        "s k ɜː d",
+        "s k ʌ t",
+        "k ɜː t",
+        "s ɜː t",
+        "s k ɔː t",
+        "s k ɛ t",
+        "s k ɜː",
+        "ʃ k ɜː t",
+        "k ɚ t",
+        "s ɚ t",
+        "s k ɚ",
+        "s k ɚ d",
+        "ʃ k ɚ t",
+        "k ɜ t",
+        "s ɜ t",
+        "s k ɑ t",
+        "s k ɔ t",
+        "s k ɛː t",
+        "s k ɜ",
+        "s k ɜ d",
+        "ʃ k ɜ t"
+      ],
+      "expected_basis": {
+        "s k ɜː t": "word list [ skə:t ]",
+        "s k ɚ t": "word list [ skə:t ]"
+      },
+      "expected_stress": {
+        "s k ɜː t": [
+          2
+        ],
+        "s k ɚ t": [
+          2
+        ]
+      }
+    },
+    "shirt": {
+      "expected": [
+        "ʃ ɜː t",
+        "ʃ ɚ t"
+      ],
+      "confusable": [
+        "s ɜː t",
+        "ʃ ɑː t",
+        "ʃ ʌ t",
+        "ɜː t",
+        "ʃ ɔː t",
+        "ʃ ɛ t",
+        "ʃ ɜː",
+        "ʃ ɜː d",
+        "ɚ t",
+        "ʃ ɚ",
+        "ʃ ɚ d",
+        "s ɚ t",
+        "ɜ t",
+        "ʃ ɑ t",
+        "ʃ ɔ t",
+        "ʃ ɛː t",
+        "ʃ ɜ",
+        "ʃ ɜ d",
+        "s ɜ t"
+      ],
+      "expected_basis": {
+        "ʃ ɜː t": "word list [ ʃə:t ]",
+        "ʃ ɚ t": "word list [ ʃə:t ]"
+      },
+      "expected_stress": {
+        "ʃ ɜː t": [
+          1
+        ],
+        "ʃ ɚ t": [
+          1
+        ]
+      }
+    },
+    "car": {
+      "expected": [
+        "k ɑː",
+        "k ɑːɹ"
+      ],
+      "confusable": [
+        "k ʌ",
+        "k ɔː",
+        "ɡ ɑː",
+        "ɑː",
+        "k æ",
+        "k",
+        "ɑːɹ",
+        "ɡ ɑːɹ",
+        "ɑ",
+        "k æː",
+        "k ɔ",
+        "ɡ ɑ"
+      ],
+      "expected_basis": {
+        "k ɑː": "word list [ kɑ: ]",
+        "k ɑːɹ": "word list [ kɑ: ]"
+      },
+      "expected_stress": {
+        "k ɑː": [
+          1
+        ],
+        "k ɑːɹ": [
+          1
+        ]
+      }
+    },
+    "house": {
+      "expected": [
+        "h aʊ s"
+      ],
+      "confusable": [
+        "h aʊ z",
+        "h ɔː s",
+        "h oʊ s",
+        "aʊ s",
+        "h ɑː s",
+        "h aʊ",
+        "h ɔ s",
+        "h ɑ s"
+      ],
+      "expected_basis": {
+        "h aʊ s": "word list [ haus ]"
+      },
+      "expected_stress": {
+        "h aʊ s": [
+          1
+        ]
+      }
+    }
+  },
+  "chinese_seeds": {
+    "skirt": 21215
+  },
+  "vowel_rules": {
+    "book": {
+      "kind": "f1_duration",
+      "sequence": "b ʊ k",
+      "vowel": "ʊ",
+      "replaces_confusable": [
+        "b uː k"
+      ],
+      "reference": {
+        "vowel": "uː",
+        "clips": [
+          {
+            "file": "voices/uploaded-teacher-20261207/calibration/audio/8da6ceb1270c3b2c3aafd99b78ca0a54b2cc9b11628a41d08539277007c4f552.wav",
+            "sha256": "8da6ceb1270c3b2c3aafd99b78ca0a54b2cc9b11628a41d08539277007c4f552",
+            "sequence": "j uː n ɪ v ɜː s",
+            "speed": 0.86,
+            "f1_hz": 423.4,
+            "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+          },
+          {
+            "file": "voices/uploaded-teacher-20261207/calibration/audio/cd8125d9ac62e9c321d6091f49f28c63a94649f8172736260c36258a0b4daf97.wav",
+            "sha256": "cd8125d9ac62e9c321d6091f49f28c63a94649f8172736260c36258a0b4daf97",
+            "sequence": "j uː n ɪ v ɜː s",
+            "speed": 0.72,
+            "f1_hz": 425.5,
+            "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+          },
+          {
+            "file": "voices/uploaded-teacher-20261207/calibration/audio/9ba39b32e3c7feb6c1714e11d6005abfcad66842e308902fa5858c1c0445b7a2.wav",
+            "sha256": "9ba39b32e3c7feb6c1714e11d6005abfcad66842e308902fa5858c1c0445b7a2",
+            "sequence": "ɹ uː t",
+            "speed": 0.86,
+            "f1_hz": 433.3,
+            "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+          },
+          {
+            "file": "voices/uploaded-teacher-20261207/calibration/audio/68048774d5f7f98e756ee7e81950175eba03646def744c94e5272a59076365b9.wav",
+            "sha256": "68048774d5f7f98e756ee7e81950175eba03646def744c94e5272a59076365b9",
+            "sequence": "ɹ uː t",
+            "speed": 0.72,
+            "f1_hz": 436.9,
+            "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+          },
+          {
+            "file": "voices/uploaded-teacher-20261207/calibration/audio/3430f30d8f5addbb77e36a9560fe9c40d6ef3b9091695650fb2c7862c60dd8bb.wav",
+            "sha256": "3430f30d8f5addbb77e36a9560fe9c40d6ef3b9091695650fb2c7862c60dd8bb",
+            "sequence": "ɪ n θ j uː z i æ s t",
+            "speed": 0.86,
+            "f1_hz": 432.3,
+            "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+          },
+          {
+            "file": "voices/uploaded-teacher-20261207/calibration/audio/6528100765fefe42a7e7586903d358ed63cf5b2264f1ae229910ea3e095bd0c9.wav",
+            "sha256": "6528100765fefe42a7e7586903d358ed63cf5b2264f1ae229910ea3e095bd0c9",
+            "sequence": "ɪ n θ j uː z i æ s t",
+            "speed": 0.72,
+            "f1_hz": 431.7,
+            "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+          },
+          {
+            "file": "voices/uploaded-teacher-20261207/calibration/audio/fbecd2776b5a37b3d57f70fe94ed6c44f312d61d9b2dee4f87430cb10f8c4feb.wav",
+            "sha256": "fbecd2776b5a37b3d57f70fe94ed6c44f312d61d9b2dee4f87430cb10f8c4feb",
+            "sequence": "ɹ ɛ s k j uː",
+            "speed": 0.86,
+            "f1_hz": 489.5,
+            "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+          },
+          {
+            "file": "voices/uploaded-teacher-20261207/calibration/audio/d8ee0d4bef9d52a2eb78a2f4642a25fa93cbe1f4f8dd71f8d5e0d083be7d52f8.wav",
+            "sha256": "d8ee0d4bef9d52a2eb78a2f4642a25fa93cbe1f4f8dd71f8d5e0d083be7d52f8",
+            "sequence": "ɹ ɛ s k j uː",
+            "speed": 0.72,
+            "f1_hz": 490.2,
+            "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+          }
+        ],
+        "f1_mean_hz": 445.4
+      },
+      "min_f1_above_reference_hz": 80,
+      "max_duration_ms": 180,
+      "duration_basis": "original speaking tempo: voiced frames of the final clip multiplied by its atempo factor"
+    }
+  }
+}

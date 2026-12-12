@@ -1,0 +1,216 @@
+{
+  "book": 2,
+  "lesson": 68,
+  "title": "Persistent",
+  "seed_base": 6800,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {
+    "persistent": "The word: persistent.",
+    "avoid": "The verb. Avoid.",
+    "insist": "The word. insist."
+  },
+  "trim_file": "voices/uploaded-teacher-20261207/trims/book2-68.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book2-68/raw",
+  "english_seeds": {
+    "persistent": 6800,
+    "avoid": 8102,
+    "insist": 8200
+  },
+  "phoneme_targets": {
+    "persistent": {
+      "expected": [
+        "p ə s ɪ s t ə n t"
+      ],
+      "confusable": [
+        "ə s ɪ s t ə n t",
+        "p ɔ s ɪ s t ə n t",
+        "p ɔː s ɪ s t ə n t",
+        "p ɑ s ɪ s t ə n t",
+        "p æ s ɪ s t ə n t",
+        "p oʊ s ɪ s t ə n t",
+        "p ə ɪ s t ə n t",
+        "p ə s iː s t ə n t",
+        "p ə s eɪ s t ə n t",
+        "p ə s ɛ s t ə n t",
+        "p ə s ɪ t ə n t",
+        "p ə s ɪ s ə n t",
+        "p ə s ɪ s t ɔ n t",
+        "p ə s ɪ s t ɔː n t",
+        "p ə s ɪ s t ɑ n t",
+        "p ə s ɪ s t æ n t",
+        "p ə s ɪ s t oʊ n t",
+        "p ə s ɪ s t ə t",
+        "p ə s ɪ s t ə n",
+        "p ə s ɪ s t ə n d",
+        "b ə s ɪ s t ə n t",
+        "p ə s i s t ə n t",
+        "ə s ɪː s t ə n t",
+        "p ɔː s ɪː s t ə n t",
+        "p ɔ s ɪː s t ə n t",
+        "p ɑː s ɪ s t ə n t",
+        "p ɑː s ɪː s t ə n t",
+        "p ɑ s ɪː s t ə n t",
+        "p æ s ɪː s t ə n t",
+        "p æː s ɪ s t ə n t",
+        "p æː s ɪː s t ə n t",
+        "p oʊ s ɪː s t ə n t",
+        "p ə ɪː s t ə n t",
+        "p ə s ɛː s t ə n t",
+        "p ə s ɪː t ə n t",
+        "p ə s ɪː s ə n t",
+        "p ə s ɪː s t ɔː n t",
+        "p ə s ɪː s t ɔ n t",
+        "p ə s ɪ s t ɑː n t",
+        "p ə s ɪː s t ɑː n t",
+        "p ə s ɪː s t ɑ n t",
+        "p ə s ɪ s t æː n t",
+        "p ə s ɪː s t æ n t",
+        "p ə s ɪː s t æː n t",
+        "p ə s ɪː s t oʊ n t",
+        "p ə s ɪː s t ə t",
+        "p ə s ɪː s t ə n",
+        "p ə s ɪː s t ə n d",
+        "b ə s ɪː s t ə n t"
+      ],
+      "expected_basis": {
+        "p ə s ɪ s t ə n t": "word list [ pə'sistənt ]"
+      },
+      "expected_stress": {
+        "p ə s ɪ s t ə n t": [
+          3
+        ]
+      }
+    },
+    "avoid": {
+      "expected": [
+        "ə v ɔɪ d"
+      ],
+      "confusable": [
+        "ɔ v ɔɪ d",
+        "ɔː v ɔɪ d",
+        "ɑ v ɔɪ d",
+        "æ v ɔɪ d",
+        "oʊ v ɔɪ d",
+        "ə ɔɪ d",
+        "ə v oʊ d",
+        "ə v aɪ d",
+        "ə v ɔː d",
+        "ə v ɔɪ",
+        "eɪ v ɔɪ d",
+        "v ɔɪ d",
+        "ə v ɔɪ t",
+        "ɑː v ɔɪ d",
+        "æː v ɔɪ d",
+        "ə v ɔ d"
+      ],
+      "expected_basis": {
+        "ə v ɔɪ d": "word list [ ə'vɔid ]"
+      },
+      "expected_stress": {
+        "ə v ɔɪ d": [
+          2
+        ]
+      }
+    },
+    "insist": {
+      "expected": [
+        "ɪ n s ɪ s t",
+        "ə n s ɪ s t"
+      ],
+      "confusable": [
+        "iː n s ɪ s t",
+        "eɪ n s ɪ s t",
+        "ɪ s ɪ s t",
+        "ɪ n ɪ s t",
+        "ɪ n s iː s t",
+        "ɪ n s eɪ s t",
+        "ɪ n s ɛ s t",
+        "ɪ n s ɪ t",
+        "ɪ n s ɪ s",
+        "n s ɪ s t",
+        "ɪ n s ɪ s d",
+        "ɔ n s ɪ s t",
+        "ɔː n s ɪ s t",
+        "ɑ n s ɪ s t",
+        "æ n s ɪ s t",
+        "oʊ n s ɪ s t",
+        "ə s ɪ s t",
+        "ə n ɪ s t",
+        "ə n s iː s t",
+        "ə n s eɪ s t",
+        "ə n s ɛ s t",
+        "ə n s ɪ t",
+        "ə n s ɪ s",
+        "ə n s ɪ s d",
+        "ɪ n s i s t",
+        "ə n s i s t",
+        "eɪ n s i s t",
+        "iː n s ɪː s t",
+        "i n s ɪː s t",
+        "eɪ n s ɪː s t",
+        "ɪ s ɪː s t",
+        "ɪː s ɪ s t",
+        "ɪː s ɪː s t",
+        "ɪ n ɪː s t",
+        "ɪː n ɪ s t",
+        "ɪː n ɪː s t",
+        "ɪː n s iː s t",
+        "ɪː n s i s t",
+        "ɪː n s eɪ s t",
+        "ɪ n s ɛː s t",
+        "ɪː n s ɛ s t",
+        "ɪː n s ɛː s t",
+        "ɪ n s ɪː t",
+        "ɪː n s ɪ t",
+        "ɪː n s ɪː t",
+        "ɪ n s ɪː s",
+        "ɪː n s ɪ s",
+        "ɪː n s ɪː s",
+        "n s ɪː s t",
+        "ɪ n s ɪː s d",
+        "ɪː n s ɪ s d",
+        "ɪː n s ɪː s d",
+        "ɔː n s ɪː s t",
+        "ɔ n s ɪː s t",
+        "ɑː n s ɪ s t",
+        "ɑː n s ɪː s t",
+        "ɑ n s ɪː s t",
+        "æ n s ɪː s t",
+        "æː n s ɪ s t",
+        "æː n s ɪː s t",
+        "oʊ n s ɪː s t",
+        "ə s ɪː s t",
+        "ə n ɪː s t",
+        "ə n s ɛː s t",
+        "ə n s ɪː t",
+        "ə n s ɪː s",
+        "ə n s ɪː s d",
+        "eɪ n s iː s t"
+      ],
+      "expected_basis": {
+        "ɪ n s ɪ s t": "word list [ in'sist ]",
+        "ə n s ɪ s t": "word list [ in'sist ]"
+      },
+      "expected_stress": {
+        "ɪ n s ɪ s t": [
+          3
+        ],
+        "ə n s ɪ s t": [
+          3
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {},
+    "target_sources": {
+      "persistent": "word list: [ pə'sistənt ]",
+      "avoid": "word list: [ ə'vɔid ]",
+      "insist": "word list: [ in'sist ]"
+    }
+  },
+  "review_rules": 2
+}

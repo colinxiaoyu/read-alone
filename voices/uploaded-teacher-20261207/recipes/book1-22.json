@@ -1,0 +1,817 @@
+{
+  "book": 1,
+  "lesson": 22,
+  "review_rules": 2,
+  "title": "Give me/him/her/us/them a...",
+  "seed_base": 102200,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {},
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-22/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-22/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "empty": {
+      "expected": [
+        "ɛ m p t i",
+        "ɛ m p t ɪ"
+      ],
+      "confusable": [
+        "æ m p t i",
+        "ɪ m p t i",
+        "eɪ m p t i",
+        "ɛ p t i",
+        "ɛ m t i",
+        "ɛ m p i",
+        "ɛ m p t eɪ",
+        "ə m p t i",
+        "m p t i",
+        "ɛ m p t",
+        "æ m p t ɪ",
+        "ɪ m p t ɪ",
+        "eɪ m p t ɪ",
+        "ɛ p t ɪ",
+        "ɛ m t ɪ",
+        "ɛ m p ɪ",
+        "ɛ m p t iː",
+        "ə m p t ɪ",
+        "m p t ɪ",
+        "æ m p t iː",
+        "æː m p t iː",
+        "æː m p t i",
+        "ɪ m p t iː",
+        "ɪː m p t iː",
+        "ɪː m p t i",
+        "eɪ m p t iː",
+        "ɛ p t iː",
+        "ɛː p t iː",
+        "ɛː p t i",
+        "ɛ m t iː",
+        "ɛː m t iː",
+        "ɛː m t i",
+        "ɛ m p iː",
+        "ɛː m p iː",
+        "ɛː m p i",
+        "ɛː m p t eɪ",
+        "ə m p t iː",
+        "m p t iː",
+        "ɛː m p t",
+        "æ m p t ɪː",
+        "æː m p t ɪ",
+        "æː m p t ɪː",
+        "ɪ m p t ɪː",
+        "ɪː m p t ɪ",
+        "ɪː m p t ɪː",
+        "eɪ m p t ɪː",
+        "ɛ p t ɪː",
+        "ɛː p t ɪ",
+        "ɛː p t ɪː",
+        "ɛ m t ɪː",
+        "ɛː m t ɪ",
+        "ɛː m t ɪː",
+        "ɛ m p ɪː",
+        "ɛː m p ɪ",
+        "ɛː m p ɪː",
+        "ə m p t ɪː",
+        "m p t ɪː"
+      ],
+      "expected_basis": {
+        "ɛ m p t i": "word list [ 'empti ]",
+        "ɛ m p t ɪ": "word list [ 'empti ]"
+      },
+      "expected_stress": {
+        "ɛ m p t i": [
+          0
+        ],
+        "ɛ m p t ɪ": [
+          0
+        ]
+      }
+    },
+    "full": {
+      "expected": [
+        "f ʊ l"
+      ],
+      "confusable": [
+        "ʊ l",
+        "f uː l",
+        "f oʊ l",
+        "f ʌ l",
+        "f ʊ",
+        "f ʊ n",
+        "ʊː l",
+        "f u l",
+        "f ʉ l",
+        "f ʊː",
+        "f ʊː n"
+      ],
+      "expected_basis": {
+        "f ʊ l": "word list [ ful ]"
+      },
+      "expected_stress": {
+        "f ʊ l": [
+          1
+        ]
+      }
+    },
+    "large": {
+      "expected": [
+        "l ɑː dʒ",
+        "l ɑːɹ dʒ"
+      ],
+      "confusable": [
+        "ɑː dʒ",
+        "l ʌ dʒ",
+        "l æ dʒ",
+        "l ɔː dʒ",
+        "l ɑː",
+        "l ɑː tʃ",
+        "n ɑː dʒ",
+        "ɑːɹ dʒ",
+        "l ɑːɹ",
+        "l ɑːɹ tʃ",
+        "n ɑːɹ dʒ",
+        "ɑ dʒ",
+        "l æː dʒ",
+        "l ɔ dʒ",
+        "l ɑ",
+        "l ɑ tʃ",
+        "n ɑ dʒ"
+      ],
+      "expected_basis": {
+        "l ɑː dʒ": "word list [ lɑ:dʒ ]",
+        "l ɑːɹ dʒ": "word list [ lɑ:dʒ ]"
+      },
+      "expected_stress": {
+        "l ɑː dʒ": [
+          1
+        ],
+        "l ɑːɹ dʒ": [
+          1
+        ]
+      }
+    },
+    "little": {
+      "expected": [
+        "l ɪ t əl",
+        "l ɪ t ɪ l",
+        "l ɪ t l"
+      ],
+      "confusable": [
+        "ɪ t əl",
+        "l iː t əl",
+        "l eɪ t əl",
+        "l ɛ t əl",
+        "l ɪ əl",
+        "l ɪ t ʊ",
+        "l ɪ t oʊ",
+        "l ɪ t",
+        "n ɪ t əl",
+        "ɪ t ɪ l",
+        "l iː t ɪ l",
+        "l eɪ t ɪ l",
+        "l ɛ t ɪ l",
+        "l ɪ ɪ l",
+        "l ɪ t iː l",
+        "l ɪ t eɪ l",
+        "l ɪ t ɪ",
+        "l ɪ t ɪ n",
+        "n ɪ t ɪ l",
+        "ɪ t l",
+        "l iː t l",
+        "l eɪ t l",
+        "l ɛ t l",
+        "l ɪ l",
+        "l ɪ t n",
+        "n ɪ t l",
+        "l i t əl",
+        "l i t ɪ l",
+        "l i t l",
+        "ɪː t əl",
+        "l ɛː t əl",
+        "l ɪː əl",
+        "l ɪ t ʊː",
+        "l ɪː t ʊ",
+        "l ɪː t ʊː",
+        "l ɪː t oʊ",
+        "l ɪː t",
+        "n ɪː t əl",
+        "ɪ t ɪː l",
+        "ɪː t ɪ l",
+        "ɪː t ɪː l",
+        "l iː t ɪː l",
+        "l i t ɪː l",
+        "l eɪ t ɪː l",
+        "l ɛ t ɪː l",
+        "l ɛː t ɪ l",
+        "l ɛː t ɪː l",
+        "l ɪ ɪː l",
+        "l ɪː ɪ l",
+        "l ɪː ɪː l",
+        "l ɪː t iː l",
+        "l ɪː t i l",
+        "l ɪː t eɪ l",
+        "l ɪ t ɪː",
+        "l ɪː t ɪ",
+        "l ɪː t ɪː",
+        "l ɪ t ɪː n",
+        "l ɪː t ɪ n",
+        "l ɪː t ɪː n",
+        "n ɪ t ɪː l",
+        "n ɪː t ɪ l",
+        "n ɪː t ɪː l",
+        "ɪː t l",
+        "l ɛː t l",
+        "l ɪː l",
+        "l ɪː t n",
+        "n ɪː t l"
+      ],
+      "expected_basis": {
+        "l ɪ t əl": "word list [ 'litl ]",
+        "l ɪ t ɪ l": "word list [ 'litl ]",
+        "l ɪ t l": "word list [ 'litl ]"
+      },
+      "expected_stress": {
+        "l ɪ t əl": [
+          1
+        ],
+        "l ɪ t ɪ l": [
+          1
+        ],
+        "l ɪ t l": [
+          1
+        ]
+      }
+    },
+    "sharp": {
+      "expected": [
+        "ʃ ɑː p",
+        "ʃ ɑːɹ p"
+      ],
+      "confusable": [
+        "ɑː p",
+        "ʃ ʌ p",
+        "ʃ æ p",
+        "ʃ ɔː p",
+        "ʃ ɑː",
+        "ʃ ɑː b",
+        "s ɑː p",
+        "ɑːɹ p",
+        "ʃ ɑːɹ",
+        "ʃ ɑːɹ b",
+        "s ɑːɹ p",
+        "ɑ p",
+        "ʃ æː p",
+        "ʃ ɔ p",
+        "ʃ ɑ",
+        "ʃ ɑ b",
+        "s ɑ p"
+      ],
+      "expected_basis": {
+        "ʃ ɑː p": "word list [ ʃɑ:p ]",
+        "ʃ ɑːɹ p": "word list [ ʃɑ:p ]"
+      },
+      "expected_stress": {
+        "ʃ ɑː p": [
+          1
+        ],
+        "ʃ ɑːɹ p": [
+          1
+        ]
+      }
+    },
+    "small": {
+      "expected": [
+        "s m ɔː l"
+      ],
+      "confusable": [
+        "m ɔː l",
+        "s ɔː l",
+        "s m oʊ l",
+        "s m ɑː l",
+        "s m ɔ l",
+        "s m ɔː",
+        "s m ɔː n",
+        "ʃ m ɔː l",
+        "m ɔ l",
+        "s ɔ l",
+        "s m ɑ l",
+        "s m ɔ",
+        "s m ɔ n",
+        "ʃ m ɔ l"
+      ],
+      "expected_basis": {
+        "s m ɔː l": "word list [ smɔ:l ]"
+      },
+      "expected_stress": {
+        "s m ɔː l": [
+          2
+        ]
+      }
+    },
+    "big": {
+      "expected": [
+        "b ɪ ɡ"
+      ],
+      "confusable": [
+        "ɪ ɡ",
+        "b iː ɡ",
+        "b eɪ ɡ",
+        "b ɛ ɡ",
+        "b ɪ",
+        "b ɪ k",
+        "p ɪ ɡ",
+        "b i ɡ",
+        "ɪː ɡ",
+        "b ɛː ɡ",
+        "b ɪː",
+        "b ɪː k",
+        "p ɪː ɡ"
+      ],
+      "expected_basis": {
+        "b ɪ ɡ": "word list [ big ]"
+      },
+      "expected_stress": {
+        "b ɪ ɡ": [
+          1
+        ]
+      }
+    },
+    "blunt": {
+      "expected": [
+        "b l ʌ n t"
+      ],
+      "confusable": [
+        "l ʌ n t",
+        "b ʌ n t",
+        "b l ʊ n t",
+        "b l oʊ n t",
+        "b l ɑː n t",
+        "b l æ n t",
+        "b l ə n t",
+        "b l ʌ t",
+        "b l ʌ n",
+        "b l ʌ n d",
+        "p l ʌ n t",
+        "b l ʊː n t",
+        "b l ɑ n t",
+        "b l æː n t"
+      ],
+      "expected_basis": {
+        "b l ʌ n t": "word list [ blʌnt ]"
+      },
+      "expected_stress": {
+        "b l ʌ n t": [
+          2
+        ]
+      }
+    },
+    "box": {
+      "expected": [
+        "b ɑː k s",
+        "b ɒ k s",
+        "b ɔ k s",
+        "b ɑ k s"
+      ],
+      "confusable": [
+        "ɑː k s",
+        "b ʌ k s",
+        "b æ k s",
+        "b ɔː k s",
+        "b ɑː s",
+        "b ɑː k",
+        "b ɑː k z",
+        "p ɑː k s",
+        "ɒ k s",
+        "b oʊ k s",
+        "b ɒ s",
+        "b ɒ k",
+        "b ɒ k z",
+        "p ɒ k s",
+        "ɔ k s",
+        "b ɔ s",
+        "b ɔ k",
+        "b ɔ k z",
+        "p ɔ k s",
+        "ɑ k s",
+        "b ɑ s",
+        "b ɑ k",
+        "b ɑ k z",
+        "p ɑ k s",
+        "b æː k s",
+        "ɔː k s",
+        "b ɔː s",
+        "b ɔː k",
+        "b ɔː k z",
+        "p ɔː k s"
+      ],
+      "expected_basis": {
+        "b ɑː k s": "word list [ bɔks ]",
+        "b ɒ k s": "word list [ bɔks ]",
+        "b ɔ k s": "word list [ bɔks ]",
+        "b ɑ k s": "word list [ bɔks ]"
+      },
+      "expected_stress": {
+        "b ɑː k s": [
+          1
+        ],
+        "b ɒ k s": [
+          1
+        ],
+        "b ɔ k s": [
+          1
+        ],
+        "b ɑ k s": [
+          1
+        ]
+      }
+    },
+    "glass": {
+      "expected": [
+        "ɡ l ɑː s",
+        "ɡ l æ s"
+      ],
+      "confusable": [
+        "l ɑː s",
+        "ɡ ɑː s",
+        "ɡ l ʌ s",
+        "ɡ l ɔː s",
+        "ɡ l ɑː",
+        "ɡ l ɑː z",
+        "k l ɑː s",
+        "l ɑ s",
+        "ɡ ɑ s",
+        "ɡ l æː s",
+        "ɡ l ɔ s",
+        "ɡ l ɑ",
+        "ɡ l ɑ z",
+        "k l ɑ s",
+        "l æ s",
+        "ɡ æ s",
+        "ɡ l ɛ s",
+        "ɡ l ə s",
+        "ɡ l æ",
+        "ɡ l æ z",
+        "k l æ s",
+        "l æː s",
+        "ɡ æː s",
+        "ɡ l ɛː s",
+        "ɡ l æː",
+        "ɡ l æː z",
+        "k l æː s"
+      ],
+      "expected_basis": {
+        "ɡ l ɑː s": "word list [ glɑ:s ]",
+        "ɡ l æ s": "Oxford Learner's Dictionaries NAmE /ɡlæs/ https://www.oxfordlearnersdictionaries.com/definition/english/glass_1"
+      },
+      "expected_stress": {
+        "ɡ l ɑː s": [
+          2
+        ],
+        "ɡ l æ s": [
+          2
+        ]
+      }
+    },
+    "cup": {
+      "expected": [
+        "k ʌ p"
+      ],
+      "confusable": [
+        "ʌ p",
+        "k ʊ p",
+        "k oʊ p",
+        "k ɑː p",
+        "k æ p",
+        "k ə p",
+        "k ʌ",
+        "k ʌ b",
+        "ɡ ʌ p",
+        "k ʊː p",
+        "k ɑ p",
+        "k æː p"
+      ],
+      "expected_basis": {
+        "k ʌ p": "word list [ kʌp ]"
+      },
+      "expected_stress": {
+        "k ʌ p": [
+          1
+        ]
+      }
+    },
+    "bottle": {
+      "expected": [
+        "b ɑː t əl",
+        "b ɑː t ɪ l",
+        "b ɑː t l",
+        "b ɒ t əl",
+        "b ɒ t ɪ l",
+        "b ɒ t l",
+        "b ɔ t əl",
+        "b ɔ t ɪ l",
+        "b ɔ t l",
+        "b ɑ t əl",
+        "b ɑ t ɪ l",
+        "b ɑ t l"
+      ],
+      "confusable": [
+        "ɑː t əl",
+        "b ʌ t əl",
+        "b æ t əl",
+        "b ɔː t əl",
+        "b ɑː əl",
+        "b ɑː t ʊ",
+        "b ɑː t oʊ",
+        "b ɑː t",
+        "p ɑː t əl",
+        "ɑː t ɪ l",
+        "b ʌ t ɪ l",
+        "b æ t ɪ l",
+        "b ɔː t ɪ l",
+        "b ɑː ɪ l",
+        "b ɑː t iː l",
+        "b ɑː t eɪ l",
+        "b ɑː t ɪ",
+        "b ɑː t ɪ n",
+        "p ɑː t ɪ l",
+        "ɑː t l",
+        "b ʌ t l",
+        "b æ t l",
+        "b ɔː t l",
+        "b ɑː l",
+        "b ɑː t n",
+        "p ɑː t l",
+        "ɒ t əl",
+        "b oʊ t əl",
+        "b ɒ əl",
+        "b ɒ t ʊ",
+        "b ɒ t oʊ",
+        "b ɒ t",
+        "p ɒ t əl",
+        "ɒ t ɪ l",
+        "b oʊ t ɪ l",
+        "b ɒ ɪ l",
+        "b ɒ t iː l",
+        "b ɒ t eɪ l",
+        "b ɒ t ɪ",
+        "b ɒ t ɪ n",
+        "p ɒ t ɪ l",
+        "ɒ t l",
+        "b oʊ t l",
+        "b ɒ l",
+        "b ɒ t n",
+        "p ɒ t l",
+        "ɔ t əl",
+        "b ɔ əl",
+        "b ɔ t ʊ",
+        "b ɔ t oʊ",
+        "b ɔ t",
+        "p ɔ t əl",
+        "ɔ t ɪ l",
+        "b ɔ ɪ l",
+        "b ɔ t iː l",
+        "b ɔ t eɪ l",
+        "b ɔ t ɪ",
+        "b ɔ t ɪ n",
+        "p ɔ t ɪ l",
+        "ɔ t l",
+        "b ɔ l",
+        "b ɔ t n",
+        "p ɔ t l",
+        "ɑ t əl",
+        "b ɑ əl",
+        "b ɑ t ʊ",
+        "b ɑ t oʊ",
+        "b ɑ t",
+        "p ɑ t əl",
+        "ɑ t ɪ l",
+        "b ɑ ɪ l",
+        "b ɑ t iː l",
+        "b ɑ t eɪ l",
+        "b ɑ t ɪ",
+        "b ɑ t ɪ n",
+        "p ɑ t ɪ l",
+        "ɑ t l",
+        "b ɑ l",
+        "b ɑ t n",
+        "p ɑ t l",
+        "b æː t əl",
+        "b ɑː t ʊː",
+        "b ɑ t ʊː",
+        "ɑː t ɪː l",
+        "ɑ t ɪː l",
+        "b ʌ t ɪː l",
+        "b æ t ɪː l",
+        "b æː t ɪ l",
+        "b æː t ɪː l",
+        "b ɑː ɪː l",
+        "b ɑ ɪː l",
+        "b ɑː t ɪː",
+        "b ɑ t ɪː",
+        "b ɑː t ɪː n",
+        "b ɑ t ɪː n",
+        "p ɑː t ɪː l",
+        "p ɑ t ɪː l",
+        "b æː t l",
+        "b ɒ t ʊː",
+        "ɒ t ɪː l",
+        "b oʊ t ɪː l",
+        "b ɒ ɪː l",
+        "b ɒ t ɪː",
+        "b ɒ t ɪː n",
+        "p ɒ t ɪː l",
+        "ɔː t əl",
+        "b ɔː əl",
+        "b ɔː t ʊ",
+        "b ɔː t ʊː",
+        "b ɔ t ʊː",
+        "b ɔː t oʊ",
+        "b ɔː t",
+        "p ɔː t əl",
+        "ɔː t ɪ l",
+        "ɔː t ɪː l",
+        "ɔ t ɪː l",
+        "b ɔː ɪ l",
+        "b ɔː ɪː l",
+        "b ɔ ɪː l",
+        "b ɔː t iː l",
+        "b ɔː t i l",
+        "b ɔː t eɪ l",
+        "b ɔː t ɪ",
+        "b ɔː t ɪː",
+        "b ɔ t ɪː",
+        "b ɔː t ɪ n",
+        "b ɔː t ɪː n",
+        "b ɔ t ɪː n",
+        "p ɔː t ɪ l",
+        "p ɔː t ɪː l",
+        "p ɔ t ɪː l",
+        "ɔː t l",
+        "b ɔː l",
+        "b ɔː t n",
+        "p ɔː t l"
+      ],
+      "expected_basis": {
+        "b ɑː t əl": "word list [ 'bɔtl ]",
+        "b ɑː t ɪ l": "word list [ 'bɔtl ]",
+        "b ɑː t l": "word list [ 'bɔtl ]",
+        "b ɒ t əl": "word list [ 'bɔtl ]",
+        "b ɒ t ɪ l": "word list [ 'bɔtl ]",
+        "b ɒ t l": "word list [ 'bɔtl ]",
+        "b ɔ t əl": "word list [ 'bɔtl ]",
+        "b ɔ t ɪ l": "word list [ 'bɔtl ]",
+        "b ɔ t l": "word list [ 'bɔtl ]",
+        "b ɑ t əl": "word list [ 'bɔtl ]",
+        "b ɑ t ɪ l": "word list [ 'bɔtl ]",
+        "b ɑ t l": "word list [ 'bɔtl ]"
+      },
+      "expected_stress": {
+        "b ɑː t əl": [
+          1
+        ],
+        "b ɑː t ɪ l": [
+          1
+        ],
+        "b ɑː t l": [
+          1
+        ],
+        "b ɒ t əl": [
+          1
+        ],
+        "b ɒ t ɪ l": [
+          1
+        ],
+        "b ɒ t l": [
+          1
+        ],
+        "b ɔ t əl": [
+          1
+        ],
+        "b ɔ t ɪ l": [
+          1
+        ],
+        "b ɔ t l": [
+          1
+        ],
+        "b ɑ t əl": [
+          1
+        ],
+        "b ɑ t ɪ l": [
+          1
+        ],
+        "b ɑ t l": [
+          1
+        ]
+      }
+    },
+    "tin": {
+      "expected": [
+        "t ɪ n"
+      ],
+      "confusable": [
+        "ɪ n",
+        "t iː n",
+        "t eɪ n",
+        "t ɛ n",
+        "t ɪ",
+        "t ɪ ŋ",
+        "d ɪ n",
+        "t i n",
+        "ɪː n",
+        "t ɛː n",
+        "t ɪː",
+        "t ɪː ŋ",
+        "d ɪː n"
+      ],
+      "expected_basis": {
+        "t ɪ n": "word list [ tin ]"
+      },
+      "expected_stress": {
+        "t ɪ n": [
+          1
+        ]
+      }
+    },
+    "knife": {
+      "expected": [
+        "n aɪ f"
+      ],
+      "confusable": [
+        "aɪ f",
+        "n eɪ f",
+        "n ɔɪ f",
+        "n ɑː f",
+        "n aɪ",
+        "n aɪ v",
+        "l aɪ f",
+        "n ɑ f"
+      ],
+      "expected_basis": {
+        "n aɪ f": "word list [ naif ]"
+      },
+      "expected_stress": {
+        "n aɪ f": [
+          1
+        ]
+      }
+    },
+    "fork": {
+      "expected": [
+        "f ɔː k",
+        "f ɔːɹ k"
+      ],
+      "confusable": [
+        "ɔː k",
+        "f oʊ k",
+        "f ɑː k",
+        "f ɔ k",
+        "f ɔː",
+        "f ɔː ɡ",
+        "ɔːɹ k",
+        "f ɔːɹ",
+        "f ɔːɹ ɡ",
+        "ɔ k",
+        "f ɑ k",
+        "f ɔ",
+        "f ɔ ɡ"
+      ],
+      "expected_basis": {
+        "f ɔː k": "word list [ fɔ:k ]",
+        "f ɔːɹ k": "word list [ fɔ:k ]"
+      },
+      "expected_stress": {
+        "f ɔː k": [
+          1
+        ],
+        "f ɔːɹ k": [
+          1
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {},
+    "target_sources": {
+      "empty": "word list: [ 'empti ]",
+      "full": "word list: [ ful ]",
+      "large": "word list: [ lɑ:dʒ ]",
+      "little": "word list: [ 'litl ]",
+      "sharp": "word list: [ ʃɑ:p ]",
+      "small": "word list: [ smɔ:l ]",
+      "big": "word list: [ big ]",
+      "blunt": "word list: [ blʌnt ]",
+      "box": "word list: [ bɔks ]",
+      "glass": "word list: [ glɑ:s ]",
+      "cup": "word list: [ kʌp ]",
+      "bottle": "word list: [ 'bɔtl ]",
+      "tin": "word list: [ tin ]",
+      "knife": "word list: [ naif ]",
+      "fork": "word list: [ fɔ:k ]"
+    }
+  }
+}

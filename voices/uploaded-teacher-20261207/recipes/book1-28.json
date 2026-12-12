@@ -1,0 +1,80 @@
+{
+  "book": 1,
+  "lesson": 28,
+  "review_rules": 2,
+  "title": "Where are they?",
+  "seed_base": 102800,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {
+    "trousers": "Trousers!"
+  },
+  "chinese_text": {},
+  "trim_file": "voices/uploaded-teacher-20261207/trims/book1-28.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-28/raw",
+  "english_seeds": {
+    "trousers": 1028010110
+  },
+  "chinese_seeds": {
+    "trousers": 1028010190
+  },
+  "phoneme_targets": {
+    "trousers": {
+      "expected": [
+        "t ɹ aʊ z ə z",
+        "t ɹ aʊ z ɚ z"
+      ],
+      "confusable": [
+        "ɹ aʊ z ə z",
+        "t aʊ z ə z",
+        "t ɹ oʊ z ə z",
+        "t ɹ ɔː z ə z",
+        "t ɹ ɑː z ə z",
+        "t ɹ aʊ ə z",
+        "t ɹ aʊ z ɔ z",
+        "t ɹ aʊ z ɔː z",
+        "t ɹ aʊ z ɑ z",
+        "t ɹ aʊ z æ z",
+        "t ɹ aʊ z oʊ z",
+        "t ɹ aʊ z ə",
+        "t ɹ aʊ z ə s",
+        "d ɹ aʊ z ə z",
+        "ɹ aʊ z ɚ z",
+        "t aʊ z ɚ z",
+        "t ɹ oʊ z ɚ z",
+        "t ɹ ɔː z ɚ z",
+        "t ɹ ɑː z ɚ z",
+        "t ɹ aʊ ɚ z",
+        "t ɹ aʊ z ɑː z",
+        "t ɹ aʊ z ɚ",
+        "t ɹ aʊ z ɚ s",
+        "d ɹ aʊ z ɚ z",
+        "t ɹ ɔ z ə z",
+        "t ɹ ɑ z ə z",
+        "t ɹ aʊ z æː z",
+        "t ɹ ɔ z ɚ z",
+        "t ɹ ɑ z ɚ z"
+      ],
+      "expected_basis": {
+        "t ɹ aʊ z ə z": "word list [ 'trauzəz ]",
+        "t ɹ aʊ z ɚ z": "word list [ 'trauzəz ]"
+      },
+      "expected_stress": {
+        "t ɹ aʊ z ə z": [
+          2
+        ],
+        "t ɹ aʊ z ɚ z": [
+          2
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {},
+    "target_sources": {
+      "trousers": "word list: [ 'trauzəz ]"
+    }
+  }
+}

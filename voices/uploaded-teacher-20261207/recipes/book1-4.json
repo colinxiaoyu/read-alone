@@ -1,0 +1,334 @@
+{
+  "book": 1,
+  "lesson": 4,
+  "review_rules": 2,
+  "title": "Is this your...?",
+  "seed_base": 100400,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {
+    "suit": "Suit.",
+    "school": "School, school.",
+    "teacher": "Teacher.",
+    "son": "Son.",
+    "daughter": "The word. daughter."
+  },
+  "chinese_text": {},
+  "trim_file": "voices/uploaded-teacher-20261207/trims/book1-4.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-4/raw",
+  "english_seeds": {
+    "suit": 100401100,
+    "school": 1004028162,
+    "teacher": 100403100,
+    "son": 100404300,
+    "daughter": 100405130
+  },
+  "chinese_seeds": {
+    "suit": 100401190,
+    "school": 100402190,
+    "teacher": 100403190,
+    "son": 100404190,
+    "daughter": 100405190
+  },
+  "phoneme_targets": {
+    "suit": {
+      "expected": [
+        "s uː t",
+        "s j uː t"
+      ],
+      "confusable": [
+        "s ʊ t",
+        "s oʊ t",
+        "s uː d",
+        "ʃ uː t",
+        "s uː",
+        "uː t",
+        "s ʌ t",
+        "s iː t",
+        "j uː t",
+        "s i uː t",
+        "i uː t",
+        "s j ʊ t",
+        "s j oʊ t",
+        "s j ʌ t",
+        "s j iː t",
+        "s j uː",
+        "s j uː d",
+        "ʃ j uː t",
+        "s i t",
+        "s j i t",
+        "u t",
+        "ʉ t",
+        "s ʊː t",
+        "s u",
+        "s ʉ",
+        "s u d",
+        "s ʉ d",
+        "ʃ u t",
+        "ʃ ʉ t",
+        "j u t",
+        "j ʉ t",
+        "s iː uː t",
+        "s iː u t",
+        "s iː ʉ t",
+        "s i u t",
+        "s i ʉ t",
+        "iː uː t",
+        "iː u t",
+        "iː ʉ t",
+        "i u t",
+        "i ʉ t",
+        "s j ʊː t",
+        "s j u",
+        "s j ʉ",
+        "s j u d",
+        "s j ʉ d",
+        "ʃ j u t",
+        "ʃ j ʉ t"
+      ],
+      "expected_basis": {
+        "s uː t": "word list [ su:t, sju:t ]",
+        "s j uː t": "word list [ su:t, sju:t ]"
+      },
+      "expected_stress": {
+        "s uː t": [
+          1
+        ],
+        "s j uː t": [
+          2
+        ]
+      }
+    },
+    "school": {
+      "expected": [
+        "s k uː l"
+      ],
+      "confusable": [
+        "s k ʊ l",
+        "s k oʊ l",
+        "s k uː n",
+        "ʃ k uː l",
+        "s k uː",
+        "k uː l",
+        "s uː l",
+        "s k ʌ l",
+        "s k iː l",
+        "s k i l",
+        "k u l",
+        "k ʉ l",
+        "s u l",
+        "s ʉ l",
+        "s k ʊː l",
+        "s k u",
+        "s k ʉ",
+        "s k u n",
+        "s k ʉ n",
+        "ʃ k u l",
+        "ʃ k ʉ l"
+      ],
+      "expected_basis": {
+        "s k uː l": "word list [ sku:l ]"
+      },
+      "expected_stress": {
+        "s k uː l": [
+          2
+        ]
+      }
+    },
+    "teacher": {
+      "expected": [
+        "t iː tʃ ə",
+        "t iː tʃ ɚ"
+      ],
+      "confusable": [
+        "t ɪ tʃ ə",
+        "t eɪ tʃ ə",
+        "d iː tʃ ə",
+        "iː tʃ ə",
+        "t ɛ tʃ ə",
+        "t iː ə",
+        "t iː tʃ ɔ",
+        "t iː tʃ ɑ",
+        "t iː tʃ æ",
+        "t iː tʃ oʊ",
+        "t iː tʃ",
+        "iː tʃ ɚ",
+        "t ɪ tʃ ɚ",
+        "t eɪ tʃ ɚ",
+        "t ɛ tʃ ɚ",
+        "t iː ɚ",
+        "t iː tʃ ɑː",
+        "t iː tʃ ɔː",
+        "d iː tʃ ɚ",
+        "i tʃ ə",
+        "t ɪː tʃ ə",
+        "t ɛː tʃ ə",
+        "t i ə",
+        "t i tʃ ɔː",
+        "t i tʃ ɔ",
+        "t i tʃ ɑː",
+        "t i tʃ ɑ",
+        "t iː tʃ æː",
+        "t i tʃ æ",
+        "t i tʃ æː",
+        "t i tʃ oʊ",
+        "t i tʃ",
+        "d i tʃ ə",
+        "i tʃ ɚ",
+        "t ɪː tʃ ɚ",
+        "t ɛː tʃ ɚ",
+        "t i ɚ",
+        "d i tʃ ɚ"
+      ],
+      "expected_basis": {
+        "t iː tʃ ə": "word list [ 'ti:tʃə ]",
+        "t iː tʃ ɚ": "word list [ 'ti:tʃə ]"
+      },
+      "expected_stress": {
+        "t iː tʃ ə": [
+          1
+        ],
+        "t iː tʃ ɚ": [
+          1
+        ]
+      }
+    },
+    "son": {
+      "expected": [
+        "s ʌ n"
+      ],
+      "confusable": [
+        "s ɑ n",
+        "s ɔ n",
+        "s ɑː n",
+        "s æ n",
+        "s ʌ ŋ",
+        "ʃ ʌ n",
+        "s ʌ",
+        "ʌ n",
+        "s ʊ n",
+        "s oʊ n",
+        "s ə n",
+        "s ʊː n",
+        "s æː n"
+      ],
+      "expected_basis": {
+        "s ʌ n": "word list [ sʌn ]"
+      },
+      "expected_stress": {
+        "s ʌ n": [
+          1
+        ]
+      }
+    },
+    "daughter": {
+      "expected": [
+        "d ɔː t ə",
+        "d ɔː t ɚ"
+      ],
+      "confusable": [
+        "d oʊ t ə",
+        "d ɑː t ə",
+        "t ɔː t ə",
+        "ɔː t ə",
+        "d ɔ t ə",
+        "d ɔː ə",
+        "d ɔː t ɔ",
+        "d ɔː t ɑ",
+        "d ɔː t æ",
+        "d ɔː t oʊ",
+        "d ɔː t",
+        "ɔː t ɚ",
+        "d oʊ t ɚ",
+        "d ɑː t ɚ",
+        "d ɔ t ɚ",
+        "d ɔː ɚ",
+        "d ɔː t ɑː",
+        "d ɔː t ɔː",
+        "t ɔː t ɚ",
+        "t ɑː t ə",
+        "t ɑː t ɚ",
+        "ɔ t ə",
+        "d ɑ t ə",
+        "d ɔ ə",
+        "d ɔ t ɔː",
+        "d ɔ t ɔ",
+        "d ɔ t ɑː",
+        "d ɔ t ɑ",
+        "d ɔː t æː",
+        "d ɔ t æ",
+        "d ɔ t æː",
+        "d ɔ t oʊ",
+        "d ɔ t",
+        "t ɔ t ə",
+        "ɔ t ɚ",
+        "d ɑ t ɚ",
+        "d ɔ ɚ",
+        "t ɔ t ɚ",
+        "t ɑ t ə",
+        "t ɑ t ɚ"
+      ],
+      "expected_basis": {
+        "d ɔː t ə": "word list [ 'dɔ:tə ]",
+        "d ɔː t ɚ": "word list [ 'dɔ:tə ]"
+      },
+      "expected_stress": {
+        "d ɔː t ə": [
+          1
+        ],
+        "d ɔː t ɚ": [
+          1
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {
+    "son": {
+      "homophones": [
+        "sun"
+      ],
+      "exact": true,
+      "ipa": {
+        "son": {
+          "ipa": "sʌn",
+          "source": "words/nce_words.json book 1 lesson 4"
+        },
+        "sun": {
+          "ipa": "sʌn",
+          "source": "words/nce_words.json book 1 lesson 33"
+        }
+      }
+    }
+  },
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {},
+    "target_sources": {
+      "suit": "word list: [ su:t, sju:t ]",
+      "school": "word list: [ sku:l ]",
+      "teacher": "word list: [ 'ti:tʃə ]",
+      "son": "word list: [ sʌn ]",
+      "daughter": "word list: [ 'dɔ:tə ]"
+    }
+  },
+  "candidate_contexts": {
+    "school": [
+      {
+        "text": "School.",
+        "take": "whole"
+      },
+      {
+        "text": "School!",
+        "take": "whole"
+      },
+      {
+        "text": "School. School.",
+        "take": "first"
+      },
+      {
+        "text": "School? School.",
+        "take": "last"
+      }
+    ]
+  }
+}

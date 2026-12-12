@@ -1,0 +1,223 @@
+{
+  "book": 1,
+  "lesson": 131,
+  "review_rules": 2,
+  "title": "Don't be so sure!",
+  "seed_base": 113100,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {},
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-131/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-131/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "Egypt": {
+      "expected": [
+        "iː dʒ ɪ p t",
+        "iː dʒ ə p t"
+      ],
+      "confusable": [
+        "ɪ dʒ ɪ p t",
+        "eɪ dʒ ɪ p t",
+        "ɛ dʒ ɪ p t",
+        "iː ɪ p t",
+        "iː dʒ iː p t",
+        "iː dʒ eɪ p t",
+        "iː dʒ ɪ t",
+        "iː dʒ ɪ p",
+        "ə dʒ ɪ p t",
+        "dʒ ɪ p t",
+        "iː dʒ ɪ p d",
+        "ɪ dʒ ə p t",
+        "eɪ dʒ ə p t",
+        "ɛ dʒ ə p t",
+        "iː ə p t",
+        "iː dʒ ɔ p t",
+        "iː dʒ ɔː p t",
+        "iː dʒ ɑ p t",
+        "iː dʒ æ p t",
+        "iː dʒ oʊ p t",
+        "iː dʒ ə t",
+        "iː dʒ ə p",
+        "ə dʒ ə p t",
+        "dʒ ə p t",
+        "iː dʒ ə p d",
+        "ɪ dʒ ɪː p t",
+        "ɪː dʒ ɪ p t",
+        "ɪː dʒ ɪː p t",
+        "eɪ dʒ ɪː p t",
+        "ɛ dʒ ɪː p t",
+        "ɛː dʒ ɪ p t",
+        "ɛː dʒ ɪː p t",
+        "iː ɪː p t",
+        "i ɪ p t",
+        "i ɪː p t",
+        "i dʒ iː p t",
+        "i dʒ i p t",
+        "i dʒ eɪ p t",
+        "iː dʒ ɪː t",
+        "i dʒ ɪ t",
+        "i dʒ ɪː t",
+        "iː dʒ ɪː p",
+        "i dʒ ɪ p",
+        "i dʒ ɪː p",
+        "ə dʒ ɪː p t",
+        "dʒ ɪː p t",
+        "iː dʒ ɪː p d",
+        "i dʒ ɪ p d",
+        "i dʒ ɪː p d",
+        "ɪː dʒ ə p t",
+        "ɛː dʒ ə p t",
+        "i ə p t",
+        "i dʒ ɔː p t",
+        "i dʒ ɔ p t",
+        "iː dʒ ɑː p t",
+        "i dʒ ɑː p t",
+        "i dʒ ɑ p t",
+        "iː dʒ æː p t",
+        "i dʒ æ p t",
+        "i dʒ æː p t",
+        "i dʒ oʊ p t",
+        "i dʒ ə t",
+        "i dʒ ə p",
+        "i dʒ ə p d"
+      ],
+      "expected_basis": {
+        "iː dʒ ɪ p t": "word list [ 'i:dʒipt ]",
+        "iː dʒ ə p t": "word list [ 'i:dʒipt ]"
+      },
+      "expected_stress": {
+        "iː dʒ ɪ p t": [
+          0
+        ],
+        "iː dʒ ə p t": [
+          0
+        ]
+      }
+    },
+    "abroad": {
+      "expected": [
+        "ə b ɹ ɔː d"
+      ],
+      "confusable": [
+        "ɔ b ɹ ɔː d",
+        "ɔː b ɹ ɔː d",
+        "ɑ b ɹ ɔː d",
+        "æ b ɹ ɔː d",
+        "oʊ b ɹ ɔː d",
+        "ə ɹ ɔː d",
+        "ə b ɔː d",
+        "ə b ɹ oʊ d",
+        "ə b ɹ ɑː d",
+        "ə b ɹ ɔ d",
+        "ə b ɹ ɔː",
+        "eɪ b ɹ ɔː d",
+        "b ɹ ɔː d",
+        "ə b ɹ ɔː t",
+        "ɔː b ɹ ɔ d",
+        "ɔ b ɹ ɔ d",
+        "ɑː b ɹ ɔː d",
+        "ɑː b ɹ ɔ d",
+        "ɑ b ɹ ɔ d",
+        "æ b ɹ ɔ d",
+        "æː b ɹ ɔː d",
+        "æː b ɹ ɔ d",
+        "oʊ b ɹ ɔ d",
+        "ə ɹ ɔ d",
+        "ə b ɔ d",
+        "ə b ɹ ɑ d",
+        "ə b ɹ ɔ",
+        "eɪ b ɹ ɔ d",
+        "b ɹ ɔ d",
+        "ə b ɹ ɔ t"
+      ],
+      "expected_basis": {
+        "ə b ɹ ɔː d": "word list [ ə'brɔ:d ]"
+      },
+      "expected_stress": {
+        "ə b ɹ ɔː d": [
+          3
+        ]
+      }
+    },
+    "worry": {
+      "expected": [
+        "w ʌ ɹ i",
+        "w ʌ ɹ ɪ"
+      ],
+      "confusable": [
+        "ʌ ɹ i",
+        "w ʊ ɹ i",
+        "w oʊ ɹ i",
+        "w ɑː ɹ i",
+        "w æ ɹ i",
+        "w ə ɹ i",
+        "w ʌ i",
+        "w ʌ ɹ eɪ",
+        "w ʌ ɹ",
+        "v ʌ ɹ i",
+        "ʌ ɹ ɪ",
+        "w ʊ ɹ ɪ",
+        "w oʊ ɹ ɪ",
+        "w ɑː ɹ ɪ",
+        "w æ ɹ ɪ",
+        "w ə ɹ ɪ",
+        "w ʌ ɪ",
+        "w ʌ ɹ iː",
+        "v ʌ ɹ ɪ",
+        "ʌ ɹ iː",
+        "w ʊ ɹ iː",
+        "w ʊː ɹ iː",
+        "w ʊː ɹ i",
+        "w oʊ ɹ iː",
+        "w ɑː ɹ iː",
+        "w ɑ ɹ iː",
+        "w ɑ ɹ i",
+        "w æ ɹ iː",
+        "w æː ɹ iː",
+        "w æː ɹ i",
+        "w ə ɹ iː",
+        "w ʌ iː",
+        "v ʌ ɹ iː",
+        "ʌ ɹ ɪː",
+        "w ʊ ɹ ɪː",
+        "w ʊː ɹ ɪ",
+        "w ʊː ɹ ɪː",
+        "w oʊ ɹ ɪː",
+        "w ɑː ɹ ɪː",
+        "w ɑ ɹ ɪ",
+        "w ɑ ɹ ɪː",
+        "w æ ɹ ɪː",
+        "w æː ɹ ɪ",
+        "w æː ɹ ɪː",
+        "w ə ɹ ɪː",
+        "w ʌ ɪː",
+        "v ʌ ɹ ɪː"
+      ],
+      "expected_basis": {
+        "w ʌ ɹ i": "word list [ 'wʌri ]",
+        "w ʌ ɹ ɪ": "word list [ 'wʌri ]"
+      },
+      "expected_stress": {
+        "w ʌ ɹ i": [
+          1
+        ],
+        "w ʌ ɹ ɪ": [
+          1
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {},
+    "target_sources": {
+      "Egypt": "word list: [ 'i:dʒipt ]",
+      "abroad": "word list: [ ə'brɔ:d ]",
+      "worry": "word list: [ 'wʌri ]"
+    }
+  }
+}

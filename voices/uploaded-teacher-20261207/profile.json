@@ -1,0 +1,79 @@
+{
+  "id": "uploaded-teacher-20261207",
+  "display_name": "2026年12月上传录音音色",
+  "references": {
+    "en": {
+      "file": "audio/reference/uploaded-teacher-20261207/en-reference.wav",
+      "text": "Last Christmas, the circus owner, Jimmy Gates, decided to take some presents to a children's hospital.",
+      "sha256": "3f81c0cd52453609410444cdc18727cb205f8bfd24d8f2cca99798148db11261"
+    },
+    "zh": {
+      "file": "audio/reference/uploaded-teacher-20261207/zh-reference.wav",
+      "text": "先帝创业未半而中道崩殂，今天下三分，益州疲弊，此诚危急存亡之秋也。",
+      "sha256": "0ee9fd12f09fbcb50c9a9a0f9bd8d9b0512a639ce287431bb712c9c7ee3d349a"
+    }
+  },
+  "model": {
+    "id": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+    "original": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+    "runtime": "mlx-audio==0.6.3",
+    "weights_sha256": {
+      "model.safetensors": "b965c581ccf6aa852a4124feeb7a8a111542ee7b213139368b4cc7ba7fd4728b",
+      "speech_tokenizer/model.safetensors": "836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258"
+    }
+  },
+  "synthesis": {
+    "temperature": 0.65,
+    "top_p": 0.9,
+    "max_tokens": 192,
+    "seed_rule": "lesson_number * 100 + request_index; English then Chinese per word",
+    "conditioning": {
+      "en": "speaker_only",
+      "zh": "icl"
+    }
+  },
+  "processing": {
+    "sample_rate_hz": 24000,
+    "channels": 1,
+    "bits_per_sample": 16,
+    "english_speeds": {
+      "slow": 0.72,
+      "normal": 0.86
+    },
+    "chinese_speed": 1.0,
+    "gap_seconds": 2.2,
+    "peak_target": 0.82,
+    "max_gain": 5.0,
+    "edge_fade_seconds": 0.004,
+    "padding_seconds": {
+      "before": 0.08,
+      "after": 0.12
+    },
+    "speech_margin_seconds": {
+      "before": 0.09,
+      "after": 0.12
+    },
+    "rms_frame_seconds": 0.01,
+    "rms_relative_threshold": 0.025,
+    "rms_absolute_threshold": 0.0005
+  },
+  "playback_sequence": [
+    "slow",
+    "meaning",
+    "gap",
+    "normal",
+    "gap"
+  ],
+  "feature_files": {
+    "prompt_cache": "voices/uploaded-teacher-20261207/voice-prompt.npz",
+    "prompt_metadata": "voices/uploaded-teacher-20261207/voice-prompt.json"
+  },
+  "scope": {
+    "default_for_future_lessons": true,
+    "book2_from_lesson": 61
+  },
+  "voice_labels": {
+    "english": "指定音色慢读",
+    "chinese": "指定音色中文"
+  }
+}

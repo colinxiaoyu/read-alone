@@ -2,11 +2,16 @@
 """Generate a Read Alone lesson using the saved teacher voice on Apple Silicon."""
 
 import argparse
+from contextlib import nullcontext
 import hashlib
 import json
 from pathlib import Path
 import re
 import subprocess
+import tempfile
+
+from clip_processing import stop_record, stop_required, write_stop
+from voice_prompt import select_profile, prompt_metadata, cached_voice_prompt, verify_model_files
 
 ROOT = Path(__file__).resolve().parents[1]
 PUBLIC = ROOT / 'public'
@@ -47,9 +52,10 @@ def write_json(path, data):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--lesson', type=int, default=63)
+    parser.add_argument('--book', type=int, choices=[1, 2], default=2)
+    parser.add_argument('--lesson', type=int, required=True)
     parser.add_argument('--title', help='Lesson title for the web player')
-    parser.add_argument('--voice-profile', type=Path, default=ROOT / 'voices/lesson-57-teacher/profile.json')
+    parser.add_argument('--voice-profile', type=Path, help='Defaults to voices/selection.json for the requested lesson')
     parser.add_argument('--recipe', type=Path, help='Per-lesson prompts, title and trim settings')
     parser.add_argument('--output-public', type=Path, default=PUBLIC, help='Use a staging public directory for review or reproduction')
     parser.add_argument('--model', default=MODEL)
@@ -62,15 +68,24 @@ def main():
     mode.add_argument('--finalize-only', action='store_true')
     args = parser.parse_args()
 
+    if args.voice_profile is None:
+        explicit_recipe = json.loads(args.recipe.read_text()) if args.recipe else {}
+        args.voice_profile = (ROOT / explicit_recipe['voice_profile'] if explicit_recipe.get('voice_profile')
+                              else select_profile(args.book, args.lesson))
     profile = json.loads(args.voice_profile.read_text())
     processing = profile['processing']
     synthesis = profile['synthesis']
-    recipe_path = args.recipe or ROOT / f"voices/{profile['id']}/recipes/book2-{args.lesson}.json"
+    conditioning = synthesis.get('conditioning', {'en': 'icl', 'zh': 'icl'})
+    if set(conditioning) != {'en', 'zh'} or any(value not in {'icl', 'speaker_only'} for value in conditioning.values()):
+        raise SystemExit('conditioning must select icl or speaker_only for en and zh')
+    recipe_path = args.recipe or ROOT / f"voices/{profile['id']}/recipes/book{args.book}-{args.lesson}.json"
     if not recipe_path.exists():
         raise SystemExit(f'Recipe not found: {recipe_path}')
     recipe = json.loads(recipe_path.read_text())
-    if recipe['book'] != 2 or recipe['lesson'] != args.lesson:
+    if recipe['book'] != args.book or recipe['lesson'] != args.lesson:
         raise SystemExit('Recipe does not match the requested lesson')
+    if recipe.get('voice_profile') and (ROOT / recipe['voice_profile']).resolve() != args.voice_profile.resolve():
+        raise SystemExit('Recipe voice profile does not match the requested voice')
     model_id = profile['model']['id']
     output_public = args.output_public.resolve()
     seed_base = recipe.get('seed_base', args.lesson * 100)
@@ -78,10 +93,12 @@ def main():
     import numpy as np
     import soundfile as sf
 
-    raw_dir = args.raw_dir or Path.home() / f'.cache/read-alone/voice-clone/book2-{args.lesson}'
+    raw_dir = args.raw_dir or (ROOT / recipe['raw_archive'] if recipe.get('raw_archive') else None)
+    if raw_dir is None:
+        raise SystemExit('Provide --raw-dir or a recipe raw_archive')
     raw_dir.mkdir(parents=True, exist_ok=True)
     entries = [w for w in json.loads((ROOT / 'words/nce_words.json').read_text())
-               if w['book'] == 2 and w['lesson_seq'] == args.lesson]
+               if w['book'] == args.book and w['lesson_seq'] == args.lesson]
     if not entries:
         raise SystemExit('No words for this lesson')
     if args.only and (not args.synthesize_only or set(args.only) - {w['word'] for w in entries}):
@@ -94,13 +111,18 @@ def main():
     chinese_seeds = recipe.get('chinese_seeds', {})
     if set(chinese_seeds) - {w['word'] for w in entries} or any(type(s) is not int or s < 0 for s in chinese_seeds.values()):
         raise SystemExit('chinese_seeds must map lesson words to nonnegative integers')
+    chinese_trims = recipe.get('chinese_trims', {})
+    if set(chinese_trims) - {w['word'] for w in entries} or any(
+            type(t) is not list or len(t) != 2 or not all(type(x) in (int, float) for x in t) for t in chinese_trims.values()):
+        raise SystemExit('chinese_trims must map lesson words to [start, end] in seconds of the Chinese raw take')
     for field in ['english_text', 'chinese_text']:
         texts = recipe.get(field, {})
         if set(texts) - {w['word'] for w in entries} or any(type(t) is not str or not t.strip() for t in texts.values()):
             raise SystemExit(f'{field} must map lesson words to nonempty strings')
     references = {lang: {k: ref[k] for k in ['file', 'text']} for lang, ref in profile['references'].items()}
+    prompt = prompt_metadata(profile) if profile['feature_files'].get('prompt_cache') else None
     for lang, ref in references.items():
-        ref['sha256'] = sha(PUBLIC / ref['file'])
+        ref['sha256'] = profile['references'][lang]['sha256'] if prompt else sha(PUBLIC / ref['file'])
         if ref['sha256'] != profile['references'][lang]['sha256']:
             raise SystemExit(f'Reference audio checksum differs: {ref["file"]}')
     requests = []
@@ -113,12 +135,17 @@ def main():
             seeds = english_seeds if lang == 'en' else chinese_seeds
             if word['word'] in seeds:
                 request['seed'] = seeds[word['word']]
+            elif prompt:
+                request['seed'] = seed_base + len(requests)
             requests.append(request)
     synthesis_requests = [(i, r) for i, r in enumerate(requests)
                           if (not args.only or r['word'] in args.only)
                           and (args.language == 'all' or r['language'] == args.language)]
     job = {'model': model_id, 'references': references,
            'requests': [r for _, r in synthesis_requests] if args.synthesize_only else requests}
+    if prompt:
+        job.update(voice_id=profile['id'], voice_prompt={'file': prompt['file'], 'sha256': prompt['sha256']},
+                   synthesis={**synthesis, 'seed_base': seed_base})
     job_path = raw_dir / 'raw-generation.json'
     previous = json.loads(job_path.read_text()) if job_path.exists() else None
     if previous and previous != job:
@@ -128,27 +155,34 @@ def main():
         from mlx_audio.tts.utils import load_model
         write_json(job_path, job)
         print('Loading voice clone model', args.model, flush=True)
+        if prompt:
+            verify_model_files(profile, args.model)
         model = load_model(args.model)
-        for number, request in synthesis_requests:
-            target = raw_dir / request['file']
-            if target.exists():
-                print('Reusing', target.name, flush=True)
-                continue
-            ref = references[request['language']]
-            mx.random.seed(request.get('seed', seed_base + number))
-            results = list(model.generate(
-                text=request['text'], lang_code='English' if request['language'] == 'en' else 'Chinese',
-                ref_audio=str(PUBLIC / ref['file']), ref_text=ref['text'],
-                temperature=synthesis['temperature'], top_p=synthesis['top_p'], max_tokens=synthesis['max_tokens'], verbose=False,
-            ))
-            samples = np.concatenate([np.asarray(result.audio) for result in results])
-            if not np.isfinite(samples).all() or len(samples) < model.sample_rate * .15:
-                raise RuntimeError(f'Invalid synthesized clip: {target.name}')
-            temporary = target.with_suffix('.tmp.wav')
-            sf.write(temporary, samples, model.sample_rate, subtype='PCM_16')
-            temporary.replace(target)
-            print('Synthesized', target.name, round(len(samples) / model.sample_rate, 3), 'seconds', flush=True)
-            mx.clear_cache()
+        context = cached_voice_prompt(model, profile, prompt) if prompt else nullcontext({})
+        with context as cached_references:
+            for number, request in synthesis_requests:
+                target = raw_dir / request['file']
+                if target.exists():
+                    print('Reusing', target.name, flush=True)
+                    continue
+                ref = references[request['language']]
+                mx.random.seed(request.get('seed', seed_base + number))
+                results = list(model.generate(
+                    text=request['text'], lang_code='English' if request['language'] == 'en' else 'Chinese',
+                    ref_audio=cached_references.get(request['language'], str(PUBLIC / ref['file'])),
+                    ref_text=ref['text'] if conditioning[request['language']] == 'icl' else None,
+                    temperature=synthesis['temperature'], top_p=synthesis['top_p'], max_tokens=synthesis['max_tokens'], verbose=False,
+                ))
+                samples = np.concatenate([np.asarray(result.audio) for result in results])
+                if not np.isfinite(samples).all() or len(samples) < model.sample_rate * .15:
+                    raise RuntimeError(f'Invalid synthesized clip: {target.name}')
+                if stop_required(recipe):
+                    write_stop(target, stop_record(results, synthesis['max_tokens']))
+                temporary = target.with_suffix('.tmp.wav')
+                sf.write(temporary, samples, model.sample_rate, subtype='PCM_16')
+                temporary.replace(target)
+                print('Synthesized', target.name, round(len(samples) / model.sample_rate, 3), 'seconds', flush=True)
+                mx.clear_cache()
         if args.synthesize_only:
             return
     if not job_path.exists() or json.loads(job_path.read_text()) != job:
@@ -159,9 +193,9 @@ def main():
     if missing:
         raise SystemExit('Provide --trim-json with target word intervals: ' + ', '.join(missing))
     import imageio_ffmpeg
-    from generate_audio import build_full_audio
+    from lesson_audio import build_full_audio
     ffmpeg = imageio_ffmpeg.get_ffmpeg_exe()
-    output = output_public / 'audio/book2' / f'lesson-{args.lesson}'
+    output = output_public / f'audio/book{args.book}' / f'lesson-{args.lesson}'
     output.mkdir(parents=True, exist_ok=True)
     clips = []
     words = []
@@ -174,7 +208,7 @@ def main():
                                      ('meaning', chinese, processing['chinese_speed'])]:
             raw_path = raw_dir / request['file']
             samples, rate = sf.read(raw_path, dtype='float32')
-            interval = trims.get(word['word']) if kind != 'meaning' else None
+            interval = trims.get(word['word']) if kind != 'meaning' else chinese_trims.get(word['word'])
             if interval:
                 start, end = interval
                 if not 0 <= start < end <= len(samples) / rate:
@@ -195,12 +229,13 @@ def main():
             samples[:fade] *= np.linspace(0, 1, fade)
             samples[-fade:] *= np.linspace(1, 0, fade)
             samples = np.pad(samples, (round(rate * processing['padding_seconds']['before']), round(rate * processing['padding_seconds']['after'])))
-            temporary = raw_dir / 'processed.wav'
-            sf.write(temporary, samples, rate, subtype='PCM_16')
             target = output / f'{prefix}-teacher-{kind}.wav'
-            result = subprocess.run([ffmpeg, '-hide_banner', '-loglevel', 'error', '-y', '-i', str(temporary),
-                                     '-af', f'atempo={speed}', '-ac', '1', '-ar', '24000', '-c:a', 'pcm_s16le', str(target)],
-                                    capture_output=True, text=True)
+            with tempfile.TemporaryDirectory(prefix='read-alone-audio-') as processing_dir:
+                temporary = Path(processing_dir) / 'processed.wav'
+                sf.write(temporary, samples, rate, subtype='PCM_16')
+                result = subprocess.run([ffmpeg, '-hide_banner', '-loglevel', 'error', '-y', '-i', str(temporary),
+                                         '-af', f'atempo={speed}', '-ac', '1', '-ar', '24000', '-c:a', 'pcm_s16le', str(target)],
+                                        capture_output=True, text=True)
             if result.returncode:
                 raise RuntimeError(result.stderr)
             final, sr = sf.read(target)
@@ -214,10 +249,10 @@ def main():
                           'synthesis_text': request['text'], 'raw_sha256': sha(raw_path), 'word_interval': interval,
                           **({k: request[k] for k in ['chinese_text_override', 'default_text']}
                              if kind == 'meaning' and request.get('chinese_text_override') else {})})
-        words.append({'id': f'book2-{args.lesson}-{number + 1:02d}', **{k: word[k] for k in ['word', 'phonetic', 'pos', 'meaning']}, 'audio': audio})
-    lesson = {'book': 2, 'lesson': args.lesson, 'title': args.title or recipe.get('title', '单词跟读'),
+        words.append({'id': f'book{args.book}-{args.lesson}-{number + 1:02d}', **{k: word[k] for k in ['word', 'phonetic', 'pos', 'meaning']}, 'audio': audio})
+    lesson = {'book': args.book, 'lesson': args.lesson, 'title': args.title or recipe.get('title', '单词跟读'),
               'voices': {'english': profile['id'], 'chinese': profile['id']},
-              'voice_labels': {'english': '老师音色慢读', 'chinese': '老师音色普通话'},
+              'voice_labels': profile.get('voice_labels', {'english': '老师音色慢读', 'chinese': '老师音色普通话'}),
               'model': model_id, 'words': words}
     full = build_full_audio(lesson, output_public, processing['gap_seconds'])
     manifest = {**job, 'license': 'Apache-2.0 (model); MIT (MLX Audio)', 'runtime': 'mlx-audio==0.6.3',
@@ -227,7 +262,7 @@ def main():
                                'gap_seconds': processing['gap_seconds'], 'edge_fade_seconds': processing['edge_fade_seconds']},
                 'clips': clips, 'full_audio': {'file': full.relative_to(output_public).as_posix(), 'sha256': sha(full)}}
     write_json(output / 'generation.json', manifest)
-    write_json(output_public / 'data/book2' / f'lesson-{args.lesson}.json', lesson)
+    write_json(output_public / f'data/book{args.book}' / f'lesson-{args.lesson}.json', lesson)
     print('Saved', len(clips), 'clips and', full, flush=True)
 
 

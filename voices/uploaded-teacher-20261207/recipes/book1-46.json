@@ -1,0 +1,173 @@
+{
+  "book": 1,
+  "lesson": 46,
+  "review_rules": 2,
+  "title": "Can you...?",
+  "seed_base": 104600,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {},
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-46/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-46/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "lift": {
+      "expected": [
+        "l ɪ f t"
+      ],
+      "confusable": [
+        "ɪ f t",
+        "l iː f t",
+        "l eɪ f t",
+        "l ɛ f t",
+        "l ɪ t",
+        "l ɪ f",
+        "l ɪ f d",
+        "n ɪ f t",
+        "l i f t",
+        "ɪː f t",
+        "l ɛː f t",
+        "l ɪː t",
+        "l ɪː f",
+        "l ɪː f d",
+        "n ɪː f t"
+      ],
+      "expected_basis": {
+        "l ɪ f t": "word list [ lift ]"
+      },
+      "expected_stress": {
+        "l ɪ f t": [
+          1
+        ]
+      }
+    },
+    "cake": {
+      "expected": [
+        "k eɪ k"
+      ],
+      "confusable": [
+        "eɪ k",
+        "k iː k",
+        "k ɪ k",
+        "k ɛ k",
+        "k aɪ k",
+        "k eɪ",
+        "k eɪ ɡ",
+        "ɡ eɪ k",
+        "k i k",
+        "k ɪː k",
+        "k ɛː k"
+      ],
+      "expected_basis": {
+        "k eɪ k": "word list [ keik ]"
+      },
+      "expected_stress": {
+        "k eɪ k": [
+          1
+        ]
+      }
+    },
+    "biscuit": {
+      "expected": [
+        "b ɪ s k ɪ t",
+        "b ɪ s k ə t"
+      ],
+      "confusable": [
+        "ɪ s k ɪ t",
+        "b iː s k ɪ t",
+        "b eɪ s k ɪ t",
+        "b ɛ s k ɪ t",
+        "b ɪ k ɪ t",
+        "b ɪ s ɪ t",
+        "b ɪ s k iː t",
+        "b ɪ s k eɪ t",
+        "b ɪ s k ɪ",
+        "b ɪ s k ɪ d",
+        "p ɪ s k ɪ t",
+        "ɪ s k ə t",
+        "b iː s k ə t",
+        "b eɪ s k ə t",
+        "b ɛ s k ə t",
+        "b ɪ k ə t",
+        "b ɪ s ə t",
+        "b ɪ s k ɔ t",
+        "b ɪ s k ɔː t",
+        "b ɪ s k ɑ t",
+        "b ɪ s k æ t",
+        "b ɪ s k oʊ t",
+        "b ɪ s k ə",
+        "b ɪ s k ə d",
+        "p ɪ s k ə t",
+        "b i s k ɪ t",
+        "b i s k ə t",
+        "ɪ s k ɪː t",
+        "ɪː s k ɪ t",
+        "ɪː s k ɪː t",
+        "b iː s k ɪː t",
+        "b i s k ɪː t",
+        "b eɪ s k ɪː t",
+        "b ɛ s k ɪː t",
+        "b ɛː s k ɪ t",
+        "b ɛː s k ɪː t",
+        "b ɪ k ɪː t",
+        "b ɪː k ɪ t",
+        "b ɪː k ɪː t",
+        "b ɪ s ɪː t",
+        "b ɪː s ɪ t",
+        "b ɪː s ɪː t",
+        "b ɪː s k iː t",
+        "b ɪː s k i t",
+        "b ɪː s k eɪ t",
+        "b ɪ s k ɪː",
+        "b ɪː s k ɪ",
+        "b ɪː s k ɪː",
+        "b ɪ s k ɪː d",
+        "b ɪː s k ɪ d",
+        "b ɪː s k ɪː d",
+        "p ɪ s k ɪː t",
+        "p ɪː s k ɪ t",
+        "p ɪː s k ɪː t",
+        "ɪː s k ə t",
+        "b ɛː s k ə t",
+        "b ɪː k ə t",
+        "b ɪː s ə t",
+        "b ɪː s k ɔː t",
+        "b ɪː s k ɔ t",
+        "b ɪ s k ɑː t",
+        "b ɪː s k ɑː t",
+        "b ɪː s k ɑ t",
+        "b ɪ s k æː t",
+        "b ɪː s k æ t",
+        "b ɪː s k æː t",
+        "b ɪː s k oʊ t",
+        "b ɪː s k ə",
+        "b ɪː s k ə d",
+        "p ɪː s k ə t"
+      ],
+      "expected_basis": {
+        "b ɪ s k ɪ t": "word list [ 'biskit ]",
+        "b ɪ s k ə t": "word list [ 'biskit ]"
+      },
+      "expected_stress": {
+        "b ɪ s k ɪ t": [
+          1
+        ],
+        "b ɪ s k ə t": [
+          1
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {},
+    "target_sources": {
+      "lift": "word list: [ lift ]",
+      "cake": "word list: [ keik ]",
+      "biscuit": "word list: [ 'biskit ]"
+    }
+  }
+}

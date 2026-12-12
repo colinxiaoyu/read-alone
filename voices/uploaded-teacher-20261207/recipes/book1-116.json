@@ -1,0 +1,162 @@
+{
+  "book": 1,
+  "lesson": 116,
+  "review_rules": 2,
+  "title": "Every, no, any and some",
+  "seed_base": 111600,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {},
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-116/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-116/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "asleep": {
+      "expected": [
+        "ə s l iː p"
+      ],
+      "confusable": [
+        "ɔ s l iː p",
+        "ɔː s l iː p",
+        "ɑ s l iː p",
+        "æ s l iː p",
+        "oʊ s l iː p",
+        "ə l iː p",
+        "ə s iː p",
+        "ə s l ɪ p",
+        "ə s l eɪ p",
+        "ə s l ɛ p",
+        "ə s l iː",
+        "eɪ s l iː p",
+        "s l iː p",
+        "ə s l iː b",
+        "ɔː s l i p",
+        "ɔ s l i p",
+        "ɑː s l iː p",
+        "ɑː s l i p",
+        "ɑ s l i p",
+        "æ s l i p",
+        "æː s l iː p",
+        "æː s l i p",
+        "oʊ s l i p",
+        "ə l i p",
+        "ə s i p",
+        "ə s l ɪː p",
+        "ə s l ɛː p",
+        "ə s l i",
+        "eɪ s l i p",
+        "s l i p",
+        "ə s l i b"
+      ],
+      "expected_basis": {
+        "ə s l iː p": "word list [ ə'sli:p ]"
+      },
+      "expected_stress": {
+        "ə s l iː p": [
+          3
+        ]
+      }
+    },
+    "glasses": {
+      "expected": [
+        "ɡ l ɑː s ɪ z",
+        "ɡ l ɑː s ə z"
+      ],
+      "confusable": [
+        "l ɑː s ɪ z",
+        "ɡ ɑː s ɪ z",
+        "ɡ l ʌ s ɪ z",
+        "ɡ l æ s ɪ z",
+        "ɡ l ɔː s ɪ z",
+        "ɡ l ɑː ɪ z",
+        "ɡ l ɑː s iː z",
+        "ɡ l ɑː s eɪ z",
+        "ɡ l ɑː s ɪ",
+        "ɡ l ɑː s ɪ s",
+        "k l ɑː s ɪ z",
+        "l ɑː s ə z",
+        "ɡ ɑː s ə z",
+        "ɡ l ʌ s ə z",
+        "ɡ l æ s ə z",
+        "ɡ l ɔː s ə z",
+        "ɡ l ɑː ə z",
+        "ɡ l ɑː s ɔ z",
+        "ɡ l ɑː s ɔː z",
+        "ɡ l ɑː s ɑ z",
+        "ɡ l ɑː s æ z",
+        "ɡ l ɑː s oʊ z",
+        "ɡ l ɑː s ə",
+        "ɡ l ɑː s ə s",
+        "k l ɑː s ə z",
+        "l ɑː s ɪː z",
+        "l ɑ s ɪ z",
+        "l ɑ s ɪː z",
+        "ɡ ɑː s ɪː z",
+        "ɡ ɑ s ɪ z",
+        "ɡ ɑ s ɪː z",
+        "ɡ l ʌ s ɪː z",
+        "ɡ l æ s ɪː z",
+        "ɡ l æː s ɪ z",
+        "ɡ l æː s ɪː z",
+        "ɡ l ɔː s ɪː z",
+        "ɡ l ɔ s ɪ z",
+        "ɡ l ɔ s ɪː z",
+        "ɡ l ɑː ɪː z",
+        "ɡ l ɑ ɪ z",
+        "ɡ l ɑ ɪː z",
+        "ɡ l ɑ s iː z",
+        "ɡ l ɑ s i z",
+        "ɡ l ɑ s eɪ z",
+        "ɡ l ɑː s ɪː",
+        "ɡ l ɑ s ɪ",
+        "ɡ l ɑ s ɪː",
+        "ɡ l ɑː s ɪː s",
+        "ɡ l ɑ s ɪ s",
+        "ɡ l ɑ s ɪː s",
+        "k l ɑː s ɪː z",
+        "k l ɑ s ɪ z",
+        "k l ɑ s ɪː z",
+        "l ɑ s ə z",
+        "ɡ ɑ s ə z",
+        "ɡ l æː s ə z",
+        "ɡ l ɔ s ə z",
+        "ɡ l ɑ ə z",
+        "ɡ l ɑ s ɔː z",
+        "ɡ l ɑ s ɔ z",
+        "ɡ l ɑː s ɑː z",
+        "ɡ l ɑ s ɑː z",
+        "ɡ l ɑ s ɑ z",
+        "ɡ l ɑː s æː z",
+        "ɡ l ɑ s æ z",
+        "ɡ l ɑ s æː z",
+        "ɡ l ɑ s oʊ z",
+        "ɡ l ɑ s ə",
+        "ɡ l ɑ s ə s",
+        "k l ɑ s ə z"
+      ],
+      "expected_basis": {
+        "ɡ l ɑː s ɪ z": "word list [ 'gla:siz ]",
+        "ɡ l ɑː s ə z": "word list [ 'gla:siz ]"
+      },
+      "expected_stress": {
+        "ɡ l ɑː s ɪ z": [
+          2
+        ],
+        "ɡ l ɑː s ə z": [
+          2
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {},
+    "target_sources": {
+      "asleep": "word list: [ ə'sli:p ]",
+      "glasses": "word list: [ 'gla:siz ]"
+    }
+  }
+}

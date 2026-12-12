@@ -1,0 +1,257 @@
+{
+  "book": 1,
+  "lesson": 75,
+  "review_rules": 2,
+  "title": "Uncomfortable shoes",
+  "seed_base": 107500,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {},
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-75/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-75/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "ago": {
+      "expected": [
+        "ə ɡ oʊ",
+        "ə ɡ əʊ"
+      ],
+      "confusable": [
+        "ɔ ɡ oʊ",
+        "ɔː ɡ oʊ",
+        "ɑ ɡ oʊ",
+        "æ ɡ oʊ",
+        "oʊ ɡ oʊ",
+        "ə oʊ",
+        "ə ɡ uː",
+        "ə ɡ ʊ",
+        "ə ɡ ʌ",
+        "ə ɡ ɔː",
+        "eɪ ɡ oʊ",
+        "ɡ oʊ",
+        "ə ɡ",
+        "ɔ ɡ əʊ",
+        "ɔː ɡ əʊ",
+        "ɑ ɡ əʊ",
+        "æ ɡ əʊ",
+        "oʊ ɡ əʊ",
+        "ə əʊ",
+        "eɪ ɡ əʊ",
+        "ɡ əʊ",
+        "ɑː ɡ oʊ",
+        "æː ɡ oʊ",
+        "ə ɡ u",
+        "ə ɡ ʉ",
+        "ə ɡ ʊː",
+        "ə ɡ ɔ",
+        "ɑː ɡ əʊ",
+        "æː ɡ əʊ"
+      ],
+      "expected_basis": {
+        "ə ɡ oʊ": "word list [ ə'gəu ]",
+        "ə ɡ əʊ": "word list [ ə'gəu ]"
+      },
+      "expected_stress": {
+        "ə ɡ oʊ": [
+          2
+        ],
+        "ə ɡ əʊ": [
+          2
+        ]
+      }
+    },
+    "buy": {
+      "expected": [
+        "b aɪ"
+      ],
+      "confusable": [
+        "aɪ",
+        "b eɪ",
+        "b ɔɪ",
+        "b ɑː",
+        "b",
+        "p aɪ",
+        "b ɑ"
+      ],
+      "expected_basis": {
+        "b aɪ": "word list [ bai ]"
+      },
+      "expected_stress": {
+        "b aɪ": [
+          1
+        ]
+      }
+    },
+    "pair": {
+      "expected": [
+        "p ɛɹ",
+        "p eə"
+      ],
+      "confusable": [
+        "ɛɹ",
+        "p ɪɹ",
+        "p æ",
+        "p ɛ",
+        "p",
+        "b ɛɹ",
+        "eə",
+        "b eə",
+        "p æː",
+        "p ɛː"
+      ],
+      "expected_basis": {
+        "p ɛɹ": "word list [ peə ]",
+        "p eə": "word list [ peə ]"
+      },
+      "expected_stress": {
+        "p ɛɹ": [
+          1
+        ],
+        "p eə": [
+          1
+        ]
+      }
+    },
+    "fashion": {
+      "expected": [
+        "f æ ʃ ə n"
+      ],
+      "confusable": [
+        "æ ʃ ə n",
+        "f ɛ ʃ ə n",
+        "f ʌ ʃ ə n",
+        "f ɑː ʃ ə n",
+        "f ə ʃ ə n",
+        "f æ ə n",
+        "f æ ʃ ɔ n",
+        "f æ ʃ ɔː n",
+        "f æ ʃ ɑ n",
+        "f æ ʃ æ n",
+        "f æ ʃ oʊ n",
+        "f æ ʃ ə",
+        "f æ ʃ ə ŋ",
+        "æː ʃ ə n",
+        "f ɛː ʃ ə n",
+        "f ɑ ʃ ə n",
+        "f æː ə n",
+        "f æː ʃ ɔː n",
+        "f æː ʃ ɔ n",
+        "f æ ʃ ɑː n",
+        "f æː ʃ ɑː n",
+        "f æː ʃ ɑ n",
+        "f æ ʃ æː n",
+        "f æː ʃ æ n",
+        "f æː ʃ æː n",
+        "f æː ʃ oʊ n",
+        "f æː ʃ ə",
+        "f æː ʃ ə ŋ"
+      ],
+      "expected_basis": {
+        "f æ ʃ ə n": "word list [ 'fæʃən ]"
+      },
+      "expected_stress": {
+        "f æ ʃ ə n": [
+          1
+        ]
+      }
+    },
+    "uncomfortable": {
+      "expected": [
+        "ʌ n k ʌ m f t ə b ə l"
+      ],
+      "confusable": [
+        "ʊ n k ʌ m f t ə b ə l",
+        "oʊ n k ʌ m f t ə b ə l",
+        "ɑː n k ʌ m f t ə b ə l",
+        "æ n k ʌ m f t ə b ə l",
+        "ʌ k ʌ m f t ə b ə l",
+        "ʌ n ʌ m f t ə b ə l",
+        "ʌ n k ʊ m f t ə b ə l",
+        "ʌ n k oʊ m f t ə b ə l",
+        "ʌ n k ɑː m f t ə b ə l",
+        "ʌ n k æ m f t ə b ə l",
+        "ʌ n k ə m f t ə b ə l",
+        "ʌ n k ʌ f t ə b ə l",
+        "ʌ n k ʌ m t ə b ə l",
+        "ʌ n k ʌ m f ə b ə l",
+        "ʌ n k ʌ m f t ɔ b ə l",
+        "ʌ n k ʌ m f t ɔː b ə l",
+        "ʌ n k ʌ m f t ɑ b ə l",
+        "ʌ n k ʌ m f t æ b ə l",
+        "ʌ n k ʌ m f t oʊ b ə l",
+        "ʌ n k ʌ m f t ə ə l",
+        "ʌ n k ʌ m f t ə b ɔ l",
+        "ʌ n k ʌ m f t ə b ɔː l",
+        "ʌ n k ʌ m f t ə b ɑ l",
+        "ʌ n k ʌ m f t ə b æ l",
+        "ʌ n k ʌ m f t ə b oʊ l",
+        "ʌ n k ʌ m f t ə b ə",
+        "n k ʌ m f t ə b ə l",
+        "ʌ n k ʌ m f t ə b ə n",
+        "ʊː n k ʌ m f t ə b ə l",
+        "ɑ n k ʌ m f t ə b ə l",
+        "æː n k ʌ m f t ə b ə l",
+        "ʌ n k ʊː m f t ə b ə l",
+        "ʌ n k ɑ m f t ə b ə l",
+        "ʌ n k æː m f t ə b ə l",
+        "ʌ n k ʌ m f t ɑː b ə l",
+        "ʌ n k ʌ m f t æː b ə l",
+        "ʌ n k ʌ m f t ə b ɑː l",
+        "ʌ n k ʌ m f t ə b æː l"
+      ],
+      "expected_basis": {
+        "ʌ n k ʌ m f t ə b ə l": "word list [ ʌn'kʌmftəbəl ]"
+      },
+      "expected_stress": {
+        "ʌ n k ʌ m f t ə b ə l": [
+          3
+        ]
+      }
+    },
+    "wear": {
+      "expected": [
+        "w ɛɹ",
+        "w eə"
+      ],
+      "confusable": [
+        "ɛɹ",
+        "w ɪɹ",
+        "w æ",
+        "w ɛ",
+        "w",
+        "v ɛɹ",
+        "eə",
+        "v eə",
+        "w æː",
+        "w ɛː"
+      ],
+      "expected_basis": {
+        "w ɛɹ": "word list [ weə ]",
+        "w eə": "word list [ weə ]"
+      },
+      "expected_stress": {
+        "w ɛɹ": [
+          1
+        ],
+        "w eə": [
+          1
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {},
+    "target_sources": {
+      "ago": "word list: [ ə'gəu ]",
+      "buy": "word list: [ bai ]",
+      "pair": "word list: [ peə ]",
+      "fashion": "word list: [ 'fæʃən ]",
+      "uncomfortable": "word list: [ ʌn'kʌmftəbəl ]",
+      "wear": "word list: [ weə ]"
+    }
+  }
+}

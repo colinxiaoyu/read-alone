@@ -1,0 +1,449 @@
+{
+  "book": 2,
+  "lesson": 63,
+  "title": "She was not amused",
+  "seed_base": 6300,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {
+    "circle": "The word. circle.",
+    "admire": "The word. admire.",
+    "close": "The adjective. close.",
+    "wedding": "The word. wedding.",
+    "reception": "The word. reception.",
+    "sort": "The word. Sort."
+  },
+  "trim_file": "voices/uploaded-teacher-20261207/trims/book2-63.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book2-63/raw",
+  "english_seeds": {
+    "sort": 17310
+  },
+  "phoneme_targets": {
+    "circle": {
+      "expected": [
+        "s ɜː k ə l",
+        "s ɜː k ɚ l",
+        "s ɚ k ə l",
+        "s ɚ k ɚ l"
+      ],
+      "confusable": [
+        "ɜː k ə l",
+        "s ɑː k ə l",
+        "s ɔː k ə l",
+        "s ɛ k ə l",
+        "s ɜː ə l",
+        "s ɜː k ɔ l",
+        "s ɜː k ɔː l",
+        "s ɜː k ɑ l",
+        "s ɜː k æ l",
+        "s ɜː k oʊ l",
+        "s ɜː k ə",
+        "s ɜː k ə n",
+        "ʃ ɜː k ə l",
+        "ɜː k ɚ l",
+        "s ɑː k ɚ l",
+        "s ɔː k ɚ l",
+        "s ɛ k ɚ l",
+        "s ɜː ɚ l",
+        "s ɜː k ɑː l",
+        "s ɜː k ɚ",
+        "s ɜː k ɚ n",
+        "ʃ ɜː k ɚ l",
+        "ɚ k ə l",
+        "s ɚ ə l",
+        "s ɚ k ɔ l",
+        "s ɚ k ɔː l",
+        "s ɚ k ɑ l",
+        "s ɚ k æ l",
+        "s ɚ k oʊ l",
+        "s ɚ k ə",
+        "s ɚ k ə n",
+        "ʃ ɚ k ə l",
+        "ɚ k ɚ l",
+        "s ɚ ɚ l",
+        "s ɚ k ɑː l",
+        "s ɚ k ɚ",
+        "s ɚ k ɚ n",
+        "ʃ ɚ k ɚ l",
+        "ɜ k ə l",
+        "s ɑ k ə l",
+        "s ɔ k ə l",
+        "s ɛː k ə l",
+        "s ɜ ə l",
+        "s ɜ k ɔː l",
+        "s ɜ k ɔ l",
+        "s ɜ k ɑː l",
+        "s ɜ k ɑ l",
+        "s ɜː k æː l",
+        "s ɜ k æ l",
+        "s ɜ k æː l",
+        "s ɜ k oʊ l",
+        "s ɜ k ə",
+        "s ɜ k ə n",
+        "ʃ ɜ k ə l",
+        "ɜ k ɚ l",
+        "s ɑ k ɚ l",
+        "s ɔ k ɚ l",
+        "s ɛː k ɚ l",
+        "s ɜ ɚ l",
+        "s ɜ k ɚ",
+        "s ɜ k ɚ n",
+        "ʃ ɜ k ɚ l",
+        "s ɚ k æː l"
+      ],
+      "expected_basis": {
+        "s ɜː k ə l": "word list [ 'sə:kəl ]",
+        "s ɜː k ɚ l": "word list [ 'sə:kəl ]",
+        "s ɚ k ə l": "word list [ 'sə:kəl ]",
+        "s ɚ k ɚ l": "word list [ 'sə:kəl ]"
+      },
+      "expected_stress": {
+        "s ɜː k ə l": [
+          1
+        ],
+        "s ɜː k ɚ l": [
+          1
+        ],
+        "s ɚ k ə l": [
+          1
+        ],
+        "s ɚ k ɚ l": [
+          1
+        ]
+      }
+    },
+    "admire": {
+      "expected": [
+        "ə d m aɪ ə",
+        "ə d m aɪ ɚ"
+      ],
+      "confusable": [
+        "ɔ d m aɪ ə",
+        "ɔː d m aɪ ə",
+        "ɑ d m aɪ ə",
+        "æ d m aɪ ə",
+        "oʊ d m aɪ ə",
+        "ə m aɪ ə",
+        "ə d aɪ ə",
+        "ə d m eɪ ə",
+        "ə d m ɔɪ ə",
+        "ə d m ɑː ə",
+        "ə d m aɪ ɔ",
+        "ə d m aɪ ɔː",
+        "ə d m aɪ ɑ",
+        "ə d m aɪ æ",
+        "ə d m aɪ oʊ",
+        "eɪ d m aɪ ə",
+        "d m aɪ ə",
+        "ə d m aɪ",
+        "ɔ d m aɪ ɚ",
+        "ɔː d m aɪ ɚ",
+        "ɑ d m aɪ ɚ",
+        "æ d m aɪ ɚ",
+        "oʊ d m aɪ ɚ",
+        "ə m aɪ ɚ",
+        "ə d aɪ ɚ",
+        "ə d m eɪ ɚ",
+        "ə d m ɔɪ ɚ",
+        "ə d m ɑː ɚ",
+        "ə d m aɪ ɑː",
+        "eɪ d m aɪ ɚ",
+        "d m aɪ ɚ",
+        "ɑː d m aɪ ə",
+        "æː d m aɪ ə",
+        "ə d m ɑ ə",
+        "ə d m aɪ æː",
+        "ɑː d m aɪ ɚ",
+        "æː d m aɪ ɚ",
+        "ə d m ɑ ɚ"
+      ],
+      "expected_basis": {
+        "ə d m aɪ ə": "word list [ əd'maiə ]",
+        "ə d m aɪ ɚ": "word list [ əd'maiə ]"
+      },
+      "expected_stress": {
+        "ə d m aɪ ə": [
+          3
+        ],
+        "ə d m aɪ ɚ": [
+          3
+        ]
+      }
+    },
+    "wedding": {
+      "expected": [
+        "w ɛ d ɪ ŋ",
+        "w ɛ d ə ŋ"
+      ],
+      "confusable": [
+        "ɛ d ɪ ŋ",
+        "w æ d ɪ ŋ",
+        "w ɪ d ɪ ŋ",
+        "w eɪ d ɪ ŋ",
+        "w ɛ ɪ ŋ",
+        "w ɛ d iː ŋ",
+        "w ɛ d eɪ ŋ",
+        "w ɛ d ɪ",
+        "w ɛ d ɪ n",
+        "v ɛ d ɪ ŋ",
+        "ɛ d ə ŋ",
+        "w æ d ə ŋ",
+        "w ɪ d ə ŋ",
+        "w eɪ d ə ŋ",
+        "w ɛ ə ŋ",
+        "w ɛ d ɔ ŋ",
+        "w ɛ d ɔː ŋ",
+        "w ɛ d ɑ ŋ",
+        "w ɛ d æ ŋ",
+        "w ɛ d oʊ ŋ",
+        "w ɛ d ə",
+        "w ɛ d ə n",
+        "v ɛ d ə ŋ",
+        "ɛ d ɪː ŋ",
+        "ɛː d ɪ ŋ",
+        "ɛː d ɪː ŋ",
+        "w æ d ɪː ŋ",
+        "w æː d ɪ ŋ",
+        "w æː d ɪː ŋ",
+        "w ɪ d ɪː ŋ",
+        "w ɪː d ɪ ŋ",
+        "w ɪː d ɪː ŋ",
+        "w eɪ d ɪː ŋ",
+        "w ɛ ɪː ŋ",
+        "w ɛː ɪ ŋ",
+        "w ɛː ɪː ŋ",
+        "w ɛː d iː ŋ",
+        "w ɛː d i ŋ",
+        "w ɛː d eɪ ŋ",
+        "w ɛ d ɪː",
+        "w ɛː d ɪ",
+        "w ɛː d ɪː",
+        "w ɛ d ɪː n",
+        "w ɛː d ɪ n",
+        "w ɛː d ɪː n",
+        "v ɛ d ɪː ŋ",
+        "v ɛː d ɪ ŋ",
+        "v ɛː d ɪː ŋ",
+        "ɛː d ə ŋ",
+        "w æː d ə ŋ",
+        "w ɪː d ə ŋ",
+        "w ɛː ə ŋ",
+        "w ɛː d ɔː ŋ",
+        "w ɛː d ɔ ŋ",
+        "w ɛ d ɑː ŋ",
+        "w ɛː d ɑː ŋ",
+        "w ɛː d ɑ ŋ",
+        "w ɛ d æː ŋ",
+        "w ɛː d æ ŋ",
+        "w ɛː d æː ŋ",
+        "w ɛː d oʊ ŋ",
+        "w ɛː d ə",
+        "w ɛː d ə n",
+        "v ɛː d ə ŋ"
+      ],
+      "expected_basis": {
+        "w ɛ d ɪ ŋ": "word list [ 'wediŋ ]",
+        "w ɛ d ə ŋ": "word list [ 'wediŋ ]"
+      },
+      "expected_stress": {
+        "w ɛ d ɪ ŋ": [
+          1
+        ],
+        "w ɛ d ə ŋ": [
+          1
+        ]
+      }
+    },
+    "reception": {
+      "expected": [
+        "ɹ ɪ s ɛ p ʃ ə n",
+        "ɹ ə s ɛ p ʃ ə n"
+      ],
+      "confusable": [
+        "ɪ s ɛ p ʃ ə n",
+        "ɹ iː s ɛ p ʃ ə n",
+        "ɹ eɪ s ɛ p ʃ ə n",
+        "ɹ ɪ ɛ p ʃ ə n",
+        "ɹ ɪ s æ p ʃ ə n",
+        "ɹ ɪ s ɪ p ʃ ə n",
+        "ɹ ɪ s eɪ p ʃ ə n",
+        "ɹ ɪ s ɛ ʃ ə n",
+        "ɹ ɪ s ɛ p ə n",
+        "ɹ ɪ s ɛ p ʃ ɔ n",
+        "ɹ ɪ s ɛ p ʃ ɔː n",
+        "ɹ ɪ s ɛ p ʃ ɑ n",
+        "ɹ ɪ s ɛ p ʃ æ n",
+        "ɹ ɪ s ɛ p ʃ oʊ n",
+        "ɹ ɪ s ɛ p ʃ ə",
+        "ɹ ɪ s ɛ p ʃ ə ŋ",
+        "l ɪ s ɛ p ʃ ə n",
+        "ə s ɛ p ʃ ə n",
+        "ɹ ɔ s ɛ p ʃ ə n",
+        "ɹ ɔː s ɛ p ʃ ə n",
+        "ɹ ɑ s ɛ p ʃ ə n",
+        "ɹ æ s ɛ p ʃ ə n",
+        "ɹ oʊ s ɛ p ʃ ə n",
+        "ɹ ə ɛ p ʃ ə n",
+        "ɹ ə s æ p ʃ ə n",
+        "ɹ ə s ɪ p ʃ ə n",
+        "ɹ ə s eɪ p ʃ ə n",
+        "ɹ ə s ɛ ʃ ə n",
+        "ɹ ə s ɛ p ə n",
+        "ɹ ə s ɛ p ʃ ɔ n",
+        "ɹ ə s ɛ p ʃ ɔː n",
+        "ɹ ə s ɛ p ʃ ɑ n",
+        "ɹ ə s ɛ p ʃ æ n",
+        "ɹ ə s ɛ p ʃ oʊ n",
+        "ɹ ə s ɛ p ʃ ə",
+        "ɹ ə s ɛ p ʃ ə ŋ",
+        "l ə s ɛ p ʃ ə n",
+        "ɪ s ɛː p ʃ ə n",
+        "ɪː s ɛ p ʃ ə n",
+        "ɪː s ɛː p ʃ ə n",
+        "ɹ iː s ɛː p ʃ ə n",
+        "ɹ i s ɛː p ʃ ə n",
+        "ɹ eɪ s ɛː p ʃ ə n",
+        "ɹ ɪ ɛː p ʃ ə n",
+        "ɹ ɪː ɛ p ʃ ə n",
+        "ɹ ɪː ɛː p ʃ ə n",
+        "ɹ ɪ s æː p ʃ ə n",
+        "ɹ ɪː s æ p ʃ ə n",
+        "ɹ ɪː s æː p ʃ ə n",
+        "ɹ ɪ s ɪː p ʃ ə n",
+        "ɹ ɪː s ɪ p ʃ ə n",
+        "ɹ ɪː s ɪː p ʃ ə n",
+        "ɹ ɪː s eɪ p ʃ ə n",
+        "ɹ ɪ s ɛː ʃ ə n",
+        "ɹ ɪː s ɛ ʃ ə n",
+        "ɹ ɪː s ɛː ʃ ə n",
+        "ɹ ɪ s ɛː p ə n",
+        "ɹ ɪː s ɛ p ə n",
+        "ɹ ɪː s ɛː p ə n",
+        "ɹ ɪ s ɛː p ʃ ɔː n",
+        "ɹ ɪ s ɛː p ʃ ɔ n",
+        "ɹ ɪː s ɛ p ʃ ɔː n",
+        "ɹ ɪː s ɛ p ʃ ɔ n",
+        "ɹ ɪː s ɛː p ʃ ɔː n",
+        "ɹ ɪː s ɛː p ʃ ɔ n",
+        "ɹ ɪ s ɛ p ʃ ɑː n",
+        "ɹ ɪ s ɛː p ʃ ɑː n",
+        "ɹ ɪ s ɛː p ʃ ɑ n",
+        "ɹ ɪː s ɛ p ʃ ɑː n",
+        "ɹ ɪː s ɛ p ʃ ɑ n",
+        "ɹ ɪː s ɛː p ʃ ɑː n",
+        "ɹ ɪː s ɛː p ʃ ɑ n",
+        "ɹ ɪ s ɛ p ʃ æː n",
+        "ɹ ɪ s ɛː p ʃ æ n",
+        "ɹ ɪ s ɛː p ʃ æː n",
+        "ɹ ɪː s ɛ p ʃ æ n",
+        "ɹ ɪː s ɛ p ʃ æː n",
+        "ɹ ɪː s ɛː p ʃ æ n",
+        "ɹ ɪː s ɛː p ʃ æː n",
+        "ɹ ɪ s ɛː p ʃ oʊ n",
+        "ɹ ɪː s ɛ p ʃ oʊ n",
+        "ɹ ɪː s ɛː p ʃ oʊ n",
+        "ɹ ɪ s ɛː p ʃ ə",
+        "ɹ ɪː s ɛ p ʃ ə",
+        "ɹ ɪː s ɛː p ʃ ə",
+        "ɹ ɪ s ɛː p ʃ ə ŋ",
+        "ɹ ɪː s ɛ p ʃ ə ŋ",
+        "ɹ ɪː s ɛː p ʃ ə ŋ",
+        "l ɪ s ɛː p ʃ ə n",
+        "l ɪː s ɛ p ʃ ə n",
+        "l ɪː s ɛː p ʃ ə n",
+        "ə s ɛː p ʃ ə n",
+        "ɹ ɔː s ɛː p ʃ ə n",
+        "ɹ ɔ s ɛː p ʃ ə n",
+        "ɹ ɑː s ɛ p ʃ ə n",
+        "ɹ ɑː s ɛː p ʃ ə n",
+        "ɹ ɑ s ɛː p ʃ ə n",
+        "ɹ æ s ɛː p ʃ ə n",
+        "ɹ æː s ɛ p ʃ ə n",
+        "ɹ æː s ɛː p ʃ ə n",
+        "ɹ oʊ s ɛː p ʃ ə n",
+        "ɹ ə ɛː p ʃ ə n",
+        "ɹ ə s æː p ʃ ə n",
+        "ɹ ə s ɪː p ʃ ə n",
+        "ɹ ə s ɛː ʃ ə n",
+        "ɹ ə s ɛː p ə n",
+        "ɹ ə s ɛː p ʃ ɔː n",
+        "ɹ ə s ɛː p ʃ ɔ n",
+        "ɹ ə s ɛ p ʃ ɑː n",
+        "ɹ ə s ɛː p ʃ ɑː n",
+        "ɹ ə s ɛː p ʃ ɑ n",
+        "ɹ ə s ɛ p ʃ æː n",
+        "ɹ ə s ɛː p ʃ æ n",
+        "ɹ ə s ɛː p ʃ æː n",
+        "ɹ ə s ɛː p ʃ oʊ n",
+        "ɹ ə s ɛː p ʃ ə",
+        "ɹ ə s ɛː p ʃ ə ŋ",
+        "l ə s ɛː p ʃ ə n"
+      ],
+      "expected_basis": {
+        "ɹ ɪ s ɛ p ʃ ə n": "word list [ ri'sepʃən ]",
+        "ɹ ə s ɛ p ʃ ə n": "word list [ ri'sepʃən ]"
+      },
+      "expected_stress": {
+        "ɹ ɪ s ɛ p ʃ ə n": [
+          3
+        ],
+        "ɹ ə s ɛ p ʃ ə n": [
+          3
+        ]
+      }
+    },
+    "sort": {
+      "expected": [
+        "s ɔː t",
+        "s ɔːɹ t"
+      ],
+      "confusable": [
+        "ɔː t",
+        "s oʊ t",
+        "s ɑː t",
+        "s ɔ t",
+        "s ɔː",
+        "s ɔː d",
+        "ʃ ɔː t",
+        "ɔːɹ t",
+        "s ɔːɹ",
+        "s ɔːɹ d",
+        "ʃ ɔːɹ t",
+        "ɔ t",
+        "s ɑ t",
+        "s ɔ",
+        "s ɔ d",
+        "ʃ ɔ t"
+      ],
+      "expected_basis": {
+        "s ɔː t": "word list [ sɔ:t ]",
+        "s ɔːɹ t": "word list [ sɔ:t ]"
+      },
+      "expected_stress": {
+        "s ɔː t": [
+          1
+        ],
+        "s ɔːɹ t": [
+          1
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {
+      "close": [
+        "phoneme_targets: symbol '/' in [/kləʊs/]"
+      ]
+    },
+    "target_sources": {
+      "circle": "word list: [ 'sə:kəl ]",
+      "admire": "word list: [ əd'maiə ]",
+      "wedding": "word list: [ 'wediŋ ]",
+      "reception": "word list: [ ri'sepʃən ]",
+      "sort": "word list: [ sɔ:t ]"
+    }
+  },
+  "review_rules": 2
+}

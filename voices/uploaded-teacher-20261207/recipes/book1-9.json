@@ -1,0 +1,302 @@
+{
+  "book": 1,
+  "lesson": 9,
+  "review_rules": 2,
+  "title": "How are you today?",
+  "seed_base": 100900,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {},
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-9/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-9/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "hello": {
+      "expected": [
+        "h ə l oʊ",
+        "h ə l əʊ"
+      ],
+      "confusable": [
+        "ə l oʊ",
+        "h ɔ l oʊ",
+        "h ɔː l oʊ",
+        "h ɑ l oʊ",
+        "h æ l oʊ",
+        "h oʊ l oʊ",
+        "h ə oʊ",
+        "h ə l uː",
+        "h ə l ʊ",
+        "h ə l ʌ",
+        "h ə l ɔː",
+        "h ə l",
+        "ə l əʊ",
+        "h ɔ l əʊ",
+        "h ɔː l əʊ",
+        "h ɑ l əʊ",
+        "h æ l əʊ",
+        "h oʊ l əʊ",
+        "h ə əʊ",
+        "h ɑː l oʊ",
+        "h æː l oʊ",
+        "h ə l u",
+        "h ə l ʉ",
+        "h ə l ʊː",
+        "h ə l ɔ",
+        "h ɑː l əʊ",
+        "h æː l əʊ"
+      ],
+      "expected_basis": {
+        "h ə l oʊ": "word list [ hə'ləu ]",
+        "h ə l əʊ": "word list [ hə'ləu ]"
+      },
+      "expected_stress": {
+        "h ə l oʊ": [
+          3
+        ],
+        "h ə l əʊ": [
+          3
+        ]
+      }
+    },
+    "hi": {
+      "expected": [
+        "h aɪ"
+      ],
+      "confusable": [
+        "aɪ",
+        "h eɪ",
+        "h ɔɪ",
+        "h ɑː",
+        "h",
+        "h ɑ"
+      ],
+      "expected_basis": {
+        "h aɪ": "word list [ hai ]"
+      },
+      "expected_stress": {
+        "h aɪ": [
+          1
+        ]
+      }
+    },
+    "how": {
+      "expected": [
+        "h aʊ"
+      ],
+      "confusable": [
+        "aʊ",
+        "h oʊ",
+        "h ɔː",
+        "h ɑː",
+        "h",
+        "h ɔ",
+        "h ɑ"
+      ],
+      "expected_basis": {
+        "h aʊ": "word list [ hau ]"
+      },
+      "expected_stress": {
+        "h aʊ": [
+          1
+        ]
+      }
+    },
+    "today": {
+      "expected": [
+        "t ə d eɪ"
+      ],
+      "confusable": [
+        "ə d eɪ",
+        "t ɔ d eɪ",
+        "t ɔː d eɪ",
+        "t ɑ d eɪ",
+        "t æ d eɪ",
+        "t oʊ d eɪ",
+        "t ə eɪ",
+        "t ə d iː",
+        "t ə d ɪ",
+        "t ə d ɛ",
+        "t ə d aɪ",
+        "t ə d",
+        "d ə d eɪ",
+        "t ɑː d eɪ",
+        "t æː d eɪ",
+        "t ə d i",
+        "t ə d ɪː",
+        "t ə d ɛː"
+      ],
+      "expected_basis": {
+        "t ə d eɪ": "word list [ tə'dei ]"
+      },
+      "expected_stress": {
+        "t ə d eɪ": [
+          3
+        ]
+      }
+    },
+    "well": {
+      "expected": [
+        "w ɛ l"
+      ],
+      "confusable": [
+        "ɛ l",
+        "w æ l",
+        "w ɪ l",
+        "w eɪ l",
+        "w ɛ",
+        "w ɛ n",
+        "v ɛ l",
+        "ɛː l",
+        "w æː l",
+        "w ɪː l",
+        "w ɛː",
+        "w ɛː n",
+        "v ɛː l"
+      ],
+      "expected_basis": {
+        "w ɛ l": "word list [ wel ]"
+      },
+      "expected_stress": {
+        "w ɛ l": [
+          1
+        ]
+      }
+    },
+    "fine": {
+      "expected": [
+        "f aɪ n"
+      ],
+      "confusable": [
+        "aɪ n",
+        "f eɪ n",
+        "f ɔɪ n",
+        "f ɑː n",
+        "f aɪ",
+        "f aɪ ŋ",
+        "f ɑ n"
+      ],
+      "expected_basis": {
+        "f aɪ n": "word list [ fain ]"
+      },
+      "expected_stress": {
+        "f aɪ n": [
+          1
+        ]
+      }
+    },
+    "thanks": {
+      "expected": [
+        "θ æ ŋ k s"
+      ],
+      "confusable": [
+        "æ ŋ k s",
+        "θ ɛ ŋ k s",
+        "θ ʌ ŋ k s",
+        "θ ɑː ŋ k s",
+        "θ ə ŋ k s",
+        "θ æ k s",
+        "θ æ ŋ s",
+        "θ æ ŋ k",
+        "θ æ ŋ k z",
+        "s æ ŋ k s",
+        "æː ŋ k s",
+        "θ ɛː ŋ k s",
+        "θ ɑ ŋ k s",
+        "θ æː k s",
+        "θ æː ŋ s",
+        "θ æː ŋ k",
+        "θ æː ŋ k z",
+        "s æː ŋ k s"
+      ],
+      "expected_basis": {
+        "θ æ ŋ k s": "word list [ θæŋks ]"
+      },
+      "expected_stress": {
+        "θ æ ŋ k s": [
+          1
+        ]
+      }
+    },
+    "goodbye": {
+      "expected": [
+        "ɡ ʊ d b aɪ"
+      ],
+      "confusable": [
+        "ʊ d b aɪ",
+        "ɡ uː d b aɪ",
+        "ɡ oʊ d b aɪ",
+        "ɡ ʌ d b aɪ",
+        "ɡ ʊ b aɪ",
+        "ɡ ʊ d aɪ",
+        "ɡ ʊ d b eɪ",
+        "ɡ ʊ d b ɔɪ",
+        "ɡ ʊ d b ɑː",
+        "ɡ ʊ d b",
+        "k ʊ d b aɪ",
+        "ʊː d b aɪ",
+        "ɡ u d b aɪ",
+        "ɡ ʉ d b aɪ",
+        "ɡ ʊː b aɪ",
+        "ɡ ʊː d aɪ",
+        "ɡ ʊː d b eɪ",
+        "ɡ ʊː d b ɔɪ",
+        "ɡ ʊ d b ɑ",
+        "ɡ ʊː d b ɑː",
+        "ɡ ʊː d b ɑ",
+        "ɡ ʊː d b",
+        "k ʊː d b aɪ"
+      ],
+      "expected_basis": {
+        "ɡ ʊ d b aɪ": "word list [ ˌgud'bai ]"
+      },
+      "expected_stress": {
+        "ɡ ʊ d b aɪ": [
+          4
+        ]
+      }
+    },
+    "see": {
+      "expected": [
+        "s iː"
+      ],
+      "confusable": [
+        "iː",
+        "s ɪ",
+        "s eɪ",
+        "s ɛ",
+        "s",
+        "ʃ iː",
+        "i",
+        "s ɪː",
+        "s ɛː",
+        "ʃ i"
+      ],
+      "expected_basis": {
+        "s iː": "word list [ si: ]"
+      },
+      "expected_stress": {
+        "s iː": [
+          1
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {},
+    "target_sources": {
+      "hello": "word list: [ hə'ləu ]",
+      "hi": "word list: [ hai ]",
+      "how": "word list: [ hau ]",
+      "today": "word list: [ tə'dei ]",
+      "well": "word list: [ wel ]",
+      "fine": "word list: [ fain ]",
+      "thanks": "word list: [ θæŋks ]",
+      "goodbye": "word list: [ ˌgud'bai ]",
+      "see": "word list: [ si: ]"
+    }
+  }
+}

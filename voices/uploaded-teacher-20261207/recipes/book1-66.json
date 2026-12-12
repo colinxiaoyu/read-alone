@@ -1,0 +1,285 @@
+{
+  "book": 1,
+  "lesson": 66,
+  "review_rules": 2,
+  "title": "What's the time?",
+  "seed_base": 106600,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {},
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-66/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-66/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "myself": {
+      "expected": [
+        "m aɪ s ɛ l f"
+      ],
+      "confusable": [
+        "aɪ s ɛ l f",
+        "m eɪ s ɛ l f",
+        "m ɔɪ s ɛ l f",
+        "m ɑː s ɛ l f",
+        "m aɪ ɛ l f",
+        "m aɪ s æ l f",
+        "m aɪ s ɪ l f",
+        "m aɪ s eɪ l f",
+        "m aɪ s ɛ f",
+        "m aɪ s ɛ l",
+        "m aɪ s ɛ l v",
+        "n aɪ s ɛ l f",
+        "aɪ s ɛː l f",
+        "m eɪ s ɛː l f",
+        "m ɔɪ s ɛː l f",
+        "m ɑː s ɛː l f",
+        "m ɑ s ɛ l f",
+        "m ɑ s ɛː l f",
+        "m aɪ ɛː l f",
+        "m aɪ s æː l f",
+        "m aɪ s ɪː l f",
+        "m aɪ s ɛː f",
+        "m aɪ s ɛː l",
+        "m aɪ s ɛː l v",
+        "n aɪ s ɛː l f"
+      ],
+      "expected_basis": {
+        "m aɪ s ɛ l f": "word list [ mai'self ]"
+      },
+      "expected_stress": {
+        "m aɪ s ɛ l f": [
+          3
+        ]
+      }
+    },
+    "themselves": {
+      "expected": [
+        "ð ə m s ɛ l v z"
+      ],
+      "confusable": [
+        "ə m s ɛ l v z",
+        "ð ɔ m s ɛ l v z",
+        "ð ɔː m s ɛ l v z",
+        "ð ɑ m s ɛ l v z",
+        "ð æ m s ɛ l v z",
+        "ð oʊ m s ɛ l v z",
+        "ð ə s ɛ l v z",
+        "ð ə m ɛ l v z",
+        "ð ə m s æ l v z",
+        "ð ə m s ɪ l v z",
+        "ð ə m s eɪ l v z",
+        "ð ə m s ɛ v z",
+        "ð ə m s ɛ l z",
+        "ð ə m s ɛ l v",
+        "ð ə m s ɛ l v s",
+        "d ə m s ɛ l v z",
+        "ə m s ɛː l v z",
+        "ð ɔː m s ɛː l v z",
+        "ð ɔ m s ɛː l v z",
+        "ð ɑː m s ɛ l v z",
+        "ð ɑː m s ɛː l v z",
+        "ð ɑ m s ɛː l v z",
+        "ð æ m s ɛː l v z",
+        "ð æː m s ɛ l v z",
+        "ð æː m s ɛː l v z",
+        "ð oʊ m s ɛː l v z",
+        "ð ə s ɛː l v z",
+        "ð ə m ɛː l v z",
+        "ð ə m s æː l v z",
+        "ð ə m s ɪː l v z",
+        "ð ə m s ɛː v z",
+        "ð ə m s ɛː l z",
+        "ð ə m s ɛː l v",
+        "ð ə m s ɛː l v s",
+        "d ə m s ɛː l v z"
+      ],
+      "expected_basis": {
+        "ð ə m s ɛ l v z": "word list [ ðəm'selvz ]"
+      },
+      "expected_stress": {
+        "ð ə m s ɛ l v z": [
+          4
+        ]
+      }
+    },
+    "himself": {
+      "expected": [
+        "h ɪ m s ɛ l f",
+        "h ə m s ɛ l f"
+      ],
+      "confusable": [
+        "ɪ m s ɛ l f",
+        "h iː m s ɛ l f",
+        "h eɪ m s ɛ l f",
+        "h ɪ s ɛ l f",
+        "h ɪ m ɛ l f",
+        "h ɪ m s æ l f",
+        "h ɪ m s ɪ l f",
+        "h ɪ m s eɪ l f",
+        "h ɪ m s ɛ f",
+        "h ɪ m s ɛ l",
+        "h ɪ m s ɛ l v",
+        "ə m s ɛ l f",
+        "h ɔ m s ɛ l f",
+        "h ɔː m s ɛ l f",
+        "h ɑ m s ɛ l f",
+        "h æ m s ɛ l f",
+        "h oʊ m s ɛ l f",
+        "h ə s ɛ l f",
+        "h ə m ɛ l f",
+        "h ə m s æ l f",
+        "h ə m s ɪ l f",
+        "h ə m s eɪ l f",
+        "h ə m s ɛ f",
+        "h ə m s ɛ l",
+        "h ə m s ɛ l v",
+        "ɪ m s ɛː l f",
+        "ɪː m s ɛ l f",
+        "ɪː m s ɛː l f",
+        "h iː m s ɛː l f",
+        "h i m s ɛː l f",
+        "h eɪ m s ɛː l f",
+        "h ɪ s ɛː l f",
+        "h ɪː s ɛ l f",
+        "h ɪː s ɛː l f",
+        "h ɪ m ɛː l f",
+        "h ɪː m ɛ l f",
+        "h ɪː m ɛː l f",
+        "h ɪ m s æː l f",
+        "h ɪː m s æ l f",
+        "h ɪː m s æː l f",
+        "h ɪ m s ɪː l f",
+        "h ɪː m s ɪ l f",
+        "h ɪː m s ɪː l f",
+        "h ɪː m s eɪ l f",
+        "h ɪ m s ɛː f",
+        "h ɪː m s ɛ f",
+        "h ɪː m s ɛː f",
+        "h ɪ m s ɛː l",
+        "h ɪː m s ɛ l",
+        "h ɪː m s ɛː l",
+        "h ɪ m s ɛː l v",
+        "h ɪː m s ɛ l v",
+        "h ɪː m s ɛː l v",
+        "ə m s ɛː l f",
+        "h ɔː m s ɛː l f",
+        "h ɔ m s ɛː l f",
+        "h ɑː m s ɛ l f",
+        "h ɑː m s ɛː l f",
+        "h ɑ m s ɛː l f",
+        "h æ m s ɛː l f",
+        "h æː m s ɛ l f",
+        "h æː m s ɛː l f",
+        "h oʊ m s ɛː l f",
+        "h ə s ɛː l f",
+        "h ə m ɛː l f",
+        "h ə m s æː l f",
+        "h ə m s ɪː l f",
+        "h ə m s ɛː f",
+        "h ə m s ɛː l",
+        "h ə m s ɛː l v"
+      ],
+      "expected_basis": {
+        "h ɪ m s ɛ l f": "word list [ him'self ]",
+        "h ə m s ɛ l f": "word list [ him'self ]"
+      },
+      "expected_stress": {
+        "h ɪ m s ɛ l f": [
+          4
+        ],
+        "h ə m s ɛ l f": [
+          4
+        ]
+      }
+    },
+    "herself": {
+      "expected": [
+        "h ɜː s ɛ l f",
+        "h ɚ s ɛ l f"
+      ],
+      "confusable": [
+        "ɜː s ɛ l f",
+        "h ɑː s ɛ l f",
+        "h ɔː s ɛ l f",
+        "h ɛ s ɛ l f",
+        "h ɜː ɛ l f",
+        "h ɜː s æ l f",
+        "h ɜː s ɪ l f",
+        "h ɜː s eɪ l f",
+        "h ɜː s ɛ f",
+        "h ɜː s ɛ l",
+        "h ɜː s ɛ l v",
+        "ɚ s ɛ l f",
+        "h ɚ ɛ l f",
+        "h ɚ s æ l f",
+        "h ɚ s ɪ l f",
+        "h ɚ s eɪ l f",
+        "h ɚ s ɛ f",
+        "h ɚ s ɛ l",
+        "h ɚ s ɛ l v",
+        "ɜː s ɛː l f",
+        "ɜ s ɛ l f",
+        "ɜ s ɛː l f",
+        "h ɑː s ɛː l f",
+        "h ɑ s ɛ l f",
+        "h ɑ s ɛː l f",
+        "h ɔː s ɛː l f",
+        "h ɔ s ɛ l f",
+        "h ɔ s ɛː l f",
+        "h ɛ s ɛː l f",
+        "h ɛː s ɛ l f",
+        "h ɛː s ɛː l f",
+        "h ɜː ɛː l f",
+        "h ɜ ɛ l f",
+        "h ɜ ɛː l f",
+        "h ɜː s æː l f",
+        "h ɜ s æ l f",
+        "h ɜ s æː l f",
+        "h ɜː s ɪː l f",
+        "h ɜ s ɪ l f",
+        "h ɜ s ɪː l f",
+        "h ɜ s eɪ l f",
+        "h ɜː s ɛː f",
+        "h ɜ s ɛ f",
+        "h ɜ s ɛː f",
+        "h ɜː s ɛː l",
+        "h ɜ s ɛ l",
+        "h ɜ s ɛː l",
+        "h ɜː s ɛː l v",
+        "h ɜ s ɛ l v",
+        "h ɜ s ɛː l v",
+        "ɚ s ɛː l f",
+        "h ɚ ɛː l f",
+        "h ɚ s æː l f",
+        "h ɚ s ɪː l f",
+        "h ɚ s ɛː f",
+        "h ɚ s ɛː l",
+        "h ɚ s ɛː l v"
+      ],
+      "expected_basis": {
+        "h ɜː s ɛ l f": "word list [ hə:'self ]",
+        "h ɚ s ɛ l f": "word list [ hə:'self ]"
+      },
+      "expected_stress": {
+        "h ɜː s ɛ l f": [
+          3
+        ],
+        "h ɚ s ɛ l f": [
+          3
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {},
+    "target_sources": {
+      "myself": "word list: [ mai'self ]",
+      "themselves": "word list: [ ðəm'selvz ]",
+      "himself": "word list: [ him'self ]",
+      "herself": "word list: [ hə:'self ]"
+    }
+  }
+}

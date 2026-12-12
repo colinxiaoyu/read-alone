@@ -1,0 +1,541 @@
+{
+  "book": 1,
+  "lesson": 97,
+  "review_rules": 2,
+  "title": "A small blue case",
+  "seed_base": 109700,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {
+    "pence": "名词，便士的复数形式。"
+  },
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-97/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-97/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "leave": {
+      "expected": [
+        "l iː v"
+      ],
+      "confusable": [
+        "iː v",
+        "l ɪ v",
+        "l eɪ v",
+        "l ɛ v",
+        "l iː",
+        "l iː f",
+        "n iː v",
+        "i v",
+        "l ɪː v",
+        "l ɛː v",
+        "l i",
+        "l i f",
+        "n i v"
+      ],
+      "expected_basis": {
+        "l iː v": "word list [ li:v ]"
+      },
+      "expected_stress": {
+        "l iː v": [
+          1
+        ]
+      }
+    },
+    "describe": {
+      "expected": [
+        "d ɪ s k ɹ aɪ b",
+        "d ə s k ɹ aɪ b"
+      ],
+      "confusable": [
+        "ɪ s k ɹ aɪ b",
+        "d iː s k ɹ aɪ b",
+        "d eɪ s k ɹ aɪ b",
+        "d ɪ k ɹ aɪ b",
+        "d ɪ s ɹ aɪ b",
+        "d ɪ s k aɪ b",
+        "d ɪ s k ɹ eɪ b",
+        "d ɪ s k ɹ ɔɪ b",
+        "d ɪ s k ɹ ɑː b",
+        "d ɪ s k ɹ aɪ",
+        "d ɪ s k ɹ aɪ p",
+        "t ɪ s k ɹ aɪ b",
+        "ə s k ɹ aɪ b",
+        "d ɔ s k ɹ aɪ b",
+        "d ɔː s k ɹ aɪ b",
+        "d ɑ s k ɹ aɪ b",
+        "d æ s k ɹ aɪ b",
+        "d oʊ s k ɹ aɪ b",
+        "d ə k ɹ aɪ b",
+        "d ə s ɹ aɪ b",
+        "d ə s k aɪ b",
+        "d ə s k ɹ eɪ b",
+        "d ə s k ɹ ɔɪ b",
+        "d ə s k ɹ ɑː b",
+        "d ə s k ɹ aɪ",
+        "d ə s k ɹ aɪ p",
+        "t ə s k ɹ aɪ b",
+        "ɪː s k ɹ aɪ b",
+        "d ɪː k ɹ aɪ b",
+        "d ɪː s ɹ aɪ b",
+        "d ɪː s k aɪ b",
+        "d ɪː s k ɹ eɪ b",
+        "d ɪː s k ɹ ɔɪ b",
+        "d ɪ s k ɹ ɑ b",
+        "d ɪː s k ɹ ɑː b",
+        "d ɪː s k ɹ ɑ b",
+        "d ɪː s k ɹ aɪ",
+        "d ɪː s k ɹ aɪ p",
+        "t ɪː s k ɹ aɪ b",
+        "d ɑː s k ɹ aɪ b",
+        "d æː s k ɹ aɪ b",
+        "d ə s k ɹ ɑ b"
+      ],
+      "expected_basis": {
+        "d ɪ s k ɹ aɪ b": "word list [ di'skraib ]",
+        "d ə s k ɹ aɪ b": "word list [ di'skraib ]"
+      },
+      "expected_stress": {
+        "d ɪ s k ɹ aɪ b": [
+          5
+        ],
+        "d ə s k ɹ aɪ b": [
+          5
+        ]
+      }
+    },
+    "zip": {
+      "expected": [
+        "z ɪ p"
+      ],
+      "confusable": [
+        "ɪ p",
+        "z iː p",
+        "z eɪ p",
+        "z ɛ p",
+        "z ɪ",
+        "z ɪ b",
+        "z i p",
+        "ɪː p",
+        "z ɛː p",
+        "z ɪː",
+        "z ɪː b"
+      ],
+      "expected_basis": {
+        "z ɪ p": "word list [ zip ]"
+      },
+      "expected_stress": {
+        "z ɪ p": [
+          1
+        ]
+      }
+    },
+    "label": {
+      "expected": [
+        "l eɪ b ə l"
+      ],
+      "confusable": [
+        "eɪ b ə l",
+        "l iː b ə l",
+        "l ɪ b ə l",
+        "l ɛ b ə l",
+        "l aɪ b ə l",
+        "l eɪ ə l",
+        "l eɪ b ɔ l",
+        "l eɪ b ɔː l",
+        "l eɪ b ɑ l",
+        "l eɪ b æ l",
+        "l eɪ b oʊ l",
+        "l eɪ b ə",
+        "l eɪ b ə n",
+        "n eɪ b ə l",
+        "l i b ə l",
+        "l ɪː b ə l",
+        "l ɛː b ə l",
+        "l eɪ b ɑː l",
+        "l eɪ b æː l"
+      ],
+      "expected_basis": {
+        "l eɪ b ə l": "word list [ 'leibəl ]"
+      },
+      "expected_stress": {
+        "l eɪ b ə l": [
+          1
+        ]
+      }
+    },
+    "handle": {
+      "expected": [
+        "h æ n d əl",
+        "h æ n d ɪ l",
+        "h æ n d l"
+      ],
+      "confusable": [
+        "æ n d əl",
+        "h ɛ n d əl",
+        "h ʌ n d əl",
+        "h ɑː n d əl",
+        "h ə n d əl",
+        "h æ d əl",
+        "h æ n əl",
+        "h æ n d ʊ",
+        "h æ n d oʊ",
+        "h æ n d",
+        "æ n d ɪ l",
+        "h ɛ n d ɪ l",
+        "h ʌ n d ɪ l",
+        "h ɑː n d ɪ l",
+        "h ə n d ɪ l",
+        "h æ d ɪ l",
+        "h æ n ɪ l",
+        "h æ n d iː l",
+        "h æ n d eɪ l",
+        "h æ n d ɪ",
+        "h æ n d ɪ n",
+        "æ n d l",
+        "h ɛ n d l",
+        "h ʌ n d l",
+        "h ɑː n d l",
+        "h ə n d l",
+        "h æ d l",
+        "h æ n l",
+        "h æ n d n",
+        "æː n d əl",
+        "h ɛː n d əl",
+        "h ɑ n d əl",
+        "h æː d əl",
+        "h æː n əl",
+        "h æ n d ʊː",
+        "h æː n d ʊ",
+        "h æː n d ʊː",
+        "h æː n d oʊ",
+        "h æː n d",
+        "æ n d ɪː l",
+        "æː n d ɪ l",
+        "æː n d ɪː l",
+        "h ɛ n d ɪː l",
+        "h ɛː n d ɪ l",
+        "h ɛː n d ɪː l",
+        "h ʌ n d ɪː l",
+        "h ɑː n d ɪː l",
+        "h ɑ n d ɪ l",
+        "h ɑ n d ɪː l",
+        "h ə n d ɪː l",
+        "h æ d ɪː l",
+        "h æː d ɪ l",
+        "h æː d ɪː l",
+        "h æ n ɪː l",
+        "h æː n ɪ l",
+        "h æː n ɪː l",
+        "h æː n d iː l",
+        "h æː n d i l",
+        "h æː n d eɪ l",
+        "h æ n d ɪː",
+        "h æː n d ɪ",
+        "h æː n d ɪː",
+        "h æ n d ɪː n",
+        "h æː n d ɪ n",
+        "h æː n d ɪː n",
+        "æː n d l",
+        "h ɛː n d l",
+        "h ɑ n d l",
+        "h æː d l",
+        "h æː n l",
+        "h æː n d n"
+      ],
+      "expected_basis": {
+        "h æ n d əl": "word list [ 'hændl ]",
+        "h æ n d ɪ l": "word list [ 'hændl ]",
+        "h æ n d l": "word list [ 'hændl ]"
+      },
+      "expected_stress": {
+        "h æ n d əl": [
+          1
+        ],
+        "h æ n d ɪ l": [
+          1
+        ],
+        "h æ n d l": [
+          1
+        ]
+      }
+    },
+    "address": {
+      "expected": [
+        "ə d ɹ ɛ s"
+      ],
+      "confusable": [
+        "ɔ d ɹ ɛ s",
+        "ɔː d ɹ ɛ s",
+        "ɑ d ɹ ɛ s",
+        "æ d ɹ ɛ s",
+        "oʊ d ɹ ɛ s",
+        "ə ɹ ɛ s",
+        "ə d ɛ s",
+        "ə d ɹ æ s",
+        "ə d ɹ ɪ s",
+        "ə d ɹ eɪ s",
+        "ə d ɹ ɛ",
+        "eɪ d ɹ ɛ s",
+        "d ɹ ɛ s",
+        "ə d ɹ ɛ z",
+        "ɔː d ɹ ɛː s",
+        "ɔ d ɹ ɛː s",
+        "ɑː d ɹ ɛ s",
+        "ɑː d ɹ ɛː s",
+        "ɑ d ɹ ɛː s",
+        "æ d ɹ ɛː s",
+        "æː d ɹ ɛ s",
+        "æː d ɹ ɛː s",
+        "oʊ d ɹ ɛː s",
+        "ə ɹ ɛː s",
+        "ə d ɛː s",
+        "ə d ɹ æː s",
+        "ə d ɹ ɪː s",
+        "ə d ɹ ɛː",
+        "eɪ d ɹ ɛː s",
+        "d ɹ ɛː s",
+        "ə d ɹ ɛː z"
+      ],
+      "expected_basis": {
+        "ə d ɹ ɛ s": "word list [ ə'dres ]"
+      },
+      "expected_stress": {
+        "ə d ɹ ɛ s": [
+          3
+        ]
+      }
+    },
+    "pence": {
+      "expected": [
+        "p ɛ n s"
+      ],
+      "confusable": [
+        "ɛ n s",
+        "p æ n s",
+        "p ɪ n s",
+        "p eɪ n s",
+        "p ɛ s",
+        "p ɛ n",
+        "p ɛ n z",
+        "b ɛ n s",
+        "ɛː n s",
+        "p æː n s",
+        "p ɪː n s",
+        "p ɛː s",
+        "p ɛː n",
+        "p ɛː n z",
+        "b ɛː n s"
+      ],
+      "expected_basis": {
+        "p ɛ n s": "word list [ pens ]"
+      },
+      "expected_stress": {
+        "p ɛ n s": [
+          1
+        ]
+      }
+    },
+    "belong": {
+      "expected": [
+        "b ɪ l ɑː ŋ",
+        "b ɪ l ɒ ŋ",
+        "b ɪ l ɔ ŋ",
+        "b ɪ l ɑ ŋ",
+        "b ə l ɑː ŋ",
+        "b ə l ɒ ŋ",
+        "b ə l ɔ ŋ",
+        "b ə l ɑ ŋ"
+      ],
+      "confusable": [
+        "ɪ l ɑː ŋ",
+        "b iː l ɑː ŋ",
+        "b eɪ l ɑː ŋ",
+        "b ɪ ɑː ŋ",
+        "b ɪ l ʌ ŋ",
+        "b ɪ l æ ŋ",
+        "b ɪ l ɔː ŋ",
+        "b ɪ l ɑː",
+        "b ɪ l ɑː n",
+        "p ɪ l ɑː ŋ",
+        "ɪ l ɒ ŋ",
+        "b iː l ɒ ŋ",
+        "b eɪ l ɒ ŋ",
+        "b ɪ ɒ ŋ",
+        "b ɪ l oʊ ŋ",
+        "b ɪ l ɒ",
+        "b ɪ l ɒ n",
+        "p ɪ l ɒ ŋ",
+        "ɪ l ɔ ŋ",
+        "b iː l ɔ ŋ",
+        "b eɪ l ɔ ŋ",
+        "b ɪ ɔ ŋ",
+        "b ɪ l ɔ",
+        "b ɪ l ɔ n",
+        "p ɪ l ɔ ŋ",
+        "ɪ l ɑ ŋ",
+        "b iː l ɑ ŋ",
+        "b eɪ l ɑ ŋ",
+        "b ɪ ɑ ŋ",
+        "b ɪ l ɑ",
+        "b ɪ l ɑ n",
+        "p ɪ l ɑ ŋ",
+        "ə l ɑː ŋ",
+        "b ɔ l ɑː ŋ",
+        "b ɔː l ɑː ŋ",
+        "b ɑ l ɑː ŋ",
+        "b æ l ɑː ŋ",
+        "b oʊ l ɑː ŋ",
+        "b ə ɑː ŋ",
+        "b ə l ʌ ŋ",
+        "b ə l æ ŋ",
+        "b ə l ɔː ŋ",
+        "b ə l ɑː",
+        "b ə l ɑː n",
+        "p ə l ɑː ŋ",
+        "ə l ɒ ŋ",
+        "b ɔ l ɒ ŋ",
+        "b ɔː l ɒ ŋ",
+        "b ɑ l ɒ ŋ",
+        "b æ l ɒ ŋ",
+        "b oʊ l ɒ ŋ",
+        "b ə ɒ ŋ",
+        "b ə l oʊ ŋ",
+        "b ə l ɒ",
+        "b ə l ɒ n",
+        "p ə l ɒ ŋ",
+        "ə l ɔ ŋ",
+        "b ɔ l ɔ ŋ",
+        "b ɔː l ɔ ŋ",
+        "b ɑ l ɔ ŋ",
+        "b æ l ɔ ŋ",
+        "b oʊ l ɔ ŋ",
+        "b ə ɔ ŋ",
+        "b ə l ɔ",
+        "b ə l ɔ n",
+        "p ə l ɔ ŋ",
+        "ə l ɑ ŋ",
+        "b ɔ l ɑ ŋ",
+        "b ɔː l ɑ ŋ",
+        "b ɑ l ɑ ŋ",
+        "b æ l ɑ ŋ",
+        "b oʊ l ɑ ŋ",
+        "b ə ɑ ŋ",
+        "b ə l ɑ",
+        "b ə l ɑ n",
+        "p ə l ɑ ŋ",
+        "ɪː l ɑː ŋ",
+        "ɪː l ɑ ŋ",
+        "b ɪː ɑː ŋ",
+        "b ɪː ɑ ŋ",
+        "b ɪː l ʌ ŋ",
+        "b ɪ l æː ŋ",
+        "b ɪː l æ ŋ",
+        "b ɪː l æː ŋ",
+        "b ɪː l ɑː",
+        "b ɪː l ɑ",
+        "b ɪː l ɑː n",
+        "b ɪː l ɑ n",
+        "p ɪː l ɑː ŋ",
+        "p ɪː l ɑ ŋ",
+        "ɪː l ɒ ŋ",
+        "b ɪː ɒ ŋ",
+        "b ɪː l oʊ ŋ",
+        "b ɪː l ɒ",
+        "b ɪː l ɒ n",
+        "p ɪː l ɒ ŋ",
+        "ɪ l ɔː ŋ",
+        "ɪː l ɔː ŋ",
+        "ɪː l ɔ ŋ",
+        "b iː l ɔː ŋ",
+        "b i l ɔː ŋ",
+        "b eɪ l ɔː ŋ",
+        "b ɪ ɔː ŋ",
+        "b ɪː ɔː ŋ",
+        "b ɪː ɔ ŋ",
+        "b ɪ l ɔː",
+        "b ɪː l ɔː",
+        "b ɪː l ɔ",
+        "b ɪ l ɔː n",
+        "b ɪː l ɔː n",
+        "b ɪː l ɔ n",
+        "p ɪ l ɔː ŋ",
+        "p ɪː l ɔː ŋ",
+        "p ɪː l ɔ ŋ",
+        "b ɑː l ɑː ŋ",
+        "b ɑː l ɑ ŋ",
+        "b æː l ɑː ŋ",
+        "b æː l ɑ ŋ",
+        "b ə l æː ŋ",
+        "b ɑː l ɒ ŋ",
+        "b æː l ɒ ŋ",
+        "ə l ɔː ŋ",
+        "b ɔː l ɔː ŋ",
+        "b ɔ l ɔː ŋ",
+        "b ɑː l ɔː ŋ",
+        "b ɑː l ɔ ŋ",
+        "b ɑ l ɔː ŋ",
+        "b æ l ɔː ŋ",
+        "b æː l ɔː ŋ",
+        "b æː l ɔ ŋ",
+        "b oʊ l ɔː ŋ",
+        "b ə ɔː ŋ",
+        "b ə l ɔː",
+        "b ə l ɔː n",
+        "p ə l ɔː ŋ"
+      ],
+      "expected_basis": {
+        "b ɪ l ɑː ŋ": "word list [ bi'lɔŋ ]",
+        "b ɪ l ɒ ŋ": "word list [ bi'lɔŋ ]",
+        "b ɪ l ɔ ŋ": "word list [ bi'lɔŋ ]",
+        "b ɪ l ɑ ŋ": "word list [ bi'lɔŋ ]",
+        "b ə l ɑː ŋ": "word list [ bi'lɔŋ ]",
+        "b ə l ɒ ŋ": "word list [ bi'lɔŋ ]",
+        "b ə l ɔ ŋ": "word list [ bi'lɔŋ ]",
+        "b ə l ɑ ŋ": "word list [ bi'lɔŋ ]"
+      },
+      "expected_stress": {
+        "b ɪ l ɑː ŋ": [
+          3
+        ],
+        "b ɪ l ɒ ŋ": [
+          3
+        ],
+        "b ɪ l ɔ ŋ": [
+          3
+        ],
+        "b ɪ l ɑ ŋ": [
+          3
+        ],
+        "b ə l ɑː ŋ": [
+          3
+        ],
+        "b ə l ɒ ŋ": [
+          3
+        ],
+        "b ə l ɔ ŋ": [
+          3
+        ],
+        "b ə l ɑ ŋ": [
+          3
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {},
+    "target_sources": {
+      "leave": "word list: [ li:v ]",
+      "describe": "word list: [ di'skraib ]",
+      "zip": "word list: [ zip ]",
+      "label": "word list: [ 'leibəl ]",
+      "handle": "word list: [ 'hændl ]",
+      "address": "word list: [ ə'dres ]",
+      "pence": "word list: [ pens ]",
+      "belong": "word list: [ bi'lɔŋ ]"
+    }
+  }
+}

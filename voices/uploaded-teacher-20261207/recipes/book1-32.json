@@ -1,0 +1,481 @@
+{
+  "book": 1,
+  "lesson": 32,
+  "review_rules": 2,
+  "title": "What's he/she/it doing?",
+  "seed_base": 103200,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {},
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-32/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-32/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "type": {
+      "expected": [
+        "t aɪ p"
+      ],
+      "confusable": [
+        "aɪ p",
+        "t eɪ p",
+        "t ɔɪ p",
+        "t ɑː p",
+        "t aɪ",
+        "t aɪ b",
+        "d aɪ p",
+        "t ɑ p"
+      ],
+      "expected_basis": {
+        "t aɪ p": "word list [ taip ]"
+      },
+      "expected_stress": {
+        "t aɪ p": [
+          1
+        ]
+      }
+    },
+    "letter": {
+      "expected": [
+        "l ɛ t ə",
+        "l ɛ t ɚ"
+      ],
+      "confusable": [
+        "ɛ t ə",
+        "l æ t ə",
+        "l ɪ t ə",
+        "l eɪ t ə",
+        "l ɛ ə",
+        "l ɛ t ɔ",
+        "l ɛ t ɔː",
+        "l ɛ t ɑ",
+        "l ɛ t æ",
+        "l ɛ t oʊ",
+        "l ɛ t",
+        "n ɛ t ə",
+        "ɛ t ɚ",
+        "l æ t ɚ",
+        "l ɪ t ɚ",
+        "l eɪ t ɚ",
+        "l ɛ ɚ",
+        "l ɛ t ɑː",
+        "n ɛ t ɚ",
+        "ɛː t ə",
+        "l æː t ə",
+        "l ɪː t ə",
+        "l ɛː ə",
+        "l ɛː t ɔː",
+        "l ɛː t ɔ",
+        "l ɛː t ɑː",
+        "l ɛː t ɑ",
+        "l ɛ t æː",
+        "l ɛː t æ",
+        "l ɛː t æː",
+        "l ɛː t oʊ",
+        "l ɛː t",
+        "n ɛː t ə",
+        "ɛː t ɚ",
+        "l æː t ɚ",
+        "l ɪː t ɚ",
+        "l ɛː ɚ",
+        "n ɛː t ɚ"
+      ],
+      "expected_basis": {
+        "l ɛ t ə": "word list [ 'letə ]",
+        "l ɛ t ɚ": "word list [ 'letə ]"
+      },
+      "expected_stress": {
+        "l ɛ t ə": [
+          1
+        ],
+        "l ɛ t ɚ": [
+          1
+        ]
+      }
+    },
+    "basket": {
+      "expected": [
+        "b ɑː s k ɪ t",
+        "b ɑː s k ə t"
+      ],
+      "confusable": [
+        "ɑː s k ɪ t",
+        "b ʌ s k ɪ t",
+        "b æ s k ɪ t",
+        "b ɔː s k ɪ t",
+        "b ɑː k ɪ t",
+        "b ɑː s ɪ t",
+        "b ɑː s k iː t",
+        "b ɑː s k eɪ t",
+        "b ɑː s k ɪ",
+        "b ɑː s k ɪ d",
+        "p ɑː s k ɪ t",
+        "ɑː s k ə t",
+        "b ʌ s k ə t",
+        "b æ s k ə t",
+        "b ɔː s k ə t",
+        "b ɑː k ə t",
+        "b ɑː s ə t",
+        "b ɑː s k ɔ t",
+        "b ɑː s k ɔː t",
+        "b ɑː s k ɑ t",
+        "b ɑː s k æ t",
+        "b ɑː s k oʊ t",
+        "b ɑː s k ə",
+        "b ɑː s k ə d",
+        "p ɑː s k ə t",
+        "ɑː s k ɪː t",
+        "ɑ s k ɪ t",
+        "ɑ s k ɪː t",
+        "b ʌ s k ɪː t",
+        "b æ s k ɪː t",
+        "b æː s k ɪ t",
+        "b æː s k ɪː t",
+        "b ɔː s k ɪː t",
+        "b ɔ s k ɪ t",
+        "b ɔ s k ɪː t",
+        "b ɑː k ɪː t",
+        "b ɑ k ɪ t",
+        "b ɑ k ɪː t",
+        "b ɑː s ɪː t",
+        "b ɑ s ɪ t",
+        "b ɑ s ɪː t",
+        "b ɑ s k iː t",
+        "b ɑ s k i t",
+        "b ɑ s k eɪ t",
+        "b ɑː s k ɪː",
+        "b ɑ s k ɪ",
+        "b ɑ s k ɪː",
+        "b ɑː s k ɪː d",
+        "b ɑ s k ɪ d",
+        "b ɑ s k ɪː d",
+        "p ɑː s k ɪː t",
+        "p ɑ s k ɪ t",
+        "p ɑ s k ɪː t",
+        "ɑ s k ə t",
+        "b æː s k ə t",
+        "b ɔ s k ə t",
+        "b ɑ k ə t",
+        "b ɑ s ə t",
+        "b ɑ s k ɔː t",
+        "b ɑ s k ɔ t",
+        "b ɑː s k ɑː t",
+        "b ɑ s k ɑː t",
+        "b ɑ s k ɑ t",
+        "b ɑː s k æː t",
+        "b ɑ s k æ t",
+        "b ɑ s k æː t",
+        "b ɑ s k oʊ t",
+        "b ɑ s k ə",
+        "b ɑ s k ə d",
+        "p ɑ s k ə t"
+      ],
+      "expected_basis": {
+        "b ɑː s k ɪ t": "word list [ 'bɑ:skit ]",
+        "b ɑː s k ə t": "word list [ 'bɑ:skit ]"
+      },
+      "expected_stress": {
+        "b ɑː s k ɪ t": [
+          1
+        ],
+        "b ɑː s k ə t": [
+          1
+        ]
+      }
+    },
+    "eat": {
+      "expected": [
+        "iː t"
+      ],
+      "confusable": [
+        "ɪ t",
+        "eɪ t",
+        "ɛ t",
+        "iː",
+        "ə t",
+        "t",
+        "iː d",
+        "ɪː t",
+        "ɛː t",
+        "i",
+        "i d"
+      ],
+      "expected_basis": {
+        "iː t": "word list [ i:t ]"
+      },
+      "expected_stress": {
+        "iː t": [
+          0
+        ]
+      }
+    },
+    "bone": {
+      "expected": [
+        "b oʊ n",
+        "b əʊ n"
+      ],
+      "confusable": [
+        "oʊ n",
+        "b uː n",
+        "b ʊ n",
+        "b ʌ n",
+        "b ɔː n",
+        "b oʊ",
+        "b oʊ ŋ",
+        "p oʊ n",
+        "əʊ n",
+        "b əʊ",
+        "b əʊ ŋ",
+        "p əʊ n",
+        "b u n",
+        "b ʉ n",
+        "b ʊː n",
+        "b ɔ n"
+      ],
+      "expected_basis": {
+        "b oʊ n": "word list [ bəun ]",
+        "b əʊ n": "word list [ bəun ]"
+      },
+      "expected_stress": {
+        "b oʊ n": [
+          1
+        ],
+        "b əʊ n": [
+          1
+        ]
+      }
+    },
+    "clean": {
+      "expected": [
+        "k l iː n"
+      ],
+      "confusable": [
+        "l iː n",
+        "k iː n",
+        "k l ɪ n",
+        "k l eɪ n",
+        "k l ɛ n",
+        "k l iː",
+        "k l iː ŋ",
+        "ɡ l iː n",
+        "l i n",
+        "k i n",
+        "k l ɪː n",
+        "k l ɛː n",
+        "k l i",
+        "k l i ŋ",
+        "ɡ l i n"
+      ],
+      "expected_basis": {
+        "k l iː n": "word list [ kli:n ]"
+      },
+      "expected_stress": {
+        "k l iː n": [
+          2
+        ]
+      }
+    },
+    "tooth": {
+      "expected": [
+        "t uː θ"
+      ],
+      "confusable": [
+        "uː θ",
+        "t ʊ θ",
+        "t oʊ θ",
+        "t ʌ θ",
+        "t iː θ",
+        "t uː",
+        "t uː s",
+        "d uː θ",
+        "t i θ",
+        "u θ",
+        "ʉ θ",
+        "t ʊː θ",
+        "t u",
+        "t ʉ",
+        "t u s",
+        "t ʉ s",
+        "d u θ",
+        "d ʉ θ"
+      ],
+      "expected_basis": {
+        "t uː θ": "word list [ tu:θ ]"
+      },
+      "expected_stress": {
+        "t uː θ": [
+          1
+        ]
+      }
+    },
+    "cook": {
+      "expected": [
+        "k ʊ k"
+      ],
+      "confusable": [
+        "ʊ k",
+        "k uː k",
+        "k oʊ k",
+        "k ʌ k",
+        "k ʊ",
+        "k ʊ ɡ",
+        "ɡ ʊ k",
+        "ʊː k",
+        "k u k",
+        "k ʉ k",
+        "k ʊː",
+        "k ʊː ɡ",
+        "ɡ ʊː k"
+      ],
+      "expected_basis": {
+        "k ʊ k": "word list [ kuk ]"
+      },
+      "expected_stress": {
+        "k ʊ k": [
+          1
+        ]
+      }
+    },
+    "milk": {
+      "expected": [
+        "m ɪ l k"
+      ],
+      "confusable": [
+        "ɪ l k",
+        "m iː l k",
+        "m eɪ l k",
+        "m ɛ l k",
+        "m ɪ k",
+        "m ɪ l",
+        "m ɪ l ɡ",
+        "n ɪ l k",
+        "m i l k",
+        "ɪː l k",
+        "m ɛː l k",
+        "m ɪː k",
+        "m ɪː l",
+        "m ɪː l ɡ",
+        "n ɪː l k"
+      ],
+      "expected_basis": {
+        "m ɪ l k": "word list [ milk ]"
+      },
+      "expected_stress": {
+        "m ɪ l k": [
+          1
+        ]
+      }
+    },
+    "meal": {
+      "expected": [
+        "m iː l"
+      ],
+      "confusable": [
+        "iː l",
+        "m ɪ l",
+        "m eɪ l",
+        "m ɛ l",
+        "m iː",
+        "m iː n",
+        "n iː l",
+        "i l",
+        "m ɪː l",
+        "m ɛː l",
+        "m i",
+        "m i n",
+        "n i l"
+      ],
+      "expected_basis": {
+        "m iː l": "word list [ mi:l ]"
+      },
+      "expected_stress": {
+        "m iː l": [
+          1
+        ]
+      }
+    },
+    "drink": {
+      "expected": [
+        "d ɹ ɪ ŋ k"
+      ],
+      "confusable": [
+        "ɹ ɪ ŋ k",
+        "d ɪ ŋ k",
+        "d ɹ iː ŋ k",
+        "d ɹ eɪ ŋ k",
+        "d ɹ ɛ ŋ k",
+        "d ɹ ɪ k",
+        "d ɹ ɪ ŋ",
+        "d ɹ ɪ ŋ ɡ",
+        "t ɹ ɪ ŋ k",
+        "d ɹ i ŋ k",
+        "t ɹ i ŋ k",
+        "ɹ ɪː ŋ k",
+        "d ɪː ŋ k",
+        "d ɹ ɛː ŋ k",
+        "d ɹ ɪː k",
+        "d ɹ ɪː ŋ",
+        "d ɹ ɪː ŋ ɡ",
+        "t ɹ ɪː ŋ k",
+        "t ɹ iː ŋ k"
+      ],
+      "expected_basis": {
+        "d ɹ ɪ ŋ k": "word list [ driŋk ]"
+      },
+      "expected_stress": {
+        "d ɹ ɪ ŋ k": [
+          2
+        ]
+      }
+    },
+    "tap": {
+      "expected": [
+        "t æ p"
+      ],
+      "confusable": [
+        "æ p",
+        "t ɛ p",
+        "t ʌ p",
+        "t ɑː p",
+        "t ə p",
+        "t æ",
+        "t æ b",
+        "d æ p",
+        "æː p",
+        "t ɛː p",
+        "t ɑ p",
+        "t æː",
+        "t æː b",
+        "d æː p"
+      ],
+      "expected_basis": {
+        "t æ p": "word list [ tæp ]"
+      },
+      "expected_stress": {
+        "t æ p": [
+          1
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {},
+    "target_sources": {
+      "type": "word list: [ taip ]",
+      "letter": "word list: [ 'letə ]",
+      "basket": "word list: [ 'bɑ:skit ]",
+      "eat": "word list: [ i:t ]",
+      "bone": "word list: [ bəun ]",
+      "clean": "word list: [ kli:n ]",
+      "tooth": "word list: [ tu:θ ]",
+      "cook": "word list: [ kuk ]",
+      "milk": "word list: [ milk ]",
+      "meal": "word list: [ mi:l ]",
+      "drink": "word list: [ driŋk ]",
+      "tap": "word list: [ tæp ]"
+    }
+  }
+}

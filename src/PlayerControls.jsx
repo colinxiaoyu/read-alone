@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { books } from './lessons.js';
 
 const asset = path => `${import.meta.env.BASE_URL}${path}`;
 
@@ -53,7 +54,7 @@ export default function PlayerControls({ lesson, controller, layout }) {
         <label className="check-setting"><input type="checkbox" id="read-meaning" checked={settings.readMeaning} onChange={event => update({ readMeaning: event.target.checked })} /><span>朗读中文释义</span></label>
         <label className="check-setting"><input type="checkbox" id="loop" checked={settings.loop} onChange={event => update({ loop: event.target.checked })} /><span>整课循环</span></label>
         <span className="voice-tag">{lesson.voice_labels.english} · {lesson.voice_labels.chinese}</span>
-        <a href={asset(`audio/book2/lesson-${lesson.lesson}/lesson-${lesson.lesson}-full.wav`)} download={`新概念第二册第${lesson.lesson}课.wav`}>下载整课音频</a>
+        <a href={asset(`audio/book${lesson.book}/lesson-${lesson.lesson}/lesson-${lesson.lesson}-full.wav`)} download={`新概念${books.find(item => item.book === lesson.book).name}第${lesson.lesson}课.wav`}>下载整课音频</a>
         <a className="license-link" href={asset('THIRD_PARTY_NOTICES.txt')}>AI 合成语音与许可</a>
       </section>
     </details>

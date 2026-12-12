@@ -1,0 +1,195 @@
+{
+  "book": 1,
+  "lesson": 38,
+  "review_rules": 2,
+  "title": "What are you going to do?",
+  "seed_base": 103800,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {},
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-38/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-38/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "homework": {
+      "expected": [
+        "h oʊ m w ɜː k",
+        "h oʊ m w ɚ k",
+        "h əʊ m w ɜː k",
+        "h əʊ m w ɚ k"
+      ],
+      "confusable": [
+        "oʊ m w ɜː k",
+        "h uː m w ɜː k",
+        "h ʊ m w ɜː k",
+        "h ʌ m w ɜː k",
+        "h ɔː m w ɜː k",
+        "h oʊ w ɜː k",
+        "h oʊ m ɜː k",
+        "h oʊ m w ɑː k",
+        "h oʊ m w ɔː k",
+        "h oʊ m w ɛ k",
+        "h oʊ m w ɜː",
+        "h oʊ m w ɜː ɡ",
+        "oʊ m w ɚ k",
+        "h uː m w ɚ k",
+        "h ʊ m w ɚ k",
+        "h ʌ m w ɚ k",
+        "h ɔː m w ɚ k",
+        "h oʊ w ɚ k",
+        "h oʊ m ɚ k",
+        "h oʊ m w ɚ",
+        "h oʊ m w ɚ ɡ",
+        "əʊ m w ɜː k",
+        "h əʊ w ɜː k",
+        "h əʊ m ɜː k",
+        "h əʊ m w ɑː k",
+        "h əʊ m w ɔː k",
+        "h əʊ m w ɛ k",
+        "h əʊ m w ɜː",
+        "h əʊ m w ɜː ɡ",
+        "əʊ m w ɚ k",
+        "h əʊ w ɚ k",
+        "h əʊ m ɚ k",
+        "h əʊ m w ɚ",
+        "h əʊ m w ɚ ɡ",
+        "oʊ m w ɜ k",
+        "h uː m w ɜ k",
+        "h u m w ɜː k",
+        "h u m w ɜ k",
+        "h ʉ m w ɜː k",
+        "h ʉ m w ɜ k",
+        "h ʊ m w ɜ k",
+        "h ʊː m w ɜː k",
+        "h ʊː m w ɜ k",
+        "h ʌ m w ɜ k",
+        "h ɔː m w ɜ k",
+        "h ɔ m w ɜː k",
+        "h ɔ m w ɜ k",
+        "h oʊ w ɜ k",
+        "h oʊ m ɜ k",
+        "h oʊ m w ɑ k",
+        "h oʊ m w ɔ k",
+        "h oʊ m w ɛː k",
+        "h oʊ m w ɜ",
+        "h oʊ m w ɜ ɡ",
+        "h u m w ɚ k",
+        "h ʉ m w ɚ k",
+        "h ʊː m w ɚ k",
+        "h ɔ m w ɚ k",
+        "əʊ m w ɜ k",
+        "h əʊ w ɜ k",
+        "h əʊ m ɜ k",
+        "h əʊ m w ɑ k",
+        "h əʊ m w ɔ k",
+        "h əʊ m w ɛː k",
+        "h əʊ m w ɜ",
+        "h əʊ m w ɜ ɡ"
+      ],
+      "expected_basis": {
+        "h oʊ m w ɜː k": "word list [ 'həumwə:k ]",
+        "h oʊ m w ɚ k": "word list [ 'həumwə:k ]",
+        "h əʊ m w ɜː k": "word list [ 'həumwə:k ]",
+        "h əʊ m w ɚ k": "word list [ 'həumwə:k ]"
+      },
+      "expected_stress": {
+        "h oʊ m w ɜː k": [
+          1
+        ],
+        "h oʊ m w ɚ k": [
+          1
+        ],
+        "h əʊ m w ɜː k": [
+          1
+        ],
+        "h əʊ m w ɚ k": [
+          1
+        ]
+      }
+    },
+    "listen": {
+      "expected": [
+        "l ɪ s ə n"
+      ],
+      "confusable": [
+        "ɪ s ə n",
+        "l iː s ə n",
+        "l eɪ s ə n",
+        "l ɛ s ə n",
+        "l ɪ ə n",
+        "l ɪ s ɔ n",
+        "l ɪ s ɔː n",
+        "l ɪ s ɑ n",
+        "l ɪ s æ n",
+        "l ɪ s oʊ n",
+        "l ɪ s ə",
+        "l ɪ s ə ŋ",
+        "n ɪ s ə n",
+        "l i s ə n",
+        "ɪː s ə n",
+        "l ɛː s ə n",
+        "l ɪː ə n",
+        "l ɪː s ɔː n",
+        "l ɪː s ɔ n",
+        "l ɪ s ɑː n",
+        "l ɪː s ɑː n",
+        "l ɪː s ɑ n",
+        "l ɪ s æː n",
+        "l ɪː s æ n",
+        "l ɪː s æː n",
+        "l ɪː s oʊ n",
+        "l ɪː s ə",
+        "l ɪː s ə ŋ",
+        "n ɪː s ə n"
+      ],
+      "expected_basis": {
+        "l ɪ s ə n": "word list [ 'lisən ]"
+      },
+      "expected_stress": {
+        "l ɪ s ə n": [
+          1
+        ]
+      }
+    },
+    "dish": {
+      "expected": [
+        "d ɪ ʃ"
+      ],
+      "confusable": [
+        "ɪ ʃ",
+        "d iː ʃ",
+        "d eɪ ʃ",
+        "d ɛ ʃ",
+        "d ɪ",
+        "t ɪ ʃ",
+        "d i ʃ",
+        "t i ʃ",
+        "ɪː ʃ",
+        "d ɛː ʃ",
+        "d ɪː",
+        "t ɪː ʃ",
+        "t iː ʃ"
+      ],
+      "expected_basis": {
+        "d ɪ ʃ": "word list [ diʃ ]"
+      },
+      "expected_stress": {
+        "d ɪ ʃ": [
+          1
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {},
+    "target_sources": {
+      "homework": "word list: [ 'həumwə:k ]",
+      "listen": "word list: [ 'lisən ]",
+      "dish": "word list: [ diʃ ]"
+    }
+  }
+}

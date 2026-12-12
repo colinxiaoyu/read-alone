@@ -1,0 +1,207 @@
+{
+  "book": 1,
+  "lesson": 11,
+  "review_rules": 2,
+  "title": "Is this your shirt?",
+  "seed_base": 101100,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {},
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-11/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-11/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "whose": {
+      "expected": [
+        "h uː z"
+      ],
+      "confusable": [
+        "uː z",
+        "h ʊ z",
+        "h oʊ z",
+        "h ʌ z",
+        "h iː z",
+        "h uː",
+        "h uː s",
+        "h i z",
+        "u z",
+        "ʉ z",
+        "h ʊː z",
+        "h u",
+        "h ʉ",
+        "h u s",
+        "h ʉ s",
+        "h ə z"
+      ],
+      "expected_basis": {
+        "h uː z": "word list [ hu:z ]"
+      },
+      "expected_stress": {
+        "h uː z": [
+          1
+        ]
+      }
+    },
+    "blue": {
+      "expected": [
+        "b l uː"
+      ],
+      "confusable": [
+        "l uː",
+        "b uː",
+        "b l ʊ",
+        "b l oʊ",
+        "b l ʌ",
+        "b l iː",
+        "b l",
+        "p l uː",
+        "b l i",
+        "l u",
+        "l ʉ",
+        "b u",
+        "b ʉ",
+        "b l ʊː",
+        "p l u",
+        "p l ʉ"
+      ],
+      "expected_basis": {
+        "b l uː": "word list [ blu: ]"
+      },
+      "expected_stress": {
+        "b l uː": [
+          2
+        ]
+      }
+    },
+    "perhaps": {
+      "expected": [
+        "p ə h æ p s"
+      ],
+      "confusable": [
+        "ə h æ p s",
+        "p ɔ h æ p s",
+        "p ɔː h æ p s",
+        "p ɑ h æ p s",
+        "p æ h æ p s",
+        "p oʊ h æ p s",
+        "p ə æ p s",
+        "p ə h ɛ p s",
+        "p ə h ʌ p s",
+        "p ə h ɑː p s",
+        "p ə h ə p s",
+        "p ə h æ s",
+        "p ə h æ p",
+        "p ə h æ p z",
+        "b ə h æ p s",
+        "ə h æː p s",
+        "p ɔː h æː p s",
+        "p ɔ h æː p s",
+        "p ɑː h æ p s",
+        "p ɑː h æː p s",
+        "p ɑ h æː p s",
+        "p æ h æː p s",
+        "p æː h æ p s",
+        "p æː h æː p s",
+        "p oʊ h æː p s",
+        "p ə æː p s",
+        "p ə h ɛː p s",
+        "p ə h ɑ p s",
+        "p ə h æː s",
+        "p ə h æː p",
+        "p ə h æː p z",
+        "b ə h æː p s"
+      ],
+      "expected_basis": {
+        "p ə h æ p s": "word list [ pə'hæps ]"
+      },
+      "expected_stress": {
+        "p ə h æ p s": [
+          3
+        ]
+      }
+    },
+    "white": {
+      "expected": [
+        "w aɪ t"
+      ],
+      "confusable": [
+        "aɪ t",
+        "w eɪ t",
+        "w ɔɪ t",
+        "w ɑː t",
+        "w aɪ",
+        "w aɪ d",
+        "v aɪ t",
+        "w ɑ t"
+      ],
+      "expected_basis": {
+        "w aɪ t": "word list [ wait ]"
+      },
+      "expected_stress": {
+        "w aɪ t": [
+          1
+        ]
+      }
+    },
+    "catch": {
+      "expected": [
+        "k æ tʃ"
+      ],
+      "confusable": [
+        "æ tʃ",
+        "k ɛ tʃ",
+        "k ʌ tʃ",
+        "k ɑː tʃ",
+        "k ə tʃ",
+        "k æ",
+        "k æ ʃ",
+        "ɡ æ tʃ",
+        "æː tʃ",
+        "k ɛː tʃ",
+        "k ɑ tʃ",
+        "k æː",
+        "k æː ʃ",
+        "ɡ æː tʃ"
+      ],
+      "expected_basis": {
+        "k æ tʃ": "word list [ kætʃ ]"
+      },
+      "expected_stress": {
+        "k æ tʃ": [
+          1
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {
+    "whose": {
+      "homophones": [
+        "who's"
+      ],
+      "exact": true,
+      "ipa": {
+        "whose": {
+          "ipa": "hu:z",
+          "source": "words/nce_words.json book 1 lesson 11; Oxford Learner's Dictionaries https://www.oxfordlearnersdictionaries.com/definition/english/whose -> BrE /huːz/, NAmE /huːz/"
+        },
+        "who's": {
+          "ipa": "huːz",
+          "source": "Oxford Learner's Dictionaries https://www.oxfordlearnersdictionaries.com/definition/english/who-s -> BrE /huːz/, NAmE /huːz/"
+        }
+      }
+    }
+  },
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {},
+    "target_sources": {
+      "whose": "word list: [ hu:z ]",
+      "blue": "word list: [ blu: ]",
+      "perhaps": "word list: [ pə'hæps ]",
+      "white": "word list: [ wait ]",
+      "catch": "word list: [ kætʃ ]"
+    }
+  }
+}

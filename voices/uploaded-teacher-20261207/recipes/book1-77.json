@@ -1,0 +1,158 @@
+{
+  "book": 1,
+  "lesson": 77,
+  "review_rules": 2,
+  "title": "Terrible toothache",
+  "seed_base": 107700,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {},
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-77/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-77/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "appointment": {
+      "expected": [
+        "ə p ɔɪ n t m ə n t"
+      ],
+      "confusable": [
+        "ɔ p ɔɪ n t m ə n t",
+        "ɔː p ɔɪ n t m ə n t",
+        "ɑ p ɔɪ n t m ə n t",
+        "æ p ɔɪ n t m ə n t",
+        "oʊ p ɔɪ n t m ə n t",
+        "ə ɔɪ n t m ə n t",
+        "ə p oʊ n t m ə n t",
+        "ə p aɪ n t m ə n t",
+        "ə p ɔː n t m ə n t",
+        "ə p ɔɪ t m ə n t",
+        "ə p ɔɪ n m ə n t",
+        "ə p ɔɪ n t ə n t",
+        "ə p ɔɪ n t m ɔ n t",
+        "ə p ɔɪ n t m ɔː n t",
+        "ə p ɔɪ n t m ɑ n t",
+        "ə p ɔɪ n t m æ n t",
+        "ə p ɔɪ n t m oʊ n t",
+        "ə p ɔɪ n t m ə t",
+        "ə p ɔɪ n t m ə n",
+        "eɪ p ɔɪ n t m ə n t",
+        "p ɔɪ n t m ə n t",
+        "ə p ɔɪ n t m ə n d",
+        "ɑː p ɔɪ n t m ə n t",
+        "æː p ɔɪ n t m ə n t",
+        "ə p ɔ n t m ə n t",
+        "ə p ɔɪ n t m ɑː n t",
+        "ə p ɔɪ n t m æː n t"
+      ],
+      "expected_basis": {
+        "ə p ɔɪ n t m ə n t": "word list [ ə'pɔintmənt ]"
+      },
+      "expected_stress": {
+        "ə p ɔɪ n t m ə n t": [
+          2
+        ]
+      }
+    },
+    "urgent": {
+      "expected": [
+        "ɜː dʒ ə n t",
+        "ɚ dʒ ə n t"
+      ],
+      "confusable": [
+        "ɑː dʒ ə n t",
+        "ɔː dʒ ə n t",
+        "ɛ dʒ ə n t",
+        "ɜː ə n t",
+        "ɜː dʒ ɔ n t",
+        "ɜː dʒ ɔː n t",
+        "ɜː dʒ ɑ n t",
+        "ɜː dʒ æ n t",
+        "ɜː dʒ oʊ n t",
+        "ɜː dʒ ə t",
+        "ɜː dʒ ə n",
+        "ə dʒ ə n t",
+        "dʒ ə n t",
+        "ɜː dʒ ə n d",
+        "ɚ ə n t",
+        "ɚ dʒ ɔ n t",
+        "ɚ dʒ ɔː n t",
+        "ɚ dʒ ɑ n t",
+        "ɚ dʒ æ n t",
+        "ɚ dʒ oʊ n t",
+        "ɚ dʒ ə t",
+        "ɚ dʒ ə n",
+        "ɚ dʒ ə n d",
+        "ɑ dʒ ə n t",
+        "ɔ dʒ ə n t",
+        "ɛː dʒ ə n t",
+        "ɜ ə n t",
+        "ɜ dʒ ɔː n t",
+        "ɜ dʒ ɔ n t",
+        "ɜː dʒ ɑː n t",
+        "ɜ dʒ ɑː n t",
+        "ɜ dʒ ɑ n t",
+        "ɜː dʒ æː n t",
+        "ɜ dʒ æ n t",
+        "ɜ dʒ æː n t",
+        "ɜ dʒ oʊ n t",
+        "ɜ dʒ ə t",
+        "ɜ dʒ ə n",
+        "ɜ dʒ ə n d",
+        "ɚ dʒ ɑː n t",
+        "ɚ dʒ æː n t"
+      ],
+      "expected_basis": {
+        "ɜː dʒ ə n t": "word list [ 'ə:dʒənt ]",
+        "ɚ dʒ ə n t": "word list [ 'ə:dʒənt ]"
+      },
+      "expected_stress": {
+        "ɜː dʒ ə n t": [
+          0
+        ],
+        "ɚ dʒ ə n t": [
+          0
+        ]
+      }
+    },
+    "till": {
+      "expected": [
+        "t ɪ l"
+      ],
+      "confusable": [
+        "ɪ l",
+        "t iː l",
+        "t eɪ l",
+        "t ɛ l",
+        "t ɪ",
+        "t ɪ n",
+        "d ɪ l",
+        "t i l",
+        "ɪː l",
+        "t ɛː l",
+        "t ɪː",
+        "t ɪː n",
+        "d ɪː l"
+      ],
+      "expected_basis": {
+        "t ɪ l": "word list [ til ]"
+      },
+      "expected_stress": {
+        "t ɪ l": [
+          1
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {},
+    "target_sources": {
+      "appointment": "word list: [ ə'pɔintmənt ]",
+      "urgent": "word list: [ 'ə:dʒənt ]",
+      "till": "word list: [ til ]"
+    }
+  }
+}

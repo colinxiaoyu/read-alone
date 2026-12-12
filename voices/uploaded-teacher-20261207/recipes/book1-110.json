@@ -1,0 +1,212 @@
+{
+  "book": 1,
+  "lesson": 110,
+  "review_rules": 2,
+  "title": "How do they compare?",
+  "seed_base": 111000,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {
+    "most": "形容词，最多的，是多的最高级。",
+    "least": "形容词，最小的，最少的，是少的最高级。",
+    "best": "形容词，最好的，是好的最高级。",
+    "worse": "形容词，更坏的，是坏的比较级。",
+    "worst": "形容词，最坏的，是坏的最高级。"
+  },
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-110/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-110/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "most": {
+      "expected": [
+        "m oʊ s t",
+        "m əʊ s t"
+      ],
+      "confusable": [
+        "oʊ s t",
+        "m uː s t",
+        "m ʊ s t",
+        "m ʌ s t",
+        "m ɔː s t",
+        "m oʊ t",
+        "m oʊ s",
+        "m oʊ s d",
+        "n oʊ s t",
+        "əʊ s t",
+        "m əʊ t",
+        "m əʊ s",
+        "m əʊ s d",
+        "n əʊ s t",
+        "m u s t",
+        "m ʉ s t",
+        "m ʊː s t",
+        "m ɔ s t"
+      ],
+      "expected_basis": {
+        "m oʊ s t": "word list [ məust ]",
+        "m əʊ s t": "word list [ məust ]"
+      },
+      "expected_stress": {
+        "m oʊ s t": [
+          1
+        ],
+        "m əʊ s t": [
+          1
+        ]
+      }
+    },
+    "least": {
+      "expected": [
+        "l iː s t"
+      ],
+      "confusable": [
+        "iː s t",
+        "l ɪ s t",
+        "l eɪ s t",
+        "l ɛ s t",
+        "l iː t",
+        "l iː s",
+        "l iː s d",
+        "n iː s t",
+        "i s t",
+        "l ɪː s t",
+        "l ɛː s t",
+        "l i t",
+        "l i s",
+        "l i s d",
+        "n i s t"
+      ],
+      "expected_basis": {
+        "l iː s t": "word list [ li:st ]"
+      },
+      "expected_stress": {
+        "l iː s t": [
+          1
+        ]
+      }
+    },
+    "best": {
+      "expected": [
+        "b ɛ s t"
+      ],
+      "confusable": [
+        "ɛ s t",
+        "b æ s t",
+        "b ɪ s t",
+        "b eɪ s t",
+        "b ɛ t",
+        "b ɛ s",
+        "b ɛ s d",
+        "p ɛ s t",
+        "ɛː s t",
+        "b æː s t",
+        "b ɪː s t",
+        "b ɛː t",
+        "b ɛː s",
+        "b ɛː s d",
+        "p ɛː s t"
+      ],
+      "expected_basis": {
+        "b ɛ s t": "word list [ best ]"
+      },
+      "expected_stress": {
+        "b ɛ s t": [
+          1
+        ]
+      }
+    },
+    "worse": {
+      "expected": [
+        "w ɜː s",
+        "w ɚ s"
+      ],
+      "confusable": [
+        "ɜː s",
+        "w ɑː s",
+        "w ɔː s",
+        "w ɛ s",
+        "w ɜː",
+        "w ɜː z",
+        "v ɜː s",
+        "ɚ s",
+        "w ɚ",
+        "w ɚ z",
+        "v ɚ s",
+        "ɜ s",
+        "w ɑ s",
+        "w ɔ s",
+        "w ɛː s",
+        "w ɜ",
+        "w ɜ z",
+        "v ɜ s"
+      ],
+      "expected_basis": {
+        "w ɜː s": "word list [ wə:s ]",
+        "w ɚ s": "word list [ wə:s ]"
+      },
+      "expected_stress": {
+        "w ɜː s": [
+          1
+        ],
+        "w ɚ s": [
+          1
+        ]
+      }
+    },
+    "worst": {
+      "expected": [
+        "w ɜː s t",
+        "w ɚ s t"
+      ],
+      "confusable": [
+        "ɜː s t",
+        "w ɑː s t",
+        "w ɔː s t",
+        "w ɛ s t",
+        "w ɜː t",
+        "w ɜː s",
+        "w ɜː s d",
+        "v ɜː s t",
+        "ɚ s t",
+        "w ɚ t",
+        "w ɚ s",
+        "w ɚ s d",
+        "v ɚ s t",
+        "ɜ s t",
+        "w ɑ s t",
+        "w ɔ s t",
+        "w ɛː s t",
+        "w ɜ t",
+        "w ɜ s",
+        "w ɜ s d",
+        "v ɜ s t"
+      ],
+      "expected_basis": {
+        "w ɜː s t": "word list [ wə:st ]",
+        "w ɚ s t": "word list [ wə:st ]"
+      },
+      "expected_stress": {
+        "w ɜː s t": [
+          1
+        ],
+        "w ɚ s t": [
+          1
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {},
+    "target_sources": {
+      "most": "word list: [ məust ]",
+      "least": "word list: [ li:st ]",
+      "best": "word list: [ best ]",
+      "worse": "word list: [ wə:s ]",
+      "worst": "word list: [ wə:st ]"
+    }
+  }
+}

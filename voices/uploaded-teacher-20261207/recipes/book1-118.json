@@ -1,0 +1,53 @@
+{
+  "book": 1,
+  "lesson": 118,
+  "review_rules": 2,
+  "title": "What were you doing?",
+  "seed_base": 111800,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {},
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-118/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-118/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "ring": {
+      "expected": [
+        "ɹ ɪ ŋ"
+      ],
+      "confusable": [
+        "ɪ ŋ",
+        "ɹ iː ŋ",
+        "ɹ eɪ ŋ",
+        "ɹ ɛ ŋ",
+        "ɹ ɪ",
+        "ɹ ɪ n",
+        "l ɪ ŋ",
+        "ɹ i ŋ",
+        "ɪː ŋ",
+        "ɹ ɛː ŋ",
+        "ɹ ɪː",
+        "ɹ ɪː n",
+        "l ɪː ŋ"
+      ],
+      "expected_basis": {
+        "ɹ ɪ ŋ": "word list [ riŋ ]"
+      },
+      "expected_stress": {
+        "ɹ ɪ ŋ": [
+          1
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {},
+    "target_sources": {
+      "ring": "word list: [ riŋ ]"
+    }
+  }
+}

@@ -1,0 +1,942 @@
+{
+  "book": 1,
+  "lesson": 1,
+  "review_rules": 2,
+  "title": "Excuse me!",
+  "seed_base": 10100,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {
+    "excuse": "Excuse.",
+    "me": "Me.",
+    "yes": "Yes.",
+    "is": "Is.",
+    "this": "This.",
+    "your": "Is this your handbag? Your.",
+    "handbag": "Handbag.",
+    "pardon": "Pardon.",
+    "it": "It.",
+    "thank you": "Thank you.",
+    "very much": "Very much."
+  },
+  "chinese_text": {
+    "me": "代词，我，用在动词或介词后面。",
+    "is": "动词，be动词现在时，第三人称单数。",
+    "your": "限定词，你的，你们的。",
+    "handbag": "名词，女用手提包。",
+    "thank you": "短语，感谢你，感谢你们。",
+    "very much": "短语，非常地。"
+  },
+  "trim_file": "voices/uploaded-teacher-20261207/trims/book1-1.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-1/raw",
+  "english_seeds": {
+    "excuse": 1001016600,
+    "me": 10102,
+    "yes": 10104,
+    "is": 91106,
+    "this": 70108,
+    "your": 70110,
+    "handbag": 10112,
+    "pardon": 10114,
+    "it": 71116,
+    "thank you": 1001107702,
+    "very much": 10120
+  },
+  "phoneme_targets": {
+    "excuse": {
+      "expected": [
+        "ɪ k s k j uː z",
+        "ə k s k j uː z"
+      ],
+      "confusable": [
+        "ɪ k s k j uː s",
+        "ɛ k s k j uː s",
+        "ɪ k s k uː s",
+        "ɛ k s k uː s",
+        "iː k s k j uː z",
+        "eɪ k s k j uː z",
+        "ɪ s k j uː z",
+        "ɪ k k j uː z",
+        "ɪ k s j uː z",
+        "ɪ k s k uː z",
+        "ɪ k s k i uː z",
+        "ɪ k s i uː z",
+        "ɪ k s k j ʊ z",
+        "ɪ k s k j oʊ z",
+        "ɪ k s k j ʌ z",
+        "ɪ k s k j iː z",
+        "ɪ k s k j uː",
+        "k s k j uː z",
+        "ɔ k s k j uː z",
+        "ɑ k s k j uː z",
+        "æ k s k j uː z",
+        "oʊ k s k j uː z",
+        "ə s k j uː z",
+        "ə k k j uː z",
+        "ə k s j uː z",
+        "ə k s k uː z",
+        "ə k s k i uː z",
+        "ə k s i uː z",
+        "ə k s k j ʊ z",
+        "ə k s k j oʊ z",
+        "ə k s k j ʌ z",
+        "ə k s k j iː z",
+        "ə k s k j uː",
+        "ə k s k j uː s",
+        "ɔː k s k j uː z",
+        "ɪ k s k j i z",
+        "ə k s k j i z",
+        "eɪ k s k uː z",
+        "eɪ k s k j i z",
+        "eɪ k s k j iː z",
+        "ɪ k s k i z",
+        "ɪ k s k iː z",
+        "ə k s k i z",
+        "ə k s k iː z",
+        "iː k s k j u z",
+        "iː k s k j ʉ z",
+        "i k s k j u z",
+        "i k s k j ʉ z",
+        "eɪ k s k j u z",
+        "eɪ k s k j ʉ z",
+        "ɪ s k j u z",
+        "ɪ s k j ʉ z",
+        "ɪː s k j uː z",
+        "ɪː s k j u z",
+        "ɪː s k j ʉ z",
+        "ɪ k k j u z",
+        "ɪ k k j ʉ z",
+        "ɪː k k j uː z",
+        "ɪː k k j u z",
+        "ɪː k k j ʉ z",
+        "ɪ k s j u z",
+        "ɪ k s j ʉ z",
+        "ɪː k s j uː z",
+        "ɪː k s j u z",
+        "ɪː k s j ʉ z",
+        "ɪ k s k u z",
+        "ɪ k s k ʉ z",
+        "ɪː k s k uː z",
+        "ɪː k s k u z",
+        "ɪː k s k ʉ z",
+        "ɪ k s k iː uː z",
+        "ɪ k s k iː u z",
+        "ɪ k s k iː ʉ z",
+        "ɪ k s k i u z",
+        "ɪ k s k i ʉ z",
+        "ɪː k s k iː uː z",
+        "ɪː k s k iː u z",
+        "ɪː k s k iː ʉ z",
+        "ɪː k s k i uː z",
+        "ɪː k s k i u z",
+        "ɪː k s k i ʉ z",
+        "ɪ k s iː uː z",
+        "ɪ k s iː u z",
+        "ɪ k s iː ʉ z",
+        "ɪ k s i u z",
+        "ɪ k s i ʉ z",
+        "ɪː k s iː uː z",
+        "ɪː k s iː u z",
+        "ɪː k s iː ʉ z",
+        "ɪː k s i uː z",
+        "ɪː k s i u z",
+        "ɪː k s i ʉ z",
+        "ɪ k s k j ʊː z",
+        "ɪː k s k j ʊ z",
+        "ɪː k s k j ʊː z",
+        "ɪː k s k j oʊ z",
+        "ɪː k s k j ʌ z",
+        "ɪː k s k j iː z",
+        "ɪː k s k j i z",
+        "ɪ k s k j u",
+        "ɪ k s k j ʉ",
+        "ɪː k s k j uː",
+        "ɪː k s k j u",
+        "ɪː k s k j ʉ",
+        "k s k j u z",
+        "k s k j ʉ z",
+        "ɪ k s k j u s",
+        "ɪ k s k j ʉ s",
+        "ɪː k s k j uː s",
+        "ɪː k s k j u s",
+        "ɪː k s k j ʉ s",
+        "ɔː k s k j u z",
+        "ɔː k s k j ʉ z",
+        "ɔ k s k j u z",
+        "ɔ k s k j ʉ z",
+        "ɑː k s k j uː z",
+        "ɑː k s k j u z",
+        "ɑː k s k j ʉ z",
+        "ɑ k s k j u z",
+        "ɑ k s k j ʉ z",
+        "æ k s k j u z",
+        "æ k s k j ʉ z",
+        "æː k s k j uː z",
+        "æː k s k j u z",
+        "æː k s k j ʉ z",
+        "oʊ k s k j u z",
+        "oʊ k s k j ʉ z",
+        "ə s k j u z",
+        "ə s k j ʉ z",
+        "ə k k j u z",
+        "ə k k j ʉ z",
+        "ə k s j u z",
+        "ə k s j ʉ z",
+        "ə k s k u z",
+        "ə k s k ʉ z",
+        "ə k s k iː uː z",
+        "ə k s k iː u z",
+        "ə k s k iː ʉ z",
+        "ə k s k i u z",
+        "ə k s k i ʉ z",
+        "ə k s iː uː z",
+        "ə k s iː u z",
+        "ə k s iː ʉ z",
+        "ə k s i u z",
+        "ə k s i ʉ z",
+        "ə k s k j ʊː z",
+        "ə k s k j u",
+        "ə k s k j ʉ",
+        "ə k s k j u s",
+        "ə k s k j ʉ s",
+        "eɪ k s k u z",
+        "eɪ k s k ʉ z",
+        "ɪː k s k iː z",
+        "ɪː k s k i z"
+      ],
+      "expected_basis": {
+        "ɪ k s k j uː z": "word list [ ik'skju:z ]",
+        "ə k s k j uː z": "word list [ ik'skju:z ]"
+      },
+      "expected_stress": {
+        "ɪ k s k j uː z": [
+          5
+        ],
+        "ə k s k j uː z": [
+          5
+        ]
+      }
+    },
+    "me": {
+      "expected": [
+        "m iː",
+        "m i",
+        "m ɪ"
+      ],
+      "confusable": [
+        "m eɪ",
+        "n iː",
+        "iː",
+        "m ɛ",
+        "m",
+        "i",
+        "n i",
+        "ɪ",
+        "n ɪ",
+        "m ɛː",
+        "ɪː",
+        "n ɪː"
+      ],
+      "expected_basis": {
+        "m iː": "word list [ mi:, mi ]",
+        "m i": "word list [ mi:, mi ]",
+        "m ɪ": "word list [ mi:, mi ]"
+      },
+      "expected_stress": {
+        "m iː": [
+          1
+        ],
+        "m i": [
+          1
+        ],
+        "m ɪ": [
+          1
+        ]
+      }
+    },
+    "yes": {
+      "expected": [
+        "j ɛ s"
+      ],
+      "confusable": [
+        "j æ s",
+        "j ɪ s",
+        "j ɛ z",
+        "ɛ s",
+        "i ɛ s",
+        "j eɪ s",
+        "j ɛ",
+        "ɛː s",
+        "iː ɛ s",
+        "iː ɛː s",
+        "i ɛː s",
+        "j æː s",
+        "j ɪː s",
+        "j ɛː",
+        "j ɛː z"
+      ],
+      "expected_basis": {
+        "j ɛ s": "word list [ jes ]"
+      },
+      "expected_stress": {
+        "j ɛ s": [
+          1
+        ]
+      }
+    },
+    "is": {
+      "expected": [
+        "ɪ z",
+        "ə z"
+      ],
+      "confusable": [
+        "ɪ s",
+        "iː z",
+        "eɪ z",
+        "ɛ z",
+        "ɪ",
+        "z",
+        "ʌ z",
+        "ɔ z",
+        "ɑ z",
+        "æ z",
+        "oʊ z",
+        "ə",
+        "ə s",
+        "ɔː z",
+        "i z",
+        "ɛː z",
+        "ɪː",
+        "ɪː s",
+        "ɑː z",
+        "æː z"
+      ],
+      "expected_basis": {
+        "ɪ z": "word list [ iz, s, z, əz ]",
+        "ə z": "word list [ iz, s, z, əz ]"
+      },
+      "expected_stress": {
+        "ɪ z": [
+          0
+        ],
+        "ə z": [
+          0
+        ]
+      }
+    },
+    "this": {
+      "expected": [
+        "ð ɪ s"
+      ],
+      "confusable": [
+        "d ɪ s",
+        "ð iː s",
+        "ð ɪ z",
+        "ɪ s",
+        "ð eɪ s",
+        "ð ɛ s",
+        "ð ɪ",
+        "ɪː s",
+        "ð i s",
+        "ð ɛː s",
+        "ð ɪː",
+        "ð ɪː z",
+        "d ɪː s"
+      ],
+      "expected_basis": {
+        "ð ɪ s": "word list [ ðis ]"
+      },
+      "expected_stress": {
+        "ð ɪ s": [
+          1
+        ]
+      }
+    },
+    "your": {
+      "expected": [
+        "j ɜː",
+        "j ɚ",
+        "j ɔː",
+        "j ɔːɹ",
+        "j ə ɹ",
+        "j ɚ ɹ",
+        "j ɔː ɹ",
+        "j ɔːɹ ɹ",
+        "j ʊɹ"
+      ],
+      "confusable": [
+        "j uː",
+        "j ɪɹ",
+        "j iə",
+        "j ɛɹ",
+        "j eə",
+        "j oʊ",
+        "ɜː",
+        "i ɜː",
+        "j ɑː",
+        "j ɛ",
+        "j",
+        "ɚ",
+        "i ɚ",
+        "ɔː",
+        "i ɔː",
+        "j ɔ",
+        "ɔːɹ",
+        "i ɔːɹ",
+        "ə ɹ",
+        "i ə ɹ",
+        "j ʌ ɹ",
+        "j ɔ ɹ",
+        "j ɑ ɹ",
+        "j æ ɹ",
+        "j oʊ ɹ",
+        "j ə",
+        "ɚ ɹ",
+        "i ɚ ɹ",
+        "j ɑː ɹ",
+        "j ɛ ɹ",
+        "ɔː ɹ",
+        "i ɔː ɹ",
+        "ɔːɹ ɹ",
+        "i ɔːɹ ɹ",
+        "ʊɹ",
+        "i ʊɹ",
+        "ɜ",
+        "iː ɜː",
+        "iː ɜ",
+        "i ɜ",
+        "j ɑ",
+        "j ɛː",
+        "iː ɚ",
+        "ɔ",
+        "iː ɔː",
+        "iː ɔ",
+        "i ɔ",
+        "iː ɔːɹ",
+        "iː ə ɹ",
+        "j æː ɹ",
+        "iː ɚ ɹ",
+        "j ɛː ɹ",
+        "ɔ ɹ",
+        "iː ɔː ɹ",
+        "iː ɔ ɹ",
+        "i ɔ ɹ",
+        "iː ɔːɹ ɹ",
+        "iː ʊɹ",
+        "j u",
+        "j ʉ"
+      ],
+      "expected_basis": {
+        "j ɜː": "word list [ jə:, jɔ:, jər, jɔ:r ]",
+        "j ɚ": "word list [ jə:, jɔ:, jər, jɔ:r ]",
+        "j ɔː": "word list [ jə:, jɔ:, jər, jɔ:r ]",
+        "j ɔːɹ": "word list [ jə:, jɔ:, jər, jɔ:r ]",
+        "j ə ɹ": "word list [ jə:, jɔ:, jər, jɔ:r ]",
+        "j ɚ ɹ": "word list [ jə:, jɔ:, jər, jɔ:r ]",
+        "j ɔː ɹ": "word list [ jə:, jɔ:, jər, jɔ:r ]",
+        "j ɔːɹ ɹ": "word list [ jə:, jɔ:, jər, jɔ:r ]",
+        "j ʊɹ": "Oxford Learner's Dictionaries NAmE /jʊr/ https://www.oxfordlearnersdictionaries.com/definition/english/your"
+      },
+      "expected_stress": {
+        "j ɜː": [
+          1
+        ],
+        "j ɚ": [
+          1
+        ],
+        "j ɔː": [
+          1
+        ],
+        "j ɔːɹ": [
+          1
+        ],
+        "j ə ɹ": [
+          1
+        ],
+        "j ɚ ɹ": [
+          1
+        ],
+        "j ɔː ɹ": [
+          1
+        ],
+        "j ɔːɹ ɹ": [
+          1
+        ],
+        "j ʊɹ": [
+          1
+        ]
+      }
+    },
+    "handbag": {
+      "expected": [
+        "h æ n d b æ ɡ"
+      ],
+      "confusable": [
+        "h æ n d b æ k",
+        "h ɛ n d b æ ɡ",
+        "h æ n d b ɛ ɡ",
+        "æ n d b æ ɡ",
+        "h ʌ n d b æ ɡ",
+        "h ɑː n d b æ ɡ",
+        "h ə n d b æ ɡ",
+        "h æ d b æ ɡ",
+        "h æ n b æ ɡ",
+        "h æ n d æ ɡ",
+        "h æ n d b ʌ ɡ",
+        "h æ n d b ɑː ɡ",
+        "h æ n d b ə ɡ",
+        "h æ n d b æ",
+        "æ n d b æː ɡ",
+        "æː n d b æ ɡ",
+        "æː n d b æː ɡ",
+        "h ɛ n d b æː ɡ",
+        "h ɛː n d b æ ɡ",
+        "h ɛː n d b æː ɡ",
+        "h ʌ n d b æː ɡ",
+        "h ɑː n d b æː ɡ",
+        "h ɑ n d b æ ɡ",
+        "h ɑ n d b æː ɡ",
+        "h ə n d b æː ɡ",
+        "h æ d b æː ɡ",
+        "h æː d b æ ɡ",
+        "h æː d b æː ɡ",
+        "h æ n b æː ɡ",
+        "h æː n b æ ɡ",
+        "h æː n b æː ɡ",
+        "h æ n d æː ɡ",
+        "h æː n d æ ɡ",
+        "h æː n d æː ɡ",
+        "h æ n d b ɛː ɡ",
+        "h æː n d b ɛ ɡ",
+        "h æː n d b ɛː ɡ",
+        "h æː n d b ʌ ɡ",
+        "h æ n d b ɑ ɡ",
+        "h æː n d b ɑː ɡ",
+        "h æː n d b ɑ ɡ",
+        "h æː n d b ə ɡ",
+        "h æ n d b æː",
+        "h æː n d b æ",
+        "h æː n d b æː",
+        "h æ n d b æː k",
+        "h æː n d b æ k",
+        "h æː n d b æː k"
+      ],
+      "expected_basis": {
+        "h æ n d b æ ɡ": "word list [ 'hændbæg ]"
+      },
+      "expected_stress": {
+        "h æ n d b æ ɡ": [
+          1
+        ]
+      }
+    },
+    "pardon": {
+      "expected": [
+        "p ɑː d ə n",
+        "p ɑːɹ d ə n",
+        "p ɑː d n",
+        "p ɑːɹ d n"
+      ],
+      "confusable": [
+        "p ɑː t ə n",
+        "b ɑː d ə n",
+        "p ɔː d ə n",
+        "ɑː d ə n",
+        "p ʌ d ə n",
+        "p æ d ə n",
+        "p ɑː ə n",
+        "p ɑː d ɔ n",
+        "p ɑː d ɑ n",
+        "p ɑː d æ n",
+        "p ɑː d oʊ n",
+        "p ɑː d ə",
+        "p ɑː d ə ŋ",
+        "ɑːɹ d ə n",
+        "p ɑːɹ ə n",
+        "p ɑːɹ d ɔ n",
+        "p ɑːɹ d ɑ n",
+        "p ɑːɹ d æ n",
+        "p ɑːɹ d oʊ n",
+        "p ɑːɹ d ə",
+        "p ɑːɹ d ə ŋ",
+        "b ɑːɹ d ə n",
+        "ɑː d n",
+        "p ʌ d n",
+        "p æ d n",
+        "p ɔː d n",
+        "p ɑː n",
+        "p ɑː d",
+        "p ɑː d ŋ",
+        "b ɑː d n",
+        "ɑːɹ d n",
+        "p ɑːɹ n",
+        "p ɑːɹ d",
+        "p ɑːɹ d ŋ",
+        "b ɑːɹ d n",
+        "p ɑː d ɔː n",
+        "p ɑːɹ d ɔː n",
+        "ɑ d ə n",
+        "p æː d ə n",
+        "p ɔ d ə n",
+        "p ɑ ə n",
+        "p ɑ d ɔː n",
+        "p ɑ d ɔ n",
+        "p ɑː d ɑː n",
+        "p ɑ d ɑː n",
+        "p ɑ d ɑ n",
+        "p ɑː d æː n",
+        "p ɑ d æ n",
+        "p ɑ d æː n",
+        "p ɑ d oʊ n",
+        "p ɑ d ə",
+        "p ɑ d ə ŋ",
+        "b ɑ d ə n",
+        "p ɑːɹ d ɑː n",
+        "p ɑːɹ d æː n",
+        "ɑ d n",
+        "p æː d n",
+        "p ɔ d n",
+        "p ɑ n",
+        "p ɑ d",
+        "p ɑ d ŋ",
+        "b ɑ d n"
+      ],
+      "expected_basis": {
+        "p ɑː d ə n": "word list [ 'pɑ:dən ]",
+        "p ɑːɹ d ə n": "word list [ 'pɑ:dən ]",
+        "p ɑː d n": "Oxford Learner's Dictionaries BrE /ˈpɑːdn/ https://www.oxfordlearnersdictionaries.com/definition/english/pardon_1",
+        "p ɑːɹ d n": "Oxford Learner's Dictionaries NAmE /ˈpɑːrdn/ https://www.oxfordlearnersdictionaries.com/definition/english/pardon_1"
+      },
+      "expected_stress": {
+        "p ɑː d ə n": [
+          1
+        ],
+        "p ɑːɹ d ə n": [
+          1
+        ],
+        "p ɑː d n": [
+          1
+        ],
+        "p ɑːɹ d n": [
+          1
+        ]
+      }
+    },
+    "it": {
+      "expected": [
+        "ɪ t"
+      ],
+      "confusable": [
+        "iː t",
+        "ɪ d",
+        "ɛ t",
+        "eɪ t",
+        "ɪ",
+        "t",
+        "i t",
+        "ɛː t",
+        "ɪː",
+        "ɪː d"
+      ],
+      "expected_basis": {
+        "ɪ t": "word list [ it ]"
+      },
+      "expected_stress": {
+        "ɪ t": [
+          0
+        ]
+      }
+    },
+    "thank you": {
+      "expected": [
+        "θ æ ŋ k j uː"
+      ],
+      "confusable": [
+        "s æ ŋ k j uː",
+        "t æ ŋ k j uː",
+        "s eɪ ŋ k uː",
+        "t eɪ ŋ k uː",
+        "f æ ŋ k j uː",
+        "æ ŋ k j uː",
+        "θ ɛ ŋ k j uː",
+        "θ ʌ ŋ k j uː",
+        "θ ɑː ŋ k j uː",
+        "θ ə ŋ k j uː",
+        "θ æ k j uː",
+        "θ æ ŋ j uː",
+        "θ æ ŋ k uː",
+        "θ æ ŋ k i uː",
+        "θ æ ŋ i uː",
+        "θ æ ŋ k j ʊ",
+        "θ æ ŋ k j oʊ",
+        "θ æ ŋ k j ʌ",
+        "θ æ ŋ k j iː",
+        "θ æ ŋ k j",
+        "θ æ ŋ k j i",
+        "θ ɛ ŋ k uː",
+        "θ ɛ ŋ k j i",
+        "θ ɛ ŋ k j iː",
+        "θ æ ŋ k i",
+        "θ æ ŋ k iː",
+        "æ ŋ k j u",
+        "æ ŋ k j ʉ",
+        "æː ŋ k j uː",
+        "æː ŋ k j u",
+        "æː ŋ k j ʉ",
+        "θ ɛ ŋ k j u",
+        "θ ɛ ŋ k j ʉ",
+        "θ ɛː ŋ k j uː",
+        "θ ɛː ŋ k j u",
+        "θ ɛː ŋ k j ʉ",
+        "θ ʌ ŋ k j u",
+        "θ ʌ ŋ k j ʉ",
+        "θ ɑː ŋ k j u",
+        "θ ɑː ŋ k j ʉ",
+        "θ ɑ ŋ k j uː",
+        "θ ɑ ŋ k j u",
+        "θ ɑ ŋ k j ʉ",
+        "θ ə ŋ k j u",
+        "θ ə ŋ k j ʉ",
+        "θ æ k j u",
+        "θ æ k j ʉ",
+        "θ æː k j uː",
+        "θ æː k j u",
+        "θ æː k j ʉ",
+        "θ æ ŋ j u",
+        "θ æ ŋ j ʉ",
+        "θ æː ŋ j uː",
+        "θ æː ŋ j u",
+        "θ æː ŋ j ʉ",
+        "θ æ ŋ k u",
+        "θ æ ŋ k ʉ",
+        "θ æː ŋ k uː",
+        "θ æː ŋ k u",
+        "θ æː ŋ k ʉ",
+        "θ æ ŋ k iː uː",
+        "θ æ ŋ k iː u",
+        "θ æ ŋ k iː ʉ",
+        "θ æ ŋ k i u",
+        "θ æ ŋ k i ʉ",
+        "θ æː ŋ k iː uː",
+        "θ æː ŋ k iː u",
+        "θ æː ŋ k iː ʉ",
+        "θ æː ŋ k i uː",
+        "θ æː ŋ k i u",
+        "θ æː ŋ k i ʉ",
+        "θ æ ŋ iː uː",
+        "θ æ ŋ iː u",
+        "θ æ ŋ iː ʉ",
+        "θ æ ŋ i u",
+        "θ æ ŋ i ʉ",
+        "θ æː ŋ iː uː",
+        "θ æː ŋ iː u",
+        "θ æː ŋ iː ʉ",
+        "θ æː ŋ i uː",
+        "θ æː ŋ i u",
+        "θ æː ŋ i ʉ",
+        "θ æ ŋ k j ʊː",
+        "θ æː ŋ k j ʊ",
+        "θ æː ŋ k j ʊː",
+        "θ æː ŋ k j oʊ",
+        "θ æː ŋ k j ʌ",
+        "θ æː ŋ k j iː",
+        "θ æː ŋ k j i",
+        "θ æː ŋ k j",
+        "s æ ŋ k j u",
+        "s æ ŋ k j ʉ",
+        "s æː ŋ k j uː",
+        "s æː ŋ k j u",
+        "s æː ŋ k j ʉ",
+        "θ ɛ ŋ k u",
+        "θ ɛ ŋ k ʉ",
+        "θ ɛː ŋ k uː",
+        "θ ɛː ŋ k u",
+        "θ ɛː ŋ k ʉ",
+        "θ ɛː ŋ k j iː",
+        "θ ɛː ŋ k j i",
+        "θ æː ŋ k iː",
+        "θ æː ŋ k i"
+      ],
+      "expected_basis": {
+        "θ æ ŋ k j uː": "Oxford Learner's Dictionaries thank /θæŋk/ + you /juː/ https://www.oxfordlearnersdictionaries.com/definition/english/thank"
+      },
+      "expected_stress": {
+        "θ æ ŋ k j uː": [
+          1,
+          5
+        ]
+      }
+    },
+    "very much": {
+      "expected": [
+        "v ɛ ɹ i m ʌ tʃ"
+      ],
+      "confusable": [
+        "w ɛ ɹ i m ʌ tʃ",
+        "b ɛ ɹ i m ʌ tʃ",
+        "v ɛ ɹ i m ʌ ʃ",
+        "ɛ ɹ i m ʌ tʃ",
+        "v æ ɹ i m ʌ tʃ",
+        "v ɪ ɹ i m ʌ tʃ",
+        "v eɪ ɹ i m ʌ tʃ",
+        "v ɛ i m ʌ tʃ",
+        "v ɛ ɹ eɪ m ʌ tʃ",
+        "v ɛ ɹ i ʌ tʃ",
+        "v ɛ ɹ i m ʊ tʃ",
+        "v ɛ ɹ i m oʊ tʃ",
+        "v ɛ ɹ i m ɑː tʃ",
+        "v ɛ ɹ i m æ tʃ",
+        "v ɛ ɹ i m ə tʃ",
+        "v ɛ ɹ i m ʌ",
+        "ɛ ɹ iː m ʌ tʃ",
+        "ɛː ɹ iː m ʌ tʃ",
+        "ɛː ɹ i m ʌ tʃ",
+        "v æ ɹ iː m ʌ tʃ",
+        "v æː ɹ iː m ʌ tʃ",
+        "v æː ɹ i m ʌ tʃ",
+        "v ɪ ɹ iː m ʌ tʃ",
+        "v ɪː ɹ iː m ʌ tʃ",
+        "v ɪː ɹ i m ʌ tʃ",
+        "v eɪ ɹ iː m ʌ tʃ",
+        "v ɛ iː m ʌ tʃ",
+        "v ɛː iː m ʌ tʃ",
+        "v ɛː i m ʌ tʃ",
+        "v ɛː ɹ eɪ m ʌ tʃ",
+        "v ɛ ɹ iː ʌ tʃ",
+        "v ɛː ɹ iː ʌ tʃ",
+        "v ɛː ɹ i ʌ tʃ",
+        "v ɛ ɹ iː m ʊ tʃ",
+        "v ɛ ɹ iː m ʊː tʃ",
+        "v ɛ ɹ i m ʊː tʃ",
+        "v ɛː ɹ iː m ʊ tʃ",
+        "v ɛː ɹ iː m ʊː tʃ",
+        "v ɛː ɹ i m ʊ tʃ",
+        "v ɛː ɹ i m ʊː tʃ",
+        "v ɛ ɹ iː m oʊ tʃ",
+        "v ɛː ɹ iː m oʊ tʃ",
+        "v ɛː ɹ i m oʊ tʃ",
+        "v ɛ ɹ iː m ɑː tʃ",
+        "v ɛ ɹ iː m ɑ tʃ",
+        "v ɛ ɹ i m ɑ tʃ",
+        "v ɛː ɹ iː m ɑː tʃ",
+        "v ɛː ɹ iː m ɑ tʃ",
+        "v ɛː ɹ i m ɑː tʃ",
+        "v ɛː ɹ i m ɑ tʃ",
+        "v ɛ ɹ iː m æ tʃ",
+        "v ɛ ɹ iː m æː tʃ",
+        "v ɛ ɹ i m æː tʃ",
+        "v ɛː ɹ iː m æ tʃ",
+        "v ɛː ɹ iː m æː tʃ",
+        "v ɛː ɹ i m æ tʃ",
+        "v ɛː ɹ i m æː tʃ",
+        "v ɛ ɹ iː m ə tʃ",
+        "v ɛː ɹ iː m ə tʃ",
+        "v ɛː ɹ i m ə tʃ",
+        "v ɛ ɹ iː m ʌ",
+        "v ɛː ɹ iː m ʌ",
+        "v ɛː ɹ i m ʌ",
+        "v ɛ ɹ iː m ʌ ʃ",
+        "v ɛː ɹ iː m ʌ ʃ",
+        "v ɛː ɹ i m ʌ ʃ",
+        "w ɛ ɹ iː m ʌ tʃ",
+        "w ɛː ɹ iː m ʌ tʃ",
+        "w ɛː ɹ i m ʌ tʃ"
+      ],
+      "expected_basis": {
+        "v ɛ ɹ i m ʌ tʃ": "Oxford Learner's Dictionaries very /ˈveri/ + much /mʌtʃ/ https://www.oxfordlearnersdictionaries.com/definition/english/very_1"
+      },
+      "expected_stress": {
+        "v ɛ ɹ i m ʌ tʃ": [
+          1,
+          5
+        ]
+      }
+    }
+  },
+  "asr_homophones": {
+    "your": {
+      "homophones": [
+        "you're"
+      ]
+    }
+  },
+  "vowel_rules": {
+    "your": {
+      "kind": "rhotic_offglide",
+      "sequence": "j ɔːɹ",
+      "vowel": "ɔːɹ",
+      "replaces_confusable": [
+        "j oʊ"
+      ],
+      "reference": {
+        "vowel": "oʊ",
+        "clips": [
+          {
+            "file": "voices/uploaded-teacher-20261207/calibration/audio/8dd2545907d3ac9b641e54e0ff685c04dad8d0c35c17d091ce3b807e340ed268.wav",
+            "sha256": "8dd2545907d3ac9b641e54e0ff685c04dad8d0c35c17d091ce3b807e340ed268",
+            "sequence": "k oʊ t",
+            "speed": 0.86,
+            "f1_drop_hz": 111.3,
+            "f2_drop_hz": 197.1,
+            "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+          },
+          {
+            "file": "voices/uploaded-teacher-20261207/calibration/audio/a305574bc53f4dcbaf7c3c33038e34a65b19420c861f027b733dbb08d366a5fa.wav",
+            "sha256": "a305574bc53f4dcbaf7c3c33038e34a65b19420c861f027b733dbb08d366a5fa",
+            "sequence": "k oʊ t",
+            "speed": 0.72,
+            "f1_drop_hz": 122.7,
+            "f2_drop_hz": 215.4,
+            "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+          },
+          {
+            "file": "voices/uploaded-teacher-20261207/calibration/audio/abdc53c286c061296fd9f2433e63e24ccd63c8941bb7174a860d717f2cae832c.wav",
+            "sha256": "abdc53c286c061296fd9f2433e63e24ccd63c8941bb7174a860d717f2cae832c",
+            "sequence": "s m oʊ k",
+            "speed": 0.86,
+            "f1_drop_hz": 52.1,
+            "f2_drop_hz": 211.4,
+            "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+          },
+          {
+            "file": "voices/uploaded-teacher-20261207/calibration/audio/7946173f7f746f9a0dbf296e8e2dd3295b97a96b12dfc6cca34f47793208678d.wav",
+            "sha256": "7946173f7f746f9a0dbf296e8e2dd3295b97a96b12dfc6cca34f47793208678d",
+            "sequence": "s m oʊ k",
+            "speed": 0.72,
+            "f1_drop_hz": 65.1,
+            "f2_drop_hz": 262.7,
+            "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+          },
+          {
+            "file": "voices/uploaded-teacher-20261207/calibration/audio/27d7145b12c5526ae924f47d19a879aa2e93db7c9ef00b534a578ecf31a4868b.wav",
+            "sha256": "27d7145b12c5526ae924f47d19a879aa2e93db7c9ef00b534a578ecf31a4868b",
+            "sequence": "k l oʊ s",
+            "speed": 0.86,
+            "f1_drop_hz": 130.7,
+            "f2_drop_hz": 102.9,
+            "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+          },
+          {
+            "file": "voices/uploaded-teacher-20261207/calibration/audio/480a2f9b059b13bd7407790ef3219ca27543710ef876b72d3a66cd200b8dfbaa.wav",
+            "sha256": "480a2f9b059b13bd7407790ef3219ca27543710ef876b72d3a66cd200b8dfbaa",
+            "sequence": "k l oʊ s",
+            "speed": 0.72,
+            "f1_drop_hz": 119.2,
+            "f2_drop_hz": 69.3,
+            "reference_set": "voices/uploaded-teacher-20261207/calibration/reference-set.json"
+          }
+        ],
+        "f1_drop_mean_hz": 100.2,
+        "f2_drop_mean_hz": 176.5
+      },
+      "min_f3_drop_hz": 400,
+      "max_drop_fraction_of_reference": 0.5,
+      "measure": "vowel voiced frames from the vowel's CTC onset to the clip end; drop = first-third median minus last-third median"
+    }
+  },
+  "chinese_trims": {
+    "pardon": [
+      0.22,
+      3.52
+    ]
+  }
+}

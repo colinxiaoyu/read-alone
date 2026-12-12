@@ -1,0 +1,236 @@
+{
+  "book": 1,
+  "lesson": 57,
+  "review_rules": 2,
+  "title": "An unusual day",
+  "seed_base": 105700,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {},
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-57/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-57/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "o'clock": {
+      "expected": [
+        "ə k l ɑː k",
+        "ə k l ɒ k",
+        "ə k l ɔ k",
+        "ə k l ɑ k"
+      ],
+      "confusable": [
+        "ɔ k l ɑː k",
+        "ɔː k l ɑː k",
+        "ɑ k l ɑː k",
+        "æ k l ɑː k",
+        "oʊ k l ɑː k",
+        "ə l ɑː k",
+        "ə k ɑː k",
+        "ə k l ʌ k",
+        "ə k l æ k",
+        "ə k l ɔː k",
+        "ə k l ɑː",
+        "eɪ k l ɑː k",
+        "k l ɑː k",
+        "ə k l ɑː ɡ",
+        "ɔ k l ɒ k",
+        "ɔː k l ɒ k",
+        "ɑ k l ɒ k",
+        "æ k l ɒ k",
+        "oʊ k l ɒ k",
+        "ə l ɒ k",
+        "ə k ɒ k",
+        "ə k l oʊ k",
+        "ə k l ɒ",
+        "eɪ k l ɒ k",
+        "k l ɒ k",
+        "ə k l ɒ ɡ",
+        "ɔ k l ɔ k",
+        "ɔː k l ɔ k",
+        "ɑ k l ɔ k",
+        "æ k l ɔ k",
+        "oʊ k l ɔ k",
+        "ə l ɔ k",
+        "ə k ɔ k",
+        "ə k l ɔ",
+        "eɪ k l ɔ k",
+        "k l ɔ k",
+        "ə k l ɔ ɡ",
+        "ɔ k l ɑ k",
+        "ɔː k l ɑ k",
+        "ɑ k l ɑ k",
+        "æ k l ɑ k",
+        "oʊ k l ɑ k",
+        "ə l ɑ k",
+        "ə k ɑ k",
+        "ə k l ɑ",
+        "eɪ k l ɑ k",
+        "k l ɑ k",
+        "ə k l ɑ ɡ",
+        "ɑː k l ɑː k",
+        "ɑː k l ɑ k",
+        "æː k l ɑː k",
+        "æː k l ɑ k",
+        "ə k l æː k",
+        "ɑː k l ɒ k",
+        "æː k l ɒ k",
+        "ɔː k l ɔː k",
+        "ɔ k l ɔː k",
+        "ɑː k l ɔː k",
+        "ɑː k l ɔ k",
+        "ɑ k l ɔː k",
+        "æ k l ɔː k",
+        "æː k l ɔː k",
+        "æː k l ɔ k",
+        "oʊ k l ɔː k",
+        "ə l ɔː k",
+        "ə k ɔː k",
+        "ə k l ɔː",
+        "eɪ k l ɔː k",
+        "k l ɔː k",
+        "ə k l ɔː ɡ"
+      ],
+      "expected_basis": {
+        "ə k l ɑː k": "word list [ ə'klɔk ]",
+        "ə k l ɒ k": "word list [ ə'klɔk ]",
+        "ə k l ɔ k": "word list [ ə'klɔk ]",
+        "ə k l ɑ k": "word list [ ə'klɔk ]"
+      },
+      "expected_stress": {
+        "ə k l ɑː k": [
+          3
+        ],
+        "ə k l ɒ k": [
+          3
+        ],
+        "ə k l ɔ k": [
+          3
+        ],
+        "ə k l ɑ k": [
+          3
+        ]
+      }
+    },
+    "shop": {
+      "expected": [
+        "ʃ ɑː p",
+        "ʃ ɒ p",
+        "ʃ ɔ p",
+        "ʃ ɑ p"
+      ],
+      "confusable": [
+        "ɑː p",
+        "ʃ ʌ p",
+        "ʃ æ p",
+        "ʃ ɔː p",
+        "ʃ ɑː",
+        "ʃ ɑː b",
+        "s ɑː p",
+        "ɒ p",
+        "ʃ oʊ p",
+        "ʃ ɒ",
+        "ʃ ɒ b",
+        "s ɒ p",
+        "ɔ p",
+        "ʃ ɔ",
+        "ʃ ɔ b",
+        "s ɔ p",
+        "ɑ p",
+        "ʃ ɑ",
+        "ʃ ɑ b",
+        "s ɑ p",
+        "ʃ æː p",
+        "ɔː p",
+        "ʃ ɔː",
+        "ʃ ɔː b",
+        "s ɔː p"
+      ],
+      "expected_basis": {
+        "ʃ ɑː p": "word list [ ʃɔp ]",
+        "ʃ ɒ p": "word list [ ʃɔp ]",
+        "ʃ ɔ p": "word list [ ʃɔp ]",
+        "ʃ ɑ p": "word list [ ʃɔp ]"
+      },
+      "expected_stress": {
+        "ʃ ɑː p": [
+          1
+        ],
+        "ʃ ɒ p": [
+          1
+        ],
+        "ʃ ɔ p": [
+          1
+        ],
+        "ʃ ɑ p": [
+          1
+        ]
+      }
+    },
+    "moment": {
+      "expected": [
+        "m oʊ m ə n t",
+        "m əʊ m ə n t"
+      ],
+      "confusable": [
+        "oʊ m ə n t",
+        "m uː m ə n t",
+        "m ʊ m ə n t",
+        "m ʌ m ə n t",
+        "m ɔː m ə n t",
+        "m oʊ ə n t",
+        "m oʊ m ɔ n t",
+        "m oʊ m ɔː n t",
+        "m oʊ m ɑ n t",
+        "m oʊ m æ n t",
+        "m oʊ m oʊ n t",
+        "m oʊ m ə t",
+        "m oʊ m ə n",
+        "m oʊ m ə n d",
+        "n oʊ m ə n t",
+        "əʊ m ə n t",
+        "m əʊ ə n t",
+        "m əʊ m ɔ n t",
+        "m əʊ m ɔː n t",
+        "m əʊ m ɑ n t",
+        "m əʊ m æ n t",
+        "m əʊ m oʊ n t",
+        "m əʊ m ə t",
+        "m əʊ m ə n",
+        "m əʊ m ə n d",
+        "n əʊ m ə n t",
+        "m u m ə n t",
+        "m ʉ m ə n t",
+        "m ʊː m ə n t",
+        "m ɔ m ə n t",
+        "m oʊ m ɑː n t",
+        "m oʊ m æː n t",
+        "m əʊ m ɑː n t",
+        "m əʊ m æː n t"
+      ],
+      "expected_basis": {
+        "m oʊ m ə n t": "word list [ 'məumənt ]",
+        "m əʊ m ə n t": "word list [ 'məumənt ]"
+      },
+      "expected_stress": {
+        "m oʊ m ə n t": [
+          1
+        ],
+        "m əʊ m ə n t": [
+          1
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {},
+    "target_sources": {
+      "o'clock": "word list: [ ə'klɔk ]",
+      "shop": "word list: [ ʃɔp ]",
+      "moment": "word list: [ 'məumənt ]"
+    }
+  }
+}

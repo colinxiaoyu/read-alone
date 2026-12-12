@@ -1,0 +1,463 @@
+{
+  "book": 1,
+  "lesson": 19,
+  "review_rules": 2,
+  "title": "Tired and thirsty",
+  "seed_base": 101900,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {
+    "sit down": "短语，坐下。",
+    "children": "名词，孩子们，是孩子的复数。"
+  },
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-19/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-19/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "matter": {
+      "expected": [
+        "m æ t ə",
+        "m æ t ɚ"
+      ],
+      "confusable": [
+        "æ t ə",
+        "m ɛ t ə",
+        "m ʌ t ə",
+        "m ɑː t ə",
+        "m ə t ə",
+        "m æ ə",
+        "m æ t ɔ",
+        "m æ t ɔː",
+        "m æ t ɑ",
+        "m æ t æ",
+        "m æ t oʊ",
+        "m æ t",
+        "n æ t ə",
+        "æ t ɚ",
+        "m ɛ t ɚ",
+        "m ʌ t ɚ",
+        "m ɑː t ɚ",
+        "m ə t ɚ",
+        "m æ ɚ",
+        "m æ t ɑː",
+        "n æ t ɚ",
+        "æː t ə",
+        "m ɛː t ə",
+        "m ɑ t ə",
+        "m æː ə",
+        "m æː t ɔː",
+        "m æː t ɔ",
+        "m æː t ɑː",
+        "m æː t ɑ",
+        "m æ t æː",
+        "m æː t æ",
+        "m æː t æː",
+        "m æː t oʊ",
+        "m æː t",
+        "n æː t ə",
+        "æː t ɚ",
+        "m ɛː t ɚ",
+        "m ɑ t ɚ",
+        "m æː ɚ",
+        "n æː t ɚ"
+      ],
+      "expected_basis": {
+        "m æ t ə": "word list [ 'mætə ]",
+        "m æ t ɚ": "word list [ 'mætə ]"
+      },
+      "expected_stress": {
+        "m æ t ə": [
+          1
+        ],
+        "m æ t ɚ": [
+          1
+        ]
+      }
+    },
+    "children": {
+      "expected": [
+        "tʃ ɪ l d ɹ ə n"
+      ],
+      "confusable": [
+        "ɪ l d ɹ ə n",
+        "tʃ iː l d ɹ ə n",
+        "tʃ eɪ l d ɹ ə n",
+        "tʃ ɛ l d ɹ ə n",
+        "tʃ ɪ d ɹ ə n",
+        "tʃ ɪ l ɹ ə n",
+        "tʃ ɪ l d ə n",
+        "tʃ ɪ l d ɹ ɔ n",
+        "tʃ ɪ l d ɹ ɔː n",
+        "tʃ ɪ l d ɹ ɑ n",
+        "tʃ ɪ l d ɹ æ n",
+        "tʃ ɪ l d ɹ oʊ n",
+        "tʃ ɪ l d ɹ ə",
+        "tʃ ɪ l d ɹ ə ŋ",
+        "ʃ ɪ l d ɹ ə n",
+        "tʃ i l d ɹ ə n",
+        "ɪː l d ɹ ə n",
+        "tʃ ɛː l d ɹ ə n",
+        "tʃ ɪː d ɹ ə n",
+        "tʃ ɪː l ɹ ə n",
+        "tʃ ɪː l d ə n",
+        "tʃ ɪː l d ɹ ɔː n",
+        "tʃ ɪː l d ɹ ɔ n",
+        "tʃ ɪ l d ɹ ɑː n",
+        "tʃ ɪː l d ɹ ɑː n",
+        "tʃ ɪː l d ɹ ɑ n",
+        "tʃ ɪ l d ɹ æː n",
+        "tʃ ɪː l d ɹ æ n",
+        "tʃ ɪː l d ɹ æː n",
+        "tʃ ɪː l d ɹ oʊ n",
+        "tʃ ɪː l d ɹ ə",
+        "tʃ ɪː l d ɹ ə ŋ",
+        "ʃ ɪː l d ɹ ə n"
+      ],
+      "expected_basis": {
+        "tʃ ɪ l d ɹ ə n": "word list [ 'tʃildrən ]"
+      },
+      "expected_stress": {
+        "tʃ ɪ l d ɹ ə n": [
+          1
+        ]
+      }
+    },
+    "tired": {
+      "expected": [
+        "t aɪ ə d"
+      ],
+      "confusable": [
+        "aɪ ə d",
+        "t eɪ ə d",
+        "t ɔɪ ə d",
+        "t ɑː ə d",
+        "t aɪ ɔ d",
+        "t aɪ ɔː d",
+        "t aɪ ɑ d",
+        "t aɪ æ d",
+        "t aɪ oʊ d",
+        "t aɪ ə",
+        "t aɪ ə t",
+        "d aɪ ə d",
+        "t ɑ ə d",
+        "t aɪ ɑː d",
+        "t aɪ æː d"
+      ],
+      "expected_basis": {
+        "t aɪ ə d": "word list [ 'taiəd ]"
+      },
+      "expected_stress": {
+        "t aɪ ə d": [
+          1
+        ]
+      }
+    },
+    "boy": {
+      "expected": [
+        "b ɔɪ"
+      ],
+      "confusable": [
+        "ɔɪ",
+        "b oʊ",
+        "b aɪ",
+        "b ɔː",
+        "b",
+        "p ɔɪ",
+        "b ɔ"
+      ],
+      "expected_basis": {
+        "b ɔɪ": "word list [ bɔi ]"
+      },
+      "expected_stress": {
+        "b ɔɪ": [
+          1
+        ]
+      }
+    },
+    "thirsty": {
+      "expected": [
+        "θ ɜː s t i",
+        "θ ɜː s t ɪ",
+        "θ ɚ s t i",
+        "θ ɚ s t ɪ"
+      ],
+      "confusable": [
+        "ɜː s t i",
+        "θ ɑː s t i",
+        "θ ɔː s t i",
+        "θ ɛ s t i",
+        "θ ɜː t i",
+        "θ ɜː s i",
+        "θ ɜː s t eɪ",
+        "θ ɜː s t",
+        "s ɜː s t i",
+        "ɜː s t ɪ",
+        "θ ɑː s t ɪ",
+        "θ ɔː s t ɪ",
+        "θ ɛ s t ɪ",
+        "θ ɜː t ɪ",
+        "θ ɜː s ɪ",
+        "θ ɜː s t iː",
+        "s ɜː s t ɪ",
+        "ɚ s t i",
+        "θ ɚ t i",
+        "θ ɚ s i",
+        "θ ɚ s t eɪ",
+        "θ ɚ s t",
+        "s ɚ s t i",
+        "ɚ s t ɪ",
+        "θ ɚ t ɪ",
+        "θ ɚ s ɪ",
+        "θ ɚ s t iː",
+        "s ɚ s t ɪ",
+        "ɜː s t iː",
+        "ɜ s t iː",
+        "ɜ s t i",
+        "θ ɑː s t iː",
+        "θ ɑ s t iː",
+        "θ ɑ s t i",
+        "θ ɔː s t iː",
+        "θ ɔ s t iː",
+        "θ ɔ s t i",
+        "θ ɛ s t iː",
+        "θ ɛː s t iː",
+        "θ ɛː s t i",
+        "θ ɜː t iː",
+        "θ ɜ t iː",
+        "θ ɜ t i",
+        "θ ɜː s iː",
+        "θ ɜ s iː",
+        "θ ɜ s i",
+        "θ ɜ s t eɪ",
+        "θ ɜ s t",
+        "s ɜː s t iː",
+        "s ɜ s t iː",
+        "s ɜ s t i",
+        "ɜː s t ɪː",
+        "ɜ s t ɪ",
+        "ɜ s t ɪː",
+        "θ ɑː s t ɪː",
+        "θ ɑ s t ɪ",
+        "θ ɑ s t ɪː",
+        "θ ɔː s t ɪː",
+        "θ ɔ s t ɪ",
+        "θ ɔ s t ɪː",
+        "θ ɛ s t ɪː",
+        "θ ɛː s t ɪ",
+        "θ ɛː s t ɪː",
+        "θ ɜː t ɪː",
+        "θ ɜ t ɪ",
+        "θ ɜ t ɪː",
+        "θ ɜː s ɪː",
+        "θ ɜ s ɪ",
+        "θ ɜ s ɪː",
+        "s ɜː s t ɪː",
+        "s ɜ s t ɪ",
+        "s ɜ s t ɪː",
+        "ɚ s t iː",
+        "θ ɚ t iː",
+        "θ ɚ s iː",
+        "s ɚ s t iː",
+        "ɚ s t ɪː",
+        "θ ɚ t ɪː",
+        "θ ɚ s ɪː",
+        "s ɚ s t ɪː"
+      ],
+      "expected_basis": {
+        "θ ɜː s t i": "word list [ 'θə:sti ]",
+        "θ ɜː s t ɪ": "word list [ 'θə:sti ]",
+        "θ ɚ s t i": "word list [ 'θə:sti ]",
+        "θ ɚ s t ɪ": "word list [ 'θə:sti ]"
+      },
+      "expected_stress": {
+        "θ ɜː s t i": [
+          1
+        ],
+        "θ ɜː s t ɪ": [
+          1
+        ],
+        "θ ɚ s t i": [
+          1
+        ],
+        "θ ɚ s t ɪ": [
+          1
+        ]
+      }
+    },
+    "mum": {
+      "expected": [
+        "m ʌ m"
+      ],
+      "confusable": [
+        "ʌ m",
+        "m ʊ m",
+        "m oʊ m",
+        "m ɑː m",
+        "m æ m",
+        "m ə m",
+        "m ʌ",
+        "m ʌ n",
+        "n ʌ m",
+        "m ʊː m",
+        "m ɑ m",
+        "m æː m"
+      ],
+      "expected_basis": {
+        "m ʌ m": "word list [ 'mʌm ]"
+      },
+      "expected_stress": {
+        "m ʌ m": [
+          1
+        ]
+      }
+    },
+    "sit down": {
+      "expected": [
+        "s ɪ t d aʊ n",
+        "s ə t d aʊ n"
+      ],
+      "confusable": [
+        "ɪ t d aʊ n",
+        "s iː t d aʊ n",
+        "s eɪ t d aʊ n",
+        "s ɪ d aʊ n",
+        "s ɪ t aʊ n",
+        "s ɪ t d oʊ n",
+        "s ɪ t d ɔː n",
+        "s ɪ t d ɑː n",
+        "s ɪ t d aʊ",
+        "s ɪ t d aʊ ŋ",
+        "ʃ ɪ t d aʊ n",
+        "ə t d aʊ n",
+        "s ɔ t d aʊ n",
+        "s ɔː t d aʊ n",
+        "s ɑ t d aʊ n",
+        "s æ t d aʊ n",
+        "s oʊ t d aʊ n",
+        "s ə d aʊ n",
+        "s ə t aʊ n",
+        "s ə t d oʊ n",
+        "s ə t d ɔː n",
+        "s ə t d ɑː n",
+        "s ə t d aʊ",
+        "s ə t d aʊ ŋ",
+        "ʃ ə t d aʊ n",
+        "ɪː t d aʊ n",
+        "s ɪː d aʊ n",
+        "s ɪː t aʊ n",
+        "s ɪː t d oʊ n",
+        "s ɪ t d ɔ n",
+        "s ɪː t d ɔː n",
+        "s ɪː t d ɔ n",
+        "s ɪ t d ɑ n",
+        "s ɪː t d ɑː n",
+        "s ɪː t d ɑ n",
+        "s ɪː t d aʊ",
+        "s ɪː t d aʊ ŋ",
+        "ʃ ɪː t d aʊ n",
+        "s ɑː t d aʊ n",
+        "s æː t d aʊ n",
+        "s ə t d ɔ n",
+        "s ə t d ɑ n"
+      ],
+      "expected_basis": {
+        "s ɪ t d aʊ n": "word list [ ˌsit'daun ]",
+        "s ə t d aʊ n": "word list [ ˌsit'daun ]"
+      },
+      "expected_stress": {
+        "s ɪ t d aʊ n": [
+          4
+        ],
+        "s ə t d aʊ n": [
+          4
+        ]
+      }
+    },
+    "right": {
+      "expected": [
+        "ɹ aɪ t"
+      ],
+      "confusable": [
+        "aɪ t",
+        "ɹ eɪ t",
+        "ɹ ɔɪ t",
+        "ɹ ɑː t",
+        "ɹ aɪ",
+        "ɹ aɪ d",
+        "l aɪ t",
+        "ɹ ɑ t"
+      ],
+      "expected_basis": {
+        "ɹ aɪ t": "word list [ rait ]"
+      },
+      "expected_stress": {
+        "ɹ aɪ t": [
+          1
+        ]
+      }
+    },
+    "ice cream": {
+      "expected": [
+        "aɪ s k ɹ iː m"
+      ],
+      "confusable": [
+        "eɪ s k ɹ iː m",
+        "ɔɪ s k ɹ iː m",
+        "ɑː s k ɹ iː m",
+        "aɪ k ɹ iː m",
+        "aɪ s ɹ iː m",
+        "aɪ s k iː m",
+        "aɪ s k ɹ ɪ m",
+        "aɪ s k ɹ eɪ m",
+        "aɪ s k ɹ ɛ m",
+        "aɪ s k ɹ iː",
+        "ə s k ɹ iː m",
+        "s k ɹ iː m",
+        "aɪ s k ɹ iː n",
+        "eɪ s k ɹ i m",
+        "ɔɪ s k ɹ i m",
+        "ɑː s k ɹ i m",
+        "ɑ s k ɹ iː m",
+        "ɑ s k ɹ i m",
+        "aɪ k ɹ i m",
+        "aɪ s ɹ i m",
+        "aɪ s k i m",
+        "aɪ s k ɹ ɪː m",
+        "aɪ s k ɹ ɛː m",
+        "aɪ s k ɹ i",
+        "ə s k ɹ i m",
+        "s k ɹ i m",
+        "aɪ s k ɹ i n"
+      ],
+      "expected_basis": {
+        "aɪ s k ɹ iː m": "word list [ ˌais'kri:m ]"
+      },
+      "expected_stress": {
+        "aɪ s k ɹ iː m": [
+          4
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [
+      "sit down",
+      "children"
+    ],
+    "manual": {},
+    "target_sources": {
+      "matter": "word list: [ 'mætə ]",
+      "children": "word list: [ 'tʃildrən ]",
+      "tired": "word list: [ 'taiəd ]",
+      "boy": "word list: [ bɔi ]",
+      "thirsty": "word list: [ 'θə:sti ]",
+      "mum": "word list: [ 'mʌm ]",
+      "sit down": "word list: [ ˌsit'daun ]",
+      "right": "word list: [ rait ]",
+      "ice cream": "word list: [ ˌais'kri:m ]"
+    }
+  }
+}

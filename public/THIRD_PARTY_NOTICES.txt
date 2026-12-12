@@ -1,19 +1,10 @@
-Read Alone uses locally generated synthetic speech.
+Read Alone uses locally generated synthetic speech and a saved user-provided voice prompt.
 
-Lessons 62 and 63: Qwen3-TTS voice cloning using the saved teacher reference voice.
-Original model: Qwen/Qwen3-TTS-12Hz-1.7B-Base, Apache License 2.0.
+Model: Qwen/Qwen3-TTS-12Hz-1.7B-Base, Apache License 2.0.
 https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-Base
 MLX conversion: mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit.
 https://huggingface.co/mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit
-Inference runtime: MLX Audio 0.6.3, MIT.
+Runtime: MLX Audio 0.6.3, MIT.
 https://github.com/Blaizzy/mlx-audio
-English clips are slowed with FFmpeg atempo, preserving pitch.
-
-Original source video (removed after reference extraction): docs/57-Lesson 57.mp4.
-Reference sample provenance is recorded in audio/reference/lesson-57/source.json
-and samples.json. The source recording has its own rights, separate from model licenses.
-The playback audio is AI-synthesized using the reference voice.
-
-Additional reference audio for pace and pause analysis:
-https://www.youtube.com/shorts/MRZFq23KBw8
-This reference has its own rights, separate from model licenses.
+English is slowed with FFmpeg atempo while preserving pitch.
+The saved voice prompt is used for synthesis without re-encoding source recordings.

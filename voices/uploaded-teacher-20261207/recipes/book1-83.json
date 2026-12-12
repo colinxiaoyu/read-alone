@@ -1,0 +1,346 @@
+{
+  "book": 1,
+  "lesson": 83,
+  "review_rules": 2,
+  "title": "Going on holiday",
+  "seed_base": 108300,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {},
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-83/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-83/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "mess": {
+      "expected": [
+        "m ɛ s"
+      ],
+      "confusable": [
+        "ɛ s",
+        "m æ s",
+        "m ɪ s",
+        "m eɪ s",
+        "m ɛ",
+        "m ɛ z",
+        "n ɛ s",
+        "ɛː s",
+        "m æː s",
+        "m ɪː s",
+        "m ɛː",
+        "m ɛː z",
+        "n ɛː s"
+      ],
+      "expected_basis": {
+        "m ɛ s": "word list [ mes ]"
+      },
+      "expected_stress": {
+        "m ɛ s": [
+          1
+        ]
+      }
+    },
+    "pack": {
+      "expected": [
+        "p æ k"
+      ],
+      "confusable": [
+        "æ k",
+        "p ɛ k",
+        "p ʌ k",
+        "p ɑː k",
+        "p ə k",
+        "p æ",
+        "p æ ɡ",
+        "b æ k",
+        "æː k",
+        "p ɛː k",
+        "p ɑ k",
+        "p æː",
+        "p æː ɡ",
+        "b æː k"
+      ],
+      "expected_basis": {
+        "p æ k": "word list [ pæk ]"
+      },
+      "expected_stress": {
+        "p æ k": [
+          1
+        ]
+      }
+    },
+    "suitcase": {
+      "expected": [
+        "s uː t k eɪ s"
+      ],
+      "confusable": [
+        "uː t k eɪ s",
+        "s ʊ t k eɪ s",
+        "s oʊ t k eɪ s",
+        "s ʌ t k eɪ s",
+        "s iː t k eɪ s",
+        "s uː k eɪ s",
+        "s uː t eɪ s",
+        "s uː t k iː s",
+        "s uː t k ɪ s",
+        "s uː t k ɛ s",
+        "s uː t k aɪ s",
+        "s uː t k eɪ",
+        "s uː t k eɪ z",
+        "ʃ uː t k eɪ s",
+        "s i t k eɪ s",
+        "u t k eɪ s",
+        "ʉ t k eɪ s",
+        "s ʊː t k eɪ s",
+        "s u k eɪ s",
+        "s ʉ k eɪ s",
+        "s u t eɪ s",
+        "s ʉ t eɪ s",
+        "s uː t k i s",
+        "s u t k iː s",
+        "s u t k i s",
+        "s ʉ t k iː s",
+        "s ʉ t k i s",
+        "s uː t k ɪː s",
+        "s u t k ɪ s",
+        "s u t k ɪː s",
+        "s ʉ t k ɪ s",
+        "s ʉ t k ɪː s",
+        "s uː t k ɛː s",
+        "s u t k ɛ s",
+        "s u t k ɛː s",
+        "s ʉ t k ɛ s",
+        "s ʉ t k ɛː s",
+        "s u t k aɪ s",
+        "s ʉ t k aɪ s",
+        "s u t k eɪ",
+        "s ʉ t k eɪ",
+        "s u t k eɪ z",
+        "s ʉ t k eɪ z",
+        "ʃ u t k eɪ s",
+        "ʃ ʉ t k eɪ s"
+      ],
+      "expected_basis": {
+        "s uː t k eɪ s": "IPA override words/book1_ipa_overrides.json [ ˈsuːtkeis ]"
+      },
+      "expected_stress": {
+        "s uː t k eɪ s": [
+          1
+        ]
+      }
+    },
+    "leave": {
+      "expected": [
+        "l iː v"
+      ],
+      "confusable": [
+        "iː v",
+        "l ɪ v",
+        "l eɪ v",
+        "l ɛ v",
+        "l iː",
+        "l iː f",
+        "n iː v",
+        "i v",
+        "l ɪː v",
+        "l ɛː v",
+        "l i",
+        "l i f",
+        "n i v"
+      ],
+      "expected_basis": {
+        "l iː v": "word list [ li:v ]"
+      },
+      "expected_stress": {
+        "l iː v": [
+          1
+        ]
+      }
+    },
+    "already": {
+      "expected": [
+        "ɔː l ɹ ɛ d i",
+        "ɔː l ɹ ɛ d ɪ"
+      ],
+      "confusable": [
+        "oʊ l ɹ ɛ d i",
+        "ɑː l ɹ ɛ d i",
+        "ɔ l ɹ ɛ d i",
+        "ɔː ɹ ɛ d i",
+        "ɔː l ɛ d i",
+        "ɔː l ɹ æ d i",
+        "ɔː l ɹ ɪ d i",
+        "ɔː l ɹ eɪ d i",
+        "ɔː l ɹ ɛ i",
+        "ɔː l ɹ ɛ d eɪ",
+        "ə l ɹ ɛ d i",
+        "l ɹ ɛ d i",
+        "ɔː l ɹ ɛ d",
+        "oʊ l ɹ ɛ d ɪ",
+        "ɑː l ɹ ɛ d ɪ",
+        "ɔ l ɹ ɛ d ɪ",
+        "ɔː ɹ ɛ d ɪ",
+        "ɔː l ɛ d ɪ",
+        "ɔː l ɹ æ d ɪ",
+        "ɔː l ɹ ɪ d ɪ",
+        "ɔː l ɹ eɪ d ɪ",
+        "ɔː l ɹ ɛ ɪ",
+        "ɔː l ɹ ɛ d iː",
+        "ə l ɹ ɛ d ɪ",
+        "l ɹ ɛ d ɪ",
+        "oʊ l ɹ ɛ d iː",
+        "oʊ l ɹ ɛː d iː",
+        "oʊ l ɹ ɛː d i",
+        "ɑː l ɹ ɛ d iː",
+        "ɑː l ɹ ɛː d iː",
+        "ɑː l ɹ ɛː d i",
+        "ɑ l ɹ ɛ d iː",
+        "ɑ l ɹ ɛ d i",
+        "ɑ l ɹ ɛː d iː",
+        "ɑ l ɹ ɛː d i",
+        "ɔː ɹ ɛ d iː",
+        "ɔː ɹ ɛː d iː",
+        "ɔː ɹ ɛː d i",
+        "ɔ ɹ ɛ d iː",
+        "ɔ ɹ ɛ d i",
+        "ɔ ɹ ɛː d iː",
+        "ɔ ɹ ɛː d i",
+        "ɔː l ɛ d iː",
+        "ɔː l ɛː d iː",
+        "ɔː l ɛː d i",
+        "ɔ l ɛ d iː",
+        "ɔ l ɛ d i",
+        "ɔ l ɛː d iː",
+        "ɔ l ɛː d i",
+        "ɔː l ɹ æ d iː",
+        "ɔː l ɹ æː d iː",
+        "ɔː l ɹ æː d i",
+        "ɔ l ɹ æ d iː",
+        "ɔ l ɹ æ d i",
+        "ɔ l ɹ æː d iː",
+        "ɔ l ɹ æː d i",
+        "ɔː l ɹ ɪ d iː",
+        "ɔː l ɹ ɪː d iː",
+        "ɔː l ɹ ɪː d i",
+        "ɔ l ɹ ɪ d iː",
+        "ɔ l ɹ ɪ d i",
+        "ɔ l ɹ ɪː d iː",
+        "ɔ l ɹ ɪː d i",
+        "ɔː l ɹ eɪ d iː",
+        "ɔ l ɹ eɪ d iː",
+        "ɔ l ɹ eɪ d i",
+        "ɔː l ɹ ɛ iː",
+        "ɔː l ɹ ɛː iː",
+        "ɔː l ɹ ɛː i",
+        "ɔ l ɹ ɛ iː",
+        "ɔ l ɹ ɛ i",
+        "ɔ l ɹ ɛː iː",
+        "ɔ l ɹ ɛː i",
+        "ɔː l ɹ ɛː d eɪ",
+        "ɔ l ɹ ɛ d eɪ",
+        "ɔ l ɹ ɛː d eɪ",
+        "ə l ɹ ɛ d iː",
+        "ə l ɹ ɛː d iː",
+        "ə l ɹ ɛː d i",
+        "l ɹ ɛ d iː",
+        "l ɹ ɛː d iː",
+        "l ɹ ɛː d i",
+        "ɔː l ɹ ɛː d",
+        "ɔ l ɹ ɛ d",
+        "ɔ l ɹ ɛː d",
+        "oʊ l ɹ ɛ d ɪː",
+        "oʊ l ɹ ɛː d ɪ",
+        "oʊ l ɹ ɛː d ɪː",
+        "ɑː l ɹ ɛ d ɪː",
+        "ɑː l ɹ ɛː d ɪ",
+        "ɑː l ɹ ɛː d ɪː",
+        "ɑ l ɹ ɛ d ɪ",
+        "ɑ l ɹ ɛ d ɪː",
+        "ɑ l ɹ ɛː d ɪ",
+        "ɑ l ɹ ɛː d ɪː",
+        "ɔː ɹ ɛ d ɪː",
+        "ɔː ɹ ɛː d ɪ",
+        "ɔː ɹ ɛː d ɪː",
+        "ɔ ɹ ɛ d ɪ",
+        "ɔ ɹ ɛ d ɪː",
+        "ɔ ɹ ɛː d ɪ",
+        "ɔ ɹ ɛː d ɪː",
+        "ɔː l ɛ d ɪː",
+        "ɔː l ɛː d ɪ",
+        "ɔː l ɛː d ɪː",
+        "ɔ l ɛ d ɪ",
+        "ɔ l ɛ d ɪː",
+        "ɔ l ɛː d ɪ",
+        "ɔ l ɛː d ɪː",
+        "ɔː l ɹ æ d ɪː",
+        "ɔː l ɹ æː d ɪ",
+        "ɔː l ɹ æː d ɪː",
+        "ɔ l ɹ æ d ɪ",
+        "ɔ l ɹ æ d ɪː",
+        "ɔ l ɹ æː d ɪ",
+        "ɔ l ɹ æː d ɪː",
+        "ɔː l ɹ ɪ d ɪː",
+        "ɔː l ɹ ɪː d ɪ",
+        "ɔː l ɹ ɪː d ɪː",
+        "ɔ l ɹ ɪ d ɪ",
+        "ɔ l ɹ ɪ d ɪː",
+        "ɔ l ɹ ɪː d ɪ",
+        "ɔ l ɹ ɪː d ɪː",
+        "ɔː l ɹ eɪ d ɪː",
+        "ɔ l ɹ eɪ d ɪ",
+        "ɔ l ɹ eɪ d ɪː",
+        "ɔː l ɹ ɛ ɪː",
+        "ɔː l ɹ ɛː ɪ",
+        "ɔː l ɹ ɛː ɪː",
+        "ɔ l ɹ ɛ ɪ",
+        "ɔ l ɹ ɛ ɪː",
+        "ɔ l ɹ ɛː ɪ",
+        "ɔ l ɹ ɛː ɪː",
+        "ə l ɹ ɛ d ɪː",
+        "ə l ɹ ɛː d ɪ",
+        "ə l ɹ ɛː d ɪː",
+        "l ɹ ɛ d ɪː",
+        "l ɹ ɛː d ɪ",
+        "l ɹ ɛː d ɪː"
+      ],
+      "expected_basis": {
+        "ɔː l ɹ ɛ d i": "word list [ ɔ:l'redi ]",
+        "ɔː l ɹ ɛ d ɪ": "word list [ ɔ:l'redi ]"
+      },
+      "expected_stress": {
+        "ɔː l ɹ ɛ d i": [
+          3
+        ],
+        "ɔː l ɹ ɛ d ɪ": [
+          3
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {},
+    "target_sources": {
+      "mess": "word list: [ mes ]",
+      "pack": "word list: [ pæk ]",
+      "suitcase": "IPA override, words/book1_ipa_overrides.json: IPA override words/book1_ipa_overrides.json: [ ˈsuːtkeis ]",
+      "leave": "word list: [ li:v ]",
+      "already": "word list: [ ɔ:l'redi ]"
+    },
+    "ipa_override_sources": {
+      "suitcase": {
+        "ipa": "ˈsuːtkeis",
+        "sources": [
+          {
+            "part": "suitcase",
+            "ipa": "ˈsuːtkeis",
+            "source": "Oxford Learner's Dictionaries (noun, BrE and NAmE) https://www.oxfordlearnersdictionaries.com/definition/english/suitcase -> /ˈsuːtkeɪs/"
+          }
+        ],
+        "note": "词表多列了他词或他词性读音：词表 [ 'su:tkeis, 'sju:t ] 的 'sju:t 是 suit 的读音，删去；OLD 无 juː，不适用 yod 规则"
+      }
+    }
+  }
+}

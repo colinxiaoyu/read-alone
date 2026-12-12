@@ -1,0 +1,461 @@
+{
+  "book": 1,
+  "lesson": 49,
+  "review_rules": 2,
+  "title": "At the butcher's",
+  "seed_base": 104900,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {},
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-49/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-49/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "butcher": {
+      "expected": [
+        "b ʊ tʃ ə",
+        "b ʊ tʃ ɚ"
+      ],
+      "confusable": [
+        "ʊ tʃ ə",
+        "b uː tʃ ə",
+        "b oʊ tʃ ə",
+        "b ʌ tʃ ə",
+        "b ʊ ə",
+        "b ʊ tʃ ɔ",
+        "b ʊ tʃ ɔː",
+        "b ʊ tʃ ɑ",
+        "b ʊ tʃ æ",
+        "b ʊ tʃ oʊ",
+        "b ʊ tʃ",
+        "p ʊ tʃ ə",
+        "ʊ tʃ ɚ",
+        "b uː tʃ ɚ",
+        "b oʊ tʃ ɚ",
+        "b ʌ tʃ ɚ",
+        "b ʊ ɚ",
+        "b ʊ tʃ ɑː",
+        "p ʊ tʃ ɚ",
+        "ʊː tʃ ə",
+        "b u tʃ ə",
+        "b ʉ tʃ ə",
+        "b ʊː ə",
+        "b ʊː tʃ ɔː",
+        "b ʊː tʃ ɔ",
+        "b ʊː tʃ ɑː",
+        "b ʊː tʃ ɑ",
+        "b ʊ tʃ æː",
+        "b ʊː tʃ æ",
+        "b ʊː tʃ æː",
+        "b ʊː tʃ oʊ",
+        "b ʊː tʃ",
+        "p ʊː tʃ ə",
+        "ʊː tʃ ɚ",
+        "b u tʃ ɚ",
+        "b ʉ tʃ ɚ",
+        "b ʊː ɚ",
+        "p ʊː tʃ ɚ"
+      ],
+      "expected_basis": {
+        "b ʊ tʃ ə": "word list [ 'butʃə ]",
+        "b ʊ tʃ ɚ": "word list [ 'butʃə ]"
+      },
+      "expected_stress": {
+        "b ʊ tʃ ə": [
+          1
+        ],
+        "b ʊ tʃ ɚ": [
+          1
+        ]
+      }
+    },
+    "meat": {
+      "expected": [
+        "m iː t"
+      ],
+      "confusable": [
+        "iː t",
+        "m ɪ t",
+        "m eɪ t",
+        "m ɛ t",
+        "m iː",
+        "m iː d",
+        "n iː t",
+        "i t",
+        "m ɪː t",
+        "m ɛː t",
+        "m i",
+        "m i d",
+        "n i t"
+      ],
+      "expected_basis": {
+        "m iː t": "word list [ mi:t ]"
+      },
+      "expected_stress": {
+        "m iː t": [
+          1
+        ]
+      }
+    },
+    "beef": {
+      "expected": [
+        "b iː f"
+      ],
+      "confusable": [
+        "iː f",
+        "b ɪ f",
+        "b eɪ f",
+        "b ɛ f",
+        "b iː",
+        "b iː v",
+        "p iː f",
+        "i f",
+        "b ɪː f",
+        "b ɛː f",
+        "b i",
+        "b i v",
+        "p i f"
+      ],
+      "expected_basis": {
+        "b iː f": "word list [ bi:f ]"
+      },
+      "expected_stress": {
+        "b iː f": [
+          1
+        ]
+      }
+    },
+    "lamb": {
+      "expected": [
+        "l æ m"
+      ],
+      "confusable": [
+        "æ m",
+        "l ɛ m",
+        "l ʌ m",
+        "l ɑː m",
+        "l ə m",
+        "l æ",
+        "l æ n",
+        "n æ m",
+        "æː m",
+        "l ɛː m",
+        "l ɑ m",
+        "l æː",
+        "l æː n",
+        "n æː m"
+      ],
+      "expected_basis": {
+        "l æ m": "word list [ læm ]"
+      },
+      "expected_stress": {
+        "l æ m": [
+          1
+        ]
+      }
+    },
+    "husband": {
+      "expected": [
+        "h ʌ z b ə n d"
+      ],
+      "confusable": [
+        "ʌ z b ə n d",
+        "h ʊ z b ə n d",
+        "h oʊ z b ə n d",
+        "h ɑː z b ə n d",
+        "h æ z b ə n d",
+        "h ə z b ə n d",
+        "h ʌ b ə n d",
+        "h ʌ z ə n d",
+        "h ʌ z b ɔ n d",
+        "h ʌ z b ɔː n d",
+        "h ʌ z b ɑ n d",
+        "h ʌ z b æ n d",
+        "h ʌ z b oʊ n d",
+        "h ʌ z b ə d",
+        "h ʌ z b ə n",
+        "h ʌ z b ə n t",
+        "h ʊː z b ə n d",
+        "h ɑ z b ə n d",
+        "h æː z b ə n d",
+        "h ʌ z b ɑː n d",
+        "h ʌ z b æː n d"
+      ],
+      "expected_basis": {
+        "h ʌ z b ə n d": "word list [ 'hʌzbənd ]"
+      },
+      "expected_stress": {
+        "h ʌ z b ə n d": [
+          1
+        ]
+      }
+    },
+    "steak": {
+      "expected": [
+        "s t eɪ k"
+      ],
+      "confusable": [
+        "t eɪ k",
+        "s eɪ k",
+        "s t iː k",
+        "s t ɪ k",
+        "s t ɛ k",
+        "s t aɪ k",
+        "s t eɪ",
+        "s t eɪ ɡ",
+        "ʃ t eɪ k",
+        "s t i k",
+        "s t ɪː k",
+        "s t ɛː k"
+      ],
+      "expected_basis": {
+        "s t eɪ k": "word list [ steik ]"
+      },
+      "expected_stress": {
+        "s t eɪ k": [
+          2
+        ]
+      }
+    },
+    "mince": {
+      "expected": [
+        "m ɪ n s"
+      ],
+      "confusable": [
+        "ɪ n s",
+        "m iː n s",
+        "m eɪ n s",
+        "m ɛ n s",
+        "m ɪ s",
+        "m ɪ n",
+        "m ɪ n z",
+        "n ɪ n s",
+        "m i n s",
+        "ɪː n s",
+        "m ɛː n s",
+        "m ɪː s",
+        "m ɪː n",
+        "m ɪː n z",
+        "n ɪː n s"
+      ],
+      "expected_basis": {
+        "m ɪ n s": "word list [ mins ]"
+      },
+      "expected_stress": {
+        "m ɪ n s": [
+          1
+        ]
+      }
+    },
+    "chicken": {
+      "expected": [
+        "tʃ ɪ k ɪ n",
+        "tʃ ɪ k ə n"
+      ],
+      "confusable": [
+        "ɪ k ɪ n",
+        "tʃ iː k ɪ n",
+        "tʃ eɪ k ɪ n",
+        "tʃ ɛ k ɪ n",
+        "tʃ ɪ ɪ n",
+        "tʃ ɪ k iː n",
+        "tʃ ɪ k eɪ n",
+        "tʃ ɪ k ɪ",
+        "tʃ ɪ k ɪ ŋ",
+        "ʃ ɪ k ɪ n",
+        "ɪ k ə n",
+        "tʃ iː k ə n",
+        "tʃ eɪ k ə n",
+        "tʃ ɛ k ə n",
+        "tʃ ɪ ə n",
+        "tʃ ɪ k ɔ n",
+        "tʃ ɪ k ɔː n",
+        "tʃ ɪ k ɑ n",
+        "tʃ ɪ k æ n",
+        "tʃ ɪ k oʊ n",
+        "tʃ ɪ k ə",
+        "tʃ ɪ k ə ŋ",
+        "ʃ ɪ k ə n",
+        "tʃ i k ɪ n",
+        "tʃ i k ə n",
+        "ɪ k ɪː n",
+        "ɪː k ɪ n",
+        "ɪː k ɪː n",
+        "tʃ iː k ɪː n",
+        "tʃ i k ɪː n",
+        "tʃ eɪ k ɪː n",
+        "tʃ ɛ k ɪː n",
+        "tʃ ɛː k ɪ n",
+        "tʃ ɛː k ɪː n",
+        "tʃ ɪ ɪː n",
+        "tʃ ɪː ɪ n",
+        "tʃ ɪː ɪː n",
+        "tʃ ɪː k iː n",
+        "tʃ ɪː k i n",
+        "tʃ ɪː k eɪ n",
+        "tʃ ɪ k ɪː",
+        "tʃ ɪː k ɪ",
+        "tʃ ɪː k ɪː",
+        "tʃ ɪ k ɪː ŋ",
+        "tʃ ɪː k ɪ ŋ",
+        "tʃ ɪː k ɪː ŋ",
+        "ʃ ɪ k ɪː n",
+        "ʃ ɪː k ɪ n",
+        "ʃ ɪː k ɪː n",
+        "ɪː k ə n",
+        "tʃ ɛː k ə n",
+        "tʃ ɪː ə n",
+        "tʃ ɪː k ɔː n",
+        "tʃ ɪː k ɔ n",
+        "tʃ ɪ k ɑː n",
+        "tʃ ɪː k ɑː n",
+        "tʃ ɪː k ɑ n",
+        "tʃ ɪ k æː n",
+        "tʃ ɪː k æ n",
+        "tʃ ɪː k æː n",
+        "tʃ ɪː k oʊ n",
+        "tʃ ɪː k ə",
+        "tʃ ɪː k ə ŋ",
+        "ʃ ɪː k ə n"
+      ],
+      "expected_basis": {
+        "tʃ ɪ k ɪ n": "word list [ 'tʃikin ]",
+        "tʃ ɪ k ə n": "word list [ 'tʃikin ]"
+      },
+      "expected_stress": {
+        "tʃ ɪ k ɪ n": [
+          1
+        ],
+        "tʃ ɪ k ə n": [
+          1
+        ]
+      }
+    },
+    "tell": {
+      "expected": [
+        "t ɛ l"
+      ],
+      "confusable": [
+        "ɛ l",
+        "t æ l",
+        "t ɪ l",
+        "t eɪ l",
+        "t ɛ",
+        "t ɛ n",
+        "d ɛ l",
+        "ɛː l",
+        "t æː l",
+        "t ɪː l",
+        "t ɛː",
+        "t ɛː n",
+        "d ɛː l"
+      ],
+      "expected_basis": {
+        "t ɛ l": "word list [ tel ]"
+      },
+      "expected_stress": {
+        "t ɛ l": [
+          1
+        ]
+      }
+    },
+    "truth": {
+      "expected": [
+        "t ɹ uː θ"
+      ],
+      "confusable": [
+        "ɹ uː θ",
+        "t uː θ",
+        "t ɹ ʊ θ",
+        "t ɹ oʊ θ",
+        "t ɹ ʌ θ",
+        "t ɹ iː θ",
+        "t ɹ uː",
+        "t ɹ uː s",
+        "d ɹ uː θ",
+        "t ɹ i θ",
+        "ɹ u θ",
+        "ɹ ʉ θ",
+        "t u θ",
+        "t ʉ θ",
+        "t ɹ ʊː θ",
+        "t ɹ u",
+        "t ɹ ʉ",
+        "t ɹ u s",
+        "t ɹ ʉ s",
+        "d ɹ u θ",
+        "d ɹ ʉ θ"
+      ],
+      "expected_basis": {
+        "t ɹ uː θ": "word list [ tru:θ ]"
+      },
+      "expected_stress": {
+        "t ɹ uː θ": [
+          2
+        ]
+      }
+    },
+    "either": {
+      "expected": [
+        "aɪ ð ə",
+        "aɪ ð ɚ"
+      ],
+      "confusable": [
+        "eɪ ð ə",
+        "ɔɪ ð ə",
+        "ɑː ð ə",
+        "aɪ ə",
+        "aɪ ð ɔ",
+        "aɪ ð ɔː",
+        "aɪ ð ɑ",
+        "aɪ ð æ",
+        "aɪ ð oʊ",
+        "ə ð ə",
+        "ð ə",
+        "aɪ ð",
+        "eɪ ð ɚ",
+        "ɔɪ ð ɚ",
+        "ɑː ð ɚ",
+        "aɪ ɚ",
+        "aɪ ð ɑː",
+        "ə ð ɚ",
+        "ð ɚ",
+        "ɑ ð ə",
+        "aɪ ð æː",
+        "ɑ ð ɚ"
+      ],
+      "expected_basis": {
+        "aɪ ð ə": "word list [ 'aiðə ]",
+        "aɪ ð ɚ": "word list [ 'aiðə ]"
+      },
+      "expected_stress": {
+        "aɪ ð ə": [
+          0
+        ],
+        "aɪ ð ɚ": [
+          0
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {},
+    "target_sources": {
+      "butcher": "word list: [ 'butʃə ]",
+      "meat": "word list: [ mi:t ]",
+      "beef": "word list: [ bi:f ]",
+      "lamb": "word list: [ læm ]",
+      "husband": "word list: [ 'hʌzbənd ]",
+      "steak": "word list: [ steik ]",
+      "mince": "word list: [ mins ]",
+      "chicken": "word list: [ 'tʃikin ]",
+      "tell": "word list: [ tel ]",
+      "truth": "word list: [ tru:θ ]",
+      "either": "word list: [ 'aiðə ]"
+    }
+  }
+}

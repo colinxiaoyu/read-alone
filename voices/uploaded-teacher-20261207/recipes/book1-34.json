@@ -1,0 +1,234 @@
+{
+  "book": 1,
+  "lesson": 34,
+  "review_rules": 2,
+  "title": "What are they doing?",
+  "seed_base": 103400,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {
+    "sleep": "Sleep, sleep.",
+    "shave": "Shave!",
+    "cry": "Cry!",
+    "wash": "Wash!",
+    "wait": "Wait.",
+    "jump": "Jump."
+  },
+  "chinese_text": {},
+  "trim_file": "voices/uploaded-teacher-20261207/trims/book1-34.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-34/raw",
+  "english_seeds": {
+    "sleep": 1034010120,
+    "shave": 1034020110,
+    "cry": 1034030110,
+    "wash": 1034040110,
+    "wait": 1034050100,
+    "jump": 1034060100
+  },
+  "chinese_seeds": {
+    "sleep": 1034010190,
+    "shave": 1034020190,
+    "cry": 1034030190,
+    "wash": 1034040190,
+    "wait": 1034050190,
+    "jump": 1034060190
+  },
+  "phoneme_targets": {
+    "sleep": {
+      "expected": [
+        "s l iː p"
+      ],
+      "confusable": [
+        "l iː p",
+        "s iː p",
+        "s l ɪ p",
+        "s l eɪ p",
+        "s l ɛ p",
+        "s l iː",
+        "s l iː b",
+        "ʃ l iː p",
+        "l i p",
+        "s i p",
+        "s l ɪː p",
+        "s l ɛː p",
+        "s l i",
+        "s l i b",
+        "ʃ l i p"
+      ],
+      "expected_basis": {
+        "s l iː p": "word list [ sli:p ]"
+      },
+      "expected_stress": {
+        "s l iː p": [
+          2
+        ]
+      }
+    },
+    "shave": {
+      "expected": [
+        "ʃ eɪ v"
+      ],
+      "confusable": [
+        "eɪ v",
+        "ʃ iː v",
+        "ʃ ɪ v",
+        "ʃ ɛ v",
+        "ʃ aɪ v",
+        "ʃ eɪ",
+        "ʃ eɪ f",
+        "s eɪ v",
+        "ʃ i v",
+        "ʃ ɪː v",
+        "ʃ ɛː v"
+      ],
+      "expected_basis": {
+        "ʃ eɪ v": "word list [ ʃeiv ]"
+      },
+      "expected_stress": {
+        "ʃ eɪ v": [
+          1
+        ]
+      }
+    },
+    "cry": {
+      "expected": [
+        "k ɹ aɪ"
+      ],
+      "confusable": [
+        "ɹ aɪ",
+        "k aɪ",
+        "k ɹ eɪ",
+        "k ɹ ɔɪ",
+        "k ɹ ɑː",
+        "k ɹ",
+        "ɡ ɹ aɪ",
+        "k ɹ ɑ"
+      ],
+      "expected_basis": {
+        "k ɹ aɪ": "word list [ krai ]"
+      },
+      "expected_stress": {
+        "k ɹ aɪ": [
+          2
+        ]
+      }
+    },
+    "wash": {
+      "expected": [
+        "w ɑː ʃ",
+        "w ɒ ʃ",
+        "w ɔ ʃ",
+        "w ɑ ʃ"
+      ],
+      "confusable": [
+        "ɑː ʃ",
+        "w ʌ ʃ",
+        "w æ ʃ",
+        "w ɔː ʃ",
+        "w ɑː",
+        "v ɑː ʃ",
+        "ɒ ʃ",
+        "w oʊ ʃ",
+        "w ɒ",
+        "v ɒ ʃ",
+        "ɔ ʃ",
+        "w ɔ",
+        "v ɔ ʃ",
+        "ɑ ʃ",
+        "w ɑ",
+        "v ɑ ʃ",
+        "w æː ʃ",
+        "ɔː ʃ",
+        "w ɔː",
+        "v ɔː ʃ"
+      ],
+      "expected_basis": {
+        "w ɑː ʃ": "word list [ wɔʃ ]",
+        "w ɒ ʃ": "word list [ wɔʃ ]",
+        "w ɔ ʃ": "word list [ wɔʃ ]",
+        "w ɑ ʃ": "word list [ wɔʃ ]"
+      },
+      "expected_stress": {
+        "w ɑː ʃ": [
+          1
+        ],
+        "w ɒ ʃ": [
+          1
+        ],
+        "w ɔ ʃ": [
+          1
+        ],
+        "w ɑ ʃ": [
+          1
+        ]
+      }
+    },
+    "wait": {
+      "expected": [
+        "w eɪ t"
+      ],
+      "confusable": [
+        "eɪ t",
+        "w iː t",
+        "w ɪ t",
+        "w ɛ t",
+        "w aɪ t",
+        "w eɪ",
+        "w eɪ d",
+        "v eɪ t",
+        "w i t",
+        "w ɪː t",
+        "w ɛː t"
+      ],
+      "expected_basis": {
+        "w eɪ t": "word list [ weit ]"
+      },
+      "expected_stress": {
+        "w eɪ t": [
+          1
+        ]
+      }
+    },
+    "jump": {
+      "expected": [
+        "dʒ ʌ m p"
+      ],
+      "confusable": [
+        "ʌ m p",
+        "dʒ ʊ m p",
+        "dʒ oʊ m p",
+        "dʒ ɑː m p",
+        "dʒ æ m p",
+        "dʒ ə m p",
+        "dʒ ʌ p",
+        "dʒ ʌ m",
+        "dʒ ʌ m b",
+        "ʒ ʌ m p",
+        "dʒ ʊː m p",
+        "dʒ ɑ m p",
+        "dʒ æː m p"
+      ],
+      "expected_basis": {
+        "dʒ ʌ m p": "word list [ dʒʌmp ]"
+      },
+      "expected_stress": {
+        "dʒ ʌ m p": [
+          1
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {},
+    "target_sources": {
+      "sleep": "word list: [ sli:p ]",
+      "shave": "word list: [ ʃeiv ]",
+      "cry": "word list: [ krai ]",
+      "wash": "word list: [ wɔʃ ]",
+      "wait": "word list: [ weit ]",
+      "jump": "word list: [ dʒʌmp ]"
+    }
+  }
+}

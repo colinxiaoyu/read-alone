@@ -1,0 +1,306 @@
+{
+  "book": 1,
+  "lesson": 137,
+  "review_rules": 2,
+  "title": "A pleasant dream",
+  "seed_base": 113700,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {
+    "depend": "动词，依靠。"
+  },
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-137/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-137/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "football": {
+      "expected": [
+        "f ʊ t b ɔː l"
+      ],
+      "confusable": [
+        "ʊ t b ɔː l",
+        "f uː t b ɔː l",
+        "f oʊ t b ɔː l",
+        "f ʌ t b ɔː l",
+        "f ʊ b ɔː l",
+        "f ʊ t ɔː l",
+        "f ʊ t b oʊ l",
+        "f ʊ t b ɑː l",
+        "f ʊ t b ɔ l",
+        "f ʊ t b ɔː",
+        "f ʊ t b ɔː n",
+        "ʊ t b ɔ l",
+        "ʊː t b ɔː l",
+        "ʊː t b ɔ l",
+        "f uː t b ɔ l",
+        "f u t b ɔː l",
+        "f u t b ɔ l",
+        "f ʉ t b ɔː l",
+        "f ʉ t b ɔ l",
+        "f oʊ t b ɔ l",
+        "f ʌ t b ɔ l",
+        "f ʊ b ɔ l",
+        "f ʊː b ɔː l",
+        "f ʊː b ɔ l",
+        "f ʊ t ɔ l",
+        "f ʊː t ɔː l",
+        "f ʊː t ɔ l",
+        "f ʊː t b oʊ l",
+        "f ʊ t b ɑ l",
+        "f ʊː t b ɑː l",
+        "f ʊː t b ɑ l",
+        "f ʊ t b ɔ",
+        "f ʊː t b ɔː",
+        "f ʊː t b ɔ",
+        "f ʊ t b ɔ n",
+        "f ʊː t b ɔː n",
+        "f ʊː t b ɔ n"
+      ],
+      "expected_basis": {
+        "f ʊ t b ɔː l": "word list [ 'futbɔ:l ]"
+      },
+      "expected_stress": {
+        "f ʊ t b ɔː l": [
+          1
+        ]
+      }
+    },
+    "pool": {
+      "expected": [
+        "p uː l"
+      ],
+      "confusable": [
+        "uː l",
+        "p ʊ l",
+        "p oʊ l",
+        "p ʌ l",
+        "p iː l",
+        "p uː",
+        "p uː n",
+        "b uː l",
+        "p i l",
+        "u l",
+        "ʉ l",
+        "p ʊː l",
+        "p u",
+        "p ʉ",
+        "p u n",
+        "p ʉ n",
+        "b u l",
+        "b ʉ l"
+      ],
+      "expected_basis": {
+        "p uː l": "word list [ pu:l ]"
+      },
+      "expected_stress": {
+        "p uː l": [
+          1
+        ]
+      }
+    },
+    "win": {
+      "expected": [
+        "w ɪ n"
+      ],
+      "confusable": [
+        "ɪ n",
+        "w iː n",
+        "w eɪ n",
+        "w ɛ n",
+        "w ɪ",
+        "w ɪ ŋ",
+        "v ɪ n",
+        "w i n",
+        "ɪː n",
+        "w ɛː n",
+        "w ɪː",
+        "w ɪː ŋ",
+        "v ɪː n"
+      ],
+      "expected_basis": {
+        "w ɪ n": "word list [ win ]"
+      },
+      "expected_stress": {
+        "w ɪ n": [
+          1
+        ]
+      }
+    },
+    "world": {
+      "expected": [
+        "w ɜː l d",
+        "w ɚ l d"
+      ],
+      "confusable": [
+        "ɜː l d",
+        "w ɑː l d",
+        "w ɔː l d",
+        "w ɛ l d",
+        "w ɜː d",
+        "w ɜː l",
+        "w ɜː l t",
+        "v ɜː l d",
+        "ɚ l d",
+        "w ɚ d",
+        "w ɚ l",
+        "w ɚ l t",
+        "v ɚ l d",
+        "ɜ l d",
+        "w ɑ l d",
+        "w ɔ l d",
+        "w ɛː l d",
+        "w ɜ d",
+        "w ɜ l",
+        "w ɜ l t",
+        "v ɜ l d"
+      ],
+      "expected_basis": {
+        "w ɜː l d": "word list [ wə:ld ]",
+        "w ɚ l d": "word list [ wə:ld ]"
+      },
+      "expected_stress": {
+        "w ɜː l d": [
+          1
+        ],
+        "w ɚ l d": [
+          1
+        ]
+      }
+    },
+    "poor": {
+      "expected": [
+        "p ʊɹ",
+        "p ʊə"
+      ],
+      "confusable": [
+        "ʊɹ",
+        "p ɔː",
+        "p uː",
+        "p",
+        "b ʊɹ",
+        "ʊə",
+        "b ʊə",
+        "p ɔ",
+        "p u",
+        "p ʉ"
+      ],
+      "expected_basis": {
+        "p ʊɹ": "word list [ puə ]",
+        "p ʊə": "word list [ puə ]"
+      },
+      "expected_stress": {
+        "p ʊɹ": [
+          1
+        ],
+        "p ʊə": [
+          1
+        ]
+      }
+    },
+    "depend": {
+      "expected": [
+        "d ɪ p ɛ n d",
+        "d ə p ɛ n d"
+      ],
+      "confusable": [
+        "ɪ p ɛ n d",
+        "d iː p ɛ n d",
+        "d eɪ p ɛ n d",
+        "d ɪ ɛ n d",
+        "d ɪ p æ n d",
+        "d ɪ p ɪ n d",
+        "d ɪ p eɪ n d",
+        "d ɪ p ɛ d",
+        "d ɪ p ɛ n",
+        "d ɪ p ɛ n t",
+        "t ɪ p ɛ n d",
+        "ə p ɛ n d",
+        "d ɔ p ɛ n d",
+        "d ɔː p ɛ n d",
+        "d ɑ p ɛ n d",
+        "d æ p ɛ n d",
+        "d oʊ p ɛ n d",
+        "d ə ɛ n d",
+        "d ə p æ n d",
+        "d ə p ɪ n d",
+        "d ə p eɪ n d",
+        "d ə p ɛ d",
+        "d ə p ɛ n",
+        "d ə p ɛ n t",
+        "t ə p ɛ n d",
+        "ɪ p ɛː n d",
+        "ɪː p ɛ n d",
+        "ɪː p ɛː n d",
+        "d iː p ɛː n d",
+        "d i p ɛː n d",
+        "d eɪ p ɛː n d",
+        "d ɪ ɛː n d",
+        "d ɪː ɛ n d",
+        "d ɪː ɛː n d",
+        "d ɪ p æː n d",
+        "d ɪː p æ n d",
+        "d ɪː p æː n d",
+        "d ɪ p ɪː n d",
+        "d ɪː p ɪ n d",
+        "d ɪː p ɪː n d",
+        "d ɪː p eɪ n d",
+        "d ɪ p ɛː d",
+        "d ɪː p ɛ d",
+        "d ɪː p ɛː d",
+        "d ɪ p ɛː n",
+        "d ɪː p ɛ n",
+        "d ɪː p ɛː n",
+        "d ɪ p ɛː n t",
+        "d ɪː p ɛ n t",
+        "d ɪː p ɛː n t",
+        "t ɪ p ɛː n d",
+        "t ɪː p ɛ n d",
+        "t ɪː p ɛː n d",
+        "ə p ɛː n d",
+        "d ɔː p ɛː n d",
+        "d ɔ p ɛː n d",
+        "d ɑː p ɛ n d",
+        "d ɑː p ɛː n d",
+        "d ɑ p ɛː n d",
+        "d æ p ɛː n d",
+        "d æː p ɛ n d",
+        "d æː p ɛː n d",
+        "d oʊ p ɛː n d",
+        "d ə ɛː n d",
+        "d ə p æː n d",
+        "d ə p ɪː n d",
+        "d ə p ɛː d",
+        "d ə p ɛː n",
+        "d ə p ɛː n t",
+        "t ə p ɛː n d"
+      ],
+      "expected_basis": {
+        "d ɪ p ɛ n d": "word list [ di'pend ]",
+        "d ə p ɛ n d": "word list [ di'pend ]"
+      },
+      "expected_stress": {
+        "d ɪ p ɛ n d": [
+          3
+        ],
+        "d ə p ɛ n d": [
+          3
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {},
+    "target_sources": {
+      "football": "word list: [ 'futbɔ:l ]",
+      "pool": "word list: [ pu:l ]",
+      "win": "word list: [ win ]",
+      "world": "word list: [ wə:ld ]",
+      "poor": "word list: [ puə ]",
+      "depend": "word list: [ di'pend ]"
+    }
+  }
+}

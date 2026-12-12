@@ -3,7 +3,7 @@ import useLessonPlayer from './useLessonPlayer.js';
 import WordList from './WordList.jsx';
 import PlayerControls from './PlayerControls.jsx';
 import CurrentWord from './CurrentWord.jsx';
-import { lessons, readSelectedLesson, saveSelectedLesson } from './lessons.js';
+import { books, courses, courseKey, readSelectedLesson, saveSelectedLesson } from './lessons.js';
 import useLayoutSettings from './useLayoutSettings.js';
 
 function status(view) {
@@ -27,14 +27,16 @@ export default function ReadingApp() {
   const { view } = controller;
 
   useEffect(() => {
+    if (!selectedLesson) return;
     const abort = new AbortController();
-    fetch(`${import.meta.env.BASE_URL}data/book2/lesson-${selectedLesson}.json`, { signal: abort.signal, cache: 'no-store' })
+    fetch(`${import.meta.env.BASE_URL}data/book${selectedLesson.book}/lesson-${selectedLesson.lesson}.json`, { signal: abort.signal, cache: 'no-store' })
       .then(response => {
         if (!response.ok) throw new Error('词表加载失败，请刷新页面重试。');
         return response.json();
       })
       .then(data => {
         if (abort.signal.aborted) return;
+        if (data.book !== selectedLesson.book || data.lesson !== selectedLesson.lesson) throw new Error('词表与所选课程不符，请刷新页面重试。');
         setLesson({ ...data, words: data.words.map(word => ({ ...word,
           audio: Object.fromEntries(Object.entries(word.audio).map(([kind, path]) => [kind, `${import.meta.env.BASE_URL}${path}`])),
         })) });
@@ -44,23 +46,29 @@ export default function ReadingApp() {
   }, [selectedLesson]);
 
   useEffect(() => {
-    document.title = `新概念第二册第 ${selectedLesson} 课 · 单词跟读`;
+    if (!selectedLesson) return;
+    document.title = `新概念${selectedLesson.bookName}第 ${selectedLesson.lesson} 课 · 单词跟读`;
   }, [selectedLesson]);
 
   const selectLesson = event => {
-    const number = Number(event.target.value);
+    const course = courses.find(item => courseKey(item) === event.target.value);
     controller.stop();
     setLesson(null);
     setError('');
-    setSelectedLesson(number);
-    saveSelectedLesson(number);
+    setSelectedLesson(course);
+    saveSelectedLesson(course);
   };
 
   const word = lesson && view ? lesson.words[view.index] : null;
   const progress = view ? (view.state === 'complete' ? lesson.words.length : view.completed.size) : 0;
 
+  if (!selectedLesson) return <div className="shell">
+    <header className="header"><h1>新概念英语 · 跟读视频</h1></header>
+    <main className="loading"><p>指定第一册或第二册的课号后生成视频。</p></main>
+  </div>;
+
   return <div className="shell" style={{ '--list-zoom': layout.zoom }}>
-    <header className="header"><h1>新概念英语第二册 · 第 {selectedLesson} 课</h1><label className="lesson-picker" htmlFor="lesson-select">选择课程<select id="lesson-select" value={selectedLesson} onChange={selectLesson}>{lessons.map(item => <option key={item.lesson} value={item.lesson}>第 {item.lesson} 课 · {item.title}</option>)}</select></label></header>
+    <header className="header"><h1>新概念英语{selectedLesson.bookName} · 第 {selectedLesson.lesson} 课</h1><label className="lesson-picker" htmlFor="lesson-select">选择课程<select id="lesson-select" value={courseKey(selectedLesson)} onChange={selectLesson}>{books.map(book => <optgroup key={book.book} label={`新概念${book.name}`}>{book.lessons.map(item => <option key={item.lesson} value={courseKey({ book: book.book, lesson: item.lesson })}>{book.name} 第 {item.lesson} 课 · {item.title}</option>)}</optgroup>)}</select></label></header>
     <main>
       {error ? <div id="load-error" className="error-message" role="alert">{error}</div> : !word ? <div className="loading" role="status">正在准备词表…</div> : <>
         <div className={`workspace${resizing ? ' is-resizing' : ''}`} id="workspace" ref={workspace} aria-busy="false" style={{ '--list-columns': `${layout.width}fr`, '--word-columns': `${100 - layout.width}fr` }}>

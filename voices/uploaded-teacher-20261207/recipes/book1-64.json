@@ -1,0 +1,458 @@
+{
+  "book": 1,
+  "lesson": 64,
+  "review_rules": 2,
+  "title": "Don't...!",
+  "seed_base": 106400,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {
+    "lean out of": "短语，身体探出。"
+  },
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-64/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-64/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "play": {
+      "expected": [
+        "p l eɪ"
+      ],
+      "confusable": [
+        "l eɪ",
+        "p eɪ",
+        "p l iː",
+        "p l ɪ",
+        "p l ɛ",
+        "p l aɪ",
+        "p l",
+        "b l eɪ",
+        "p l i",
+        "p l ɪː",
+        "p l ɛː"
+      ],
+      "expected_basis": {
+        "p l eɪ": "word list [ plei ]"
+      },
+      "expected_stress": {
+        "p l eɪ": [
+          2
+        ]
+      }
+    },
+    "match": {
+      "expected": [
+        "m æ tʃ"
+      ],
+      "confusable": [
+        "æ tʃ",
+        "m ɛ tʃ",
+        "m ʌ tʃ",
+        "m ɑː tʃ",
+        "m ə tʃ",
+        "m æ",
+        "m æ ʃ",
+        "n æ tʃ",
+        "æː tʃ",
+        "m ɛː tʃ",
+        "m ɑ tʃ",
+        "m æː",
+        "m æː ʃ",
+        "n æː tʃ"
+      ],
+      "expected_basis": {
+        "m æ tʃ": "word list [ mætʃ ]"
+      },
+      "expected_stress": {
+        "m æ tʃ": [
+          1
+        ]
+      }
+    },
+    "talk": {
+      "expected": [
+        "t ɔː k"
+      ],
+      "confusable": [
+        "ɔː k",
+        "t oʊ k",
+        "t ɑː k",
+        "t ɔ k",
+        "t ɔː",
+        "t ɔː ɡ",
+        "d ɔː k",
+        "ɔ k",
+        "t ɑ k",
+        "t ɔ",
+        "t ɔ ɡ",
+        "d ɔ k"
+      ],
+      "expected_basis": {
+        "t ɔː k": "word list [ tɔ:k ]"
+      },
+      "expected_stress": {
+        "t ɔː k": [
+          1
+        ]
+      }
+    },
+    "library": {
+      "expected": [
+        "l aɪ b ɹ ə ɹ i",
+        "l aɪ b ɹ ə ɹ ɪ"
+      ],
+      "confusable": [
+        "aɪ b ɹ ə ɹ i",
+        "l eɪ b ɹ ə ɹ i",
+        "l ɔɪ b ɹ ə ɹ i",
+        "l ɑː b ɹ ə ɹ i",
+        "l aɪ ɹ ə ɹ i",
+        "l aɪ b ə ɹ i",
+        "l aɪ b ɹ ɔ ɹ i",
+        "l aɪ b ɹ ɔː ɹ i",
+        "l aɪ b ɹ ɑ ɹ i",
+        "l aɪ b ɹ æ ɹ i",
+        "l aɪ b ɹ oʊ ɹ i",
+        "l aɪ b ɹ ə i",
+        "l aɪ b ɹ ə ɹ eɪ",
+        "l aɪ b ɹ ə ɹ",
+        "n aɪ b ɹ ə ɹ i",
+        "aɪ b ɹ ə ɹ ɪ",
+        "l eɪ b ɹ ə ɹ ɪ",
+        "l ɔɪ b ɹ ə ɹ ɪ",
+        "l ɑː b ɹ ə ɹ ɪ",
+        "l aɪ ɹ ə ɹ ɪ",
+        "l aɪ b ə ɹ ɪ",
+        "l aɪ b ɹ ɔ ɹ ɪ",
+        "l aɪ b ɹ ɔː ɹ ɪ",
+        "l aɪ b ɹ ɑ ɹ ɪ",
+        "l aɪ b ɹ æ ɹ ɪ",
+        "l aɪ b ɹ oʊ ɹ ɪ",
+        "l aɪ b ɹ ə ɪ",
+        "l aɪ b ɹ ə ɹ iː",
+        "n aɪ b ɹ ə ɹ ɪ",
+        "aɪ b ɹ ə ɹ iː",
+        "l eɪ b ɹ ə ɹ iː",
+        "l ɔɪ b ɹ ə ɹ iː",
+        "l ɑː b ɹ ə ɹ iː",
+        "l ɑ b ɹ ə ɹ iː",
+        "l ɑ b ɹ ə ɹ i",
+        "l aɪ ɹ ə ɹ iː",
+        "l aɪ b ə ɹ iː",
+        "l aɪ b ɹ ɔː ɹ iː",
+        "l aɪ b ɹ ɔ ɹ iː",
+        "l aɪ b ɹ ɑː ɹ iː",
+        "l aɪ b ɹ ɑː ɹ i",
+        "l aɪ b ɹ ɑ ɹ iː",
+        "l aɪ b ɹ æ ɹ iː",
+        "l aɪ b ɹ æː ɹ iː",
+        "l aɪ b ɹ æː ɹ i",
+        "l aɪ b ɹ oʊ ɹ iː",
+        "l aɪ b ɹ ə iː",
+        "n aɪ b ɹ ə ɹ iː",
+        "aɪ b ɹ ə ɹ ɪː",
+        "l eɪ b ɹ ə ɹ ɪː",
+        "l ɔɪ b ɹ ə ɹ ɪː",
+        "l ɑː b ɹ ə ɹ ɪː",
+        "l ɑ b ɹ ə ɹ ɪ",
+        "l ɑ b ɹ ə ɹ ɪː",
+        "l aɪ ɹ ə ɹ ɪː",
+        "l aɪ b ə ɹ ɪː",
+        "l aɪ b ɹ ɔː ɹ ɪː",
+        "l aɪ b ɹ ɔ ɹ ɪː",
+        "l aɪ b ɹ ɑː ɹ ɪ",
+        "l aɪ b ɹ ɑː ɹ ɪː",
+        "l aɪ b ɹ ɑ ɹ ɪː",
+        "l aɪ b ɹ æ ɹ ɪː",
+        "l aɪ b ɹ æː ɹ ɪ",
+        "l aɪ b ɹ æː ɹ ɪː",
+        "l aɪ b ɹ oʊ ɹ ɪː",
+        "l aɪ b ɹ ə ɪː",
+        "n aɪ b ɹ ə ɹ ɪː"
+      ],
+      "expected_basis": {
+        "l aɪ b ɹ ə ɹ i": "word list [ 'laibrəri ]",
+        "l aɪ b ɹ ə ɹ ɪ": "word list [ 'laibrəri ]"
+      },
+      "expected_stress": {
+        "l aɪ b ɹ ə ɹ i": [
+          1
+        ],
+        "l aɪ b ɹ ə ɹ ɪ": [
+          1
+        ]
+      }
+    },
+    "drive": {
+      "expected": [
+        "d ɹ aɪ v"
+      ],
+      "confusable": [
+        "ɹ aɪ v",
+        "d aɪ v",
+        "d ɹ eɪ v",
+        "d ɹ ɔɪ v",
+        "d ɹ ɑː v",
+        "d ɹ aɪ",
+        "d ɹ aɪ f",
+        "t ɹ aɪ v",
+        "d ɹ ɑ v"
+      ],
+      "expected_basis": {
+        "d ɹ aɪ v": "word list [ draiv ]"
+      },
+      "expected_stress": {
+        "d ɹ aɪ v": [
+          2
+        ]
+      }
+    },
+    "so": {
+      "expected": [
+        "s oʊ",
+        "s əʊ"
+      ],
+      "confusable": [
+        "oʊ",
+        "s uː",
+        "s ʊ",
+        "s ʌ",
+        "s ɔː",
+        "s",
+        "ʃ oʊ",
+        "əʊ",
+        "ʃ əʊ",
+        "s u",
+        "s ʉ",
+        "s ʊː",
+        "s ɔ"
+      ],
+      "expected_basis": {
+        "s oʊ": "word list [ səu ]",
+        "s əʊ": "word list [ səu ]"
+      },
+      "expected_stress": {
+        "s oʊ": [
+          1
+        ],
+        "s əʊ": [
+          1
+        ]
+      }
+    },
+    "quickly": {
+      "expected": [
+        "k w ɪ k l i",
+        "k w ɪ k l ɪ"
+      ],
+      "confusable": [
+        "w ɪ k l i",
+        "k ɪ k l i",
+        "k w iː k l i",
+        "k w eɪ k l i",
+        "k w ɛ k l i",
+        "k w ɪ l i",
+        "k w ɪ k i",
+        "k w ɪ k l eɪ",
+        "k w ɪ k l",
+        "ɡ w ɪ k l i",
+        "w ɪ k l ɪ",
+        "k ɪ k l ɪ",
+        "k w iː k l ɪ",
+        "k w eɪ k l ɪ",
+        "k w ɛ k l ɪ",
+        "k w ɪ l ɪ",
+        "k w ɪ k ɪ",
+        "k w ɪ k l iː",
+        "ɡ w ɪ k l ɪ",
+        "k w i k l i",
+        "k w i k l ɪ",
+        "w ɪ k l iː",
+        "w ɪː k l iː",
+        "w ɪː k l i",
+        "k ɪ k l iː",
+        "k ɪː k l iː",
+        "k ɪː k l i",
+        "k w iː k l iː",
+        "k w i k l iː",
+        "k w eɪ k l iː",
+        "k w ɛ k l iː",
+        "k w ɛː k l iː",
+        "k w ɛː k l i",
+        "k w ɪ l iː",
+        "k w ɪː l iː",
+        "k w ɪː l i",
+        "k w ɪ k iː",
+        "k w ɪː k iː",
+        "k w ɪː k i",
+        "k w ɪː k l eɪ",
+        "k w ɪː k l",
+        "ɡ w ɪ k l iː",
+        "ɡ w ɪː k l iː",
+        "ɡ w ɪː k l i",
+        "w ɪ k l ɪː",
+        "w ɪː k l ɪ",
+        "w ɪː k l ɪː",
+        "k ɪ k l ɪː",
+        "k ɪː k l ɪ",
+        "k ɪː k l ɪː",
+        "k w iː k l ɪː",
+        "k w i k l ɪː",
+        "k w eɪ k l ɪː",
+        "k w ɛ k l ɪː",
+        "k w ɛː k l ɪ",
+        "k w ɛː k l ɪː",
+        "k w ɪ l ɪː",
+        "k w ɪː l ɪ",
+        "k w ɪː l ɪː",
+        "k w ɪ k ɪː",
+        "k w ɪː k ɪ",
+        "k w ɪː k ɪː",
+        "ɡ w ɪ k l ɪː",
+        "ɡ w ɪː k l ɪ",
+        "ɡ w ɪː k l ɪː"
+      ],
+      "expected_basis": {
+        "k w ɪ k l i": "word list [ 'kwikli ]",
+        "k w ɪ k l ɪ": "word list [ 'kwikli ]"
+      },
+      "expected_stress": {
+        "k w ɪ k l i": [
+          2
+        ],
+        "k w ɪ k l ɪ": [
+          2
+        ]
+      }
+    },
+    "lean out of": {
+      "expected": [
+        "l iː n aʊ t ə v"
+      ],
+      "confusable": [
+        "iː n aʊ t ə v",
+        "l ɪ n aʊ t ə v",
+        "l eɪ n aʊ t ə v",
+        "l ɛ n aʊ t ə v",
+        "l iː aʊ t ə v",
+        "l iː n oʊ t ə v",
+        "l iː n ɔː t ə v",
+        "l iː n ɑː t ə v",
+        "l iː n aʊ ə v",
+        "l iː n aʊ t ʌ v",
+        "l iː n aʊ t ɔ v",
+        "l iː n aʊ t ɔː v",
+        "l iː n aʊ t ɑ v",
+        "l iː n aʊ t æ v",
+        "l iː n aʊ t oʊ v",
+        "l iː n aʊ t ə",
+        "l iː n aʊ t ə f",
+        "n iː n aʊ t ə v",
+        "i n aʊ t ə v",
+        "l ɪː n aʊ t ə v",
+        "l ɛː n aʊ t ə v",
+        "l i aʊ t ə v",
+        "l i n oʊ t ə v",
+        "l iː n ɔ t ə v",
+        "l i n ɔː t ə v",
+        "l i n ɔ t ə v",
+        "l iː n ɑ t ə v",
+        "l i n ɑː t ə v",
+        "l i n ɑ t ə v",
+        "l i n aʊ ə v",
+        "l i n aʊ t ʌ v",
+        "l i n aʊ t ɔː v",
+        "l i n aʊ t ɔ v",
+        "l iː n aʊ t ɑː v",
+        "l i n aʊ t ɑː v",
+        "l i n aʊ t ɑ v",
+        "l iː n aʊ t æː v",
+        "l i n aʊ t æ v",
+        "l i n aʊ t æː v",
+        "l i n aʊ t oʊ v",
+        "l i n aʊ t ə",
+        "l i n aʊ t ə f",
+        "n i n aʊ t ə v"
+      ],
+      "expected_basis": {
+        "l iː n aʊ t ə v": "IPA override words/book1_ipa_overrides.json [ liːn aut əv ]"
+      },
+      "expected_stress": {
+        "l iː n aʊ t ə v": [
+          1,
+          3,
+          5
+        ]
+      }
+    },
+    "break": {
+      "expected": [
+        "b ɹ eɪ k"
+      ],
+      "confusable": [
+        "ɹ eɪ k",
+        "b eɪ k",
+        "b ɹ iː k",
+        "b ɹ ɪ k",
+        "b ɹ ɛ k",
+        "b ɹ aɪ k",
+        "b ɹ eɪ",
+        "b ɹ eɪ ɡ",
+        "p ɹ eɪ k",
+        "b ɹ i k",
+        "b ɹ ɪː k",
+        "b ɹ ɛː k"
+      ],
+      "expected_basis": {
+        "b ɹ eɪ k": "word list [ breɪk ]"
+      },
+      "expected_stress": {
+        "b ɹ eɪ k": [
+          2
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [
+      "lean out of"
+    ],
+    "manual": {},
+    "target_sources": {
+      "play": "word list: [ plei ]",
+      "match": "word list: [ mætʃ ]",
+      "talk": "word list: [ tɔ:k ]",
+      "library": "word list: [ 'laibrəri ]",
+      "drive": "word list: [ draiv ]",
+      "so": "word list: [ səu ]",
+      "quickly": "word list: [ 'kwikli ]",
+      "lean out of": "IPA override, words/book1_ipa_overrides.json: IPA override words/book1_ipa_overrides.json: [ liːn aut əv ]",
+      "break": "word list: [ breɪk ]"
+    },
+    "ipa_override_sources": {
+      "lean out of": {
+        "ipa": "liːn aut əv",
+        "sources": [
+          {
+            "part": "lean",
+            "ipa": "liːn",
+            "source": "Oxford Learner's Dictionaries (BrE) https://www.oxfordlearnersdictionaries.com/definition/english/lean -> /liːn/"
+          },
+          {
+            "part": "out",
+            "ipa": "aut",
+            "source": "Oxford Learner's Dictionaries (BrE) https://www.oxfordlearnersdictionaries.com/definition/english/out -> /aʊt/"
+          },
+          {
+            "part": "of",
+            "ipa": "ɔv",
+            "source": "words/nce_words.json: book 1 lesson 25 entry 'of'"
+          }
+        ],
+        "note": "按组成词音标拼接；of 取词表强读式 ɔv（词表另列弱读 əv, ə；Oxford 强读式 /ɒv/） 短语里的功能词按连读弱读式。"
+      }
+    }
+  }
+}

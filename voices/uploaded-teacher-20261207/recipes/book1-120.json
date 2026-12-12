@@ -1,0 +1,155 @@
+{
+  "book": 1,
+  "lesson": 120,
+  "review_rules": 2,
+  "title": "It had already happened.",
+  "seed_base": 112000,
+  "voice_profile": "voices/uploaded-teacher-20261207/profile.json",
+  "english_text": {},
+  "chinese_text": {},
+  "trim_file": "voices/uploaded-teacher-20261207/lessons/book1-120/trims.json",
+  "raw_archive": "voices/uploaded-teacher-20261207/lessons/book1-120/raw",
+  "english_seeds": {},
+  "chinese_seeds": {},
+  "phoneme_targets": {
+    "exercise book": {
+      "expected": [
+        "ɛ k s ə s aɪ z b ʊ k"
+      ],
+      "confusable": [
+        "æ k s ə s aɪ z b ʊ k",
+        "ɪ k s ə s aɪ z b ʊ k",
+        "eɪ k s ə s aɪ z b ʊ k",
+        "ɛ s ə s aɪ z b ʊ k",
+        "ɛ k ə s aɪ z b ʊ k",
+        "ɛ k s ɔ s aɪ z b ʊ k",
+        "ɛ k s ɔː s aɪ z b ʊ k",
+        "ɛ k s ɑ s aɪ z b ʊ k",
+        "ɛ k s æ s aɪ z b ʊ k",
+        "ɛ k s oʊ s aɪ z b ʊ k",
+        "ɛ k s ə aɪ z b ʊ k",
+        "ɛ k s ə s eɪ z b ʊ k",
+        "ɛ k s ə s ɔɪ z b ʊ k",
+        "ɛ k s ə s ɑː z b ʊ k",
+        "ɛ k s ə s aɪ b ʊ k",
+        "ɛ k s ə s aɪ z ʊ k",
+        "ɛ k s ə s aɪ z b uː k",
+        "ɛ k s ə s aɪ z b oʊ k",
+        "ɛ k s ə s aɪ z b ʌ k",
+        "ɛ k s ə s aɪ z b ʊ",
+        "ə k s ə s aɪ z b ʊ k",
+        "k s ə s aɪ z b ʊ k",
+        "ɛ k s ə s aɪ z b ʊ ɡ",
+        "æ k s ə s aɪ z b ʊː k",
+        "æː k s ə s aɪ z b ʊ k",
+        "æː k s ə s aɪ z b ʊː k",
+        "ɪ k s ə s aɪ z b ʊː k",
+        "ɪː k s ə s aɪ z b ʊ k",
+        "ɪː k s ə s aɪ z b ʊː k",
+        "eɪ k s ə s aɪ z b ʊː k",
+        "ɛ s ə s aɪ z b ʊː k",
+        "ɛː s ə s aɪ z b ʊ k",
+        "ɛː s ə s aɪ z b ʊː k",
+        "ɛ k ə s aɪ z b ʊː k",
+        "ɛː k ə s aɪ z b ʊ k",
+        "ɛː k ə s aɪ z b ʊː k",
+        "ɛ k s ɔː s aɪ z b ʊː k",
+        "ɛ k s ɔ s aɪ z b ʊː k",
+        "ɛː k s ɔː s aɪ z b ʊ k",
+        "ɛː k s ɔː s aɪ z b ʊː k",
+        "ɛː k s ɔ s aɪ z b ʊ k",
+        "ɛː k s ɔ s aɪ z b ʊː k",
+        "ɛ k s ɑː s aɪ z b ʊ k",
+        "ɛ k s ɑː s aɪ z b ʊː k",
+        "ɛ k s ɑ s aɪ z b ʊː k",
+        "ɛː k s ɑː s aɪ z b ʊ k",
+        "ɛː k s ɑː s aɪ z b ʊː k",
+        "ɛː k s ɑ s aɪ z b ʊ k",
+        "ɛː k s ɑ s aɪ z b ʊː k",
+        "ɛ k s æ s aɪ z b ʊː k",
+        "ɛ k s æː s aɪ z b ʊ k",
+        "ɛ k s æː s aɪ z b ʊː k",
+        "ɛː k s æ s aɪ z b ʊ k",
+        "ɛː k s æ s aɪ z b ʊː k",
+        "ɛː k s æː s aɪ z b ʊ k",
+        "ɛː k s æː s aɪ z b ʊː k",
+        "ɛ k s oʊ s aɪ z b ʊː k",
+        "ɛː k s oʊ s aɪ z b ʊ k",
+        "ɛː k s oʊ s aɪ z b ʊː k",
+        "ɛ k s ə aɪ z b ʊː k",
+        "ɛː k s ə aɪ z b ʊ k",
+        "ɛː k s ə aɪ z b ʊː k",
+        "ɛ k s ə s eɪ z b ʊː k",
+        "ɛː k s ə s eɪ z b ʊ k",
+        "ɛː k s ə s eɪ z b ʊː k",
+        "ɛ k s ə s ɔɪ z b ʊː k",
+        "ɛː k s ə s ɔɪ z b ʊ k",
+        "ɛː k s ə s ɔɪ z b ʊː k",
+        "ɛ k s ə s ɑː z b ʊː k",
+        "ɛ k s ə s ɑ z b ʊ k",
+        "ɛ k s ə s ɑ z b ʊː k",
+        "ɛː k s ə s ɑː z b ʊ k",
+        "ɛː k s ə s ɑː z b ʊː k",
+        "ɛː k s ə s ɑ z b ʊ k",
+        "ɛː k s ə s ɑ z b ʊː k",
+        "ɛ k s ə s aɪ b ʊː k",
+        "ɛː k s ə s aɪ b ʊ k",
+        "ɛː k s ə s aɪ b ʊː k",
+        "ɛ k s ə s aɪ z ʊː k",
+        "ɛː k s ə s aɪ z ʊ k",
+        "ɛː k s ə s aɪ z ʊː k",
+        "ɛ k s ə s aɪ z b u k",
+        "ɛ k s ə s aɪ z b ʉ k",
+        "ɛː k s ə s aɪ z b uː k",
+        "ɛː k s ə s aɪ z b u k",
+        "ɛː k s ə s aɪ z b ʉ k",
+        "ɛː k s ə s aɪ z b oʊ k",
+        "ɛː k s ə s aɪ z b ʌ k",
+        "ɛ k s ə s aɪ z b ʊː",
+        "ɛː k s ə s aɪ z b ʊ",
+        "ɛː k s ə s aɪ z b ʊː",
+        "ə k s ə s aɪ z b ʊː k",
+        "k s ə s aɪ z b ʊː k",
+        "ɛ k s ə s aɪ z b ʊː ɡ",
+        "ɛː k s ə s aɪ z b ʊ ɡ",
+        "ɛː k s ə s aɪ z b ʊː ɡ"
+      ],
+      "expected_basis": {
+        "ɛ k s ə s aɪ z b ʊ k": "IPA override words/book1_ipa_overrides.json [ ˈeksəsaiz buk ]"
+      },
+      "expected_stress": {
+        "ɛ k s ə s aɪ z b ʊ k": [
+          0,
+          8
+        ]
+      }
+    }
+  },
+  "vowel_rules": {},
+  "asr_homophones": {},
+  "batch": {
+    "generated_chinese_text": [],
+    "manual": {},
+    "target_sources": {
+      "exercise book": "IPA override, words/book1_ipa_overrides.json: IPA override words/book1_ipa_overrides.json: [ ˈeksəsaiz buk ]"
+    },
+    "ipa_override_sources": {
+      "exercise book": {
+        "ipa": "ˈeksəsaiz buk",
+        "sources": [
+          {
+            "part": "exercise",
+            "ipa": "ˈeksəsaiz",
+            "source": "Oxford Learner's Dictionaries (BrE) https://www.oxfordlearnersdictionaries.com/definition/english/exercise -> /ˈeksəsaɪz/"
+          },
+          {
+            "part": "book",
+            "ipa": "buk",
+            "source": "words/nce_words.json: book 1 lesson 2 entry 'book'"
+          }
+        ],
+        "note": "按组成词音标拼接"
+      }
+    }
+  }
+}
