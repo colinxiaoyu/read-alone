@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>多边形面积进阶变式练习（家长参考）</title>
+<style>
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; }
+body { margin: 0; color: #171717; background: #eee; font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif; font-size: 8.5pt; line-height: 1.38; }
+.page { width: 210mm; height: 297mm; padding: 8mm 12mm; background: white; margin: 6mm auto; display: flex; flex-direction: column; justify-content: space-between; }
+.question { break-inside: avoid; padding-bottom: 2mm; border-bottom: 1px dashed #d6d6d6; }
+.question:last-child { border-bottom: none; padding-bottom: 0; }
+.q-row { display: flex; align-items: flex-start; gap: 4mm; }
+.q-text { flex: 1; }
+.q-fig { flex: 0 0 auto; display: flex; justify-content: center; align-items: center; }
+.tag { display: inline-block; font-size: 7.9pt; color: #1e4f7a; background: #eaf4fc; border: 1px solid #b8d8f2; border-radius: 3px; padding: 0.2mm 1.6mm; margin-bottom: 0.7mm; }
+.ans-box { font-size: 8.2pt; line-height: 1.36; background: #fafafa; border-left: 3px solid #2b6cb0; padding: 1.4mm 2.2mm; }
+.ans-box .ans { font-weight: bold; color: #1a365d; margin-bottom: 0.4mm; }
+.ans-box .check { color: #8c2d19; margin-top: 0.6mm; }
+@media print { body { background: white; } .page { margin: 0; } }
+</style>
+</head>
+<body>
+<section class="page">
+  <article class="question">
+    <div class="q-row">
+      <div class="q-text">
+        <div class="tag">第 4 题（技巧3 · 借助“中间量”解题 · 升级）</div>
+        <div class="ans-box">
+          <div class="ans">答案：点 <i>E</i> 到边 <i>AD</i> 的距离是 10 cm</div>
+          <div><b>五年级解法：</b><br>
+          ① 平行四边形 <i>ABCD</i> 面积 = 12 × 8 = 96（cm²）。<br>
+          ② <i>S</i><sub>△EFG</sub> 比（<i>S</i><sub>△ABF</sub> + <i>S</i><sub>△CDG</sub>）大 12 cm²，<b>同加公共中间量（梯形 FBCG）</b>，差不变：<i>S</i><sub>△EBC</sub> − <i>S</i><sub>平行四边形ABCD</sub> = 12，所以 <i>S</i><sub>△EBC</sub> = 96 + 12 = 108（cm²）。<br>
+          ③ △<i>EBC</i> 的高（点 <i>E</i> 到 <i>BC</i> 的距离）= 108 × 2 ÷ 12 = 18（cm）。<br>
+          ④ 点 <i>E</i> 到边 <i>AD</i> 的距离 = 18 − 8 = 10（cm）。</div>
+          <div class="check"><b>核查重点：</b>能否看出把左右两块分开的涂色三角形一起加上梯形 <i>FBCG</i> 正好拼成平行四边形；最后是否记得减去 8 cm。</div>
+        </div>
+      </div>
+      <div class="q-fig"><svg viewBox="0 0 165 188" width="128" height="146" xmlns="http://www.w3.org/2000/svg">
+        <polygon points="85.50,18.00 51.33,100.00 106.00,100.00" fill="#bfe3f7" stroke="none"/>
+        <polygon points="40.40,100.00 24.00,165.60 51.33,100.00" fill="#bfe3f7" stroke="none"/>
+        <polygon points="122.40,165.60 138.80,100.00 106.00,100.00" fill="#bfe3f7" stroke="none"/>
+        <polygon points="51.33,100.00 24.00,165.60 122.40,165.60 106.00,100.00" fill="rgba(220, 60, 50, 0.14)" stroke="#c9382d" stroke-width="1.3" stroke-dasharray="4,3"/>
+        <text x="73.2" y="135.8" font-size="9.5" fill="#c9382d" font-weight="bold" text-anchor="middle">公共中间量</text>
+        <polygon points="40.40,100.00 24.00,165.60 122.40,165.60 138.80,100.00" fill="none" stroke="#222" stroke-width="1.5"/>
+        <polygon points="85.50,18.00 24.00,165.60 122.40,165.60" fill="none" stroke="#222" stroke-width="1.5"/>
+        <line x1="40.40" y1="100.00" x2="40.40" y2="165.60" stroke="#444" stroke-width="1.1" stroke-dasharray="3,2.5"/>
+        <polyline points="40.40,158.60 47.40,158.60 47.40,165.60" fill="none" stroke="#444" stroke-width="1.0"/>
+        <text x="27.4" y="103.0" font-size="12" font-style="italic" font-weight="bold">A</text>
+        <text x="11.0" y="173.6" font-size="12" font-style="italic" font-weight="bold">B</text>
+        <text x="126.4" y="173.6" font-size="12" font-style="italic" font-weight="bold">C</text>
+        <text x="142.8" y="104.0" font-size="12" font-style="italic" font-weight="bold">D</text>
+        <text x="81.5" y="13.0" font-size="12" font-style="italic" font-weight="bold">E</text>
+        <text x="58.8" y="96.0" font-size="11.5" font-style="italic" font-weight="bold">F</text>
+        <text x="92.0" y="96.0" font-size="11.5" font-style="italic" font-weight="bold">G</text>
+        <text x="73.2" y="181.6" font-size="11" text-anchor="middle">12 cm</text>
+        <text x="44.4" y="144.8" font-size="10.5">8 cm</text>
+      </svg></div>
+    </div>
+  </article>
+
+  <article class="question">
+    <div class="q-row">
+      <div class="q-text">
+        <div class="tag">第 5 题（技巧4 · 根据等积变化求面积 · 升级）</div>
+        <div class="ans-box">
+          <div class="ans">答案：三角形 <i>ABC</i> 的面积是 78 cm²</div>
+          <div><b>五年级解法（份数法）：</b><br>
+          ① 设 <i>S</i><sub>△ABF</sub> = 1 份。因为 <i>F</i> 是 <i>BE</i> 中点，等底等高得 <i>S</i><sub>△AEF</sub> = 1 份，所以 <i>S</i><sub>△ABE</sub> = 2 份。<br>
+          ② 因为 <i>E</i> 是 <i>AD</i> 中点，等底等高得 <i>S</i><sub>△DBE</sub> = <i>S</i><sub>△ABE</sub> = 2 份，所以 <i>S</i><sub>△ABD</sub> = 4 份。<br>
+          ③ 因为 <i>BD</i> = 2<i>DC</i>，△<i>ABD</i> 与 △<i>ACD</i> 等高、底是 2 倍，所以 <i>S</i><sub>△ACD</sub> = 4 ÷ 2 = 2 份，<i>S</i><sub>△ABC</sub> = 4 + 2 = 6 份。<br>
+          ④ 因为 <i>E</i> 是 <i>AD</i> 中点，<i>S</i><sub>△CDE</sub> = <i>S</i><sub>△ACD</sub> ÷ 2 = 1 份。涂色总面积 = 1 + 1 = 2 份 = 26 cm²，1 份 = 13 cm²，<i>S</i><sub>△ABC</sub> = 6 × 13 = 78（cm²）。</div>
+          <div class="check"><b>核查重点：</b>能否用“同高看底的倍数”连续推导出各小块份数，并由涂色面积反推总面积。</div>
+        </div>
+      </div>
+      <div class="q-fig"><svg viewBox="0 0 216 152" width="178" height="125" xmlns="http://www.w3.org/2000/svg">
+        <polygon points="84.50,20.00 24.00,130.00 66.62,102.50" fill="#bfe3f7" stroke="none"/>
+        <polygon points="189.00,130.00 134.00,130.00 109.25,75.00" fill="#bfe3f7" stroke="none"/>
+        <polygon points="84.50,20.00 24.00,130.00 189.00,130.00" fill="none" stroke="#222" stroke-width="1.5"/>
+        <line x1="84.50" y1="20.00" x2="134.00" y2="130.00" stroke="#222" stroke-width="1.3"/>
+        <line x1="24.00" y1="130.00" x2="109.25" y2="75.00" stroke="#222" stroke-width="1.3"/>
+        <line x1="189.00" y1="130.00" x2="109.25" y2="75.00" stroke="#222" stroke-width="1.3"/>
+        <line x1="84.50" y1="20.00" x2="66.62" y2="102.50" stroke="#222" stroke-width="1.3"/>
+        <text x="58.4" y="87.2" font-size="9.2" fill="#c9382d" font-weight="bold" text-anchor="middle">1份</text>
+        <text x="86.8" y="68.8" font-size="9.2" fill="#c9382d" font-weight="bold" text-anchor="middle">1份</text>
+        <text x="89.1" y="115.7" font-size="9.2" fill="#c9382d" font-weight="bold" text-anchor="middle">2份</text>
+        <line x1="130.6" y1="73.0" x2="151.6" y2="65.0" stroke="#c9382d" stroke-width="0.9"/>
+        <text x="161.6" y="68.0" font-size="9.2" fill="#c9382d" font-weight="bold" text-anchor="middle">1份</text>
+        <text x="145.1" y="116.7" font-size="9.2" fill="#c9382d" font-weight="bold" text-anchor="middle">1份</text>
+        <text x="80.5" y="15.0" font-size="12" font-style="italic" font-weight="bold">A</text>
+        <text x="11.0" y="138.0" font-size="12" font-style="italic" font-weight="bold">B</text>
+        <text x="193.0" y="138.0" font-size="12" font-style="italic" font-weight="bold">C</text>
+        <text x="130.0" y="145.0" font-size="12" font-style="italic" font-weight="bold">D</text>
+        <text x="114.2" y="70.0" font-size="12" font-style="italic" font-weight="bold">E</text>
+        <text x="69.6" y="114.5" font-size="12" font-style="italic" font-weight="bold">F</text>
+      </svg></div>
+    </div>
+  </article>
+
+  <article class="question">
+    <div class="q-row">
+      <div class="q-text">
+        <div class="tag">第 6 题（技巧5 · 用“添补法”求面积 · 升级）</div>
+        <div class="ans-box">
+          <div class="ans">答案：五边形 <i>ABCDE</i> 的面积是 72 cm²</div>
+          <div><b>五年级解法：</b><br>
+          ① 延长 <i>AE</i>、<i>BC</i> 交于 <i>M</i>，因 ∠<i>A</i> = 45°、∠<i>B</i> = 90°，△<i>ABM</i> 是等腰直角三角形，<i>BM</i> = <i>AB</i> = 14 cm，∠<i>M</i> = 45°，故 <i>CM</i> = 14 − 4 = 10（cm）。<br>
+          ② 延长 <i>ED</i> 交 <i>BM</i> 于 <i>P</i>，在四边形 <i>ABPE</i> 中，∠<i>BPE</i> = 360° − 45° − 90° − 135° = 90°，故 ∠<i>EPM</i> = 90°、∠<i>DPC</i> = 90°。<br>
+          ③ △<i>EPM</i>（∠<i>M</i> = 45°）和 △<i>DPC</i>（∠<i>PCD</i> = 180° − 135° = 45°）都是等腰直角三角形，所以 <i>EP</i> = <i>PM</i>、<i>DP</i> = <i>PC</i>。<br>
+          ④ 于是 <i>PM</i> − <i>PC</i> = <i>EP</i> − <i>DP</i> = <i>DE</i> = 2 cm，又 <i>PM</i> + <i>PC</i> = <i>CM</i> = 10 cm，由和差得 <i>PM</i> = (10 + 2) ÷ 2 = 6（cm），<i>PC</i> = (10 − 2) ÷ 2 = 4（cm）。<br>
+          ⑤ <i>S</i><sub>五边形</sub> = <i>S</i><sub>△ABM</sub> − <i>S</i><sub>△EPM</sub> − <i>S</i><sub>△DPC</sub> = 14×14÷2 − 6×6÷2 − 4×4÷2 = 98 − 18 − 8 = 72（cm²）。</div>
+          <div class="check"><b>核查重点：</b>能否先补成大等腰直角三角形 <i>ABM</i>，再把缺口拆成两个小等腰直角三角形并结合和差求出边长。</div>
+        </div>
+      </div>
+      <div class="q-fig"><svg viewBox="0 0 186 166" width="154" height="138" xmlns="http://www.w3.org/2000/svg">
+        <polygon points="20.00,144.00 146.00,144.00 146.00,108.00 110.00,72.00 92.00,72.00" fill="#bfe3f7" stroke="#222" stroke-width="1.5"/>
+        <polygon points="92.00,72.00 146.00,72.00 146.00,18.00" fill="rgba(220, 60, 50, 0.14)" stroke="#c9382d" stroke-width="1.2" stroke-dasharray="4,3"/>
+        <polygon points="110.00,72.00 146.00,72.00 146.00,108.00" fill="rgba(220, 60, 50, 0.14)" stroke="#c9382d" stroke-width="1.2" stroke-dasharray="4,3"/>
+        <polyline points="139.00,144.00 139.00,137.00 146.00,137.00" fill="none" stroke="#222" stroke-width="1.0"/>
+        <polyline points="139.00,72.00 139.00,65.00 146.00,65.00" fill="none" stroke="#c9382d" stroke-width="1.0"/>
+        <text x="8.0" y="151.0" font-size="11.5" font-style="italic" font-weight="bold">A</text>
+        <text x="150.0" y="151.0" font-size="11.5" font-style="italic" font-weight="bold">B</text>
+        <text x="151.0" y="112.0" font-size="11.5" font-style="italic" font-weight="bold">C</text>
+        <text x="108.0" y="68.0" font-size="11.5" font-style="italic" font-weight="bold">D</text>
+        <text x="80.0" y="70.0" font-size="11.5" font-style="italic" font-weight="bold">E</text>
+        <text x="150.0" y="21.0" font-size="11.5" font-style="italic" font-weight="bold" fill="#c9382d">M</text>
+        <text x="151.0" y="75.0" font-size="11.5" font-style="italic" font-weight="bold" fill="#c9382d">P</text>
+        <text x="83.0" y="158.0" font-size="10.5" text-anchor="middle">14 cm</text>
+        <text x="160.0" y="130.0" font-size="10">4</text>
+        <text x="160.0" y="94.0" font-size="10" fill="#c9382d">4</text>
+        <text x="160.0" y="49.0" font-size="10" fill="#c9382d">6</text>
+      </svg></div>
+    </div>
+  </article>
+
+  <article class="question">
+    <div class="q-row">
+      <div class="q-text">
+        <div class="tag">第 7 题（技巧6 · 用“等量代换法”求面积 · 升级）</div>
+        <div class="ans-box">
+          <div class="ans">答案：<i>DG</i> = 4 cm</div>
+          <div><b>五年级解法：</b><br>
+          ① 平移后两个直角三角形完全相同且对应边相等，所以 <i>BC</i> = <i>EF</i>；同减公共线段 <i>EC</i>，得 <i>BE</i> = <i>CF</i> = 6 cm。<br>
+          ② 两个三角形面积相等，同减公共重叠部分 △<i>GEC</i>，得 <i>S</i><sub>梯形ABEG</sub> = <i>S</i><sub>四边形DGCF</sub> = 48（cm²）。<br>
+          ③ 直角梯形 <i>ABEG</i> 下底 <i>AB</i> = 10 cm，高 <i>BE</i> = 6 cm，所以上底 <i>GE</i> = 48 × 2 ÷ 6 − 10 = 16 − 10 = 6（cm）。<br>
+          ④ 因为 <i>DE</i> = <i>AB</i> = 10 cm，所以 <i>DG</i> = 10 − 6 = 4（cm）。</div>
+          <div class="check"><b>核查重点：</b>能否完成“线段等量代换（BE = CF）”和“面积等量代换（梯形 ABEG = 四边形 DGCF）”，并反求梯形上底。</div>
+        </div>
+      </div>
+      <div class="q-fig"><svg viewBox="0 0 236 134" width="190" height="108" xmlns="http://www.w3.org/2000/svg">
+        <polygon points="89.60,20.00 89.60,54.40 167.00,106.00 218.60,106.00" fill="#bfe3f7" stroke="none"/>
+        <polygon points="38.00,20.00 38.00,106.00 89.60,106.00 89.60,54.40" fill="rgba(220, 60, 50, 0.14)" stroke="#c9382d" stroke-width="1.3" stroke-dasharray="4,3"/>
+        <text x="63.8" y="86.0" font-size="9.5" fill="#c9382d" font-weight="bold" text-anchor="middle">48 cm²</text>
+        <text x="63.8" y="120.0" font-size="10" fill="#c9382d" text-anchor="middle">6 cm</text>
+        <polygon points="38.00,20.00 38.00,106.00 167.00,106.00" fill="none" stroke="#222" stroke-width="1.5"/>
+        <polygon points="89.60,20.00 89.60,106.00 218.60,106.00" fill="none" stroke="#222" stroke-width="1.5"/>
+        <polyline points="38.00,99.00 45.00,99.00 45.00,106.00" fill="none" stroke="#222" stroke-width="1.0"/>
+        <polyline points="89.60,99.00 96.60,99.00 96.60,106.00" fill="none" stroke="#222" stroke-width="1.0"/>
+        <text x="26.0" y="24.0" font-size="12" font-style="italic" font-weight="bold">A</text>
+        <text x="26.0" y="114.0" font-size="12" font-style="italic" font-weight="bold">B</text>
+        <text x="163.0" y="120.0" font-size="12" font-style="italic" font-weight="bold">C</text>
+        <text x="85.6" y="15.0" font-size="12" font-style="italic" font-weight="bold">D</text>
+        <text x="85.6" y="120.0" font-size="12" font-style="italic" font-weight="bold">E</text>
+        <text x="221.6" y="114.0" font-size="12" font-style="italic" font-weight="bold">F</text>
+        <text x="75.6" y="65.4" font-size="11.5" font-style="italic" font-weight="bold">G</text>
+        <text x="20.0" y="67.0" font-size="10.5" text-anchor="middle">10 cm</text>
+        <text x="192.8" y="120.0" font-size="10.5" text-anchor="middle">6 cm</text>
+      </svg></div>
+    </div>
+  </article>
+
+  <article class="question">
+    <div class="q-row">
+      <div class="q-text">
+        <div class="tag">第 8 题（技巧6 · 新考法·等量代换法 · 升级）</div>
+        <div class="ans-box">
+          <div class="ans">答案：中间四边形 <i>GEHF</i> = 26 cm²；涂色总面积 = 56 cm²</div>
+          <div><b>五年级解法：</b><br>
+          ① △<i>ADE</i> 与 △<i>BCF</i> 都与平行四边形 <i>ABCD</i> 等底等高，面积均为平行四边形面积的一半。<br>
+          ② 因为 <i>S</i><sub>△ABE</sub> + <i>S</i><sub>△CDE</sub> = <i>S</i><sub>平行四边形ABCD</sub> − <i>S</i><sub>△ADE</sub> = 一半，所以 <b><i>S</i><sub>△ABE</sub> + <i>S</i><sub>△CDE</sub> = <i>S</i><sub>△BCF</sub></b>。<br>
+          ③ 等式两边同时减去公共部分 △<i>BGE</i> 和 △<i>CHE</i>（等量代换），得 <b><i>S</i><sub>四边形GEHF</sub> = <i>S</i><sub>△ABG</sub> + <i>S</i><sub>△CDH</sub></b> = 6 + 20 = 26（cm²）。<br>
+          ④ 平行四边形面积 = 12 × 9 = 108（cm²），涂色部分总面积 = 108 − 6 − 20 − 26 = 56（cm²）。</div>
+          <div class="check"><b>核查重点：</b>能否独立写出两组面积相等的依据，指出同时减去的两个公共三角形，推导出四边形 <i>GEHF</i> 的面积为 26 cm²，再求涂色总面积。仅写出正确答案，不能认定已掌握代换推理。</div>
+        </div>
+      </div>
+      <div class="q-fig"><svg viewBox="0 0 232 142" width="190" height="116" xmlns="http://www.w3.org/2000/svg">
+        <polygon points="57.00,22.00 101.00,22.00 49.67,88.00" fill="#bfe3f7" stroke="none"/>
+        <polygon points="189.00,22.00 101.00,22.00 125.44,66.00" fill="#bfe3f7" stroke="none"/>
+        <polygon points="24.00,121.00 49.67,88.00 46.00,121.00" fill="#bfe3f7" stroke="none"/>
+        <polygon points="156.00,121.00 125.44,66.00 46.00,121.00" fill="#bfe3f7" stroke="none"/>
+        <polygon points="49.67,88.00 46.00,121.00 125.44,66.00 101.00,22.00" fill="rgba(220, 60, 50, 0.14)" stroke="#c9382d" stroke-width="1.3" stroke-dasharray="4,3"/>
+        <text x="82.5" y="78.2" font-size="9.5" fill="#c9382d" font-weight="bold" text-anchor="middle">26</text>
+        <polygon points="57.00,22.00 24.00,121.00 156.00,121.00 189.00,22.00" fill="none" stroke="#222" stroke-width="1.5"/>
+        <line x1="57.00" y1="22.00" x2="46.00" y2="121.00" stroke="#222" stroke-width="1.3"/>
+        <line x1="189.00" y1="22.00" x2="46.00" y2="121.00" stroke="#222" stroke-width="1.3"/>
+        <line x1="24.00" y1="121.00" x2="101.00" y2="22.00" stroke="#222" stroke-width="1.3"/>
+        <line x1="156.00" y1="121.00" x2="101.00" y2="22.00" stroke="#222" stroke-width="1.3"/>
+        <line x1="189.00" y1="22.00" x2="189.00" y2="121.00" stroke="#555" stroke-width="1.1" stroke-dasharray="3,2.5"/>
+        <line x1="156.00" y1="121.00" x2="189.00" y2="121.00" stroke="#555" stroke-width="1.1" stroke-dasharray="3,2.5"/>
+        <polyline points="182.00,121.00 182.00,114.00 189.00,114.00" fill="none" stroke="#555" stroke-width="1.0"/>
+        <text x="45.0" y="24.0" font-size="12" font-style="italic" font-weight="bold">A</text>
+        <text x="11.0" y="129.0" font-size="12" font-style="italic" font-weight="bold">B</text>
+        <text x="154.0" y="135.0" font-size="12" font-style="italic" font-weight="bold">C</text>
+        <text x="193.0" y="24.0" font-size="12" font-style="italic" font-weight="bold">D</text>
+        <text x="42.0" y="135.0" font-size="12" font-style="italic" font-weight="bold">E</text>
+        <text x="97.0" y="17.0" font-size="12" font-style="italic" font-weight="bold">F</text>
+        <text x="54.7" y="91.0" font-size="11.5" font-style="italic" font-weight="bold">G</text>
+        <text x="111.4" y="69.0" font-size="11.5" font-style="italic" font-weight="bold">H</text>
+        <text x="96.0" y="137.0" font-size="10.5" text-anchor="middle">12 cm</text>
+        <text x="207.0" y="75.5" font-size="10.5" text-anchor="middle">9 cm</text>
+      </svg></div>
+    </div>
+  </article>
+</section>
+</body>
+</html>
